@@ -1,0 +1,1064 @@
+{
+  "bank": "GAA-P1",
+  "version": "1.0",
+  "generated": "2026-12-02",
+  "policy": "Original items. No live exam content. sme_approved must be true before publication.",
+  "items": [
+    {
+      "id": "GAA-P1-001",
+      "category": "Roles",
+      "difficulty": 1,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "A retailer licenses a third-party AI tool and uses it, under its own authority, to rank job applicants for its stores. Under the EU AI Act, what is the retailer's role for this system?",
+      "options": {
+        "A": "Provider",
+        "B": "Deployer",
+        "C": "Distributor",
+        "D": "Importer"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A deployer is a person or body using an AI system under its authority, other than for personal non-professional activity. The retailer uses but did not develop or place the system on the market.",
+      "distractor_explanations": {
+        "A": "The provider develops the system or has it developed and places it on the market under its own name.",
+        "C": "A distributor makes a system available on the market; it does not use it under its authority.",
+        "D": "An importer places on the EU market a system bearing a third-country provider's name."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(3), 3(4), 3(6), 3(7)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-002",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.2",
+      "type": "multiple",
+      "stem": "Which actions can cause a deployer of a high-risk AI system to be treated as its provider under the AI Act? (Select all that apply.)",
+      "options": {
+        "A": "Putting its own name or trademark on a high-risk system already on the market",
+        "B": "Making a substantial modification to the high-risk system",
+        "C": "Changing the intended purpose of a non-high-risk system so that it becomes high-risk",
+        "D": "Assigning human oversight to a trained employee"
+      },
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Article 25(1) lists rebranding, substantial modification, and modifying intended purpose so the system becomes high-risk as triggers that shift provider obligations onto distributors, importers, deployers or other third parties.",
+      "distractor_explanations": {
+        "D": "Assigning oversight is a deployer duty under Art. 26(2); it does not change the actor's role."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 25(1)(a)-(c)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-003",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.2",
+      "type": "single",
+      "stem": "Which use is a prohibited AI practice under Article 5 of the AI Act (absent a medical or safety reason)?",
+      "options": {
+        "A": "A customer-service chatbot",
+        "B": "Inferring employees' emotions from webcam footage during work",
+        "C": "An email spam filter",
+        "D": "Credit scoring of consumers"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 5 prohibits AI systems that infer emotions of natural persons in the workplace and education institutions, except where intended for medical or safety reasons.",
+      "distractor_explanations": {
+        "A": "Chatbots carry transparency duties (Art. 50), not a prohibition.",
+        "C": "A spam filter is typically minimal-risk.",
+        "D": "Consumer creditworthiness assessment is high-risk (Annex III), not prohibited."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 5(1)(f)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-004",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "An AI system used to filter job applications and evaluate candidates falls into which AI Act category by default?",
+      "options": {
+        "A": "Prohibited",
+        "B": "High-risk (Annex III)",
+        "C": "Transparency-only (Art. 50)",
+        "D": "Out of scope"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Annex III lists employment, workers' management and access to self-employment, including AI for recruitment or selection such as filtering applications and evaluating candidates, as high-risk.",
+      "distractor_explanations": {
+        "A": "Recruitment AI is not in the Art. 5 list as such (though emotion recognition in the workplace is).",
+        "C": "Art. 50 duties may also apply, but the system's classification is high-risk.",
+        "D": "Employment uses are explicitly in scope."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Annex III point 4(a); Art. 6(2)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-005",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "Which credit-related AI use does Annex III expressly carve out of the high-risk category for creditworthiness assessment?",
+      "options": {
+        "A": "Scoring of consumers for loans",
+        "B": "Systems used for detecting financial fraud",
+        "C": "Setting credit limits for individuals",
+        "D": "Evaluating mortgage applicants"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Annex III point 5(b) covers AI evaluating creditworthiness or establishing credit scores of natural persons, with the exception of AI systems used for the purpose of detecting financial fraud.",
+      "distractor_explanations": {
+        "A": "This is the core high-risk use.",
+        "C": "Credit limit setting is part of creditworthiness evaluation.",
+        "D": "Mortgage underwriting evaluates creditworthiness of natural persons."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Annex III point 5(b)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-006",
+      "category": "Transparency",
+      "difficulty": 1,
+      "objective": "LO3.4",
+      "type": "single",
+      "stem": "Under Article 50, a provider of an AI system intended to interact directly with people must generally ensure what?",
+      "options": {
+        "A": "That a conformity assessment is performed by a notified body",
+        "B": "That people are informed they are interacting with an AI system, unless this is obvious from the context",
+        "C": "That the system is registered in the EU database",
+        "D": "That all outputs are reviewed by a human"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 50(1) requires systems interacting directly with natural persons to be designed so those persons are informed they are interacting with AI, unless obvious to a reasonably well-informed person.",
+      "distractor_explanations": {
+        "A": "Notified-body assessment concerns certain high-risk systems.",
+        "C": "Registration applies to high-risk systems (Art. 49).",
+        "D": "No blanket human-review requirement exists under Art. 50."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 50(1)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-007",
+      "category": "Enforcement",
+      "difficulty": 2,
+      "objective": "LO8.4",
+      "type": "calculation",
+      "stem": "A non-SME company with worldwide annual turnover of EUR 2 billion engages in a prohibited AI practice. What is the maximum administrative fine under the AI Act?",
+      "options": {
+        "A": "EUR 35 million",
+        "B": "EUR 140 million",
+        "C": "EUR 60 million",
+        "D": "EUR 15 million"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "For prohibited practices the cap is EUR 35 million or 7% of total worldwide annual turnover, whichever is higher. 7% x EUR 2bn = EUR 140m, which exceeds EUR 35m.",
+      "distractor_explanations": {
+        "A": "This is the fixed amount; the higher of the two applies to non-SMEs.",
+        "C": "Not derived from any Art. 99 tier.",
+        "D": "EUR 15m / 3% is the tier for most other obligations."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 99(3)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-008",
+      "category": "Enforcement",
+      "difficulty": 3,
+      "objective": "LO8.4",
+      "type": "calculation",
+      "stem": "A start-up (SME) with worldwide annual turnover of EUR 10 million engages in a prohibited AI practice. What is the maximum fine under the AI Act?",
+      "options": {
+        "A": "EUR 35 million",
+        "B": "EUR 700,000",
+        "C": "EUR 3.5 million",
+        "D": "EUR 7 million"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "For SMEs, including start-ups, each fine is capped at the percentage or amount, whichever is LOWER. 7% x EUR 10m = EUR 0.7m, lower than EUR 35m.",
+      "distractor_explanations": {
+        "A": "For SMEs the lower amount applies.",
+        "C": "Not an Art. 99 calculation.",
+        "D": "Not an Art. 99 calculation."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 99(3), 99(6)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-009",
+      "category": "Landscape",
+      "difficulty": 1,
+      "objective": "LO1.1",
+      "type": "single",
+      "stem": "Which of the following can an organisation be certified against by an accredited certification body?",
+      "options": {
+        "A": "NIST AI RMF 1.0",
+        "B": "ISO/IEC 42001:2023",
+        "C": "OECD AI Principles",
+        "D": "ISO/IEC 23894:2023"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "ISO/IEC 42001 specifies requirements for an AI management system and is used for third-party certification. BSI, for example, reports ANAB accreditation to certify it.",
+      "distractor_explanations": {
+        "A": "The NIST AI RMF is voluntary guidance; there is no NIST certification against it.",
+        "C": "The OECD Principles are intergovernmental policy principles.",
+        "D": "ISO/IEC 23894 is guidance on AI risk management, not a requirements standard."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Scope; S41 (BSI ANAB accreditation)",
+        "source_register": "S17, S41"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-010",
+      "category": "Landscape",
+      "difficulty": 1,
+      "objective": "LO1.1",
+      "type": "single",
+      "stem": "Who issues an organisation's ISO/IEC 42001 certificate?",
+      "options": {
+        "A": "ISO",
+        "B": "An independent certification body (ideally accredited)",
+        "C": "The EU AI Office",
+        "D": "NIST"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "ISO develops standards but does not certify organisations. Certification is performed by certification bodies, which may themselves be accredited (e.g. by ANAB).",
+      "distractor_explanations": {
+        "A": "ISO does not perform certification.",
+        "C": "The AI Office has no role in ISO certification.",
+        "D": "NIST does not certify against ISO standards."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "ISO certification practice; S41",
+        "source_register": "S17, S41"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-011",
+      "category": "NIST AI RMF",
+      "difficulty": 1,
+      "objective": "LO4.2",
+      "type": "single",
+      "stem": "Which NIST AI RMF function is described as cross-cutting, informing and being infused throughout the other functions?",
+      "options": {
+        "A": "MAP",
+        "B": "MEASURE",
+        "C": "MANAGE",
+        "D": "GOVERN"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The AI RMF Core has four functions; GOVERN is designed as a cross-cutting function that informs and is infused throughout MAP, MEASURE and MANAGE.",
+      "distractor_explanations": {
+        "A": "MAP establishes context and identifies risks.",
+        "B": "MEASURE analyses and tracks risks.",
+        "C": "MANAGE prioritises and acts on risks."
+      },
+      "source": {
+        "ref_id": "R-NIST-RMF",
+        "pinpoint": "Part 2, Core overview",
+        "source_register": "S15"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-012",
+      "category": "NIST AI RMF",
+      "difficulty": 1,
+      "objective": "LO4.2",
+      "type": "single",
+      "stem": "Which is NOT one of the NIST AI RMF characteristics of trustworthy AI?",
+      "options": {
+        "A": "Valid and reliable",
+        "B": "Privacy-enhanced",
+        "C": "Fair, with harmful bias managed",
+        "D": "Commercially scalable"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The seven characteristics are: valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; fair with harmful bias managed.",
+      "distractor_explanations": {
+        "A": "Listed characteristic.",
+        "B": "Listed characteristic.",
+        "C": "Listed characteristic."
+      },
+      "source": {
+        "ref_id": "R-NIST-RMF",
+        "pinpoint": "Section 3",
+        "source_register": "S15"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-013",
+      "category": "Impact assessment",
+      "difficulty": 2,
+      "objective": "LO4.1",
+      "type": "single",
+      "stem": "Under GDPR Article 35(3)(a), a DPIA is specifically required for which processing?",
+      "options": {
+        "A": "Any use of cloud services",
+        "B": "Systematic and extensive evaluation of personal aspects based on automated processing, including profiling, that produces legal or similarly significant effects",
+        "C": "Any processing of employee names",
+        "D": "All processing involving AI"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Art. 35(3)(a) names systematic and extensive evaluation based on automated processing, including profiling, on which decisions with legal or similarly significant effects are based.",
+      "distractor_explanations": {
+        "A": "Cloud use alone does not trigger a DPIA.",
+        "C": "Routine HR processing is not automatically high risk.",
+        "D": "AI is not per se a DPIA trigger; the risk test in Art. 35(1) applies."
+      },
+      "source": {
+        "ref_id": "R-EU-GDPR",
+        "pinpoint": "Art. 35(1), 35(3)(a)",
+        "source_register": "S14"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-014",
+      "category": "Impact assessment",
+      "difficulty": 2,
+      "objective": "LO4.1",
+      "type": "multiple",
+      "stem": "Which deployers must perform a fundamental rights impact assessment (FRIA) before using certain high-risk AI systems? (Select all that apply.)",
+      "options": {
+        "A": "Bodies governed by public law",
+        "B": "Private entities providing public services",
+        "C": "Deployers of AI used for consumer creditworthiness assessment",
+        "D": "Any company using a chatbot"
+      },
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Article 27 applies to public-law bodies and private entities providing public services, and to deployers of Annex III point 5(b) and (c) systems (creditworthiness; life and health insurance risk assessment and pricing).",
+      "distractor_explanations": {
+        "D": "Chatbots are not, by that fact alone, high-risk and are not within Art. 27."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 27(1); Annex III 5(b)-(c)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-015",
+      "category": "Controls",
+      "difficulty": 1,
+      "objective": "LO5.1",
+      "type": "single",
+      "stem": "Under Article 26, to whom must deployers of high-risk AI systems assign human oversight?",
+      "options": {
+        "A": "The provider's support team",
+        "B": "Natural persons with the necessary competence, training and authority, and the support they need",
+        "C": "An automated monitoring tool",
+        "D": "The national market surveillance authority"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Art. 26(2) requires deployers to assign human oversight to natural persons who have the necessary competence, training and authority, as well as the necessary support.",
+      "distractor_explanations": {
+        "A": "Oversight in use is the deployer's responsibility.",
+        "C": "Oversight must be by natural persons.",
+        "D": "Authorities supervise; they do not perform oversight."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(2)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-016",
+      "category": "Controls",
+      "difficulty": 2,
+      "objective": "LO5.1",
+      "type": "single",
+      "stem": "For at least how long must deployers keep logs automatically generated by a high-risk AI system (to the extent under their control), unless other law provides otherwise?",
+      "options": {
+        "A": "30 days",
+        "B": "Six months",
+        "C": "Two years",
+        "D": "Ten years"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Art. 26(6) requires retention of automatically generated logs for a period appropriate to the intended purpose, of at least six months, unless Union or national law provides otherwise.",
+      "distractor_explanations": {
+        "A": "Too short.",
+        "C": "Not the stated minimum.",
+        "D": "Ten years relates to provider documentation retention (Art. 18), not deployer logs."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(6)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-017",
+      "category": "Controls",
+      "difficulty": 2,
+      "objective": "LO5.2",
+      "type": "single",
+      "stem": "Before putting a high-risk AI system into use in the workplace, what must a deployer that is an employer do under Article 26?",
+      "options": {
+        "A": "Obtain each worker's written consent",
+        "B": "Inform workers' representatives and affected workers that they will be subject to the system",
+        "C": "Register the system with the data protection authority",
+        "D": "Commission a notified-body audit"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Art. 26(7) requires employer-deployers to inform workers' representatives and the affected workers before putting a high-risk AI system into service or use at the workplace.",
+      "distractor_explanations": {
+        "A": "Consent is not the AI Act mechanism here (and is rarely valid in employment under GDPR).",
+        "C": "No such AI Act registration with DPAs.",
+        "D": "Notified bodies assess providers' conformity, not deployer notice."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(7)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-018",
+      "category": "US law",
+      "difficulty": 2,
+      "objective": "LO5.2",
+      "type": "single",
+      "stem": "Under NYC Local Law 144, an employer using an automated employment decision tool for NYC candidates must, among other things, do what?",
+      "options": {
+        "A": "Obtain FDA clearance",
+        "B": "Ensure a bias audit was conducted within one year before use and publish a summary of results",
+        "C": "Use only tools certified under ISO/IEC 42001",
+        "D": "Register the tool with the EU AI Office"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "LL 144 prohibits AEDT use unless a bias audit was performed no more than one year prior, a summary is made publicly available, and required notices are given to candidates and employees.",
+      "distractor_explanations": {
+        "A": "Irrelevant regulator.",
+        "C": "No such requirement.",
+        "D": "EU registration is unrelated to NYC law."
+      },
+      "source": {
+        "ref_id": "R-NYC-144",
+        "pinpoint": "NYC Admin. Code 20-871; 6 RCNY 5-300 et seq.",
+        "source_register": "S20"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-019",
+      "category": "US law",
+      "difficulty": 3,
+      "objective": "LO4.4",
+      "type": "calculation",
+      "stem": "In a bias audit, the most-selected category had a selection rate of 40% (40 of 100). Group B had 24 of 80 applicants selected. Using the NYC DCWP definition, what is Group B's impact ratio?",
+      "options": {
+        "A": "0.60",
+        "B": "0.75",
+        "C": "0.30",
+        "D": "1.33"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Impact ratio = selection rate of the category / selection rate of the most-selected category. Group B's rate = 24/80 = 0.30; 0.30 / 0.40 = 0.75.",
+      "distractor_explanations": {
+        "A": "Uses 24/40, mixing counts and rates.",
+        "C": "This is Group B's selection rate, not its impact ratio.",
+        "D": "Inverted ratio."
+      },
+      "source": {
+        "ref_id": "R-NYC-144",
+        "pinpoint": "6 RCNY 5-300 (definition of impact ratio)",
+        "source_register": "S20"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-020",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.1",
+      "type": "single",
+      "stem": "Following the Digital Omnibus amendments, which approach best positions an organisation to evidence its AI literacy measures under Article 4?",
+      "options": {
+        "A": "Relying on staff's general education",
+        "B": "Role-based training matched to how each group uses AI, with completion records and periodic refresh",
+        "C": "A single annual email linking to an external article",
+        "D": "Waiting until a regulator issues a template"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "As amended, Art. 4 requires providers and deployers to take measures to support AI literacy. Measures tailored to staff's roles and the context of use, with records, give the most defensible evidence. (Exact amended wording: verify in consolidated text.)",
+      "distractor_explanations": {
+        "A": "Gives no evidence of measures taken.",
+        "C": "Unlikely to be a meaningful measure tailored to context.",
+        "D": "The obligation already applies."
+      },
+      "source": {
+        "ref_id": "R-EU-OMNI",
+        "pinpoint": "Art. 4 as amended",
+        "source_register": "S11"
+      },
+      "verification_status": "VERIFIED-SECONDARY",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-021",
+      "category": "ISO 42001",
+      "difficulty": 1,
+      "objective": "LO7.3",
+      "type": "single",
+      "stem": "In the harmonized structure used by ISO/IEC 42001, competence and awareness requirements sit in which clause?",
+      "options": {
+        "A": "Clause 5 Leadership",
+        "B": "Clause 7 Support",
+        "C": "Clause 8 Operation",
+        "D": "Clause 10 Improvement"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Management system standards using the harmonized structure place resources, competence, awareness, communication and documented information in Clause 7 (Support).",
+      "distractor_explanations": {
+        "A": "Clause 5 covers leadership, policy and roles.",
+        "C": "Clause 8 covers operational planning and control.",
+        "D": "Clause 10 covers continual improvement and nonconformity."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Clause 7.2, 7.3 (titles only)",
+        "source_register": "S17"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-022",
+      "category": "ISO 42001",
+      "difficulty": 1,
+      "objective": "LO8.2",
+      "type": "single",
+      "stem": "Internal audit of an AI management system is a requirement of which ISO/IEC 42001 clause?",
+      "options": {
+        "A": "Clause 6",
+        "B": "Clause 8",
+        "C": "Clause 9",
+        "D": "Clause 4"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Clause 9 (Performance evaluation) includes monitoring and measurement, internal audit and management review.",
+      "distractor_explanations": {
+        "A": "Clause 6 is Planning.",
+        "B": "Clause 8 is Operation.",
+        "D": "Clause 4 is Context of the organization."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Clause 9.2 (title only)",
+        "source_register": "S17"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-023",
+      "category": "US law",
+      "difficulty": 2,
+      "objective": "LO3.5",
+      "type": "single",
+      "stem": "According to reporting on Colorado SB 26-189, when does Colorado's rewritten AI law take effect?",
+      "options": {
+        "A": "1 February 2026",
+        "B": "30 June 2026",
+        "C": "1 January 2027",
+        "D": "It was repealed without replacement"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "SB 26-189, signed 14 May 2026, repealed and re-enacted the Colorado AI Act with an effective date of 1 January 2027. Earlier dates (1 Feb 2026, then 30 Jun 2026) were superseded.",
+      "distractor_explanations": {
+        "A": "Original SB 24-205 date, later delayed.",
+        "B": "Date set by SB 25B-004, superseded by SB 26-189.",
+        "D": "It was repealed and re-enacted, not simply repealed."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "SB 26-189 effective-date provision",
+        "source_register": "S19"
+      },
+      "verification_status": "VERIFIED-SECONDARY",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-024",
+      "category": "US law",
+      "difficulty": 2,
+      "objective": "LO8.4",
+      "type": "single",
+      "stem": "As reported, how is Colorado SB 26-189 enforced?",
+      "options": {
+        "A": "Private lawsuits by affected consumers",
+        "B": "By the Colorado Attorney General, with notice and a 60-day cure period where cure is possible",
+        "C": "By the FTC exclusively",
+        "D": "By certification bodies"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The 2026 Act creates no private right of action. The Attorney General enforces it but must give notice of an alleged violation and a 60-day cure opportunity where cure is possible.",
+      "distractor_explanations": {
+        "A": "No private right of action.",
+        "C": "State law enforced by the state AG.",
+        "D": "Certification bodies have no enforcement role."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "Enforcement provisions",
+        "source_register": "S19"
+      },
+      "verification_status": "VERIFIED-SECONDARY",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-025",
+      "category": "GDPR",
+      "difficulty": 1,
+      "objective": "LO4.1",
+      "type": "single",
+      "stem": "GDPR Article 22 gives data subjects the right not to be subject to which kind of decision?",
+      "options": {
+        "A": "Any decision made with the help of software",
+        "B": "A decision based solely on automated processing, including profiling, that produces legal or similarly significant effects",
+        "C": "A decision made by a human after reading an AI summary",
+        "D": "Any marketing segmentation"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Art. 22(1) covers decisions based solely on automated processing producing legal effects or similarly significantly affecting the person.",
+      "distractor_explanations": {
+        "A": "Too broad; meaningful human involvement takes a decision outside 'solely automated'.",
+        "C": "Meaningful human decision-making is outside Art. 22(1), though token review is not.",
+        "D": "Not necessarily significant in effect."
+      },
+      "source": {
+        "ref_id": "R-EU-GDPR",
+        "pinpoint": "Art. 22(1)",
+        "source_register": "S14"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-026",
+      "category": "GDPR",
+      "difficulty": 2,
+      "objective": "LO4.1",
+      "type": "multiple",
+      "stem": "Where solely automated decision-making is permitted on the basis of contract necessity or explicit consent, which safeguards must at least be provided under GDPR Art. 22(3)? (Select all that apply.)",
+      "options": {
+        "A": "Right to obtain human intervention",
+        "B": "Right to express their point of view",
+        "C": "Right to contest the decision",
+        "D": "Right to a free copy of the model's source code"
+      },
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Art. 22(3) requires suitable measures including at least the right to obtain human intervention, to express one's point of view and to contest the decision.",
+      "distractor_explanations": {
+        "D": "No such right exists under Art. 22."
+      },
+      "source": {
+        "ref_id": "R-EU-GDPR",
+        "pinpoint": "Art. 22(2)(a),(c), 22(3)",
+        "source_register": "S14"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-027",
+      "category": "Generative AI",
+      "difficulty": 1,
+      "objective": "LO5.4",
+      "type": "single",
+      "stem": "NIST AI 600-1 uses which term for generative AI producing confidently stated but erroneous or false content?",
+      "options": {
+        "A": "Overfitting",
+        "B": "Confabulation",
+        "C": "Data drift",
+        "D": "Homogenization"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The Generative AI Profile lists 'confabulation' among its GAI risks, referring to confidently presented erroneous or false content (often called hallucination).",
+      "distractor_explanations": {
+        "A": "A training phenomenon, not the profile's risk term.",
+        "C": "Distribution change over time.",
+        "D": "A separate risk (harmful bias and homogenization)."
+      },
+      "source": {
+        "ref_id": "R-NIST-GAI",
+        "pinpoint": "Section 2 risk list",
+        "source_register": "S16"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-028",
+      "category": "Vendors",
+      "difficulty": 1,
+      "objective": "LO6.2",
+      "type": "single",
+      "stem": "Under the AI Act, what must providers supply to deployers of high-risk AI systems to enable appropriate use and oversight?",
+      "options": {
+        "A": "Source code",
+        "B": "Instructions for use with concise, complete, correct and clear information",
+        "C": "Training datasets",
+        "D": "A data processing agreement"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 13 requires high-risk systems to be accompanied by instructions for use with information relevant, accessible and comprehensible to deployers.",
+      "distractor_explanations": {
+        "A": "Not required by Art. 13.",
+        "C": "Not required to be supplied to deployers.",
+        "D": "A GDPR Art. 28 instrument, separate from Art. 13."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 13(2)-(3)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-029",
+      "category": "Scope",
+      "difficulty": 2,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "A US company provides an AI system from the US; its outputs are used by customers in the EU. Can the AI Act apply to it?",
+      "options": {
+        "A": "No, the Act only applies to EU-established companies",
+        "B": "Yes, it applies to third-country providers and deployers where the system's output is used in the Union",
+        "C": "Only if the company has an EU subsidiary",
+        "D": "Only for prohibited practices"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 2(1)(c) extends scope to providers and deployers established in a third country where the output produced by the AI system is used in the Union.",
+      "distractor_explanations": {
+        "A": "Scope is extraterritorial.",
+        "C": "Establishment is not required.",
+        "D": "Scope is not limited to Art. 5."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 2(1)(c)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-030",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.2",
+      "type": "single",
+      "stem": "Which is a prohibited practice under Article 5?",
+      "options": {
+        "A": "Creating facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage",
+        "B": "Using AI to translate documents",
+        "C": "Using AI to optimise warehouse routes",
+        "D": "Labelling deepfakes"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Article 5 prohibits placing on the market or using AI systems that create or expand facial recognition databases through untargeted scraping of facial images from the internet or CCTV.",
+      "distractor_explanations": {
+        "B": "Minimal risk.",
+        "C": "Minimal risk.",
+        "D": "Labelling deepfakes is an Art. 50 transparency duty, not a prohibition."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 5(1)(e)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-031",
+      "category": "Landscape",
+      "difficulty": 1,
+      "objective": "LO1.3",
+      "type": "single",
+      "stem": "From which date did the AI Act's prohibitions (Art. 5) and AI literacy provision (Art. 4) apply?",
+      "options": {
+        "A": "1 August 2024",
+        "B": "2 February 2025",
+        "C": "2 August 2025",
+        "D": "2 August 2027"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The Act entered into force on 1 August 2024; Chapters I and II (including Arts. 4 and 5) applied from 2 February 2025.",
+      "distractor_explanations": {
+        "A": "Entry into force, not application of Arts. 4-5.",
+        "C": "Date associated with GPAI and governance provisions.",
+        "D": "Not the Art. 4/5 date."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 113(a)",
+        "source_register": "S10"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-032",
+      "category": "Incidents",
+      "difficulty": 2,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "A deployer of a high-risk AI system identifies a serious incident. Under Article 26, whom must it inform first?",
+      "options": {
+        "A": "Only its customers",
+        "B": "The provider, and then the importer or distributor and the relevant market surveillance authorities",
+        "C": "Nobody unless personal data is involved",
+        "D": "The European Data Protection Board"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Art. 26(5) requires deployers who identify a serious incident to immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities.",
+      "distractor_explanations": {
+        "A": "Insufficient.",
+        "C": "Incident duties are not limited to personal data.",
+        "D": "Not the designated recipient."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(5)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-033",
+      "category": "Literacy",
+      "difficulty": 1,
+      "objective": "LO7.2",
+      "type": "single",
+      "stem": "Which record is MOST useful to evidence an AI literacy programme to an auditor?",
+      "options": {
+        "A": "A slide deck",
+        "B": "Per-person records of role, module completed, date, assessment result and refresh due date",
+        "C": "The vendor's marketing brochure",
+        "D": "A count of AI tools licensed"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Evidence of measures is strongest when it ties individuals and roles to completed, assessed training with dates. ISO/IEC 42001 Clause 7.2 also expects documented evidence of competence.",
+      "distractor_explanations": {
+        "A": "Shows content, not delivery.",
+        "C": "Not evidence of your measures.",
+        "D": "Inventory, not literacy."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Clause 7.2 (documented information as evidence of competence)",
+        "source_register": "S17"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-02",
+      "version": "1.0",
+      "sme_approved": false
+    }
+  ]
+}

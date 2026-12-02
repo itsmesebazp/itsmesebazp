@@ -1,0 +1,85 @@
+# 04 — Authorization & Accreditation Pathways
+
+**Version:** 1.0 · **Effective:** 2026-12-02 · **Review:** quarterly, and on any reply from DPCert / IAPP / PECB
+
+> **Rule:** the business may not advertise, imply or display any approved, authorised, accredited or partner status until a human has confirmed the signed agreement or written approval is on file (`17_LEGAL_AND_COMPLIANCE.md`, Claims Register).
+> **Nothing below has been applied for, paid for or signed.** Application packets are drafts for human review.
+
+## Pathway matrix (handoff §6 A–F)
+
+| Pathway | Applicable body | Status | Who awards learner credential | Recommended? |
+|---|---|---|---|---|
+| A. Authorised training provider (DPCert) | DPCert | **UNVERIFIED: credential owner not identified** [S01, S02] | DPCert (if it exists) | HOLD |
+| A. Authorised training provider (AIGP) | IAPP Official Training Partner | OTP exists [S32]; AIGP coverage **UNVERIFIED** | IAPP | Apply in Year 1 after traction (IAPP weighs reputation and marketing plan) |
+| A. Authorised training provider (ISO/IEC 42001) | PECB Partner | Verified programme [S33] | PECB | **Yes, Phase P4** |
+| B. Approved CE provider | IAPP CPE: IAPP-certified holders claim CPE for qualifying education | **UNVERIFIED** whether pre-approval is needed | n/a (CPE hours) | Investigate |
+| B. Approved CE provider | IACET Accredited Provider | Separate Opportunity #26 | n/a (CEUs) | Year 2 |
+| C. Accredited certificate issuer | ANAB ASTM E2659 | Separate Opportunity #23 | Our company | Year 2+ |
+| D. Accredited personnel certification body | ISO/IEC 17024 (ANAB / IAS / UKAS) | Separate Opportunities #24/#25; needs scheme, job-task analysis, psychometrics, impartiality committee | Our company | Not Year 1 |
+| E. Independent assessment centre | Proctoring for IAPP or PECB exams | IAPP uses Pearson VUE (**UNVERIFIED**); PECB uses its own online exam platform (**UNVERIFIED**) | n/a | No |
+| F. Authorised testing facility | Pearson VUE Authorized Test Center | Not relevant to online-first model | n/a | No |
+
+---
+
+## 1. DPCert (Responsible AI Foundation, "RAIF")
+
+| Field | Finding |
+|---|---|
+| Approving organisation | "DPCert": **legal entity, country and website unknown** |
+| Official programme name | "Responsible AI Foundation (RAIF) Certification" (from one learner's post [S01]) |
+| Application requirements, instructor requirements, fees, audits, timeline, renewal, online delivery, contract instructors, advertising rules, own-credential rights | **All UNVERIFIED.** No public document found. |
+| Accreditation of the credential | **UNVERIFIED.** Not found in search results. Check the ANAB, UKAS and IAS ISO/IEC 17024 directories. |
+
+**Verification procedure (human-approved outreach, see `22_AUTOMATION_RUNBOOK.md` RB-01):**
+1. Find an official contact through the LinkedIn post's credential link, a credential-verification URL, or a company registry search (UK Companies House, EU registries, Indian MCA, given name patterns).
+2. Send the **DPCert information request** below.
+3. Accept only documentary answers: scheme document, partner agreement, fee schedule and accreditation certificate number, verifiable on the accreditor's site.
+4. Fail-closed criteria (any one means REJECT): no verifiable legal entity; claims accreditation that the accreditor's directory doesn't confirm; requires payment before sending a partner agreement; asks us to issue its certificate without exam controls.
+
+**Draft DPCert information request (NOT SENT, requires human approval):**
+> Subject: Training partner enquiry: Responsible AI Foundation (RAIF) certification
+>
+> Hello, we are a training company that is evaluating responsible-AI credentials for our corporate customers. Please could you share: (1) your organisation's legal name and registration; (2) the RAIF scheme or exam specification (syllabus, format, pass mark, validity); (3) any accreditation of the certification (body and certificate number); (4) your training-partner requirements, partner and trainer fees and per-candidate exam fees; (5) whether partners may deliver online and use contract instructors; and (6) the wording partners may use in advertising. Thank you.
+> [Name, company, postal address]
+
+---
+
+## 2. PECB partner: ISO/IEC 42001 (recommended Phase P4)
+
+| Field | Finding | Source |
+|---|---|---|
+| Approving organisation | PECB | S33 |
+| Programme | PECB Partnership Program (Partner; distinct from Reseller) | S33 |
+| Business requirements | Registered business; business certificate; provides training, auditing or consulting; Partner Agreement; MyPECB partner account; partnership shown on website | S33 |
+| Partner tiers | 100 / 250 / 500 / 1000 partnership credits | S33 |
+| Annual fee | "No annual fee; revenue-share model" (undated brochure): **confirm** | S33 |
+| Instructor requirement | PECB Certified Trainer. No fee for trainer certification. Process: eligibility form → CV review → video + quiz → certifications → video presentation | S33 |
+| Instructor prerequisite (likely) | Trainer must hold the relevant PECB certification (e.g. ISO/IEC 42001 Lead Implementer): **UNVERIFIED** | — |
+| Learner credential | PECB awards it. Exam included in typical course price; one free retake within 12 months (reseller statement) | S34 |
+| Market price reference | EUR 2,795 (BE) / USD 1,998 (UAE) per learner, reseller list | S34 |
+| Revenue share / courseware cost to partner | **UNVERIFIED**: ask partner@pecb.org | — |
+| Online delivery | **UNVERIFIED** (resellers list virtual sessions, so likely yes) | S34 |
+| Contract instructors | **UNVERIFIED** | — |
+| What we may advertise | "PECB Partner" only after the agreement is signed. Exact logo and wording rules come from the Partner Agreement. | S33 |
+| Own credential later? | Yes, independently, via Opportunities #23–#26 | — |
+
+**Application packet (draft, not submitted):** company registration certificate; trainer CVs; marketing plan (from `11_`, `12_`); target territories (US, Canada, UK/EU online); course calendar draft; signed-agreement placeholder.
+
+## 3. IAPP Official Training Partner (optional, Year 1+)
+
+| Field | Finding | Source |
+|---|---|---|
+| Requirements | "No standard requirements". IAPP evaluates business model, marketing plan, SME expertise, reputation, credit history, geography. | S32 |
+| Obligations | Use IAPP-certified SMEs; only official, current IAPP materials | S32 |
+| Courses listed on the application | CIPP/US, CIPP/C, CIPP/E, CIPM, CIPT. **AIGP not confirmed.** | S32 |
+| Fees | **UNVERIFIED** | — |
+| Implication | As an OTP we would deliver IAPP's own courseware, which leaves little room for content differentiation. As an **independent** prep provider (P3) we keep our own content but must make no affiliation claims and use trademarks nominatively [S53]. **Start independent; revisit OTP once we have reputation and volume.** | — |
+
+## 4. Company-issued Certificate of Completion (P1, P2, P3): available now
+
+* No external approval needed to issue a certificate stating that a named person completed a named course on a date with a passing assessment score.
+* **It must not** be called a "certification", "certified", "credential" or "accredited", and must not use any third party's marks except as factual reference (see the certificate template in `14_AUTOMATION_ARCHITECTURE.md` §G).
+* Allowed wording: "Certificate of Completion: AI Governance Practitioner. Issued by [Company]. This certificate confirms course completion and assessment performance. It is not a professional certification and is not accredited."
+
+## 5. Path to owning a credential
+Year 2+: run Opportunity #23 (ANAB ASTM E2659 accredited certificate programme) using P1 as the candidate programme. P1 is already built with E2659-style elements: needs analysis, learning outcomes mapped to assessment, documented pass standard and records. See `18_QUALITY_ASSURANCE.md` §4.
