@@ -177,6 +177,20 @@ def _longdate(iso: str) -> str:
 
 
 # LEARN prefixes links to the app (sign in, verify). It is "" here and the app's URL in the static site build.
+# Legal pages (app/templates/legal/). Values in [brackets] are placeholders the owner must confirm; the pages show a
+# "Draft" banner until LEGAL_FINAL=1 is set, after the owner and a lawyer have approved them.
+LEGAL = dict(
+    LEGAL_UPDATED=os.environ.get("LEGAL_UPDATED", "2026-12-03"),
+    LEGAL_DRAFT=os.environ.get("LEGAL_FINAL", "") != "1",
+    LEGAL_ENTITY=os.environ.get("LEGAL_ENTITY", "[company legal name, to confirm]"),
+    LEGAL_STATE=os.environ.get("LEGAL_STATE", "[state of registration, to confirm]"),
+    LEGAL_HOSTS=os.environ.get("LEGAL_HOSTS", "Railway and Cloudflare"),
+    LEGAL_RETENTION=os.environ.get("LEGAL_RETENTION", "[2 years, to confirm]"),
+    REFUND_DAYS=os.environ.get("REFUND_DAYS", "[14, to confirm]"),
+    REFUND_MODULES=os.environ.get("REFUND_MODULES", "[2, to confirm]"),
+)
+LEGAL_PAGES = ("terms", "privacy", "refunds")
+templates.env.globals.update(**LEGAL)
 templates.env.globals.update(ICONS=ICONS, SEAL_POINTS=_seal_points(), ASSET_V=_asset_version(), CONTACT=CONTACT,
                              POSTAL_ADDRESS=POSTAL_ADDRESS, BRAND=BRAND, LEARN="", STATIC="/static",
                              PROGRAM_LIST=list(PROGRAMS.values()))
@@ -903,6 +917,13 @@ def verify(request: Request, cert_id: str):
 def healthz():
     db().execute("SELECT 1")
     return {"ok": True, "programs": list(PROGRAMS)}
+
+
+@app.get("/legal/{name}", response_class=HTMLResponse)
+def legal_page(request: Request, name: str):
+    if name not in LEGAL_PAGES:
+        raise HTTPException(404)
+    return render(request, f"legal/{name}.html")
 
 
 # Registered last so it never shadows the routes above.

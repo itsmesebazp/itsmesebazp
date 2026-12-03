@@ -66,7 +66,9 @@ class Platform(unittest.TestCase):
         self.assertIn(f"Pass all {AIG.n_modules} modules first", lr.get(f"{AIG.base}/final").text)
         for m in AIG.modules:
             n = m["n"]
-            self.assertIn("Module %d quiz" % n, lr.get(f"{AIG.base}/module/{n}").text)
+            lesson = lr.get(f"{AIG.base}/module/{n}").text
+            self.assertIn("Module %d quiz" % n, lesson)
+            self.assertIn("Report an error", lesson)
             html = lr.get(f"{AIG.base}/module/{n}/quiz").text
             self.assertNotIn('"correct"', html)  # answers never sent to the browser
             self.assertLessEqual(len(set(QID.findall(html))), AIG.module_quiz_items)
@@ -205,6 +207,16 @@ class Certificates(unittest.TestCase):
         c = cs.issue("Ada", **SPEC, extra_statement="Not affiliated with X.", **GATES)
         self.assertIn("Not affiliated with X.", c.statement)
         self.assertEqual(cs.verify(c, revoked={c.cert_id}), (False, "revoked"))
+
+
+class Legal(unittest.TestCase):
+    def test_legal_pages(self):
+        c = TestClient(main.app)
+        for name in main.LEGAL_PAGES:
+            r = c.get(f"/legal/{name}")
+            self.assertEqual(r.status_code, 200)
+            self.assertIn("Draft.", r.text)
+        self.assertEqual(c.get("/legal/nope").status_code, 404)
 
 
 if __name__ == "__main__":

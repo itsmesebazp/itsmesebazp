@@ -1,0 +1,43 @@
+{% extends "legal/_layout.html" %}
+{% block heading %}Privacy Policy{% endblock %}
+{% block legal %}
+<p>This policy explains what personal data {{ LEGAL_ENTITY }} (trading as Equality Consultation) collects when you use our websites and learning platform, why, and what you can do about it.</p>
+
+<h2>1. What we collect</h2>
+<table>
+<thead><tr><th>Data</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Your name and email address</td><td>To create your seat, send sign-in links, and print your name on your certificate</td></tr>
+<tr><td>Your organisation's name and administrator's email (for team seats)</td><td>To manage seats and send progress reports to the administrator</td></tr>
+<tr><td>Course progress: modules opened, quiz and final-assessment answers, scores, dates</td><td>To run the course, decide whether you've passed, and issue the certificate</td></tr>
+<tr><td>Certificate records: ID, name, course, score, date</td><td>So that anyone you share your certificate ID with can verify it</td></tr>
+<tr><td>A sign-in cookie</td><td>To keep you signed in. We don't use advertising or tracking cookies</td></tr>
+<tr><td>Basic server logs (IP address, browser, time)</td><td>Security and troubleshooting</td></tr>
+<tr><td>Payment details</td><td>Handled by our payment provider. We never see or store full card numbers</td></tr>
+</tbody>
+</table>
+
+<h2>2. Who can see it</h2>
+<ul>
+<li><b>Your organisation's administrator</b>, if your organisation bought your seat: your progress, scores and certificate.</li>
+<li><b>Anyone with your certificate ID</b>: your name, the course, the date and whether the certificate is valid. Nothing else.</li>
+<li><b>Our service providers</b>, only to run the service: hosting ({{ LEGAL_HOSTS }}), email delivery and payments. They process data on our instructions.</li>
+</ul>
+<p>We don't sell personal data or share it for advertising.</p>
+
+<h2>3. How long we keep it</h2>
+<p>We keep certificate records for as long as certificates need to stay verifiable, so that employers and credential bodies can check them. We keep other learner data for the access period plus {{ LEGAL_RETENTION }}, then delete or anonymise it, unless the law requires us to keep it longer.</p>
+
+<h2>4. Your choices and rights</h2>
+<p>You can ask us for a copy of your data, to correct it, or to delete it. If we delete a certificate record, it can no longer be verified. Depending on where you live (for example in the EU, UK or California) you may have further rights, including the right to complain to your data protection authority. Email <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a> and we'll reply within 30 days.</p>
+<p>Where the EU or UK GDPR applies, our legal bases are: performing our contract with you or your organisation (running the course and issuing the certificate), our legitimate interests (security, verification of certificates) and legal obligations (tax records).</p>
+
+<h2>5. Security</h2>
+<p>Data travels over HTTPS. Sign-in uses one-time links instead of passwords. Certificates are digitally signed so they can't be forged.</p>
+
+<h2>6. International transfers</h2>
+<p>Our platform is hosted in the United States. If you use it from another country, your data is transferred to the US under appropriate safeguards where the law requires them.</p>
+
+<h2>7. Changes</h2>
+<p>We'll post any change here with a new date. If a change is significant, we'll email active learners.</p>
+{% endblock %}

@@ -25,6 +25,14 @@ class Site(unittest.TestCase):
         self.assertNotIn("{{", home)
         self.assertIn("/verify/* https://learn.example.com/verify/:splat", (out / "_redirects").read_text())
         self.assertTrue((out / "static" / "app.css").exists())
+        for name in ("terms", "privacy", "refunds"):
+            page = (out / "legal" / name / "index.html").read_text()
+            self.assertIn("Draft.", page)  # stays a draft until LEGAL_FINAL=1
+            self.assertNotIn("{{", page)
+            self.assertIn(f'href="/legal/{name}"', home)
+        prog = (out / "ai-governance" / "index.html").read_text()
+        self.assertIn("access", prog)
+        self.assertIn('href="/legal/refunds"', prog)
 
 
 if __name__ == "__main__":

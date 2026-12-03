@@ -85,6 +85,7 @@ class Program:
     content_dir: Path
     cert_line: str = ""
     cert_statement: str = ""
+    access_period: str = "12 months"
     color: str = "#0b8a71"
     icon: str = "book"
     modules: list = field(default_factory=list)
@@ -159,6 +160,7 @@ def load_program(content_dir: Path) -> Program:
         "slug", "code", "title", "short", "version", "status", "pass_mark", "module_quiz_items", "final_items",
         "tagline", "summary", "audience", "frameworks", "price_from")}, cert_line=meta.get("cert_line", ""),
                 cert_statement=meta.get("cert_statement", ""),
+                access_period=meta.get("access_period", "12 months"),
                 color=meta.get("color", "#0b8a71"), icon=meta.get("icon", "book"))
     for m in meta["modules"]:
         f = content_dir / "site" / "lessons" / f"m{m['n']:02d}.html"

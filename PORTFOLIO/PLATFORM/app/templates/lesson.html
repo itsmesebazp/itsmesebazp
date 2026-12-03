@@ -26,6 +26,7 @@
   <aside class="margin-rail" aria-label="Lesson navigation">
     {% if toc %}<div data-toc><h4>On this page</h4><ol>{% for slug, text in toc %}<li><a href="#{{ slug }}">{{ text }}</a></li>{% endfor %}</ol></div>{% endif %}
     {% if cites %}<div><h4>Sources in this lesson</h4><div class="sources">{% for c in cites %}<span class="cite">{{ c }}</span>{% endfor %}</div></div>{% endif %}
+    <div><h4>Spotted a mistake?</h4><a class="btn ghost sm" href="mailto:{{ CONTACT }}?subject={{ ('Error report: ' ~ P.code ~ ' v' ~ P.version ~ ' module ' ~ m.n)|urlencode }}&amp;body={{ ('Module ' ~ m.n ~ ': ' ~ m.title ~ '\nSection or sentence:\nWhat is wrong:\nSource (if you have one):\n')|urlencode }}">Report an error</a></div>
     <div class="notice info" style="font-size:12.5px">{{ icon('info') }}<span>General education, not legal advice. Always check the current consolidated text.</span></div>
   </aside>
 </div>

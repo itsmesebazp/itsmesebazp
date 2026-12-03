@@ -16,6 +16,7 @@
         <span>{{ icon('clock') }} About {{ total_hours }} hours</span>
         <span>{{ icon('book') }} {{ P.n_modules }} modules</span>
         <span>{{ icon('shield') }} Certificate for each learner</span>
+        <span>{{ icon('check') }} Enrol any time · {{ P.access_period }} access</span>
       </div>
     </div>
     <div class="cert-preview">{{ certificate(sample_cert, uid="hero", sub=P.cert_line) }}</div>
@@ -39,7 +40,8 @@
 </section>
 <section class="container" style="margin-top:24px">
   <div class="cta-band">
-    <div><h2>Get your team trained.</h2><p>Seats from {{ P.price_from }}. Tell us how many you need.</p></div>
+    <div><h2>Get your team trained.</h2><p>Seats from {{ P.price_from }}. Enrol any time; each learner gets {{ P.access_period }} of access. Tell us how many you need.</p>
+      <p style="font-size:14px"><a href="/legal/refunds" style="color:inherit;text-decoration:underline">Refund &amp; cancellation terms</a></p></div>
     <a class="btn" href="mailto:{{ CONTACT }}?subject={{ ('Team seats: ' ~ P.title)|urlencode }}">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a>
   </div>
 </section>

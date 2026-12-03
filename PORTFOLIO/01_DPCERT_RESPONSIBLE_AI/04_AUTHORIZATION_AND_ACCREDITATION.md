@@ -5,6 +5,11 @@
 > **Rule:** the business may not advertise, imply or display any approved, authorised, accredited or partner status until a human has confirmed the signed agreement or written approval is on file (`17_LEGAL_AND_COMPLIANCE.md`, Claims Register).
 > **Nothing below has been applied for, paid for or signed.** Application packets are drafts for human review.
 
+## UPDATE 2026-12-03 (late night): research for the do-everything pass
+- **IAPP AIGP is not accredited** [S30a]. Only CIPM, CIPP/E, CIPP/US and CIPT are ANAB-accredited.
+- **ANAB / ASTM E2659 (our long-term credential)** [S60]: new applications must use E2659-24 (from 1 Jan 2026); form **FA 7304** plus documentation; takes about **3–12 months**, depending on how ready the documents are; accreditation lasts **5 years** with annual surveillance. Billing is **time-based** (assessor hours), with an estimate given before applying. A fee increase took effect 1 Sep 2026; **amounts UNVERIFIED** (anab.ansi.org refused automated fetching). Verify by asking ANAB for a quote.
+- **PECB exam logistics** [S33c]: PECB Exams app, Windows/macOS, webcam and mic, live remote invigilator; candidates register via a PECB member account. Vouchers and Partner Dashboard: no public information. Call agenda: `PECB_CALL_NOTES.md`.
+
 ## UPDATE 2026-12-03 (night): owner decisions on the certification model
 - **Model chosen:** keep training **in-house** (our own course on our platform) and make the **PECB exam a built-in final step**, so PECB issues the UKAS-accredited ISO/IEC 42001 certification. Our own exam cannot carry the PECB name: under ISO/IEC 17024 the certification body must control the exam and keep it separate from training.
 - **Trainer:** whether to hire from PECB's network or certify our own is **undecided**.
@@ -31,7 +36,7 @@
 |---|---|---|
 | **PECB ISO/IEC 42001 Lead Implementer / Lead Auditor** | **Yes:** PECB announced that UKAS extended its ISO/IEC 17024 accreditation to both 42001 schemes (Aug 2026). IAS coverage of these two schemes is disputed; not ANAB-accredited (training-provider claim). | pecb.com news release (VERIFIED-SECONDARY; confirm on the UKAS schedule for PECB, UKAS no. 21923) |
 | **DPCert RAIF / RAIP / DPAI** | **No.** DPCert itself says it is not accredited by any accreditation body; it designs its scheme "with reference to" ISO/IEC 17024 | dpcert.org FAQ / About [S06] (VERIFIED-PRIMARY) |
-| **IAPP AIGP** | Not checked in this pass; IAPP states some of its certifications are ANSI/ANAB-accredited under ISO/IEC 17024. **Verify whether AIGP is in scope** | UNVERIFIED |
+| **IAPP AIGP** | **No (checked 2026-12-03).** IAPP's accreditation page lists only CIPM, CIPP/E, CIPP/US and CIPT as ANAB-accredited under ISO/IEC 17024; AIGP is not mentioned. Never call AIGP "accredited" | iapp.org/certify/accreditation [S30a] (VERIFIED-PRIMARY) |
 | **Our own certificate** | No; it's a Certificate of Completion and says so | by design |
 
 **Implication:** for the AI program, PECB is the route to an **accredited** credential. DPCert is cheap and easy but unaccredited, so present it as an add-on and never as "accredited".

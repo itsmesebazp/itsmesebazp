@@ -43,6 +43,8 @@ def build(learn: str, out: Path) -> list[Path]:
     page(out / "index.html", "home.html", **main.home_ctx())
     for P in main.PROGRAMS.values():
         page(out / P.slug / "index.html", main.program_template(P), **main.program_page_ctx(P))
+    for name in main.LEGAL_PAGES:
+        page(out / "legal" / name / "index.html", f"legal/{name}.html")
     page(out / "404.html", "message.html", heading="Page not found", badge="search", tone="bad", eyebrow="Error 404",
          body="We couldn't find that page.", cta_href="/", cta_label="Go to home page")
     for f in (main.APP_DIR / "static").glob("*"):
