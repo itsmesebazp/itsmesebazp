@@ -8,7 +8,7 @@ Opportunities are worked one at a time. An opportunity is "complete" when its fo
 
 | # | Opportunity | Status | Decision |
 |---|---|---|---|
-| 01 | **AI Governance & Privacy** (merged #1 DPCert, #6 ISO AI Governance, #18 IAPP Privacy & AI Governance) | **Package v1.1 + working course prototype** | DPCert partner path **OPEN** (reply 2026-12-03: needs own-domain email + owner RAIF/RAIP credentials + USD 1,000/yr); merged business **GO (lean soft launch)** |
+| 01 | **AI Governance & Privacy** (merged #1 DPCert, #6 ISO AI Governance, #18 IAPP Privacy & AI Governance) | **Package v1.1 + working course prototype** | DPCert partner path **OPEN but unaccredited**; **PECB 42001 (UKAS-accredited) path OPEN**: no partner fees, eLearning, needs a registered business + signed reseller agreement (replies 2026-12-03); merged business **GO (lean soft launch)** |
 | 02 | **AMPP Corrosion, Protective Coatings & Inspection** (`02_AMPP_CORROSION/`) | **Package v1.1 + course built (Pilot on platform: 8 lessons, 127 items)** | AMPP licensee path **HOLD** (no public pathway); own online PDH + primer courses **CONDITIONAL GO** (gates in 19_). #14 **merged in** (owner 2026-12-03); AMPP partner inquiry sent 2026-12-03 |
 | 03 | **BICSI Telecommunications & ICT Infrastructure** (`03_BICSI_ICT/`) | **Package v1.0 (research complete)** | **GO (lean):** BICSI CEC Provider Program accepts self-paced online courses from non-manufacturers (1 CEC/hour; 15,000+ holders need 15–45 CECs per 3 yrs). Licensed BICSI curriculum (ATF) **HOLD**. Fee-schedule enquiry drafted in Gmail, not sent |
 | 04 | ASTM Technical Standards & Materials Testing | Not started | — |

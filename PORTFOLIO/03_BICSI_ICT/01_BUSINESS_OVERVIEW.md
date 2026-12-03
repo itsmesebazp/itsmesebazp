@@ -19,7 +19,7 @@ A program family on the **Equality Consultation** platform: **ICT Infrastructure
 
 | Product | Credential | Authority | Phase |
 |---|---|---|---|
-| **P1. CEC courses** (2–4 h each, self-paced, auto-graded knowledge checks): e.g. Grounding & bonding for ICT; Pathways & spaces; Structured cabling standards refresher; Firestopping & code for ICT; Power over Ethernet design; Data-centre cabling basics | Our Certificate of Completion **with BICSI Event ID and CECs** once recognised | **BICSI CEC recognition per course** (application + fee) | Launch: first 2 courses |
+| **P1. CEC courses** (2–4 h each, self-paced, auto-graded knowledge checks). **Topics not yet chosen**; candidates: Grounding & bonding for ICT; Pathways & spaces; Structured cabling standards refresher; Firestopping & code for ICT; Power over Ethernet design; Data-centre cabling basics | Our Certificate of Completion **with BICSI Event ID and CECs** once recognised | **BICSI CEC recognition per course** (application + fee) | Launch: first 2 courses |
 | **P2. Annual CEC pass** (all courses, enough CECs for a full cycle) | Same | Same | When ≥ 4 courses are recognised |
 | **P3. Team plans** for integrators, contractors and design firms | Same | Same | With P2 |
 | **P4. Independent RCDD / TECH study support** | Completion only; "not affiliated with BICSI" | None (trademark care; no TDMM copying) | HOLD until P1 sells |
@@ -51,6 +51,6 @@ A program family on the **Equality Consultation** platform: **ICT Infrastructure
 | Legal risk acceptable? | **Yes**, with the claims rules in 17_. |
 
 **Decision: GO (lean).**
-1. Build 2 pilot courses of 2–3 CEC each.
+1. Owner chooses the pilot courses (candidates in 07_; none decided yet), then build 2 of 2–3 CEC each.
 2. Owner approves the fee-schedule enquiry to BICSI (drafted in Gmail; see 04_ §5), then approves and pays each application.
 3. Launch "pending recognition" only as a free beta. Market CECs only after approval.

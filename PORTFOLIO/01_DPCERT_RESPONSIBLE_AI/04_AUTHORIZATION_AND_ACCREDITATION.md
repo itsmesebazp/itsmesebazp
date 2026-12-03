@@ -5,6 +5,30 @@
 > **Rule:** the business may not advertise, imply or display any approved, authorised, accredited or partner status until a human has confirmed the signed agreement or written approval is on file (`17_LEGAL_AND_COMPLIANCE.md`, Claims Register).
 > **Nothing below has been applied for, paid for or signed.** Application packets are drafts for human review.
 
+## UPDATE 2026-12-03 (evening): PECB replied [S33a]; accreditation comparison
+**PECB (Albert Prelvukaj, Team Leader North America, noram@pecb.com) answered all 8 questions:**
+1. **Pricing:** a fee per candidate per training day, not a revenue share. The fee covers official materials, the exam, certification services, grading and one free retake. We set our own price and margin.
+2. **No annual, membership, application, onboarding or maintenance fees.** No fixed financial commitment.
+3. **Delivery:** classroom, live online, self-study and **eLearning**. ISO/IEC 42001 Lead Implementer and Lead Auditor are both in PECB's English eLearning portfolio.
+4. **Exams:** remote, through the PECB Exams app. Exam and certification fees are included in the course price for partner-trained candidates.
+5. **Trainers:** must hold the relevant PECB Lead certification plus PECB Trainer Authorization. Alternatively, **engage an existing PECB-authorised trainer from their network**.
+6. **Branding:** per PECB's Brand Book after approval.
+7. **Territory:** US, Canada and the EU are managed directly by PECB. **The UK goes through an external distributor.**
+8. **To join:** a signed PECB Reseller Agreement plus a business registration certificate. Review takes about 24 business hours, then a Partner Dashboard. PECB offered a meeting. Offices are closed 25 Dec 2026 – 10 Jan 2027.
+
+**Blocker:** we need a registered business (LLC or similar) before signing. Signing the agreement is an owner action.
+**Still unknown:** the per-candidate, per-day fee amounts. Ask in the meeting.
+
+**Is the credential accredited by anyone? (checked 2026-12-03)**
+| Credential | Accredited? | Evidence |
+|---|---|---|
+| **PECB ISO/IEC 42001 Lead Implementer / Lead Auditor** | **Yes:** PECB announced that UKAS extended its ISO/IEC 17024 accreditation to both 42001 schemes (Aug 2026). IAS coverage of these two schemes is disputed; not ANAB-accredited (training-provider claim). | pecb.com news release (VERIFIED-SECONDARY; confirm on the UKAS schedule for PECB, UKAS no. 21923) |
+| **DPCert RAIF / RAIP / DPAI** | **No.** DPCert itself says it is not accredited by any accreditation body; it designs its scheme "with reference to" ISO/IEC 17024 | dpcert.org FAQ / About [S06] (VERIFIED-PRIMARY) |
+| **IAPP AIGP** | Not checked in this pass; IAPP states some of its certifications are ANSI/ANAB-accredited under ISO/IEC 17024. **Verify whether AIGP is in scope** | UNVERIFIED |
+| **Our own certificate** | No; it's a Certificate of Completion and says so | by design |
+
+**Implication:** for the AI program, PECB is the route to an **accredited** credential. DPCert is cheap and easy but unaccredited, so present it as an add-on and never as "accredited".
+
 ## UPDATE 2026-12-03 (later): DPCert replied to our questions [S09e]
 DPCert (cert@dpcert.org) answered all seven questions:
 1. **Self-paced is fine.** Fixed cohort dates are not needed. The course page must state "enrol any time", how long access lasts (e.g. 90 days), the price and the cancellation/refund terms.

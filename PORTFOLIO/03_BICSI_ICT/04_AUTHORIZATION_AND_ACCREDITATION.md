@@ -29,7 +29,7 @@
 | "BICSI CEC Recognized — N CECs", the BICSI CEC Provider logo | "BICSI approved/endorsed/accredited course", "BICSI certification", RCDD in a product name |
 | Before approval: "Submitted for BICSI CEC recognition" only if true; otherwise nothing | Marketing CEC value before recognition [A07] |
 
-## 5. Enquiry: saved as a Gmail draft 2026-12-03, NOT sent (owner must approve). Final draft text is fuller than below.
+## 5. Enquiry: saved as a Gmail draft 2026-12-03, NOT sent (owner must approve). Final draft text is fuller than below and, after the owner's note that courses are not decided, names no specific topics.
 > **To:** CECProviderApp@bicsi.org
 > **Subject:** CEC Provider fee schedule and online self-paced course questions
 >

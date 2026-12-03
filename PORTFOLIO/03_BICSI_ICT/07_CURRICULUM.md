@@ -4,6 +4,8 @@
 
 Each course is a separate platform program (one BICSI application each [A02]). Instruction time is planned in 15-minute blocks so that CECs round cleanly [A05]. Each course has 3–6 modules, each with an interactive knowledge check, plus a final assessment. Quiz time is excluded from the CEC count [A05].
 
+**Status: candidate topics only. The owner has not chosen any courses (2026-12-03).** The list below is a menu to choose from.
+
 | # | Course | Target CECs | Modules |
 |---|---|---|---|
 | C1 | **Bonding & Grounding for ICT Systems** | 3.0 | Why bond; TIA-607 elements (TMGB/PBB, TBB, SBB); NEC tie-ins; data-centre mesh-BN; testing and documentation |
@@ -15,5 +17,5 @@ Each course is a separate platform program (one BICSI application each [A02]). I
 | C7 | Labelling & Administration (TIA-606) | 1.5 | Classes; identifiers; records |
 | C8 | Outside Plant Basics | 2.0 | Aerial and underground; bonding; splicing; documentation |
 
-**Pilot order:** C1 and C2. Both are evergreen, standards-based and good for auto-graded items.
+**Pilot order:** owner to choose. C1 and C2 are suggested because they are evergreen, standards-based and good for auto-graded items.
 **Annual pass target:** at least 20 CECs (courses C1–C8 total 19.5; add C9 and later).
