@@ -44,7 +44,10 @@ class Platform(unittest.TestCase):
             self.assertIn("Module %d quiz" % n, lr.get(f"/learn/module/{n}").text)
             html = lr.get(f"/learn/module/{n}/quiz").text
             self.assertNotIn('"correct"', html)  # answers never sent to the browser
-            r = lr.post(f"/learn/module/{n}/quiz", data=correct_form(html, main.BANK))
+            self.assertLessEqual(len(set(re.findall(r'name="(GAA-P1-\d{3})"', html))), main.MODULE_QUIZ_ITEMS)
+            action = re.search(r'action="(/learn/module/\d/quiz/\d+)"', html).group(1)
+            r = lr.post(action, data=correct_form(html, main.BANK))
+            self.assertEqual(lr.post(action, data={}).status_code, 400)  # no resubmission
             self.assertIn("Module passed", r.text)
         html = lr.get("/learn/final").text
         attempt = re.search(r'/learn/final/(\d+)', html).group(0)
@@ -82,7 +85,8 @@ class Platform(unittest.TestCase):
         admin.post("/admin/learners", data={"name": "Cy", "email": "cy@y.com"})
         link = re.search(r"/login/[\w-]+", admin.get("/admin").text.split("Cy")[1]).group(0)
         lr = TestClient(main.app); lr.get(link)
-        r = lr.post("/learn/module/1/quiz", data={})
+        action = re.search(r'action="(/learn/module/1/quiz/\d+)"', lr.get("/learn/module/1/quiz").text).group(1)
+        r = lr.post(action, data={})
         self.assertIn("Not passed yet", r.text)
         self.assertIn("Not yet", lr.get("/learn/certificate").text)
 

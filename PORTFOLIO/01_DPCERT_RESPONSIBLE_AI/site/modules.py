@@ -156,3 +156,31 @@ MODULES = [
 <p>AI law changes quickly. The AI Act was amended within two years, and Colorado's law was delayed and then rewritten. Keep a dated register of the rules you rely on, check it monthly, and when something changes, update the affected assessments, policies and training, and record what you changed and when.</p>
 """),
 ]
+
+
+# ---------------------------------------------------------------------------------------------
+# Full lessons live in site/lessons/mNN.html and replace the short drafts above when present.
+# Shorthand: [[Art. 5]] -> citation chip; [[?]] -> "verify" flag (statement rests on a secondary
+# source and must be checked against the primary text before an SME signs off).
+# Study time = reading time (200 words per minute) + the stated time of each hands-on exercise
+# (<div class="box exercise" data-minutes="25">). It is computed, never typed in by hand.
+import math as _math
+import re as _re
+from pathlib import Path as _Path
+
+_LESSON_DIR = _Path(__file__).resolve().parent / "lessons"
+
+
+def _expand(text: str) -> str:
+    text = text.replace("[[?]]", V)
+    return _re.sub(r"\[\[(.+?)\]\]", lambda m: c(m.group(1)), text)
+
+
+for _m in MODULES:
+    _f = _LESSON_DIR / f"m{_m['n']:02d}.html"
+    if _f.exists():
+        _m["html"] = _expand(_f.read_text(encoding="utf-8"))
+    _words = len(_re.sub(r"<[^>]+>", " ", _m["html"]).split())
+    _m["words"] = _words
+    _m["exercise_minutes"] = sum(int(x) for x in _re.findall(r'data-minutes="(\d+)"', _m["html"]))
+    _m["minutes"] = max(5, int(_math.ceil((_words / 200 + _m["exercise_minutes"]) / 5)) * 5)

@@ -55,6 +55,7 @@ from modules import MODULES  # noqa: E402
 
 PASS = 0.75
 FINAL_ITEMS = 20
+MODULE_QUIZ_ITEMS = 10
 COURSE_VERSION = "1.0-draft"
 BANK = {q["id"]: q for q in json.loads((ROOT / "data/question_bank.json").read_text())["items"]}
 MOD = {m["n"]: m for m in MODULES}
@@ -71,6 +72,8 @@ CREATE TABLE IF NOT EXISTS final_attempts(id INTEGER PRIMARY KEY, learner_id INT
 CREATE TABLE IF NOT EXISTS certificates(cert_id TEXT PRIMARY KEY, learner_id INTEGER UNIQUE, payload TEXT NOT NULL,
   signature TEXT NOT NULL, issued_at TEXT NOT NULL, revoked_at TEXT);
 CREATE TABLE IF NOT EXISTS audit_log(id INTEGER PRIMARY KEY, at TEXT, actor TEXT, action TEXT, detail TEXT);
+CREATE TABLE IF NOT EXISTS module_attempts(id INTEGER PRIMARY KEY, learner_id INTEGER, module INTEGER, items TEXT NOT NULL,
+  started_at TEXT, submitted_at TEXT);
 CREATE TABLE IF NOT EXISTS login_links(token TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_id INTEGER NOT NULL,
   email TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used_at TEXT);
 """
@@ -104,6 +107,7 @@ COURSE_TITLE = "AI Governance Practitioner"
 
 app = FastAPI(title="Governed AI Academy", docs_url=None, redoc_url=None, openapi_url=None)
 app.mount("/static", StaticFiles(directory=APP_DIR / "static"), name="static")
+app.mount("/templates", StaticFiles(directory=APP_DIR / "static" / "templates"), name="worksheets")
 templates = Jinja2Templates(directory=APP_DIR / "templates")
 
 # ------------------------------------------------------------------ template globals
@@ -146,7 +150,7 @@ def _seal_points(n=36, r1=58, r2=53.5):
 
 def _asset_version():
     h = hashlib.sha256()
-    for f in sorted((APP_DIR / "static").glob("*")):
+    for f in sorted(p for p in (APP_DIR / "static").glob("*") if p.is_file()):
         h.update(f.read_bytes())
     return h.hexdigest()[:10]
 
@@ -216,10 +220,47 @@ def module_items(n: int):
     return [q for q in BANK.values() if q["objective"].startswith(f"LO{n}.")]
 
 
+def _spread(pool, k):
+    """Pick k items, cycling through learning objectives so every objective is represented before any repeats."""
+    by_lo = {}
+    for q in random.sample(pool, len(pool)):
+        by_lo.setdefault(q["objective"], []).append(q)
+    groups, picked = list(by_lo.values()), []
+    random.shuffle(groups)
+    while len(picked) < min(k, len(pool)):
+        for g in groups:
+            if g and len(picked) < k:
+                picked.append(g.pop())
+    return picked
+
+
+def draw_module_quiz(n: int):
+    qs = _spread(module_items(n), MODULE_QUIZ_ITEMS)
+    random.shuffle(qs)
+    return qs
+
+
+def draw_final():
+    """FINAL_ITEMS questions spread evenly across the 8 modules (and their objectives), in random order."""
+    per, extra = divmod(FINAL_ITEMS, len(MODULES))
+    mods = random.sample([m["n"] for m in MODULES], len(MODULES))
+    chosen = []
+    for i, n in enumerate(mods):
+        chosen += _spread(module_items(n), per + (1 if i < extra else 0))
+    short = FINAL_ITEMS - len(chosen)
+    if short > 0:
+        rest = [q for q in BANK.values() if q not in chosen]
+        chosen += random.sample(rest, min(short, len(rest)))
+    random.shuffle(chosen)
+    return [q["id"] for q in chosen]
+
+
 LESSONS = {m["n"]: prep_lesson(m["html"]) for m in MODULES}
-MODULE_META = [dict(n=m["n"], title=m["title"], minutes=m["minutes"], qcount=len(module_items(m["n"])),
+MODULE_META = [dict(n=m["n"], title=m["title"], minutes=m["minutes"], qcount=min(MODULE_QUIZ_ITEMS, len(module_items(m["n"]))),
                     cites=LESSONS[m["n"]][2]) for m in MODULES]
-TOTAL_HOURS = round(sum(m["minutes"] for m in MODULES) / 60)
+# Honest study-time claim: reading + exercises (computed per module) + 1.5 min per quiz and final question.
+TOTAL_MINUTES = sum(m["minutes"] for m in MODULES) + 1.5 * (MODULE_QUIZ_ITEMS * len(MODULES) + FINAL_ITEMS)
+TOTAL_HOURS = f"{round(TOTAL_MINUTES / 30) / 2:g}"
 
 
 def qr_svg(url: str) -> str:
@@ -635,23 +676,31 @@ def module_quiz(n: int, request: Request):
     lr = need(request, "learner")
     if n not in MOD:
         raise HTTPException(404, "No such module.")
-    qs = module_items(n)
-    random.shuffle(qs)
-    ctx = learner_ctx(db(), lr, n)
-    return render(request, "quiz.html", items=qs, action=f"/learn/module/{n}/quiz", intro=False,
+    qs = draw_module_quiz(n)
+    con = db()
+    cur = con.execute("INSERT INTO module_attempts(learner_id, module, items, started_at) VALUES (?,?,?,?)",
+                      (lr["id"], n, json.dumps([q["id"] for q in qs]), now()))
+    con.commit()
+    ctx = learner_ctx(con, lr, n)
+    return render(request, "quiz.html", items=qs, action=f"/learn/module/{n}/quiz/{cur.lastrowid}", intro=False,
                   eyebrow=f"Module {n} quiz · pass mark 75%", heading=MOD[n]["title"],
                   crumb=f"Module {n} quiz", submit_label="Submit answers", **ctx)
 
 
-@app.post("/learn/module/{n}/quiz", response_class=HTMLResponse)
-async def module_submit(n: int, request: Request):
+@app.post("/learn/module/{n}/quiz/{attempt_id}", response_class=HTMLResponse)
+async def module_submit(n: int, attempt_id: int, request: Request):
     lr = need(request, "learner")
     if n not in MOD:
         raise HTTPException(404, "No such module.")
-    ans = await answers(request, [q["id"] for q in module_items(n)])
+    con = db()
+    att = con.execute("SELECT * FROM module_attempts WHERE id=? AND learner_id=? AND module=? AND submitted_at IS NULL",
+                      (attempt_id, lr["id"], n)).fetchone()
+    if not att:
+        raise HTTPException(400, "This quiz was already submitted. Start a new attempt.")
+    ans = await answers(request, json.loads(att["items"]))
     pct, right, items = grade(ans)
     ok = pct >= PASS
-    con = db()
+    con.execute("UPDATE module_attempts SET submitted_at=? WHERE id=?", (now(), attempt_id))
     con.execute("INSERT INTO module_results VALUES (?,?,?,?,?)", (lr["id"], n, pct, int(ok), now()))
     con.commit()
     ctx = learner_ctx(con, lr, n)
@@ -670,11 +719,6 @@ async def module_submit(n: int, request: Request):
                   crumb=f"Module {n} result", **ctx)
 
 
-@app.post("/learn/module/{n}", include_in_schema=False)
-async def module_submit_legacy(n: int, request: Request):
-    return await module_submit(n, request)
-
-
 @app.get("/learn/final", response_class=HTMLResponse)
 def final(request: Request):
     lr = need(request, "learner")
@@ -686,7 +730,7 @@ def final(request: Request):
                       badge="lock", eyebrow="Final assessment",
                       body=f"You have passed {len(ctx['passed'])} of 8 modules. {left} to go, then the final unlocks.",
                       cta_href="/learn", cta_label="Back to my course", **ctx)
-    items = random.sample(list(BANK), min(FINAL_ITEMS, len(BANK)))
+    items = draw_final()
     cur = con.execute("INSERT INTO final_attempts(learner_id, items, started_at) VALUES (?,?,?)",
                       (lr["id"], json.dumps(items), now()))
     con.commit()
