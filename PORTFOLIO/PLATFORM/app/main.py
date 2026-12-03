@@ -856,6 +856,7 @@ def my_certificate(slug: str, request: Request):
         try:
             c = certs.issue(lr["name"], code=P.code, title=P.title, version=P.version,
                             issued_on=date.today().isoformat(), min_score=P.pass_mark, modules_required=P.n_modules,
+                            extra_statement=P.cert_statement,
                             final_score=fin["score"] if fin else 0.0, modules_passed=len(passed),
                             identity_confirmed=bool(lr["first_login_at"]), seat_active=lr["company_id"] is not None)
         except certs.IneligibleError as ex:

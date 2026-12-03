@@ -16,16 +16,16 @@ Monthly cost: about USD 0 incremental (shared hosting and email from 01).
 ## 2. Unit economics
 | Product | Price | Payment fee (~3.5%) | Net |
 |---|---|---|---|
-| P1 individual | 195 | 7 | 188 |
-| P1 team seat (5+) | 145 | 5 | 140 |
+| P1 individual (price lowered to 145 after the computed study time came out at about 4.5 h) | 145 | 5 | 140 |
+| P1 team seat (5+) | 115 | 4 | 111 |
 | P2 module | 39 | 1.5 | 37.5 |
 | P2 annual pass | 149 | 5 | 144 |
 
 ## 3. Year-1 scenarios (learners)
 | Scenario | P1 seats | P2 passes | P2 single modules | Revenue | Net of recommended startup |
 |---|---|---|---|---|---|
-| Low | 40 | 20 | 60 | about 10,400 | about 4,800 |
-| Base | 150 | 80 | 200 | about 41,000 | about 35,400 |
-| High | 400 | 250 | 500 | about 115,000 | about 109,400 |
+| Low | 40 | 20 | 60 | about 11,100 | about 5,500 |
+| Base | 150 | 80 | 200 | about 41,500 | about 35,900 |
+| High | 400 | 250 | 500 | about 114,800 | about 109,200 |
 
-Break-even on the recommended budget: about 30 P1 seats.
+(List prices: P1 145, pass 149, module 39; recomputed 2026-12-03.) Break-even on the recommended budget: about 40 P1 seats; on the lean budget (owner's current choice), about 3.

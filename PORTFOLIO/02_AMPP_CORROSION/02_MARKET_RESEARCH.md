@@ -36,7 +36,7 @@ Bottom-up method to use in validation (19_ V-1):
 | AMPP CIP 1 / CIP 2 / Basic Corrosion | not published online [A15] | UNVERIFIED |
 | AMPP CIP 1 theory practice exam | USD 35 (unofficial copy) [C05] | UNVERIFIED |
 | Licensee CIP 1 (Trinidad) | 21,921 + VAT, probably TTD [C04] | UNVERIFIED |
-| Our proposed P1 | USD 195/learner; teams from USD 145/seat (5+) | assumption |
+| Our proposed P1 | USD 145/learner; teams from USD 115/seat (5+) | assumption |
 | Our proposed P2 | USD 29–49 per 1–2 h module; annual pass USD 149 | assumption |
 
 ## 6. Open research tasks

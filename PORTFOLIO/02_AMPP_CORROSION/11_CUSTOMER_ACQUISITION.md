@@ -10,5 +10,5 @@
 5. **Partnerships:** equipment distributors (gauges) and staffing agencies that place inspectors.
 
 ## Offers
-- P1 early-bird USD 145 (list USD 195).
+- P1 early-bird USD 115 (list USD 145).
 - Team pilot: 5 seats free for one employer in exchange for feedback and a testimonial (owner approval).

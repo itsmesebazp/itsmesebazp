@@ -5,6 +5,27 @@
 > **Rule:** the business may not advertise, imply or display any approved, authorised, accredited or partner status until a human has confirmed the signed agreement or written approval is on file (`17_LEGAL_AND_COMPLIANCE.md`, Claims Register).
 > **Nothing below has been applied for, paid for or signed.** Application packets are drafts for human review.
 
+## UPDATE 2026-12-03 (later): DPCert replied to our questions [S09e]
+DPCert (cert@dpcert.org) answered all seven questions:
+1. **Self-paced is fine.** Fixed cohort dates are not needed. The course page must state "enrol any time", how long access lasts (e.g. 90 days), the price and the cancellation/refund terms.
+2. **Bundling is allowed.** We may sell the course plus a voucher at one price. If the voucher's value is shown, it must not be shown below DPCert's public price. Voucher codes come to our organisation by email (no API). We give one code to each learner, and the learner redeems it at dpcert.org in their own name.
+3. **Corporate learners:** same process; each employee gets their own credential, verifiable at dpcert.org/en/verify.
+4. **Syllabus mapping:** no template. Use one table per certification with columns DPCert domain | our module/lesson | coverage | study time. Every domain must appear. DPCert offers to review our RAIF mapping before we apply.
+5. **Wording:** after approval we may say "DPCert Approved Training Partner" and use the partner mark (not the main logo). Safe line: "Prepares candidates for the DPCert Responsible AI Foundation (RAIF) certification exam. Exams are set and assessed independently by DPCert."
+6. **Instructors must hold the certification they teach:** a RAIF holder for the RAIF course and a RAIP holder for the RAIP course. **This corrects S09a**, which said one credential was enough.
+7. **Annual review:** approval lasts 365 days. The review starts 30 days before expiry and checks the mapping against current domains, that instructor credentials are valid, that the course page names the certification code, and that the **contact email is on our own website domain**.
+
+**Blocker:** the application must come from an email address on our own domain (e.g. name@equalityconsultation.com), with our website URL. **A Gmail address will fail the checklist.**
+
+**Path to approval (all owner actions, each needs approval):**
+1. Buy the domain and set up a domain mailbox.
+2. Owner passes RAIF and RAIP: USD 100 each, or use 2 of the 20 included vouchers after joining.
+3. Publish the course page with access period, price and refund terms.
+4. Send the RAIF mapping to DPCert for a free review.
+5. Apply at dpcert.org/en/partners/apply and pay USD 1,000/yr (includes 20 vouchers).
+
+Note: the reply's signature links to www.pmcert.org rather than dpcert.org. This is probably a sister site, but check before paying.
+
 ## UPDATE 2026-12-03: DPCert verified; pathway now OPEN
 DPCert Global Institute (dpcert.org) is a real, **unaccredited** certification body with a clear, cheap partner programme [S05–S09d]:
 - **Cost:** USD 1,000/year, including 20 exam vouchers (USD 2,000 retail value). Further vouchers cost USD 50.

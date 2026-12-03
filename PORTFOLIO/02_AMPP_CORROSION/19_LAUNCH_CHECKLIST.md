@@ -12,17 +12,17 @@
 ## 2. Gates before building lessons
 | ID | Gate | Owner | Status |
 |---|---|---|---|
-| G-1 | Owner approves this business as program #2 | Owner | Open |
-| G-2 | Hire a CIP 3 reviewer (about USD 4,000) **or** owner signs risk acceptance | Owner | Open |
-| G-3 | Validation: 25 waitlist sign-ups or 3 employer "yes" replies in 30 days | Owner + AI | Open |
-| G-4 | Confirm PDH hours per CIP level (A13) and AMPP partner status (A02) by sending the 04_ §5 inquiry | Owner sends | Open |
-| G-5 | Decide whether to merge handoff #14 into this business | Owner | Open |
+| G-1 | Owner approves this business as program #2 | Owner | **Done 2026-12-03** |
+| G-2 | Hire a CIP 3 reviewer (about USD 4,000) **or** owner signs risk acceptance | Owner | **Risk accepted by owner 2026-12-03** ("continue without review for now"); revisit before paid launch |
+| G-3 | Validation: 25 waitlist sign-ups or 3 employer "yes" replies in 30 days | Owner + AI | **Approved 2026-12-03; running.** Outreach emails still need per-batch approval |
+| G-4 | Confirm PDH hours per CIP level (A13) and AMPP partner status (A02) by sending the 04_ §5 inquiry | Owner sends | **Sent 2026-12-03**; awaiting reply |
+| G-5 | Decide whether to merge handoff #14 into this business | Owner | **Merged 2026-12-03** |
 
 ## 3. Launch steps (after gates)
-1. program.json + 8 lessons + 160 items (07_, 09_).
-2. SME review complete; review log filled.
-3. Certificate extra statement and hours field (10_).
-4. Add to `PLATFORM/programs.json`; tests pass; static site rebuilt.
+1. ~~program.json + 8 lessons + items~~ **done 2026-12-03** (127 items; grow to 160).
+2. SME review: **waived for pilot by owner**; required before paid launch at scale.
+3. ~~Certificate extra statement~~ **done**.
+4. ~~Registered; tests pass; site rebuilt~~ **done**.
 5. Landing page with claims checked against 12_.
 6. Pilot with 1 employer (5 seats).
 7. Owner approves going live.

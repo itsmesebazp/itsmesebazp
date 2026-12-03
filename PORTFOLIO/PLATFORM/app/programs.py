@@ -2,7 +2,8 @@
 
 Each program lives in its own business folder (for example PORTFOLIO/01_DPCERT_RESPONSIBLE_AI):
 
-    course/program.json        slug, code, title, version, status, pass mark, item counts, module titles, marketing copy
+    course/program.json        slug, code, title, version, status, pass mark, item counts, module titles, marketing copy,
+                               optional cert_statement (appended to the certificate statement)
     course/landing.html        optional: the program's own marketing page (extends site_base.html)
     site/lessons/mNN.html      one lesson per module. Shorthand: [[Art. 5]] -> citation chip, [[?]] -> "verify" flag
     site/worksheets/*.csv      optional downloads, linked from lessons as /templates/<file>
@@ -83,6 +84,7 @@ class Program:
     price_from: str
     content_dir: Path
     cert_line: str = ""
+    cert_statement: str = ""
     color: str = "#0b8a71"
     icon: str = "book"
     modules: list = field(default_factory=list)
@@ -156,6 +158,7 @@ def load_program(content_dir: Path) -> Program:
     p = Program(content_dir=content_dir, bank=bank, **{k: meta[k] for k in (
         "slug", "code", "title", "short", "version", "status", "pass_mark", "module_quiz_items", "final_items",
         "tagline", "summary", "audience", "frameworks", "price_from")}, cert_line=meta.get("cert_line", ""),
+                cert_statement=meta.get("cert_statement", ""),
                 color=meta.get("color", "#0b8a71"), icon=meta.get("icon", "book"))
     for m in meta["modules"]:
         f = content_dir / "site" / "lessons" / f"m{m['n']:02d}.html"

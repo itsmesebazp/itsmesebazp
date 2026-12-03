@@ -8,14 +8,15 @@ Opportunities are worked one at a time. An opportunity is "complete" when its fo
 
 | # | Opportunity | Status | Decision |
 |---|---|---|---|
-| 01 | **AI Governance & Privacy** (merged #1 DPCert, #6 ISO AI Governance, #18 IAPP Privacy & AI Governance) | **Package v1.1 + working course prototype** | DPCert HOLD; merged business **GO (lean soft launch)** |
-| 02 | **AMPP Corrosion, Protective Coatings & Inspection** (`02_AMPP_CORROSION/`) | **Package v1.0 (research complete; no lessons yet)** | AMPP licensee path **HOLD** (no public pathway); own online PDH + primer courses **CONDITIONAL GO** (gates in 19_). Recommend merging #14 |
+| 01 | **AI Governance & Privacy** (merged #1 DPCert, #6 ISO AI Governance, #18 IAPP Privacy & AI Governance) | **Package v1.1 + working course prototype** | DPCert partner path **OPEN** (reply 2026-12-03: needs own-domain email + owner RAIF/RAIP credentials + USD 1,000/yr); merged business **GO (lean soft launch)** |
+| 02 | **AMPP Corrosion, Protective Coatings & Inspection** (`02_AMPP_CORROSION/`) | **Package v1.1 + course built (Pilot on platform: 8 lessons, 127 items)** | AMPP licensee path **HOLD** (no public pathway); own online PDH + primer courses **CONDITIONAL GO** (gates in 19_). #14 **merged in** (owner 2026-12-03); AMPP partner inquiry sent 2026-12-03 |
 | 03 | BICSI Telecommunications & Infrastructure | Not started | — |
 | 04 | ASTM Technical Standards & Materials Testing | Not started | — |
 | 05 | AEE Energy Management & Auditing | Not started | — |
 | 06 | ISO Management Systems & AI Governance | **Merged into 01** (owner decision 2026-12-03) | — |
 | 07 | NEHA Environmental Health CE | Not started | — |
-| 08–26 | See handoff list (#18 IAPP Privacy merged into 01) | Not started | — |
+| 14 | AMPP Industrial Inspection & Maintenance Specialties | **Merged into 02** (owner decision 2026-12-03) | — |
+| 08–26 | See handoff list (#14 merged into 02, #18 merged into 01) | Not started | — |
 
 ## Notes for the portfolio owner
 1. **Numbering mismatch in the handoff:** §3 lists 26 opportunities, but the §4 folder example lists 25. It drops "AMPP Industrial Inspection & Maintenance Specialties" (#14) and shifts later numbers. This portfolio will follow the **§3 numbering** (26 folders) unless told otherwise.

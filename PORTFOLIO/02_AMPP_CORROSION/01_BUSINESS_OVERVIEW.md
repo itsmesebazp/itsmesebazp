@@ -4,6 +4,15 @@
 **Version:** 1.0 · **Effective:** 2026-12-03 · **Status:** Autonomy Level 1 (Research) complete
 **Decision:** **AMPP authorised-provider pathway: HOLD. Independent online "PDH + primer" business: CONDITIONAL GO (second program on the Equality Consultation platform, after 01's pilot).** Details in §6.
 
+## 0. Owner decisions (2026-12-03)
+| Decision | Effect |
+|---|---|
+| **Merge handoff #14** (AMPP Industrial Inspection & Maintenance Specialties) into this business | Its topics become P2 refresher modules (07_). Folder 14 will not be built separately. |
+| **No paid SME review for now** | Owner accepts the risk (19_ G-2, signed off by owner instruction). Same mitigations as business 01: citations, visible "verify" flags, error-report link. |
+| **Pursue real AMPP certification delivery** | The owner wants to be an AMPP provider so learners earn AMPP certifications. The inquiry was **sent to AMPP 2026-12-03** (04_ §5); reply check scheduled for 2026-12-10. |
+| **Run the demand check** | Approved (19_ G-3). |
+| **Build the online program now** | **Done 2026-12-03:** P1 is live on the platform in "Pilot" status (slug `coatings`, code PCC): 8 lessons, 127 auto-graded items, 6 worksheets, certificate with the non-affiliation statement. End-to-end journey tested. |
+
 ## 1. The headline finding
 
 The handoff treats this as an "AMPP authorised training" opportunity. The primary sources show that pathway is **closed to a new online business for now**:
@@ -22,7 +31,7 @@ But one primary source opens a different, **legal-now** product: AMPP requires e
 
 | Product line | Credential issued | Authority needed | Phase |
 |---|---|---|---|
-| **P1. Coating Inspection Fundamentals** (about 8 h, self-paced, 8 modules, auto-graded) — primer for people about to attend CIP Level 1, new QC techs, painters moving into inspection, owner-side project engineers | Our **Certificate of Completion** showing hours | None | Launch of this program |
+| **P1. Protective Coatings & Corrosion Practitioner** (built 2026-12-03: about 4.5 h computed study time, self-paced, 8 modules, auto-graded) — primer for people about to attend CIP Level 1, new QC techs, painters moving into inspection, owner-side project engineers | Our **Certificate of Completion** showing hours | None | Launch of this program |
 | **P2. PDH Refresher Library** (1–2 h topic modules: surface prep, ambient conditions, DFT, holiday testing, failure case studies, safety) | Certificate of Completion per module **stating hours**, for learners to log as PDH. AMPP decides acceptance; we never promise it. | None | Launch + 1–3 months |
 | **P3. Corrosion Basics for Asset & Facility Teams** (90 min, team seats) | Certificate of Completion | None | Launch + 3 months |
 | **P4. CIP Level 1 readiness practice bank** | Completion only; "not affiliated with AMPP" | None, but trademark and exam-security care | HOLD until P1 sells; original items only |
