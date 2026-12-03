@@ -2,6 +2,8 @@
 
 **Build order:** the AI governance business (01) is first. The other opportunities follow one at a time: 26 in the handoff, minus #6 and #18 merged into 01, leaves 23 more businesses to research and decide on.
 
+**Umbrella brand (owner decision 2026-12-03): Equality Consultation** (equalityconsultation.com, not yet registered). Every business ships as a program on one shared platform in `PLATFORM/`: one learning app, one main website and one certificate verification service. A new business adds a `course/` folder and one line in `PLATFORM/programs.json`; it does not get its own app. See `PLATFORM/README.md` and `PLATFORM/DEPLOY.md`.
+
 Opportunities are worked one at a time. An opportunity is "complete" when its folder holds the full 22-part package and a documented go/no-go.
 
 | # | Opportunity | Status | Decision |

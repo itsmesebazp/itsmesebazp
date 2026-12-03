@@ -1,0 +1,58 @@
+{
+  "slug": "ai-governance",
+  "code": "AIG",
+  "title": "AI Governance Practitioner",
+  "short": "AI Governance",
+  "version": "1.1-draft",
+  "status": "draft",
+  "pass_mark": 0.75,
+  "module_quiz_items": 10,
+  "final_items": 20,
+  "tagline": "Run AI governance across the EU AI Act, GDPR, the NIST AI RMF, ISO/IEC 42001 and US state law.",
+  "summary": "For privacy, compliance, legal and risk teams that have to build and run an AI governance programme. Every rule is tied to its article or clause.",
+  "audience": "Privacy, compliance, legal and risk teams",
+  "frameworks": [
+    "EU AI Act",
+    "GDPR",
+    "NIST AI RMF",
+    "ISO/IEC 42001",
+    "Colorado ADMT law",
+    "NYC Local Law 144"
+  ],
+  "price_from": "$575 / seat",
+  "cert_line": "Eight modules covering the EU AI Act, GDPR, NIST AI RMF, ISO/IEC 42001 and US state AI law, with a final assessment.",
+  "modules": [
+    {
+      "n": 1,
+      "title": "The AI governance landscape"
+    },
+    {
+      "n": 2,
+      "title": "Roles and scope"
+    },
+    {
+      "n": 3,
+      "title": "Inventory and risk classification"
+    },
+    {
+      "n": 4,
+      "title": "Impact and risk assessment"
+    },
+    {
+      "n": 5,
+      "title": "Controls: oversight, transparency and logging"
+    },
+    {
+      "n": 6,
+      "title": "Vendors and contracts"
+    },
+    {
+      "n": 7,
+      "title": "People: AI literacy and competence"
+    },
+    {
+      "n": 8,
+      "title": "Run, monitor and improve"
+    }
+  ]
+}

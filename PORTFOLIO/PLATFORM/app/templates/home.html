@@ -1,0 +1,76 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Online professional training for teams{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="container" style="max-width:920px">
+    <div class="eyebrow">Online · self-paced · auto-graded</div>
+    <h1 style="margin-top:16px">Professional training your team can <em>finish</em>, and certificates anyone can check.</h1>
+    <p class="lede">{{ BRAND }} runs focused online programs for teams. Every lesson cites its sources, every quiz is graded automatically, and every learner who passes receives a signed Certificate of Completion with its own verification page.</p>
+    <div class="cluster">
+      <a class="btn" href="#programs">Browse programs <span class="arrow">{{ icon('arrow') }}</span></a>
+      <a class="btn secondary" href="mailto:{{ CONTACT }}?subject=Team%20training">Talk to us</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="programs" style="padding-top:0">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Programs</div>
+      <h2>Choose a program.</h2>
+      <p>Each program has its own curriculum, graded quizzes, final assessment and certificate. Companies can buy seats in more than one.</p>
+    </div>
+    <div class="program-grid">
+    {% for q in PROGRAM_LIST %}
+      <a class="card program-card" href="/{{ q.slug }}">
+        <div class="top"><span class="code">{{ q.code }}</span><span class="pill {{ 'good' if q.status == 'live' else 'accent' if q.status == 'draft' else '' }}">{{ q.status_label }}</span></div>
+        <h3>{{ q.title }}</h3>
+        <p>{{ q.tagline }}</p>
+        <div class="tags">{% for f in q.frameworks[:5] %}<span>{{ f }}</span>{% endfor %}</div>
+        <div class="foot"><span>{{ icon('clock') }} About {{ q.total_hours }} h · {{ q.n_modules }} modules</span><b>{{ q.price_from }}</b></div>
+      </a>
+    {% endfor %}
+      <div class="card program-card placeholder">
+        <div class="code">MORE COMING</div>
+        <h3>More programs on the way</h3>
+        <p>We add programs one at a time, each built and checked before it opens. Tell us what your team needs.</p>
+        <a class="btn secondary sm" href="mailto:{{ CONTACT }}?subject=Program%20request">Request a program</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="teams">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">How it works for teams</div>
+      <h2>From purchase to certified team, with no one to schedule.</h2>
+      <p>Everything runs online. There are no live sessions to book and no human grader to wait for.</p>
+    </div>
+    <div class="steps">
+      <div class="card step"><h3>Buy seats</h3><p class="muted" style="margin-top:6px">Pick one or more programs and the number of seats. You get a team dashboard.</p></div>
+      <div class="card step"><h3>Add your people</h3><p class="muted" style="margin-top:6px">Paste a list of names and emails. Each person gets their own sign-in link.</p></div>
+      <div class="card step"><h3>Track and export</h3><p class="muted" style="margin-top:6px">Watch progress live, then download a completion report with certificate IDs for your auditors.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="trust">
+  <div class="container">
+    <div class="feature-grid">
+      <div class="card feature"><div class="fi">{{ icon('scale') }}</div><h3>Sources, not slogans</h3><p>Lessons tie each rule to the law, standard or clause it comes from, and flag anything that still needs confirming.</p></div>
+      <div class="card feature"><div class="fi">{{ icon('quiz') }}</div><h3>Graded on our server</h3><p>Answers never reach the browser. Each attempt draws a fresh set of questions, with an explanation for every wrong option.</p></div>
+      <div class="card feature"><div class="fi">{{ icon('shield') }}</div><h3>Verifiable certificates</h3><p>Every certificate is signed and has a QR code that opens its verification page. <a href="{{ LEARN }}/verify">Check one</a>.</p></div>
+    </div>
+    <p class="honest" style="margin-top:24px;max-width:760px">Plain wording, on purpose: we issue <b>Certificates of Completion</b>. They confirm that a person completed the course and passed its assessments. They are not professional certifications and are not accredited.</p>
+  </div>
+</section>
+
+<section class="container" style="margin-top:24px">
+  <div class="cta-band">
+    <div><h2>Train your team this quarter.</h2><p>Tell us which program and how many seats. We'll set up your dashboard and send your sign-in link.</p></div>
+    <a class="btn" href="mailto:{{ CONTACT }}?subject=Team%20seats">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a>
+  </div>
+</section>
+{% endblock %}

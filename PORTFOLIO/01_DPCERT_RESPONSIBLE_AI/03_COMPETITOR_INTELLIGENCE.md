@@ -41,4 +41,4 @@
 | 6 | Practice questions with distractor rationales and source references (no live exam content) | QA-reviewed bank (`09_`) |
 
 ## 4. Positioning statement
-*For privacy and compliance leads at growing AI-enabled companies who must stand up AI governance before the 2027 deadlines, Governed AI Academy is the practical training programme that leaves your team with a working governance programme and audit-ready training records. Unlike exam-prep courses or law-firm briefings, every lesson is mapped to current, dated law and produces a document you'll actually use.*
+*For privacy and compliance leads at growing AI-enabled companies who must stand up AI governance before the 2027 deadlines, Equality Consultation's AI Governance Practitioner program is the practical training programme that leaves your team with a working governance programme and audit-ready training records. Unlike exam-prep courses or law-firm briefings, every lesson is mapped to current, dated law and produces a document you'll actually use.*

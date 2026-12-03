@@ -1,0 +1,66 @@
+# Deploying Equality Consultation
+
+**Status:** prepared, **not deployed**. Deploy only after the owner approves going live.
+
+## The setup
+
+| Piece | Address | Where it runs | Cost |
+|---|---|---|---|
+| Domain | `equalityconsultation.com` | Cloudflare Registrar | About $10–15/yr (.com, at cost) |
+| DNS, SSL, attack protection | | Cloudflare | Free |
+| Main website (all programs) | `equalityconsultation.com`, `/ai-governance`, … | Cloudflare Pages (static, built by `PLATFORM/site/build.py`) | Free |
+| Learning platform: sign-in, courses, admin, certificates | `learn.equalityconsultation.com` | Railway (this repo, root `PORTFOLIO`) | About $5–20/mo |
+| Certificate QR codes and verify links | `learn.equalityconsultation.com/verify/<id>` (also `equalityconsultation.com/verify/<id>` via redirect) | Railway | |
+| Email received at the domain | `hello@equalityconsultation.com` → Gmail | Cloudflare Email Routing | Free |
+| Email sent from the domain | invites and sign-in links | Resend or Postmark (`EMAIL_PROVIDER`) | Free tier at the start |
+
+**Why the domain must be ours before any certificate is issued:** every QR code points at `BASE_URL`. If that is a `railway.app` address, moving hosts later breaks every certificate already printed.
+
+## 1. Domain (owner)
+1. Cloudflare dashboard → Domain Registration → Register Domains → search `equalityconsultation.com`. A DNS lookup on 2026-12-03 found no registration (NXDOMAIN), so it looked available, but only the registrar's search confirms it. Buying it is a payment: owner only.
+2. Turn on auto-renew and WHOIS privacy (included).
+
+## 2. Learning platform on Railway (owner)
+1. New Project → Deploy from GitHub repo → `itsmesebazp/itsmesebazp`.
+2. Service → Settings → **Root Directory**: `PORTFOLIO`. (Not `PORTFOLIO/PLATFORM`: the platform reads each program's lessons and question bank from its business folder next to it.) Railway reads `PORTFOLIO/railway.json`: start command, health check at `/healthz`.
+3. Service → **Volumes** → mount at `/data`. Without it every deploy wipes all learners and certificates.
+4. Service → **Variables**:
+
+| Variable | Value |
+|---|---|
+| `DB_PATH` | `/data/platform.db` |
+| `OWNER_KEY` | long random secret (owner console at `/owner`) |
+| `CERT_SIGNING_KEY` | long random secret. **Never change it**: every issued certificate would fail verification. Keep an offline copy. |
+| `BASE_URL` | `https://learn.equalityconsultation.com` |
+| `SITE_URL` | `https://equalityconsultation.com` |
+| `CONTACT_EMAIL` | `equalityconsultation@gmail.com` until the domain mailbox exists |
+| `POSTAL_ADDRESS` | required before any marketing email (CAN-SPAM) |
+| `EMAIL_PROVIDER`, `EMAIL_API_KEY`, `EMAIL_FROM` | after the sending domain is verified; leave unset to keep email in log-only mode |
+
+Generate secrets with `python3 -c "import secrets; print(secrets.token_urlsafe(48))"`.
+
+5. Settings → Networking → Custom Domain → `learn.equalityconsultation.com`. Railway shows a CNAME target; add it in Cloudflare DNS (proxied).
+
+## 3. Main website on Cloudflare Pages (owner)
+1. Workers & Pages → Create → Pages → Connect to Git → `itsmesebazp/itsmesebazp`.
+2. Root directory `PORTFOLIO`; build command `pip install -r requirements.txt && python3 PLATFORM/site/build.py --learn https://learn.equalityconsultation.com`; output directory `PLATFORM/site/dist`.
+3. Custom domains → add `equalityconsultation.com` and `www.equalityconsultation.com`.
+4. The build writes `_redirects`, so `/signin`, `/learn/*` and `/verify/*` on the main domain forward to the platform.
+
+## 4. Email (owner, after the domain)
+- **Receiving:** Cloudflare → Email → Email Routing → `hello@` forwards to Gmail.
+- **Sending:** create a Resend (or Postmark) account, add the domain, copy the DNS records it gives into Cloudflare, then set the `EMAIL_*` variables on Railway. The API key goes in Railway's variables, never in the repo or chat.
+
+## Adding a program
+1. In the program's business folder create `course/program.json` (copy the AI governance one), `site/lessons/m01.html…`, `data/question_bank.json`, and optionally `course/landing.html` and `site/worksheets/`.
+2. Add `{"content": "../<folder>"}` to `PLATFORM/programs.json`.
+3. Run `python3 -m unittest discover -s tests` and `python3 site/build.py` from `PLATFORM`. Push: Railway and Pages both redeploy.
+
+## Smoke test after deploy
+1. `/healthz` returns `{"ok": true, "programs": [...]}`.
+2. `/owner` → sign in → create a test company with 2 seats → add a second program with the + button.
+3. Open the admin link → add yourself to both programs → pass module 1 of each.
+4. `/verify` works on both domains.
+
+## Backups
+Download `/data/platform.db` regularly (Railway volume backups, or a scheduled copy). Certificates must stay verifiable for years.

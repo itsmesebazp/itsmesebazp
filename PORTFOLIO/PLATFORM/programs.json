@@ -1,0 +1,6 @@
+{
+  "_comment": "Programs hosted on the platform, in the order shown on the main site. Each entry points to a business folder that holds course/program.json, site/lessons/mNN.html, data/question_bank.json and (optionally) site/worksheets/ and course/landing.html.",
+  "programs": [
+    {"content": "../01_DPCERT_RESPONSIBLE_AI"}
+  ]
+}

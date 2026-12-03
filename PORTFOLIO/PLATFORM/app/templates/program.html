@@ -1,0 +1,46 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon, certificate with context %}
+{% block title %}{{ P.title }}{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">{{ P.status_label }} · online · auto-graded</div>
+      <h1 style="margin-top:16px">{{ P.title }}</h1>
+      <p class="lede">{{ P.tagline }} {{ P.summary }}</p>
+      <div class="cluster">
+        <a class="btn" href="mailto:{{ CONTACT }}?subject={{ ('Team seats: ' ~ P.title)|urlencode }}">Get team access <span class="arrow">{{ icon('arrow') }}</span></a>
+        <a class="btn secondary" href="#curriculum">See the curriculum</a>
+      </div>
+      <div class="hero-meta">
+        <span>{{ icon('clock') }} About {{ total_hours }} hours</span>
+        <span>{{ icon('book') }} {{ P.n_modules }} modules</span>
+        <span>{{ icon('shield') }} Certificate for each learner</span>
+      </div>
+    </div>
+    <div class="cert-preview">{{ certificate(sample_cert, uid="hero", sub=P.cert_line) }}</div>
+  </div>
+</section>
+<section class="section" id="curriculum">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Curriculum · v{{ P.version }}</div>
+      <h2>What you'll learn</h2>
+      <p>{{ P.n_modules }} modules, each with a graded quiz. Pass them all, then pass the final assessment ({{ P.pass_pct }}%) to earn your certificate.</p>
+    </div>
+    <div class="modules-list">
+    {% for m in modules %}
+      <div class="module-row"><div class="num">{{ '%02d' % m.n }}</div><div><h3>{{ m.title }}</h3>
+        <div class="meta">{{ m.minutes }} min · {{ m.qcount }} quiz questions</div>
+        <div class="refs">{% for c in m.cites[:3] %}<span class="cite">{{ c }}</span>{% endfor %}</div></div></div>
+    {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="container" style="margin-top:24px">
+  <div class="cta-band">
+    <div><h2>Get your team trained.</h2><p>Seats from {{ P.price_from }}. Tell us how many you need.</p></div>
+    <a class="btn" href="mailto:{{ CONTACT }}?subject={{ ('Team seats: ' ~ P.title)|urlencode }}">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,211 @@
+"""End-to-end tests of the platform: owner -> company -> admin -> learner -> certificate -> verify,
+with two programs registered (the real AI governance program and a tiny demo program)."""
+import os
+import re
+import sys
+import tempfile
+import unittest
+from dataclasses import replace
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+os.environ["OWNER_KEY"] = "owner-test"
+os.environ["CERT_SIGNING_KEY"] = "test-only-key"
+os.environ["DB_PATH"] = tempfile.mktemp(suffix=".db")
+os.environ["PROGRAMS_FILE"] = str(ROOT / "tests" / "fixtures" / "programs.json")
+
+from fastapi.testclient import TestClient  # noqa: E402
+from app import certificates as cs  # noqa: E402
+from app import main  # noqa: E402
+
+AIG = main.PROGRAMS["ai-governance"]
+DEMO = main.PROGRAMS["demo"]
+QID = re.compile(r'name="([A-Z]+-[A-Z0-9]+-\d+)"')
+
+
+def correct_form(html, P):
+    return {qid: list(P.bank[qid]["correct"]) for qid in dict.fromkeys(QID.findall(html))}
+
+
+def new_company(name, email, seats, program="ai-governance"):
+    r = TestClient(main.app).post("/owner/companies", data={"key": "owner-test", "name": name, "admin_email": email,
+                                                             "seats": seats, "program": program})
+    admin = TestClient(main.app)
+    admin.get(re.search(r"/login/[\w-]+", r.text).group(0))
+    return r, admin
+
+
+def learner_client(admin, name, program="ai-governance"):
+    page = admin.get(f"/admin?program={program}").text
+    lr = TestClient(main.app)
+    lr.get(re.search(r"/login/[\w-]+", page.split(name)[1]).group(0))
+    return lr
+
+
+def complete(lr, P):
+    for m in P.modules:
+        n = m["n"]
+        html = lr.get(f"{P.base}/module/{n}/quiz").text
+        action = re.search(rf'action="({P.base}/module/{n}/quiz/\d+)"', html).group(1)
+        lr.post(action, data=correct_form(html, P))
+    html = lr.get(f"{P.base}/final").text
+    lr.post(re.search(rf"{P.base}/final/\d+", html).group(0), data=correct_form(html, P))
+
+
+class Platform(unittest.TestCase):
+    def test_full_journey(self):
+        self.assertEqual(TestClient(main.app).post("/owner/companies", data={
+            "key": "wrong", "name": "X", "admin_email": "a@x.com", "seats": 1}).status_code, 403)
+        _, admin = new_company("Example Corp", "a@example.com", 1)
+        admin.post("/admin/learners", data={"name": "Ada Example", "email": "ada@example.com", "program": AIG.slug})
+        r = admin.post("/admin/learners", data={"name": "Bob", "email": "bob@example.com", "program": AIG.slug})
+        self.assertEqual(r.status_code, 400)  # seat limit
+        lr = learner_client(admin, "Ada Example")
+        self.assertIn(AIG.title, lr.get("/learn", follow_redirects=True).text)  # one program: straight in
+        self.assertIn(f"Pass all {AIG.n_modules} modules first", lr.get(f"{AIG.base}/final").text)
+        for m in AIG.modules:
+            n = m["n"]
+            self.assertIn("Module %d quiz" % n, lr.get(f"{AIG.base}/module/{n}").text)
+            html = lr.get(f"{AIG.base}/module/{n}/quiz").text
+            self.assertNotIn('"correct"', html)  # answers never sent to the browser
+            self.assertLessEqual(len(set(QID.findall(html))), AIG.module_quiz_items)
+            action = re.search(rf'action="({AIG.base}/module/\d/quiz/\d+)"', html).group(1)
+            r = lr.post(action, data=correct_form(html, AIG))
+            self.assertEqual(lr.post(action, data={}).status_code, 400)  # no resubmission
+            self.assertIn("Module passed", r.text)
+        html = lr.get(f"{AIG.base}/final").text
+        attempt = re.search(rf"{AIG.base}/final/\d+", html).group(0)
+        self.assertIn("Passed", lr.post(attempt, data=correct_form(html, AIG)).text)
+        self.assertEqual(lr.post(attempt, data={}).status_code, 400)
+        cert_page = lr.get(f"{AIG.base}/certificate").text
+        cert_id = re.search(r"EC-AIG-\d{4}-[A-Z0-9]{6}", cert_page).group(0)
+        self.assertIn("Ada Example", cert_page)
+        self.assertIn("<svg", cert_page)  # QR code
+        v = TestClient(main.app).get(f"/verify/{cert_id}").text
+        self.assertIn("Valid", v)
+        self.assertIn("Equality Consultation", v)
+        self.assertIn("No certificate found", TestClient(main.app).get("/verify/EC-AIG-2026-NOPE00").text)
+        self.assertIn(cert_id, admin.get("/admin/report.csv").text)
+        self.assertIn("Certified", admin.get("/admin").text)
+        self.assertEqual(lr.get(f"{DEMO.base}").status_code, 403)  # not enrolled in the other program
+
+    def test_two_programs(self):
+        _, admin = new_company("Multi Co", "m@multi.co", 2)
+        owner = TestClient(main.app)
+        owner.post("/owner/login", data={"key": "owner-test"})
+        cid = main.db().execute("SELECT id FROM companies WHERE admin_email='m@multi.co'").fetchone()[0]
+        owner.post(f"/owner/companies/{cid}/programs", data={"program": "demo", "seats": 1})
+        self.assertIn("DEM", owner.get("/owner").text)
+        admin.post("/admin/learners", data={"name": "Mo Multi", "email": "mo@multi.co", "program": AIG.slug})
+        admin.post("/admin/learners", data={"name": "Mo Multi", "email": "mo@multi.co", "program": DEMO.slug})
+        r = admin.post("/admin/learners", data={"name": "No Seat", "email": "ns@multi.co", "program": DEMO.slug})
+        self.assertEqual(r.status_code, 400)  # demo has 1 seat
+        self.assertIn("Demo Program", admin.get("/admin?program=demo").text)
+        con = main.db()
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM learners WHERE email='mo@multi.co'").fetchone()[0], 1)
+        lr = learner_client(admin, "Mo Multi", "demo")
+        home = lr.get("/learn").text  # two programs: picker
+        self.assertIn(AIG.title, home)
+        self.assertIn(DEMO.title, home)
+        self.assertIn('href="/files/demo/x.csv"', lr.get(f"{DEMO.base}/module/1").text)
+        complete(lr, DEMO)
+        cert_page = lr.get(f"{DEMO.base}/certificate").text
+        self.assertRegex(cert_page, r"EC-DEM-\d{4}-[A-Z0-9]{6}")
+        self.assertIn("Not yet", lr.get(f"{AIG.base}/certificate").text)  # progress is per program
+        report = admin.get("/admin/report.csv").text
+        self.assertIn("Demo Program", report)
+        self.assertIn(AIG.title, report)
+        self.assertEqual(owner.post(f"/owner/companies/{cid}/programs",
+                                    data={"program": "demo", "seats": 0}).status_code, 400)
+
+    def test_public_pages(self):
+        c = TestClient(main.app)
+        for path in ("/", "/ai-governance", "/demo", "/verify", "/signin", "/owner", "/static/app.css",
+                     "/static/app.js", "/healthz", "/files/ai-governance/ai-inventory.csv"):
+            self.assertEqual(c.get(path).status_code, 200, path)
+        self.assertEqual(c.get("/nope").status_code, 404)
+        home = c.get("/").text
+        self.assertIn('href="/ai-governance"', home)
+        self.assertIn('href="/demo"', home)
+        self.assertIn("Equality Consultation", home)
+
+    def test_bulk_add(self):
+        _, admin = new_company("Z", "z@z.com", 3)
+        r = admin.post("/admin/learners/bulk", data={"program": AIG.slug, "lines":
+                       "Ann One, ann@z.com\nBad line\nBen Two <ben@z.com>\nAnn Dup, ann@z.com\nCal Three, cal@z.com\nDee Four, dee@z.com"})
+        self.assertIn("Added 3 learners", r.text)
+        self.assertIn("Skipped 3", r.text)
+        self.assertIn("Ben Two", r.text)
+
+    def test_wrong_answers_fail(self):
+        _, admin = new_company("Y", "y@y.com", 2)
+        admin.post("/admin/learners", data={"name": "Cy", "email": "cy@y.com", "program": AIG.slug})
+        lr = learner_client(admin, "Cy")
+        action = re.search(rf'action="({AIG.base}/module/1/quiz/\d+)"', lr.get(f"{AIG.base}/module/1/quiz").text).group(1)
+        self.assertIn("Not passed yet", lr.post(action, data={}).text)
+        self.assertIn("Not yet", lr.get(f"{AIG.base}/certificate").text)
+
+    def test_email_signin_and_invites(self):
+        _, admin = new_company("Mail Co", "boss@mail.co", 3)
+        admin.post("/admin/learners", data={"name": "Eve Mail", "email": "eve@mail.co", "program": AIG.slug})
+        con = main.db()
+        count = lambda to, kind: con.execute("SELECT COUNT(*) FROM outbox WHERE to_email=? AND kind=?", (to, kind)).fetchone()[0]
+        self.assertEqual(count("eve@mail.co", "invite"), 1)
+        self.assertEqual(count("boss@mail.co", "admin_invite"), 1)
+        subject = con.execute("SELECT subject FROM outbox WHERE to_email='eve@mail.co'").fetchone()[0]
+        self.assertIn(AIG.title, subject)
+        lid = con.execute("SELECT id FROM learners WHERE email='eve@mail.co'").fetchone()[0]
+        admin.post(f"/admin/learners/{lid}/invite", data={"program": AIG.slug})
+        self.assertEqual(count("eve@mail.co", "invite"), 2)
+        u = TestClient(main.app)
+        self.assertIn("Check your email", u.post("/signin", data={"email": "nobody@nowhere.co"}).text)
+        self.assertIn("Check your email", u.post("/signin", data={"email": "EVE@mail.co"}).text)
+        tok = con.execute("SELECT token FROM login_links WHERE email='eve@mail.co' ORDER BY created_at DESC").fetchone()[0]
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM outbox WHERE to_email='nobody@nowhere.co'").fetchone()[0], 0)
+        self.assertIn("Eve Mail", u.get(f"/signin/{tok}").text)
+        self.assertEqual(TestClient(main.app).get(f"/signin/{tok}").status_code, 400)  # one-time
+        for _ in range(4):
+            u.post("/signin", data={"email": "eve@mail.co"})
+        self.assertEqual(count("eve@mail.co", "signin"), 3)
+
+    def test_mailer_provider(self):
+        from unittest import mock
+        from app import mailer
+        with mock.patch.dict(os.environ, {"EMAIL_PROVIDER": "resend", "EMAIL_API_KEY": "k", "EMAIL_FROM": "A <a@x.co>"}), \
+                mock.patch.object(mailer, "_post", return_value={"id": "abc"}) as post:
+            self.assertEqual(mailer.send(main.db, "t@x.co", "test", "S", "<p>h</p>", "h"), "sent")
+            self.assertEqual(post.call_args[0][0], "https://api.resend.com/emails")
+        self.assertEqual(mailer.send(main.db, "t@x.co", "test", "S", "<p>h</p>", "h"), "logged")
+
+
+GATES = dict(final_score=0.8, modules_passed=8, identity_confirmed=True, seat_active=True)
+SPEC = dict(code="AIG", title="AI Governance Practitioner", version="1.0", issued_on="2027-03-01", min_score=0.75,
+            modules_required=8)
+
+
+class Certificates(unittest.TestCase):
+    def test_issue_and_verify(self):
+        c = cs.issue("Ada Example", **SPEC, **GATES)
+        self.assertTrue(c.cert_id.startswith("EC-AIG-2027-"))
+        self.assertEqual(cs.verify(c), (True, "valid"))
+        self.assertIn("not a professional certification", c.statement)
+
+    def test_tamper_detected(self):
+        c = cs.issue("Ada Example", **SPEC, **GATES)
+        self.assertFalse(cs.verify(replace(c, learner_name="Mallory"))[0])
+
+    def test_ineligible_blocked(self):
+        with self.assertRaises(cs.IneligibleError):
+            cs.issue("Ada", **SPEC, **{**GATES, "modules_passed": 7})
+        with self.assertRaises(cs.IneligibleError):
+            cs.issue("Ada", **SPEC, **{**GATES, "final_score": 0.5})
+
+    def test_extra_statement_and_revocation(self):
+        c = cs.issue("Ada", **SPEC, extra_statement="Not affiliated with X.", **GATES)
+        self.assertIn("Not affiliated with X.", c.statement)
+        self.assertEqual(cs.verify(c, revoked={c.cert_id}), (False, "revoked"))
+
+
+if __name__ == "__main__":
+    unittest.main()

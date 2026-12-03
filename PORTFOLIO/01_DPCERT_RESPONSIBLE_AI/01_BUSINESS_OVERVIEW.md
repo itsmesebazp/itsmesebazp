@@ -34,7 +34,7 @@ The package is therefore built as a **DPCert-independent business** that can add
 
 ## 2. The business (pivoted)
 
-**Working name:** *Governed AI Academy* (placeholder; trademark search required, see `17_LEGAL_AND_COMPLIANCE.md` L-03)
+**Brand (owner decision 2026-12-03):** sold as the **AI Governance Practitioner** program of **Equality Consultation** (umbrella brand for every program; domain equalityconsultation.com, not yet registered). Earlier working name: Governed AI Academy. Trademark search still required, see `17_LEGAL_AND_COMPLIANCE.md` L-03.
 
 **What it sells:** practical training that teaches compliance, privacy and product teams how to *operate* an AI governance programme, using the EU AI Act, NIST AI RMF, ISO/IEC 42001, GDPR and US state law.
 

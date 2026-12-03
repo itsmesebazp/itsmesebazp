@@ -31,3 +31,6 @@ Landing → free diagnostic (10 items, email-gated, consent captured) → result
 
 ## 4. Security & data
 SSO/MFA for admins; least-privilege roles (learner, manager, instructor, SME, admin); encryption in transit and at rest (platform-provided); daily backups (platform + nightly CRM export); audit log table (`data/crm_schema.sql`); retention: learner records 7 years (**assumption**, confirm with counsel; E2659/IACET may set their own), marketing leads 24 months inactive then deleted.
+
+---
+**Update 2026-12-03:** the working app moved to the shared multi-program platform in `PORTFOLIO/PLATFORM/`. This business's course is now defined by `course/program.json`, `course/landing.html`, `site/lessons/`, `site/worksheets/` and `data/question_bank.json`. Certificates are issued under the Equality Consultation brand with IDs like `EC-AIG-2027-XXXXXX`.
