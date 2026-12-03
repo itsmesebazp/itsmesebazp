@@ -2,6 +2,8 @@
 
 **Version:** 1.0-draft · **Effective:** not yet published (requires SME approval, `18_` QA-02)
 
+> **As-built status (2026-12-03, content v1.1-draft):** P1 is built as a self-paced online course with 8 written lessons (`site/lessons/m01–m08.html`, about 2,000–2,500 words each). Each has objectives, worked tables, a timed exercise with a CSV template, a workplace scenario and takeaways. The question bank has 237 original items covering all 29 learning objectives. Each module quiz draws 10 items at random, and the final draws 20, spread across the modules. Grading is automatic and the pass mark is 75%. The study time the site shows is computed from the lesson words, exercises and quiz items: about 8 hours. There are **no live clinics and no artefact grading** in the as-built version; the plan below differs on both points. **Every item is `sme_approved=false`** and statements tagged `[[?]]` in the lessons still need checking against primary sources before launch. Weak objectives that need more items to reach the 6-item target: LO3.5, LO4.3, LO5.3, LO8.3.
+
 ## Level structure (each level exists for a distinct job)
 
 | Level | Product | Audience | Why it exists | Hours |

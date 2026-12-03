@@ -6307,6 +6307,1286 @@
       "last_reviewed": "2026-12-03",
       "version": "1.1",
       "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-198",
+      "category": "Literacy",
+      "difficulty": 1,
+      "objective": "LO7.1",
+      "type": "single",
+      "stem": "How does the AI Act define AI literacy?",
+      "options": {
+        "A": "The ability to write code",
+        "B": "Skills, knowledge and understanding that allow informed deployment of AI and awareness of its opportunities, risks and possible harm",
+        "C": "Holding an AI certificate",
+        "D": "Knowing the history of AI"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 3(56) defines AI literacy in terms of skills, knowledge and understanding for informed deployment and awareness of risks and harms.",
+      "distractor_explanations": {
+        "A": "Coding is not required for literacy.",
+        "C": "No certificate is part of the definition.",
+        "D": "History is not the focus."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(56)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-199",
+      "category": "Literacy",
+      "difficulty": 1,
+      "objective": "LO7.1",
+      "type": "single",
+      "stem": "From which date did the AI Act's AI literacy provision (Article 4) originally apply?",
+      "options": {
+        "A": "1 August 2024",
+        "B": "2 February 2025",
+        "C": "2 August 2026",
+        "D": "2 August 2027"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Chapters I and II, including Article 4, applied from 2 February 2025.",
+      "distractor_explanations": {
+        "A": "Entry into force, not application of Article 4.",
+        "C": "General application date for most other provisions.",
+        "D": "Date for Annex I product-related high-risk rules."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 113(a)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-200",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.1",
+      "type": "multiple",
+      "stem": "What did the original Article 4 ask providers and deployers to take into account when deciding on AI literacy measures? (Select all that apply.)",
+      "options": {
+        "A": "Staff's technical knowledge, experience, education and training",
+        "B": "The context in which the AI systems are used and the people on whom they are used",
+        "C": "The company's share price",
+        "D": "The number of AI vendors"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Article 4 referred to technical knowledge, experience, education and training, and the context of use and the persons on whom systems are used.",
+      "distractor_explanations": {
+        "C": "Irrelevant.",
+        "D": "Irrelevant."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 4",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-201",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.1",
+      "type": "single",
+      "stem": "Which approach best meets an AI literacy duty that asks for a 'sufficient level' of literacy?",
+      "options": {
+        "A": "One identical course for all staff",
+        "B": "Role-based training matched to each group's use of and exposure to AI",
+        "C": "Training only for engineers",
+        "D": "No training if staff are experienced"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Sufficiency depends on role and context; role-based design targets what each group needs.",
+      "distractor_explanations": {
+        "A": "Too shallow for some roles and too long for others.",
+        "C": "Users, overseers and leaders also need literacy.",
+        "D": "Experience is a factor, not an exemption."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 4",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-202",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.1",
+      "type": "single",
+      "stem": "Which role group most needs scenario-based training on automation bias and override procedures?",
+      "options": {
+        "A": "Overseers and decision-makers who act on AI output about individuals",
+        "B": "Facilities staff",
+        "C": "Shareholders",
+        "D": "External auditors of financial statements"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Overseers must interpret output, resist over-reliance and override when needed.",
+      "distractor_explanations": {
+        "B": "Not acting on AI output about people.",
+        "C": "Not operational users.",
+        "D": "Not the relevant group."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 14(4)(b); Art. 26(2)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-203",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.1",
+      "type": "single",
+      "stem": "Did the original Article 4 cover only employees?",
+      "options": {
+        "A": "Yes, only employees",
+        "B": "No, it also covered other persons dealing with the operation and use of AI systems on the organisation's behalf, such as contractors",
+        "C": "Only board members",
+        "D": "Only IT staff"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 4 referred to staff and other persons dealing with AI systems on the organisation's behalf.",
+      "distractor_explanations": {
+        "A": "It went beyond employees.",
+        "C": "Too narrow.",
+        "D": "Too narrow."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 4",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-204",
+      "category": "Literacy",
+      "difficulty": 3,
+      "objective": "LO7.1",
+      "type": "single",
+      "stem": "Leadership wants to meet AI literacy expectations by requiring every employee to obtain an external AI certification. What is the best advice?",
+      "options": {
+        "A": "Required by law; proceed",
+        "B": "Not required by the Act; design role-appropriate measures and keep records, using external certification only where it fits a role",
+        "C": "Literacy measures are optional for all organisations",
+        "D": "Only board members need certification"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The Act does not require a specific certificate; measures should fit roles and context, with evidence of what was done.",
+      "distractor_explanations": {
+        "A": "No such legal requirement exists.",
+        "C": "Competence duties remain, including for overseers.",
+        "D": "Not a legal rule."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 4",
+        "source_register": ""
+      },
+      "verification_status": "VERIFY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-205",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.1",
+      "type": "multiple",
+      "stem": "Which practices make AI literacy training more effective? (Select all that apply.)",
+      "options": {
+        "A": "Gating access to high-risk systems on completed training",
+        "B": "Using scenarios from the organisation's own tools",
+        "C": "Measuring only attendance",
+        "D": "Training once and never again"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Gating and realistic scenarios make training relevant and enforceable.",
+      "distractor_explanations": {
+        "C": "Attendance does not show understanding.",
+        "D": "Systems and laws change."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-206",
+      "category": "Literacy",
+      "difficulty": 1,
+      "objective": "LO7.2",
+      "type": "single",
+      "stem": "Which record best evidences AI literacy for an overseer of a high-risk system?",
+      "options": {
+        "A": "A signed attendance sheet only",
+        "B": "Role, systems in scope, outcomes covered, content version, completion date, knowledge-check result and refresh date",
+        "C": "An email saying training happened",
+        "D": "The trainer's CV"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Evidence should show who learned what, when, how well and why it fits their role.",
+      "distractor_explanations": {
+        "A": "Shows attendance, not understanding or fit.",
+        "C": "Too vague.",
+        "D": "Relevant to trainer competence, not learner literacy."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2 (documented information)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-207",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.2",
+      "type": "multiple",
+      "stem": "Besides individual training records, which programme-level records should you keep? (Select all that apply.)",
+      "options": {
+        "A": "The role analysis and rationale for each role's content",
+        "B": "Course versions and how effectiveness is reviewed",
+        "C": "Staff lunch preferences",
+        "D": "Personal social media accounts"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Programme records show why the measures are sufficient and how they are kept effective.",
+      "distractor_explanations": {
+        "C": "Irrelevant.",
+        "D": "Irrelevant and intrusive."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-208",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.2",
+      "type": "single",
+      "stem": "When should AI training be refreshed outside the annual cycle?",
+      "options": {
+        "A": "When a system, its use or the relevant law changes significantly",
+        "B": "Never",
+        "C": "Only when staff ask",
+        "D": "Only after a fine"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Changes can alter risks and duties; training must follow.",
+      "distractor_explanations": {
+        "B": "Static training goes stale.",
+        "C": "Reactive only.",
+        "D": "Too late."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-209",
+      "category": "Literacy",
+      "difficulty": 3,
+      "objective": "LO7.2",
+      "type": "scenario",
+      "stem": "After a staff member leaked confidential data through a generative AI assistant, leadership asks if 'the training box was ticked'. All staff watched a 20-minute generic video. What is the best assessment?",
+      "options": {
+        "A": "Training was sufficient because everyone attended",
+        "B": "Attendance was recorded but literacy was not shown: content was generic, risks specific to the tool were not covered and understanding was not tested",
+        "C": "Training is irrelevant to incidents",
+        "D": "The vendor is solely responsible"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Sufficiency is about relevant knowledge for the role and risk, evidenced by testing.",
+      "distractor_explanations": {
+        "A": "Attendance is not literacy.",
+        "C": "Literacy directly affects such incidents.",
+        "D": "The organisation's own measures are in question."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 4; NIST AI 600-1 Sec. 2.4",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-210",
+      "category": "ISO 42001",
+      "difficulty": 1,
+      "objective": "LO7.3",
+      "type": "single",
+      "stem": "Which ISO/IEC 42001 clause covers competence?",
+      "options": {
+        "A": "Clause 5.1",
+        "B": "Clause 7.2",
+        "C": "Clause 9.2",
+        "D": "Clause 10.2"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Clause 7.2 covers competence; 7.3 covers awareness.",
+      "distractor_explanations": {
+        "A": "5.1 is leadership and commitment.",
+        "C": "9.2 is internal audit.",
+        "D": "10.2 is nonconformity and corrective action."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-211",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO7.3",
+      "type": "single",
+      "stem": "Under ISO/IEC 42001 clause 7.2, what must an organisation do about competence?",
+      "options": {
+        "A": "Determine the competence needed, ensure people are competent, act to close gaps and evaluate effectiveness, and keep documented evidence",
+        "B": "Hire only PhDs",
+        "C": "Outsource all AI work",
+        "D": "Nothing beyond hiring"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Clause 7.2 follows the standard pattern: determine, ensure, act and evaluate, and retain evidence.",
+      "distractor_explanations": {
+        "B": "No qualification is mandated.",
+        "C": "Outsourcing does not remove the requirement.",
+        "D": "Competence must be managed and evidenced."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-212",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO7.3",
+      "type": "multiple",
+      "stem": "Under ISO/IEC 42001 clause 7.3 (awareness), what must people working under the organisation's control be aware of? (Select all that apply.)",
+      "options": {
+        "A": "The AI policy",
+        "B": "Their contribution to the management system's effectiveness",
+        "C": "The consequences of not conforming to its requirements",
+        "D": "Competitors' AI strategies"
+      },
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Awareness covers the policy, the person's contribution and the implications of not conforming.",
+      "distractor_explanations": {
+        "D": "Not an awareness requirement."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.3",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-213",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO7.3",
+      "type": "single",
+      "stem": "An auditor asks how you know your AI training works. Which answer is strongest?",
+      "options": {
+        "A": "98% completion",
+        "B": "Knowledge-check results, plus trends in policy breaches, override quality and incidents since training",
+        "C": "Staff said they liked it",
+        "D": "We spent a large budget"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Clause 7.2 asks you to evaluate the effectiveness of actions taken; outcome measures are stronger evidence than completion.",
+      "distractor_explanations": {
+        "A": "Completion is not effectiveness.",
+        "C": "Satisfaction is weak evidence.",
+        "D": "Spend is not evidence."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2(c)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-214",
+      "category": "Incidents",
+      "difficulty": 1,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "Who must establish a post-market monitoring system for a high-risk AI system?",
+      "options": {
+        "A": "The provider",
+        "B": "Each end user",
+        "C": "The AI Office",
+        "D": "The European Parliament"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Article 72 requires providers to establish and document a post-market monitoring system.",
+      "distractor_explanations": {
+        "B": "Deployers feed information, but the system is the provider's duty.",
+        "C": "The AI Office does not operate providers' monitoring.",
+        "D": "Irrelevant."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 72(1)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-215",
+      "category": "Incidents",
+      "difficulty": 2,
+      "objective": "LO8.1",
+      "type": "multiple",
+      "stem": "Which events fall within the AI Act definition of a 'serious incident'? (Select all that apply.)",
+      "options": {
+        "A": "Serious harm to a person's health",
+        "B": "Infringement of EU-law obligations intended to protect fundamental rights",
+        "C": "A minor typo in output",
+        "D": "A user disliking an answer"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Article 3(49) covers death or serious harm to health, serious and irreversible disruption of critical infrastructure, fundamental-rights infringements and serious harm to property or the environment.",
+      "distractor_explanations": {
+        "C": "Not serious.",
+        "D": "Not an incident under the definition."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(49)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-216",
+      "category": "Incidents",
+      "difficulty": 1,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "What is the general maximum period for a provider to report a serious incident under Article 73?",
+      "options": {
+        "A": "72 hours",
+        "B": "15 days",
+        "C": "30 days",
+        "D": "90 days"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The report must be made immediately after establishing a causal link, and not later than 15 days after becoming aware.",
+      "distractor_explanations": {
+        "A": "72 hours is the GDPR breach notification period.",
+        "C": "Too long.",
+        "D": "Too long."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 73(2)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-217",
+      "category": "Incidents",
+      "difficulty": 2,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "In case of a widespread infringement or a serious and irreversible disruption of critical infrastructure, what is the maximum reporting period?",
+      "options": {
+        "A": "2 days",
+        "B": "10 days",
+        "C": "15 days",
+        "D": "72 hours"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Article 73(3) sets 2 days for these cases.",
+      "distractor_explanations": {
+        "B": "10 days applies to a death.",
+        "C": "15 days is the general rule.",
+        "D": "72 hours is the GDPR breach rule."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 73(3)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-218",
+      "category": "Incidents",
+      "difficulty": 2,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "If a serious incident involves the death of a person, what is the maximum reporting period?",
+      "options": {
+        "A": "2 days",
+        "B": "10 days",
+        "C": "15 days",
+        "D": "30 days"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 73(4) sets 10 days for deaths.",
+      "distractor_explanations": {
+        "A": "2 days is for widespread or critical-infrastructure cases.",
+        "C": "15 days is the general rule.",
+        "D": "Too long."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 73(4)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-219",
+      "category": "Incidents",
+      "difficulty": 2,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "A deployer identifies a serious incident in a high-risk system. Whom must it inform first?",
+      "options": {
+        "A": "The provider",
+        "B": "The media",
+        "C": "Its shareholders",
+        "D": "The European Parliament"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Article 26(5) requires deployers to immediately inform first the provider, then the importer or distributor and the relevant authorities.",
+      "distractor_explanations": {
+        "B": "Not a legal channel.",
+        "C": "Not the required order.",
+        "D": "Not the required order."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(5)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-220",
+      "category": "Incidents",
+      "difficulty": 3,
+      "objective": "LO8.1",
+      "type": "scenario",
+      "stem": "A credit-scoring system appears to reject applicants from one region at three times the rate of comparable others. Why might this be a serious incident under the AI Act?",
+      "options": {
+        "A": "It may infringe EU-law obligations intended to protect fundamental rights, such as non-discrimination",
+        "B": "Because any error is a serious incident",
+        "C": "Because credit is critical infrastructure",
+        "D": "It cannot be a serious incident"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Article 3(49)(c) includes infringements of obligations under EU law intended to protect fundamental rights.",
+      "distractor_explanations": {
+        "B": "Not every error qualifies.",
+        "C": "Credit scoring is not critical infrastructure.",
+        "D": "Fundamental-rights infringements are included."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(49)(c)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-221",
+      "category": "GDPR",
+      "difficulty": 2,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "An AI incident also involves a personal data breach. Within what period must the controller normally notify the supervisory authority under the GDPR?",
+      "options": {
+        "A": "15 days",
+        "B": "72 hours after becoming aware, where feasible",
+        "C": "10 days",
+        "D": "No notification is needed"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "GDPR Article 33(1) requires notification without undue delay and, where feasible, within 72 hours.",
+      "distractor_explanations": {
+        "A": "15 days is the AI Act general rule.",
+        "C": "10 days is the AI Act rule for deaths.",
+        "D": "Notification is required unless the breach is unlikely to result in risk."
+      },
+      "source": {
+        "ref_id": "R-EU-GDPR",
+        "pinpoint": "Art. 33(1)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-222",
+      "category": "Incidents",
+      "difficulty": 2,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "Which step should come immediately after detecting a potentially serious AI incident?",
+      "options": {
+        "A": "Contain: suspend or restrict the system if needed and preserve logs",
+        "B": "Publish a press release",
+        "C": "Delete the logs",
+        "D": "Wait for the annual review"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Containment limits harm and preserves evidence for assessment and reporting.",
+      "distractor_explanations": {
+        "B": "Premature.",
+        "C": "Destroys evidence and may breach logging duties.",
+        "D": "Far too late."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(5); Art. 73",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-223",
+      "category": "ISO 42001",
+      "difficulty": 1,
+      "objective": "LO8.2",
+      "type": "single",
+      "stem": "Which ISO/IEC 42001 clause requires internal audits at planned intervals?",
+      "options": {
+        "A": "Clause 6.1",
+        "B": "Clause 7.2",
+        "C": "Clause 9.2",
+        "D": "Clause 10.1"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Clause 9.2 covers internal audit.",
+      "distractor_explanations": {
+        "A": "Actions to address risks and opportunities.",
+        "B": "Competence.",
+        "D": "Continual improvement."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 9.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-224",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO8.2",
+      "type": "single",
+      "stem": "What must be true of internal auditors under ISO/IEC 42001?",
+      "options": {
+        "A": "They must be selected to ensure objectivity and impartiality of the audit process",
+        "B": "They must be external consultants",
+        "C": "They must be the owners of the systems audited",
+        "D": "They must be lawyers"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Clause 9.2 requires auditors who ensure objectivity and impartiality.",
+      "distractor_explanations": {
+        "B": "Internal staff can audit if impartial.",
+        "C": "Auditing your own work undermines impartiality.",
+        "D": "No profession is mandated."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 9.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-225",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO8.2",
+      "type": "single",
+      "stem": "A monthly fairness check was skipped because the only analyst was on leave. How should this be treated under ISO/IEC 42001?",
+      "options": {
+        "A": "Ignored",
+        "B": "As a nonconformity: react, find the root cause, take corrective action (e.g. a backup owner) and record it",
+        "C": "As a reason to stop all AI use",
+        "D": "As the auditor's fault"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Clause 10.2 requires handling nonconformities with corrective action and records.",
+      "distractor_explanations": {
+        "A": "Ignoring it leaves the gap.",
+        "C": "Disproportionate.",
+        "D": "Responsibility lies with the process owner."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 10.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-226",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO8.2",
+      "type": "multiple",
+      "stem": "Which inputs does top management consider in an ISO/IEC 42001 management review? (Select all that apply.)",
+      "options": {
+        "A": "Results of internal audits",
+        "B": "Changes in external and internal issues relevant to the AI management system",
+        "C": "Employees' holiday plans",
+        "D": "The office décor"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Clause 9.3 lists inputs including audit results, performance, changes in issues and opportunities for improvement.",
+      "distractor_explanations": {
+        "C": "Irrelevant.",
+        "D": "Irrelevant."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 9.3",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-227",
+      "category": "ISO 42001",
+      "difficulty": 3,
+      "objective": "LO8.2",
+      "type": "single",
+      "stem": "Which sample test best checks whether your AI inventory is complete?",
+      "options": {
+        "A": "Pick tools from procurement and expense records and confirm each appears in the inventory with a triage record",
+        "B": "Ask the inventory owner if it is complete",
+        "C": "Count the rows",
+        "D": "Check the file's last-modified date"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Tracing from an independent source to the inventory tests completeness.",
+      "distractor_explanations": {
+        "B": "Self-assessment is weak evidence.",
+        "C": "Row count says nothing about completeness.",
+        "D": "Recency is not completeness."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 9.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-228",
+      "category": "Landscape",
+      "difficulty": 1,
+      "objective": "LO8.3",
+      "type": "single",
+      "stem": "What is the first step in a regulatory change-control process?",
+      "options": {
+        "A": "Scan named sources on a set schedule with an assigned owner",
+        "B": "Rewrite all policies",
+        "C": "Wait for a regulator's letter",
+        "D": "Hire a new team"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Change control starts with systematic scanning by a named owner.",
+      "distractor_explanations": {
+        "B": "Premature without triage.",
+        "C": "Reactive and late.",
+        "D": "Not a process step."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Module 8 method",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-229",
+      "category": "Landscape",
+      "difficulty": 2,
+      "objective": "LO8.3",
+      "type": "single",
+      "stem": "Your regulatory map shows a 'date checked' of January 2026 for the AI Act's high-risk dates. Amendments were adopted later in 2026. What does this indicate?",
+      "options": {
+        "A": "The entry is reliable",
+        "B": "The entry is stale and must be re-checked against the current consolidated text",
+        "C": "The AI Act was repealed",
+        "D": "Nothing"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Entries checked before a known amendment must be re-verified.",
+      "distractor_explanations": {
+        "A": "It predates the amendment.",
+        "C": "The Act was amended, not repealed.",
+        "D": "It is a finding."
+      },
+      "source": {
+        "ref_id": "R-EU-OMNI",
+        "pinpoint": "Amendments",
+        "source_register": ""
+      },
+      "verification_status": "VERIFY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-230",
+      "category": "Landscape",
+      "difficulty": 2,
+      "objective": "LO8.3",
+      "type": "multiple",
+      "stem": "When a new law is identified in a regulatory scan, what are the next steps? (Select all that apply.)",
+      "options": {
+        "A": "Triage whether it affects systems, roles or markets on the map",
+        "B": "Assess what must change, by when and who owns it",
+        "C": "Ignore it until it is enforced",
+        "D": "Forward it to all staff without analysis"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Triage then impact assessment turn information into action.",
+      "distractor_explanations": {
+        "C": "Late action risks non-compliance.",
+        "D": "Unanalysed forwarding creates noise."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Module 8 method",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-231",
+      "category": "Enforcement",
+      "difficulty": 1,
+      "objective": "LO8.4",
+      "type": "single",
+      "stem": "Who supervises providers of general-purpose AI models under the AI Act?",
+      "options": {
+        "A": "The AI Office",
+        "B": "Each company's board",
+        "C": "ISO",
+        "D": "NIST"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The Commission, through the AI Office, supervises and enforces the rules on general-purpose AI models.",
+      "distractor_explanations": {
+        "B": "Boards are not supervisors.",
+        "C": "ISO is a standards body.",
+        "D": "NIST is a US agency."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 88",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-232",
+      "category": "Enforcement",
+      "difficulty": 2,
+      "objective": "LO8.4",
+      "type": "single",
+      "stem": "Who enforces most AI Act obligations for AI systems (as opposed to general-purpose models)?",
+      "options": {
+        "A": "National market surveillance authorities",
+        "B": "The European Court of Human Rights",
+        "C": "Private certification bodies",
+        "D": "Trade unions"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Member States designate market surveillance authorities to enforce the Act for AI systems.",
+      "distractor_explanations": {
+        "B": "Not an enforcement body for the Act.",
+        "C": "Certification bodies are not enforcers.",
+        "D": "Not enforcers."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 70; Art. 74",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-233",
+      "category": "Enforcement",
+      "difficulty": 2,
+      "objective": "LO8.4",
+      "type": "single",
+      "stem": "Which body enforces NYC Local Law 144?",
+      "options": {
+        "A": "NYC Department of Consumer and Worker Protection",
+        "B": "The European AI Office",
+        "C": "The US Securities and Exchange Commission",
+        "D": "ISO"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "DCWP enforces LL 144.",
+      "distractor_explanations": {
+        "B": "No jurisdiction.",
+        "C": "Not the enforcing body.",
+        "D": "Not an enforcer."
+      },
+      "source": {
+        "ref_id": "R-NYC-144",
+        "pinpoint": "6 RCNY 5-300 et seq.",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-234",
+      "category": "US law",
+      "difficulty": 2,
+      "objective": "LO8.4",
+      "type": "single",
+      "stem": "Under Colorado's 2024 AI law text, who had enforcement authority?",
+      "options": {
+        "A": "The Colorado Attorney General, with no private right of action",
+        "B": "Any consumer through a private lawsuit",
+        "C": "The FTC exclusively",
+        "D": "The EU AI Office"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The 2024 text gave the Attorney General exclusive enforcement authority and created no private right of action.",
+      "distractor_explanations": {
+        "B": "No private right of action in the 2024 text.",
+        "C": "Federal agencies were not given this role.",
+        "D": "No jurisdiction."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "SB 24-205, 6-1-1706",
+        "source_register": ""
+      },
+      "verification_status": "VERIFY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-235",
+      "category": "US law",
+      "difficulty": 3,
+      "objective": "LO8.4",
+      "type": "single",
+      "stem": "Under Colorado's 2024 text, what could support an affirmative defence for an organisation?",
+      "options": {
+        "A": "Discovering and curing a violation, and complying with a recognised risk management framework such as the NIST AI RMF or ISO/IEC 42001",
+        "B": "Having fewer than 10 employees",
+        "C": "Using open-source models",
+        "D": "Being headquartered outside Colorado"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The 2024 text provided an affirmative defence tied to discovering and curing violations and following a recognised framework.",
+      "distractor_explanations": {
+        "B": "Not the defence in the text.",
+        "C": "Not the defence in the text.",
+        "D": "Location does not create a defence."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "SB 24-205, 6-1-1706(3)",
+        "source_register": ""
+      },
+      "verification_status": "VERIFY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-236",
+      "category": "Enforcement",
+      "difficulty": 2,
+      "objective": "LO8.4",
+      "type": "single",
+      "stem": "Across regimes, what most strengthens an organisation's position when an AI failure occurs?",
+      "options": {
+        "A": "A working governance programme with inventory, assessments, controls, training and records",
+        "B": "Having no records so nothing can be found",
+        "C": "Blaming the vendor",
+        "D": "Avoiding all AI"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Demonstrable governance supports defences, mitigates penalties and speeds response.",
+      "distractor_explanations": {
+        "B": "Absence of records is itself a failure.",
+        "C": "Deployer duties remain.",
+        "D": "Unrealistic and unnecessary."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 99(7) (factors)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-237",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO8.3",
+      "type": "single",
+      "stem": "Which activity belongs in the 'on change' row of a governance calendar?",
+      "options": {
+        "A": "Re-triage, role memo and assessment review, and training refresh",
+        "B": "Annual board briefing",
+        "C": "Weekly regulatory scan",
+        "D": "Quarterly fairness re-test"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Changes to systems, uses or law trigger re-triage, role review, assessment updates and training refreshes.",
+      "distractor_explanations": {
+        "B": "Annual activity.",
+        "C": "Weekly activity.",
+        "D": "Quarterly activity."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 6.3; 8.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
     }
   ]
 }
