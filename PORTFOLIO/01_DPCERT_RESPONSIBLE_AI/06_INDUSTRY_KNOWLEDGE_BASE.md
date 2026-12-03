@@ -24,17 +24,17 @@ Data rules:
 | ref_id | Document | Issuer | Version / date | Status | Access | Source reg. |
 |---|---|---|---|---|---|---|
 | R-EU-AIA | Regulation (EU) 2024/1689 (AI Act) | EU | OJ 12.7.2024; amended by Digital Omnibus on AI (in force 27 Jul 2026) | **amended**: use the consolidated text | Free (EUR-Lex) | S10–S13 |
-| R-EU-OMNI | Digital Omnibus on AI amending Reg. 2024/1689 | EU | Council approval 29 Jun 2026 | current | Free | S11 |
+| R-EU-OMNI | Digital Omnibus on AI amending Reg. 2024/1689 | EU | Reg. (EU) 2026/1744: OJ 24 Jul 2026; in force 27 Jul 2026. Annex III high-risk from 2 Dec 2027; Annex I from 2 Aug 2028; new Art. 5 prohibitions from 2 Dec 2026; Art. 4 rewritten; Art. 10(5) moved to new Art. 4a (checked 2026-12-03 via a reproduction of the OJ text; EUR-Lex fetch failed, re-confirm there) | current | Free | S11 |
 | R-EU-GDPR | Regulation (EU) 2016/679 | EU | 2016 | current | Free | S14 |
 | R-NIST-RMF | AI Risk Management Framework 1.0 (NIST AI 100-1) | NIST | Jan 2023 | current | Free | S15 |
 | R-NIST-GAI | Generative AI Profile (NIST AI 600-1) | NIST | Jul 2024 | current | Free | S16 |
 | R-ISO-42001 | ISO/IEC 42001:2023 AI management system | ISO/IEC | Dec 2023 | current | **Paid** (iso.org / ANSI webstore) | S17 |
 | R-ISO-23894 | ISO/IEC 23894:2023 AI risk management guidance | ISO/IEC | 2023 | current | Paid | S18 |
-| R-ISO-42005 | ISO/IEC 42005 AI system impact assessment | ISO/IEC | **UNVERIFIED** | verify | Paid | S18 |
-| R-ISO-42006 | ISO/IEC 42006 Requirements for AIMS audit/certification bodies | ISO/IEC | **UNVERIFIED** | verify | Paid | S18 |
+| R-ISO-42005 | ISO/IEC 42005 AI system impact assessment | ISO/IEC | Published 2025-05 (1st ed.); guidance, not certifiable (checked 2026-12-03, iso.org listing) | current | Paid | S18 |
+| R-ISO-42006 | ISO/IEC 42006 Requirements for AIMS audit/certification bodies | ISO/IEC | Published 2025-05 (1st ed.); guidance, not certifiable (checked 2026-12-03, iso.org listing) | current | Paid | S18 |
 | R-CO-ADMT | Colorado SB 26-189 (repeals and re-enacts SB 24-205) | Colorado | Signed 14 May 2026; effective 1 Jan 2027 | current; AG rules pending | Free | S19 |
-| R-NYC-144 | NYC Local Law 144 (2021) + DCWP rules | NYC | Enforcement from Jul 2023 | current | Free | S20 |
-| R-TX-TRAIGA | Texas HB 149 (TRAIGA) | Texas | **UNVERIFIED** | verify | Free | S21 |
+| R-NYC-144 | NYC Local Law 144 (2021) + DCWP rules | NYC | Enforcement from Jul 2023. Admin. Code 20-873: up to $500 first violation, $500–$1,500 later; each day of use a separate violation (checked 2026-12-03 via secondary copies; amlegal blocked) | current | Free | S20 |
+| R-TX-TRAIGA | Texas HB 149 (TRAIGA) | Texas | Signed 22 Jun 2025; effective 1 Jan 2026; AG enforcement; 36-month sandbox (checked 2026-12-03, capitol.texas.gov bill pages + law-firm summary) | current | Free | S21 |
 | R-IN-DPDP | Digital Personal Data Protection Act 2023 + Rules 2025 | India (MeitY) | Rules notified 13 Nov 2025; phased | current, phased (conflicting dates) | Free | S22 |
 | R-OECD | OECD AI Principles | OECD | 2019, updated 2024 | current | Free | S23 |
 

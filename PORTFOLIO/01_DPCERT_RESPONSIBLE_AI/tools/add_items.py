@@ -20,11 +20,11 @@ BANK = ROOT / "data" / "question_bank.json"
 def main(path):
     items = runpy.run_path(path)["ITEMS"]
     bank = json.loads(BANK.read_text())
-    have = {q["stem"] for q in bank["items"]}
+    have = {q["stem"].replace(" (Select all that apply.)", "") for q in bank["items"]}
     nxt = max(int(q["id"].rsplit("-", 1)[1]) for q in bank["items"]) + 1
     added = 0
     for it in items:
-        if it["stem"] in have:
+        if it["stem"].replace(" (Select all that apply.)", "") in have:
             continue
         keys = "ABCDEF"[: len(it["opts"])]
         correct = list(it["ans"])

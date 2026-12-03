@@ -628,7 +628,7 @@
       "correct": [
         "B"
       ],
-      "explanation": "As amended, Art. 4 requires providers and deployers to take measures to support AI literacy. Measures tailored to staff's roles and the context of use, with records, give the most defensible evidence. (Exact amended wording: verify in consolidated text.)",
+      "explanation": "Since 27 July 2026, Article 4 requires providers and deployers to take measures to support AI literacy, taking into account staff's knowledge and the context of use. Role-based measures with records are the most defensible evidence.",
       "distractor_explanations": {
         "A": "Gives no evidence of measures taken.",
         "C": "Unlikely to be a meaningful measure tailored to context.",
@@ -640,8 +640,8 @@
         "source_register": "S11"
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -736,8 +736,8 @@
         "source_register": "S19"
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -756,7 +756,7 @@
       "correct": [
         "B"
       ],
-      "explanation": "The 2026 Act creates no private right of action. The Attorney General enforces it but must give notice of an alleged violation and a 60-day cure opportunity where cure is possible.",
+      "explanation": "SB 26-189 creates no private right of action. The Attorney General enforces it under the Colorado Consumer Protection Act and, until 1 January 2030, must give 60 days' notice and an opportunity to cure first.",
       "distractor_explanations": {
         "A": "No private right of action.",
         "C": "State law enforced by the state AG.",
@@ -768,8 +768,8 @@
         "source_register": "S19"
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -1311,9 +1311,9 @@
         "pinpoint": "Scope",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "BACKGROUND",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1812,7 +1812,7 @@
       "correct": [
         "B"
       ],
-      "explanation": "The 2026 amendments changed application dates. A defensible map records the source and the date checked, and is re-checked when the law may have changed.",
+      "explanation": "Regulation (EU) 2026/1744, in force since 27 July 2026, moved Annex III high-risk duties from 2 August 2026 to 2 December 2027. A defensible map records the source and the date checked, and is re-checked when the law may have changed.",
       "distractor_explanations": {
         "A": "AI Act dates have already been amended.",
         "C": "Owners need the date; the fix is to verify it, not remove it.",
@@ -1823,9 +1823,9 @@
         "pinpoint": "Amendments to Art. 113",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -3754,30 +3754,30 @@
       "difficulty": 1,
       "objective": "LO3.5",
       "type": "single",
-      "stem": "Under Colorado's AI law as enacted in 2024, what makes an AI system 'high-risk'?",
+      "stem": "Under Colorado SB 26-189, which technology is regulated?",
       "options": {
-        "A": "Its training data exceeds a size threshold",
-        "B": "It makes, or is a substantial factor in making, a consequential decision",
-        "C": "It is sold in Colorado",
-        "D": "It uses a neural network"
+        "A": "Any software a business uses",
+        "B": "Technology that processes personal data and uses computation to generate output used to make, guide or assist a consequential decision",
+        "C": "Only generative AI chatbots",
+        "D": "Only systems developed in Colorado"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Colorado ties high-risk status to making or substantially influencing consequential decisions about consumers.",
+      "explanation": "SB 26-189 regulates automated decision-making technology (ADMT) used for consequential decisions.",
       "distractor_explanations": {
-        "A": "Data size is not the test.",
-        "C": "Sale location affects jurisdiction, not the definition.",
-        "D": "Technology is not the test."
+        "A": "Far too broad.",
+        "C": "The law is not limited to chatbots.",
+        "D": "Where it was built is not the test."
       },
       "source": {
         "ref_id": "R-CO-ADMT",
-        "pinpoint": "SB 24-205, 6-1-1701",
+        "pinpoint": "SB 26-189 (definitions)",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -3786,30 +3786,30 @@
       "difficulty": 2,
       "objective": "LO3.5",
       "type": "multiple",
-      "stem": "Which areas of decision count as 'consequential decisions' under Colorado's 2024 AI law? (Select all that apply.)",
+      "stem": "Which decisions are 'consequential decisions' under Colorado SB 26-189? (Select all that apply.)",
       "options": {
-        "A": "Employment",
-        "B": "Housing",
-        "C": "Music recommendations",
-        "D": "Choice of office snacks"
+        "A": "Decisions about access to or compensation for employment",
+        "B": "Decisions about eligibility for housing or lending services",
+        "C": "Which office supplies to order",
+        "D": "The subject line of a marketing email"
       },
       "correct": [
         "A",
         "B"
       ],
-      "explanation": "Consequential decisions include education, employment, financial or lending services, essential government services, health care, housing, insurance and legal services.",
+      "explanation": "The law covers decisions about access to, eligibility for or compensation related to education, employment, housing, financial or lending services, insurance, health care and essential government services.",
       "distractor_explanations": {
-        "C": "Entertainment recommendations are not listed.",
-        "D": "Trivial workplace choices are not listed."
+        "C": "Not a decision about a person.",
+        "D": "Not a consequential decision."
       },
       "source": {
         "ref_id": "R-CO-ADMT",
-        "pinpoint": "SB 24-205, 6-1-1701(3)",
+        "pinpoint": "SB 26-189 (definitions)",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -3818,7 +3818,7 @@
       "difficulty": 2,
       "objective": "LO3.5",
       "type": "single",
-      "stem": "Colorado's AI law has been amended and delayed since 2024. What is the right approach when triaging a system today?",
+      "stem": "Colorado's 2024 AI Act was repealed and re-enacted in 2026, and the Attorney General is still writing rules. What is the right approach when triaging a system today?",
       "options": {
         "A": "Ignore Colorado until the law settles",
         "B": "Ask whether the system makes or substantially influences a consequential decision, then check the current statutory text for the specific duties",
@@ -3828,7 +3828,7 @@
       "correct": [
         "B"
       ],
-      "explanation": "The triage question is stable even when details change; specific duties must come from the current text.",
+      "explanation": "The triage question (does the system make or substantially influence a consequential decision?) is stable; the specific duties must come from the current text and rules.",
       "distractor_explanations": {
         "A": "Ignoring the law risks missing duties once they apply.",
         "C": "The 2024 text may no longer be accurate.",
@@ -3839,9 +3839,9 @@
         "pinpoint": "Current text",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -4692,7 +4692,7 @@
       "correct": [
         "B"
       ],
-      "explanation": "Article 10(5) allows this exceptionally, to the extent strictly necessary and subject to safeguards.",
+      "explanation": "Article 10(5) originally allowed this for providers of high-risk systems, to the extent strictly necessary and with safeguards. Since the 2026 amendments the permission sits in Article 4a, which also extends it to deployers of high-risk systems and to other AI systems, under the same conditions.",
       "distractor_explanations": {
         "A": "The rule is strict, not convenience-based.",
         "C": "Certification is not a condition.",
@@ -4700,12 +4700,12 @@
       },
       "source": {
         "ref_id": "R-EU-AIA",
-        "pinpoint": "Art. 10(5)",
+        "pinpoint": "Art. 10(5) (original); Art. 4a (as amended 2026)",
         "source_register": ""
       },
-      "verification_status": "BACKGROUND",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6410,7 +6410,7 @@
       "difficulty": 2,
       "objective": "LO7.1",
       "type": "single",
-      "stem": "Which approach best meets an AI literacy duty that asks for a 'sufficient level' of literacy?",
+      "stem": "Which approach best meets the AI Act's AI literacy duty?",
       "options": {
         "A": "One identical course for all staff",
         "B": "Role-based training matched to each group's use of and exposure to AI",
@@ -6420,7 +6420,7 @@
       "correct": [
         "B"
       ],
-      "explanation": "Sufficiency depends on role and context; role-based design targets what each group needs.",
+      "explanation": "Article 4 asks for measures that take into account staff's knowledge, experience, education and training and the context of use. Role-based design targets what each group needs.",
       "distractor_explanations": {
         "A": "Too shallow for some roles and too long for others.",
         "C": "Users, overseers and leaders also need literacy.",
@@ -6428,12 +6428,12 @@
       },
       "source": {
         "ref_id": "R-EU-AIA",
-        "pinpoint": "Art. 4",
+        "pinpoint": "Art. 4 (as amended 2026)",
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6516,20 +6516,20 @@
       "correct": [
         "B"
       ],
-      "explanation": "The Act does not require a specific certificate; measures should fit roles and context, with evidence of what was done.",
+      "explanation": "The Act does not require any certificate. The amended Article 4 requires measures that support AI literacy and states that it does not require a guaranteed level for any individual. Fit the measures to the role and keep evidence.",
       "distractor_explanations": {
         "A": "No such legal requirement exists.",
         "C": "Competence duties remain, including for overseers.",
         "D": "Not a legal rule."
       },
       "source": {
-        "ref_id": "R-EU-AIA",
-        "pinpoint": "Art. 4",
+        "ref_id": "R-EU-OMNI",
+        "pinpoint": "Art. 4 (as amended 2026)",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7316,7 +7316,7 @@
       "correct": [
         "B"
       ],
-      "explanation": "Entries checked before a known amendment must be re-verified.",
+      "explanation": "The Digital Omnibus (Regulation (EU) 2026/1744, OJ 24 July 2026) moved the high-risk dates. Any entry checked before then is stale and must be re-verified.",
       "distractor_explanations": {
         "A": "It predates the amendment.",
         "C": "The Act was amended, not repealed.",
@@ -7327,9 +7327,9 @@
         "pinpoint": "Amendments",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7464,64 +7464,64 @@
       "id": "GAA-P1-234",
       "category": "US law",
       "difficulty": 2,
-      "objective": "LO8.4",
+      "objective": "LO3.5",
       "type": "single",
-      "stem": "Under Colorado's 2024 AI law text, who had enforcement authority?",
+      "stem": "Under Colorado SB 26-189, how soon after an adverse consequential decision must a deployer explain the decision and the technology's role in plain language?",
       "options": {
-        "A": "The Colorado Attorney General, with no private right of action",
-        "B": "Any consumer through a private lawsuit",
-        "C": "The FTC exclusively",
-        "D": "The EU AI Office"
+        "A": "Within 24 hours",
+        "B": "Within 30 days",
+        "C": "Within 90 days",
+        "D": "Only if the person sues"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "The 2024 text gave the Attorney General exclusive enforcement authority and created no private right of action.",
+      "explanation": "Deployers must provide a plain-language explanation within 30 days after an adverse consequential decision.",
       "distractor_explanations": {
-        "B": "No private right of action in the 2024 text.",
-        "C": "Federal agencies were not given this role.",
-        "D": "No jurisdiction."
+        "A": "Not the statutory period.",
+        "C": "Too long.",
+        "D": "The duty does not depend on litigation."
       },
       "source": {
         "ref_id": "R-CO-ADMT",
-        "pinpoint": "SB 24-205, 6-1-1706",
+        "pinpoint": "SB 26-189 (deployer duties)",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
       "id": "GAA-P1-235",
       "category": "US law",
       "difficulty": 3,
-      "objective": "LO8.4",
+      "objective": "LO8.3",
       "type": "single",
-      "stem": "Under Colorado's 2024 text, what could support an affirmative defence for an organisation?",
+      "stem": "Colorado's 2024 AI Act offered an affirmative defence to organisations that followed a recognised framework such as the NIST AI RMF, but it was repealed in 2026 before taking effect. What does this teach about your regulatory map?",
       "options": {
-        "A": "Discovering and curing a violation, and complying with a recognised risk management framework such as the NIST AI RMF or ISO/IEC 42001",
-        "B": "Having fewer than 10 employees",
-        "C": "Using open-source models",
-        "D": "Being headquartered outside Colorado"
+        "A": "Record the source and date checked, and re-check before relying on any duty or defence",
+        "B": "Frameworks such as the NIST AI RMF are now worthless",
+        "C": "State laws can be ignored",
+        "D": "A defence, once enacted, lasts forever"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The 2024 text provided an affirmative defence tied to discovering and curing violations and following a recognised framework.",
+      "explanation": "Laws change before and after they take effect. The 'date checked' discipline stops you relying on a provision that no longer exists.",
       "distractor_explanations": {
-        "B": "Not the defence in the text.",
-        "C": "Not the defence in the text.",
-        "D": "Location does not create a defence."
+        "B": "Frameworks remain good practice and contract requirements.",
+        "C": "State laws still apply.",
+        "D": "It was repealed."
       },
       "source": {
         "ref_id": "R-CO-ADMT",
-        "pinpoint": "SB 24-205, 6-1-1706(3)",
+        "pinpoint": "SB 24-205, 6-1-1706(3); SB 26-189",
         "source_register": ""
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7584,6 +7584,486 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-238",
+      "category": "Inventory",
+      "difficulty": 2,
+      "objective": "LO3.1",
+      "type": "scenario",
+      "stem": "An employee uses a free generative AI website to summarise customer complaints. Nobody bought it, so it is not in procurement records. Should it be in the AI inventory?",
+      "options": {
+        "A": "Yes: the inventory covers AI in use, however it was obtained, including free and personal-account tools used for work",
+        "B": "No: only purchased tools count",
+        "C": "No: only systems the company built count",
+        "D": "Only if IT approved it"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "An inventory that misses 'shadow AI' misses exactly the uses most likely to breach policy or data rules.",
+      "distractor_explanations": {
+        "B": "Free tools still create risk and duties.",
+        "C": "Bought and free tools are deployed too.",
+        "D": "Unapproved use is the reason to record it."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(4); Module 3 method",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-239",
+      "category": "Inventory",
+      "difficulty": 2,
+      "objective": "LO3.1",
+      "type": "multiple",
+      "stem": "Which features embedded in existing software should an AI inventory capture? (Select all that apply.)",
+      "options": {
+        "A": "AI features switched on in your CRM or HR platform",
+        "B": "A vendor's AI-based fraud scoring inside your payments service",
+        "C": "The office printer's paper size settings",
+        "D": "Static spreadsheet formulas written by staff"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Embedded AI features are AI systems you deploy even if you never bought 'an AI product'.",
+      "distractor_explanations": {
+        "C": "Not AI.",
+        "D": "Fixed human-written rules are generally not AI systems."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(1)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-240",
+      "category": "US law",
+      "difficulty": 2,
+      "objective": "LO3.5",
+      "type": "multiple",
+      "stem": "Under Colorado SB 26-189, what must a deployer offer a person after an adverse consequential decision made with automated decision-making technology? (Select all that apply.)",
+      "options": {
+        "A": "Meaningful human review and reconsideration",
+        "B": "The chance to correct factually incorrect personal data",
+        "C": "A free replacement product",
+        "D": "The model's source code"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "The law gives people a route to correct inaccurate personal data and to meaningful human review and reconsideration.",
+      "distractor_explanations": {
+        "C": "Not a statutory remedy.",
+        "D": "Source code is not required."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "SB 26-189 (consumer rights)",
+        "source_register": ""
+      },
+      "verification_status": "VERIFIED-SECONDARY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-241",
+      "category": "US law",
+      "difficulty": 3,
+      "objective": "LO3.5",
+      "type": "scenario",
+      "stem": "A US retailer uses AI to rank its own warehouse staff for promotion and to set prices for its products. Using the 'consequential decision' test, how should it triage these uses?",
+      "options": {
+        "A": "Promotion ranking is likely a consequential (employment) decision; product pricing for the general public generally is not",
+        "B": "Both are consequential decisions",
+        "C": "Neither, because no one was fired",
+        "D": "Only pricing is consequential"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Consequential-decision laws target decisions about individuals' access to things like employment, housing, credit and insurance. Promotion affects employment; general price-setting is not a decision about a person.",
+      "distractor_explanations": {
+        "B": "General pricing is not a decision about a person.",
+        "C": "Promotion and compensation decisions count.",
+        "D": "Reversed."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "SB 26-189 (definitions)",
+        "source_register": ""
+      },
+      "verification_status": "VERIFIED-SECONDARY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-242",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO4.3",
+      "type": "single",
+      "stem": "Under ISO/IEC 42001, what must the Statement of Applicability contain?",
+      "options": {
+        "A": "The necessary controls, justification for including them, whether they are implemented, and justification for excluding any Annex A controls",
+        "B": "Only the controls that are fully implemented",
+        "C": "A list of every AI vendor",
+        "D": "The organisation's financial statements"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Clause 6.1.3 requires a Statement of Applicability with the necessary controls, justification for inclusion and exclusion, and implementation status.",
+      "distractor_explanations": {
+        "B": "Planned and excluded controls must also be covered.",
+        "C": "Not its purpose.",
+        "D": "Irrelevant."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 6.1.3",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-243",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO4.3",
+      "type": "multiple",
+      "stem": "In ISO/IEC 42001, which steps make up AI risk assessment? (Select all that apply.)",
+      "options": {
+        "A": "Identify risks",
+        "B": "Analyse risks, including potential consequences and likelihood",
+        "C": "Evaluate risks against the organisation's risk criteria",
+        "D": "Buy cyber insurance"
+      },
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Clause 6.1.2 sets out identification, analysis and evaluation of AI risks against established criteria.",
+      "distractor_explanations": {
+        "D": "Insurance may be a treatment option, not an assessment step."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 6.1.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-244",
+      "category": "ISO 42001",
+      "difficulty": 3,
+      "objective": "LO4.3",
+      "type": "single",
+      "stem": "Your risk assessment finds that a chatbot may give confidently wrong refund-policy answers. Under ISO/IEC 42001, what comes next?",
+      "options": {
+        "A": "Risk treatment: choose options (e.g. restrict scope, add retrieval from approved policy text, human escalation), select controls, update the Statement of Applicability and get risk-owner approval of residual risk",
+        "B": "Close the assessment, because risks are only recorded",
+        "C": "Delete the risk from the register",
+        "D": "Wait for a customer complaint"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Clause 6.1.3 requires a risk treatment process: select options and controls, produce the Statement of Applicability and obtain approval of the treatment plan and residual risk.",
+      "distractor_explanations": {
+        "B": "Assessment must lead to treatment.",
+        "C": "Hides a known risk.",
+        "D": "Reactive and too late."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 6.1.3; 8.3",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-245",
+      "category": "Controls",
+      "difficulty": 2,
+      "objective": "LO5.3",
+      "type": "single",
+      "stem": "Under Article 15, what must high-risk AI systems achieve throughout their lifecycle?",
+      "options": {
+        "A": "An appropriate level of accuracy, robustness and cybersecurity",
+        "B": "Perfect accuracy",
+        "C": "Open-source code",
+        "D": "Real-time explanations for every output"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Article 15(1) requires an appropriate level of accuracy, robustness and cybersecurity, performing consistently throughout the lifecycle.",
+      "distractor_explanations": {
+        "B": "Not required or possible.",
+        "C": "Not required.",
+        "D": "Not what Article 15 says."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 15(1)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-246",
+      "category": "Controls",
+      "difficulty": 3,
+      "objective": "LO5.3",
+      "type": "single",
+      "stem": "A high-risk system keeps learning after deployment from users' feedback. Which risk does Article 15 specifically ask providers to address?",
+      "options": {
+        "A": "Biased outputs feeding back into future training (feedback loops)",
+        "B": "Staff turnover in the sales team",
+        "C": "Currency exchange rates",
+        "D": "The colour scheme of the user interface"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Article 15(4) requires systems that continue to learn to be developed to eliminate or reduce the risk of possibly biased outputs influencing future input (feedback loops).",
+      "distractor_explanations": {
+        "B": "Unrelated.",
+        "C": "Unrelated.",
+        "D": "Unrelated."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 15(4)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-247",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.2",
+      "type": "single",
+      "stem": "A regulator asks how you decided what AI training each role needed. Which document answers this best?",
+      "options": {
+        "A": "A role analysis linking each role group to the AI systems it uses and the learning outcomes chosen, with the rationale",
+        "B": "The training vendor's invoice",
+        "C": "A screenshot of the course home page",
+        "D": "The total number of courses offered"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Programme-level evidence shows why the measures fit roles and context, which is what the literacy duty and ISO/IEC 42001 competence ask.",
+      "distractor_explanations": {
+        "B": "Proves purchase, not design.",
+        "C": "Shows nothing about fit.",
+        "D": "Quantity is not fit."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-248",
+      "category": "Literacy",
+      "difficulty": 2,
+      "objective": "LO7.2",
+      "type": "scenario",
+      "stem": "An overseer of a high-risk hiring tool completed training in 2024. The tool was replaced by a new version with different ranking factors in 2026. What does your evidence record show?",
+      "options": {
+        "A": "The training is out of date for the system in scope; refresh is due and access should be reviewed",
+        "B": "Nothing: training never expires",
+        "C": "The overseer must be dismissed",
+        "D": "The vendor is now responsible for training"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Records should link training to the system version in scope and a refresh trigger; a material change makes the old record insufficient.",
+      "distractor_explanations": {
+        "B": "Change triggers refresh.",
+        "C": "Disproportionate.",
+        "D": "Deployer duties remain."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(2); ISO/IEC 42001 cl. 7.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-249",
+      "category": "ISO 42001",
+      "difficulty": 2,
+      "objective": "LO7.3",
+      "type": "single",
+      "stem": "Under ISO/IEC 42001, whose competence must the organisation determine?",
+      "options": {
+        "A": "People doing work under its control that affects its AI performance",
+        "B": "Only its directors",
+        "C": "Only external auditors",
+        "D": "Only its customers"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Clause 7.2 covers persons doing work under the organisation's control that affects its AI performance, which can include contractors.",
+      "distractor_explanations": {
+        "B": "Too narrow.",
+        "C": "Not under its control.",
+        "D": "Not under its control."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.2",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-250",
+      "category": "ISO 42001",
+      "difficulty": 3,
+      "objective": "LO7.3",
+      "type": "scenario",
+      "stem": "An ISO/IEC 42001 auditor interviews a data scientist who cannot say where the AI policy is or what happens if a model is deployed without an impact assessment. Which requirement is most likely nonconforming?",
+      "options": {
+        "A": "Awareness (clause 7.3)",
+        "B": "Internal audit (clause 9.2)",
+        "C": "Management review (clause 9.3)",
+        "D": "Context of the organisation (clause 4.1)"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Clause 7.3 requires people to be aware of the AI policy, their contribution and the implications of not conforming.",
+      "distractor_explanations": {
+        "B": "Not about staff awareness.",
+        "C": "Not about staff awareness.",
+        "D": "Not about staff awareness."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 7.3",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-251",
+      "category": "Landscape",
+      "difficulty": 2,
+      "objective": "LO8.3",
+      "type": "single",
+      "stem": "Why should regulatory dates in your map be taken from the current consolidated text rather than from news articles?",
+      "options": {
+        "A": "Articles may predate amendments or summarise incorrectly; the consolidated text is the authoritative source",
+        "B": "News articles are always wrong",
+        "C": "Consolidated texts never change",
+        "D": "Regulators forbid reading news"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Secondary sources are useful for alerts, but entries in the map should cite the authoritative text and the date it was checked.",
+      "distractor_explanations": {
+        "B": "Overstated.",
+        "C": "They are updated as laws are amended.",
+        "D": "No such rule."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Module 1 method",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-252",
+      "category": "Landscape",
+      "difficulty": 3,
+      "objective": "LO8.3",
+      "type": "scenario",
+      "stem": "Your weekly scan finds that the EU has amended the AI Act to move Annex III high-risk duties to 2 December 2027. Your project plan targeted August 2026. What is the best response?",
+      "options": {
+        "A": "Update the map with source and date checked, re-plan sensibly, and keep work already justified by other duties (GDPR, Article 50, contracts, ISO/IEC 42001)",
+        "B": "Stop all AI governance work until 2027",
+        "C": "Ignore the change",
+        "D": "Announce publicly that you are exempt"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A deferral changes the legal deadline, not the risks or the other duties. Change control updates the plan without abandoning controls.",
+      "distractor_explanations": {
+        "B": "Other duties and risks remain.",
+        "C": "The map would be wrong.",
+        "D": "Not accurate or useful."
+      },
+      "source": {
+        "ref_id": "R-EU-OMNI",
+        "pinpoint": "Art. 113 (as amended 2026)",
+        "source_register": ""
+      },
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
       "version": "1.1",
       "sme_approved": false

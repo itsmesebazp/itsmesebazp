@@ -96,7 +96,7 @@
 <li>(c) detect decision-making patterns or deviations from prior patterns, without replacing or influencing a completed human assessment without proper human review;</li>
 <li>(d) perform a preparatory task to an assessment relevant to an Annex III use case.</li>
 </ul>
-<p>Two limits are strict. First, a system that performs <b>profiling of natural persons</b> is <b>always</b> high-risk [[Art. 6(3)]]. Second, a provider that relies on the exception must <b>document its assessment</b> before placing the system on the market and register it in the EU database [[Art. 6(4)]] [[Art. 49(2)]]. The Commission has issued guidelines with practical examples [[?]].</p>
+<p>Two limits are strict. First, a system that performs <b>profiling of natural persons</b> is <b>always</b> high-risk [[Art. 6(3)]]. Second, a provider that relies on the exception must <b>document its assessment</b> before placing the system on the market and register it in the EU database [[Art. 6(4)]] [[Art. 49(2)]]. The Commission published draft guidelines on high-risk classification, with practical examples, in May 2026; check whether the final version has been adopted before relying on them [[Commission draft Art. 6 guidelines (May 2026)]].</p>
 
 <div class="tablewrap"><table>
 <tr><th>Use</th><th>High-risk?</th><th>Reasoning</th></tr>
@@ -122,18 +122,17 @@
 
 <h2>Step 6: Check US "consequential decision" laws</h2>
 
-<p>US state laws use a different trigger. Instead of a list of use cases, they ask whether AI makes, or is a substantial factor in making, a <b>consequential decision</b> about a person. Colorado's law, as enacted in 2024, defined a consequential decision as one with a material legal or similarly significant effect on the provision, denial, cost or terms of [[SB 24-205]]:</p>
+<p>US state laws use a different trigger. Instead of a list of use cases, they ask whether AI makes, or is a substantial factor in making, a <b>consequential decision</b> about a person. Colorado's law is the leading example. Its 2024 AI Act [[SB 24-205]] never took effect: in May 2026 it was repealed and re-enacted by SB 26-189, which applies from 1 January 2027 [[SB 26-189]]. The new law covers <b>automated decision-making technology</b> (technology that processes personal data and produces output used to make, guide or assist a decision) when it is used for a consequential decision about access to, eligibility for, or compensation related to:</p>
 <ul>
-<li>education enrolment or opportunity;</li>
-<li>employment or an employment opportunity;</li>
-<li>a financial or lending service;</li>
-<li>an essential government service;</li>
-<li>health-care services;</li>
+<li>education;</li>
+<li>employment;</li>
 <li>housing;</li>
+<li>financial or lending services;</li>
 <li>insurance;</li>
-<li>a legal service.</li>
+<li>health-care services;</li>
+<li>essential government services and public benefits.</li>
 </ul>
-<p>Colorado's law has been amended and its start date delayed [[?]]. Check the current text before relying on specific duties. The triage question stays useful whatever the final text: <b>does this system make, or substantially influence, a consequential decision about a person?</b> If yes, expect duties such as reasonable care against algorithmic discrimination, impact assessments, notice to the person, an explanation of adverse decisions and a route to appeal or correct data.</p>
+<p>Deployers must give clear notice before use, explain an adverse decision and the technology's role in plain language within 30 days, let people correct inaccurate personal data, and offer meaningful human review and reconsideration. Developers must give deployers documentation on intended uses, training data, known limitations and human review [[SB 26-189]]. Reports indicate that the 2024 law's mandatory risk management programmes and annual impact assessments were dropped; check the enacted text and the Attorney General's rules before relying on specific duties. The triage question stays useful whatever the final text: <b>does this system make, or substantially influence, a consequential decision about a person?</b> If yes, expect duties such as notice to the person, an explanation of adverse decisions, a route to human review or correction and, in some laws, impact assessments and a duty to avoid algorithmic discrimination.</p>
 
 <h2>Putting it together: the triage record</h2>
 

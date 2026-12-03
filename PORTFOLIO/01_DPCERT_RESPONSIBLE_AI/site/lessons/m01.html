@@ -16,7 +16,7 @@
 
 <div class="tablewrap"><table>
 <tr><th>Kind</th><th>Who writes it</th><th>Can you be penalised?</th><th>Examples</th></tr>
-<tr><td><b>Binding law</b></td><td>Legislators and regulators</td><td>Yes: fines, orders, bans, lawsuits</td><td>EU AI Act [[Reg. (EU) 2024/1689]]; GDPR [[Reg. (EU) 2016/679]]; NYC Local Law 144 [[LL 144 of 2021]]; Texas TRAIGA [[?]]</td></tr>
+<tr><td><b>Binding law</b></td><td>Legislators and regulators</td><td>Yes: fines, orders, bans, lawsuits</td><td>EU AI Act [[Reg. (EU) 2024/1689]]; GDPR [[Reg. (EU) 2016/679]]; NYC Local Law 144 [[LL 144 of 2021]]; Texas TRAIGA [[Tex. HB 149 (2025)]]</td></tr>
 <tr><td><b>Voluntary framework</b></td><td>Government agencies, international bodies</td><td>No, unless a law or contract makes it mandatory</td><td>NIST AI RMF [[NIST AI 100-1]]; NIST Generative AI Profile [[NIST AI 600-1]]; OECD AI Principles</td></tr>
 <tr><td><b>Certifiable standard</b></td><td>Standards bodies (ISO, IEC)</td><td>No penalty, but an auditor can refuse or withdraw certification</td><td>ISO/IEC 42001 [[ISO/IEC 42001:2023]]</td></tr>
 </table></div>
@@ -30,7 +30,7 @@
 <p>Voluntary does not mean optional in practice. Frameworks become de facto requirements in three ways:</p>
 <ul>
 <li><b>Contracts:</b> large customers write "follow the NIST AI RMF" into supplier agreements.</li>
-<li><b>Law that points to them:</b> some laws give you a defence or a presumption if you follow a recognised framework. Colorado's AI law, as originally enacted, referred to the NIST AI RMF and ISO/IEC 42001 in this way [[?]].</li>
+<li><b>Law that points to them:</b> some laws give you a defence or a presumption if you follow a recognised framework. Colorado's 2024 AI law gave an affirmative defence to organisations that followed the NIST AI RMF, ISO/IEC 42001 or another recognised framework [[SB 24-205, 6-1-1706(3)]]. That law was repealed and replaced in 2026 (see below), which shows why you must always check the current text.</li>
 <li><b>Regulator expectations:</b> when a regulator asks "what did you do to manage this risk?", following a recognised framework is a strong answer.</li>
 </ul>
 
@@ -57,7 +57,7 @@
 <tr><td><b>Minimal</b></td><td>No specific duties under the Act</td><td>Spam filters, inventory forecasting, most internal productivity tools</td><td>—</td></tr>
 </table></div>
 
-<p>One duty sits across all tiers: providers and deployers must take measures to ensure a sufficient level of <b>AI literacy</b> among staff who deal with AI systems on their behalf [[Art. 4]]. The 2026 amendments changed how this duty is framed [[?]]. Module 7 covers what to do about it.</p>
+<p>One duty sits across all tiers: providers and deployers must take measures to support the development of <b>AI literacy</b> among staff and others who operate AI systems on their behalf [[Art. 4]] [[Reg. (EU) 2026/1744]]. The original 2025 wording asked for a "sufficient level" of literacy; the 2026 amendments softened it to a duty to take supporting measures. Module 7 covers what to do about it.</p>
 
 <h3>General-purpose AI models</h3>
 <p>Separately from the risk tiers, the Act regulates <b>general-purpose AI models</b>, such as the large language models behind popular chatbots. Their providers must keep technical documentation, give information to downstream developers, have a copyright policy and publish a summary of training content [[Art. 53]]. Models with "systemic risk" carry extra duties, including evaluations, incident reporting and cybersecurity [[Art. 55]]. A model is presumed to have systemic risk when its training used more than 10<sup>25</sup> floating-point operations [[Art. 51(2)]].</p>
@@ -81,7 +81,14 @@
 <li><b>2 August 2026:</b> most remaining provisions, including high-risk systems listed in Annex III and the transparency duties.</li>
 <li><b>2 August 2027:</b> high-risk AI that is a safety component of products covered by the EU laws listed in Annex I.</li>
 </ul>
-<p>In 2026 the EU adopted the "Digital Omnibus on AI", which amended the Act and postponed some high-risk application dates [[?]]. Commentary published before the amendments is now out of date on these points.</p>
+<p>In 2026 the EU adopted the "Digital Omnibus on AI". It was published in the Official Journal on 24 July 2026 and entered into force on 27 July 2026 [[Reg. (EU) 2026/1744]]. It changed the timetable:</p>
+<ul>
+<li><b>2 August 2026:</b> general application date, unchanged. The transparency duties in Article 50 apply from this date. Providers of generative systems already on the market before then have until 2 December 2026 to add machine-readable marking [[Art. 50(2)]] [[Art. 111(4)]].</li>
+<li><b>2 December 2026:</b> new prohibitions on AI that generates non-consensual intimate images or child sexual abuse material [[Art. 5]].</li>
+<li><b>2 December 2027:</b> high-risk systems listed in Annex III (was 2 August 2026) [[Art. 113]].</li>
+<li><b>2 August 2028:</b> high-risk AI in products covered by Annex I (was 2 August 2027) [[Art. 113]].</li>
+</ul>
+<p>It also rewrote the AI literacy duty (Module 7), moved the permission to use sensitive data for bias testing into a new Article 4a (Module 4), and added simplifications for SMEs and small mid-caps. Commentary published before July 2026 is out of date on these points. <i>Dates checked: 3 December 2026.</i></p>
 
 <div class="box warn"><h3>Common mistake</h3><p>Quoting dates from articles, slide decks or vendor marketing. Dates in AI law have already changed once and may change again. Always take them from the <b>current consolidated text on EUR-Lex</b>, note the date you checked, and record it in your regulatory map. That habit is examined in the final assessment.</p></div>
 
@@ -112,17 +119,17 @@
 <div class="tablewrap"><table>
 <tr><th>Law</th><th>What it covers</th><th>Status</th></tr>
 <tr><td>New York City Local Law 144</td><td>Automated employment decision tools: independent bias audit within one year before use, public summary of results, notice to candidates</td><td>Enforced since 5 July 2023 [[6 RCNY 5-300]]</td></tr>
-<tr><td>Colorado AI law</td><td>High-risk AI used for "consequential decisions" (employment, lending, housing, insurance, education, health care and others)</td><td>Enacted 2024 [[SB 24-205]]; amended and delayed since [[?]]</td></tr>
-<tr><td>Texas Responsible AI Governance Act (TRAIGA)</td><td>Prohibited uses, government AI disclosure, a regulatory sandbox</td><td>Effective 1 January 2026 [[?]]</td></tr>
-<tr><td>Illinois Human Rights Act amendment</td><td>Discriminatory use of AI in employment decisions; notice to employees</td><td>Effective 1 January 2026 [[?]]</td></tr>
-<tr><td>California privacy regulations on automated decision-making technology</td><td>Risk assessments, pre-use notices and opt-out rights for significant decisions</td><td>Adopted 2025, phased compliance dates [[?]]</td></tr>
+<tr><td>Colorado automated decision-making technology law</td><td>Technology that processes personal data and is used to make, guide or assist "consequential decisions" (education, employment, housing, financial or lending services, insurance, health care, essential government services): notice, explanation of adverse decisions, correction and human review</td><td>The 2024 AI Act [[SB 24-205]] never took effect; it was repealed and re-enacted by SB 26-189, signed 14 May 2026. Main duties apply from 1 January 2027 [[SB 26-189]]</td></tr>
+<tr><td>Texas Responsible AI Governance Act (TRAIGA)</td><td>Prohibited uses (including intentional unlawful discrimination), disclosure duties for government agencies and health care, a regulatory sandbox; enforced by the Attorney General</td><td>Effective 1 January 2026 [[Tex. HB 149 (2025)]]</td></tr>
+<tr><td>Illinois Human Rights Act amendment</td><td>Discriminatory use of AI in employment decisions; notice to employees</td><td>Effective 1 January 2026 [[Ill. HB 3773 (2024)]]; notice details left to rules from the Illinois Department of Human Rights</td></tr>
+<tr><td>California privacy regulations on automated decision-making technology</td><td>Risk assessments, pre-use notices and opt-out rights for significant decisions</td><td>Approved September 2025. Risk-assessment duties phased in from 1 January 2026; automated decision-making duties apply from 1 January 2027 [[CPPA regulations (2025)]]</td></tr>
 </table></div>
 <p><b>Federal policy.</b> Federal executive policy on AI has changed with each administration. Treat it as a moving target and check the current position when you build your map.</p>
 
 <h2>The rest of the world, briefly</h2>
 <ul>
 <li><b>United Kingdom:</b> no general AI statute. Existing regulators (data protection, financial services, competition, health) apply cross-sector principles within their own remits. UK GDPR applies to personal data.</li>
-<li><b>Canada:</b> the proposed federal Artificial Intelligence and Data Act did not pass before Parliament was dissolved in January 2025 [[?]]. Privacy law and provincial rules still apply.</li>
+<li><b>Canada:</b> the proposed federal Artificial Intelligence and Data Act died when Parliament was prorogued on 6 January 2025 [[Bill C-27]]. Privacy law and provincial rules still apply.</li>
 <li><b>International principles:</b> the OECD AI Principles, adopted in 2019 and updated in 2024, are endorsed by dozens of countries and shape many national approaches.</li>
 </ul>
 

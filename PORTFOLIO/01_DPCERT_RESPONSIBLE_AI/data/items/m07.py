@@ -15,7 +15,7 @@ dict(o="LO7.1", cat="Literacy", d=2, stem="What did the original Article 4 ask p
  why="Article 4 referred to technical knowledge, experience, education and training, and the context of use and the persons on whom systems are used.",
  no={"C": "Irrelevant.", "D": "Irrelevant."},
  ref=A, pin="Art. 4"),
-dict(o="LO7.1", cat="Literacy", d=2, stem="Which approach best meets an AI literacy duty that asks for a 'sufficient level' of literacy?",
+dict(o="LO7.1", cat="Literacy", d=2, stem="Which approach best meets the AI Act's AI literacy duty?",
  opts=["One identical course for all staff", "Role-based training matched to each group's use of and exposure to AI", "Training only for engineers", "No training if staff are experienced"], ans="B",
  why="Sufficiency depends on role and context; role-based design targets what each group needs.",
  no={"A": "Too shallow for some roles and too long for others.", "C": "Users, overseers and leaders also need literacy.", "D": "Experience is a factor, not an exemption."},
