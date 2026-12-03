@@ -9,7 +9,7 @@ Opportunities are worked one at a time. An opportunity is "complete" when its fo
 | # | Opportunity | Status | Decision |
 |---|---|---|---|
 | 01 | **AI Governance & Privacy** (merged #1 DPCert, #6 ISO AI Governance, #18 IAPP Privacy & AI Governance) | **Package v1.1 + working course prototype** | DPCert HOLD; merged business **GO (lean soft launch)** |
-| 02 | AMPP Corrosion, Protective Coatings & Inspection | Not started | — |
+| 02 | **AMPP Corrosion, Protective Coatings & Inspection** (`02_AMPP_CORROSION/`) | **Package v1.0 (research complete; no lessons yet)** | AMPP licensee path **HOLD** (no public pathway); own online PDH + primer courses **CONDITIONAL GO** (gates in 19_). Recommend merging #14 |
 | 03 | BICSI Telecommunications & Infrastructure | Not started | — |
 | 04 | ASTM Technical Standards & Materials Testing | Not started | — |
 | 05 | AEE Energy Management & Auditing | Not started | — |
