@@ -1,0 +1,167 @@
+<div class="box objectives"><h3>By the end of this module you can</h3>
+<ul>
+<li>Build an AI inventory that captures what a regulator or auditor will ask for.</li>
+<li>Screen every entry against the AI Act's prohibited practices.</li>
+<li>Decide whether a use is high-risk under Annex III, including when the Article 6(3) exception applies.</li>
+<li>Identify the transparency cases in Article 50.</li>
+<li>Triage US "consequential decision" uses under laws such as Colorado's.</li>
+</ul></div>
+
+<p>You cannot govern AI you don't know about. In most organisations, AI arrives through many doors: a vendor quietly adds an AI feature to software you already licence, a team signs up for a generative AI tool on a credit card, a data scientist builds a model in a notebook. The <b>inventory</b> is how you find it all. The <b>triage</b> is how you decide what each entry needs.</p>
+
+<p>This module produces your first major artefact: an inventory with a triage record for each system.</p>
+
+<h2>Step 1: Find the AI</h2>
+
+<p>Use more than one discovery method, because each one misses something.</p>
+<div class="tablewrap"><table>
+<tr><th>Method</th><th>Finds</th><th>Misses</th></tr>
+<tr><td>Survey of department heads</td><td>Known, intentional projects</td><td>Features vendors added quietly; individual tool use</td></tr>
+<tr><td>Procurement and expense records (search for AI vendors and keywords)</td><td>Paid tools, including card-paid subscriptions</td><td>Free tools; AI features inside existing contracts</td></tr>
+<tr><td>Vendor questionnaire to existing suppliers ("does your product use AI or machine learning?")</td><td>Embedded AI features</td><td>Internal builds</td></tr>
+<tr><td>IT and network logs (single sign-on apps, browser extensions, API traffic to model providers)</td><td>Shadow use of generative AI services</td><td>Offline or personal-device use</td></tr>
+<tr><td>Code and data platform review</td><td>Internal models and pipelines</td><td>Bought tools</td></tr>
+</table></div>
+<p>Then make discovery continuous. Add an "AI use" question to your procurement intake, your change-management process and your project approval form, so new systems enter the inventory before they go live.</p>
+
+<h2>Step 2: Record the right fields</h2>
+
+<p>A good inventory answers the questions a regulator will ask first. Keep it in one place, with one owner.</p>
+<div class="tablewrap"><table>
+<tr><th>Field</th><th>Why it matters</th></tr>
+<tr><td>ID, name, version</td><td>To refer to the system precisely in assessments and incidents</td></tr>
+<tr><td>Business owner (a named role)</td><td>Accountability; every later control needs an owner</td></tr>
+<tr><td>Vendor and model provider</td><td>Supply-chain duties and contracts (Module 6)</td></tr>
+<tr><td>Intended purpose, in one sentence</td><td>Drives the risk tier; compare with the vendor's stated purpose</td></tr>
+<tr><td>Who is affected (staff, candidates, customers, public) and where they are</td><td>Territorial scope; impact assessments</td></tr>
+<tr><td>Role of the output: decides, recommends, or assists</td><td>Automated-decision rules; Article 6(3) analysis</td></tr>
+<tr><td>Personal and sensitive data used</td><td>GDPR and DPIA triggers</td></tr>
+<tr><td>Our AI Act role (Module 2)</td><td>Which set of duties applies</td></tr>
+<tr><td>Triage result: prohibited / high-risk / transparency / minimal, plus other laws</td><td>The duties to implement</td></tr>
+<tr><td>Status and next review date</td><td>Keeps the inventory alive</td></tr>
+</table></div>
+
+<h2>Step 3: Screen for prohibited practices</h2>
+
+<p>Always screen for prohibitions first. If a use is prohibited, nothing else matters: it must stop. Article 5 bans these practices [[Art. 5(1)]]:</p>
+<div class="tablewrap"><table>
+<tr><th>Prohibited practice (summary)</th><th>Where</th></tr>
+<tr><td>Subliminal, purposefully manipulative or deceptive techniques that materially distort behaviour and cause, or are reasonably likely to cause, significant harm</td><td>[[Art. 5(1)(a)]]</td></tr>
+<tr><td>Exploiting vulnerabilities due to age, disability or a specific social or economic situation, distorting behaviour and causing significant harm</td><td>[[Art. 5(1)(b)]]</td></tr>
+<tr><td>Social scoring: evaluating or classifying people over time based on social behaviour or personal characteristics, leading to detrimental treatment in unrelated contexts, or treatment that is unjustified or disproportionate</td><td>[[Art. 5(1)(c)]]</td></tr>
+<tr><td>Predicting the risk that a person will commit a crime based solely on profiling or personality traits (support for a human assessment based on objective, verifiable facts is allowed)</td><td>[[Art. 5(1)(d)]]</td></tr>
+<tr><td>Untargeted scraping of facial images from the internet or CCTV to create or expand facial recognition databases</td><td>[[Art. 5(1)(e)]]</td></tr>
+<tr><td>Inferring emotions of people in the workplace or in education, except for medical or safety reasons</td><td>[[Art. 5(1)(f)]]</td></tr>
+<tr><td>Biometric categorisation to deduce race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation</td><td>[[Art. 5(1)(g)]]</td></tr>
+<tr><td>Real-time remote biometric identification in publicly accessible spaces for law enforcement, except in narrowly defined cases</td><td>[[Art. 5(1)(h)]]</td></tr>
+</table></div>
+<p>The European Commission has published guidelines with examples for each prohibition. Use them for borderline cases.</p>
+
+<div class="box warn"><h3>Watch for these in ordinary businesses</h3>
+<ul>
+<li><b>"Sentiment" or "engagement" analytics on staff video calls</b> that infer emotions: likely prohibited at work [[Art. 5(1)(f)]].</li>
+<li><b>Call-centre tools</b> that score agents' emotional state from their voice: same issue.</li>
+<li><b>Proctoring tools</b> in training or education that infer stress or emotions: same issue in education.</li>
+<li><b>Dark-pattern optimisation</b> that targets people in financial difficulty: may exploit vulnerability [[Art. 5(1)(b)]].</li>
+</ul>
+<p>Note the distinction: inferring emotions is the problem. Detecting a physical state such as fatigue for safety reasons is treated differently.</p></div>
+
+<h2>Step 4: Decide whether it is high-risk</h2>
+
+<p>There are two routes into the high-risk tier [[Art. 6]].</p>
+<ol>
+<li><b>Products route:</b> the AI system is a safety component of a product, or is itself a product, covered by the EU laws listed in Annex I (for example machinery, toys, medical devices, lifts), and that product needs a third-party conformity assessment [[Art. 6(1)]] [[Annex I]].</li>
+<li><b>Use-case route:</b> the AI system is used in one of the areas listed in Annex III [[Art. 6(2)]] [[Annex III]].</li>
+</ol>
+
+<h3>The Annex III areas</h3>
+<div class="tablewrap"><table>
+<tr><th>Area</th><th>Examples of listed uses</th></tr>
+<tr><td>1. Biometrics</td><td>Remote biometric identification (not mere identity verification); biometric categorisation by sensitive attributes; emotion recognition</td></tr>
+<tr><td>2. Critical infrastructure</td><td>Safety components in managing critical digital infrastructure, road traffic, or the supply of water, gas, heating or electricity</td></tr>
+<tr><td>3. Education and vocational training</td><td>Deciding admission; evaluating learning outcomes; assessing the level of education a person will receive; monitoring for prohibited behaviour during tests</td></tr>
+<tr><td>4. Employment and worker management</td><td>Recruitment and selection, including targeted job ads, filtering applications and evaluating candidates; decisions on promotion, termination and terms of work; allocating tasks based on behaviour or personal traits; monitoring and evaluating performance</td></tr>
+<tr><td>5. Access to essential services</td><td>Eligibility for public benefits; creditworthiness and credit scoring (not fraud detection); risk assessment and pricing for life and health insurance; triage of emergency calls</td></tr>
+<tr><td>6. Law enforcement</td><td>Listed uses by or for law enforcement authorities</td></tr>
+<tr><td>7. Migration, asylum and border control</td><td>Listed uses by competent public authorities</td></tr>
+<tr><td>8. Justice and democratic processes</td><td>Assisting judicial authorities in researching and applying the law; influencing the outcome of elections or voting behaviour</td></tr>
+</table></div>
+<p>For a typical company, areas 4 and 5 are the ones that matter most. Any AI that touches hiring, performance management, lending or insurance pricing needs close attention.</p>
+
+<h3>The Article 6(3) exception</h3>
+<p>A system used in an Annex III area is <b>not</b> high-risk if it does not pose a significant risk of harm to health, safety or fundamental rights, including by not materially influencing the outcome of decisions. This can apply where the system is intended to [[Art. 6(3)]]:</p>
+<ul>
+<li>(a) perform a narrow procedural task, such as converting unstructured data into structured data;</li>
+<li>(b) improve the result of a previously completed human activity, such as polishing the language of a letter;</li>
+<li>(c) detect decision-making patterns or deviations from prior patterns, without replacing or influencing a completed human assessment without proper human review;</li>
+<li>(d) perform a preparatory task to an assessment relevant to an Annex III use case.</li>
+</ul>
+<p>Two limits are strict. First, a system that performs <b>profiling of natural persons</b> is <b>always</b> high-risk [[Art. 6(3)]]. Second, a provider that relies on the exception must <b>document its assessment</b> before placing the system on the market and register it in the EU database [[Art. 6(4)]] [[Art. 49(2)]]. The Commission has issued guidelines with practical examples [[?]].</p>
+
+<div class="tablewrap"><table>
+<tr><th>Use</th><th>High-risk?</th><th>Reasoning</th></tr>
+<tr><td>Ranks applicants and shortlists the top 20 for interview</td><td>Yes</td><td>Annex III 4(a); evaluates and profiles candidates</td></tr>
+<tr><td>Extracts dates and job titles from CVs into a database, with no scoring</td><td>Probably not</td><td>Narrow procedural task, 6(3)(a); but check that no profiling occurs and document it</td></tr>
+<tr><td>Rewrites a recruiter's rejection email for tone</td><td>Probably not</td><td>Improves a completed human activity, 6(3)(b)</td></tr>
+<tr><td>Scores loan applicants for default risk</td><td>Yes</td><td>Annex III 5(b); profiling</td></tr>
+<tr><td>Flags card transactions that look fraudulent</td><td>Not under 5(b)</td><td>Fraud detection is expressly excluded from the creditworthiness item</td></tr>
+</table></div>
+
+<h2>Step 5: Check for transparency duties</h2>
+
+<p>Article 50 adds disclosure duties, whether or not a system is high-risk [[Art. 50]].</p>
+<div class="tablewrap"><table>
+<tr><th>Situation</th><th>Who must act</th><th>Duty</th><th>Where</th></tr>
+<tr><td>AI system interacts directly with people (chatbots, voice agents)</td><td>Provider</td><td>Design it so people are informed they are interacting with AI, unless obvious from the context</td><td>[[Art. 50(1)]]</td></tr>
+<tr><td>AI generates synthetic audio, images, video or text</td><td>Provider</td><td>Mark outputs in a machine-readable format so they are detectable as AI-generated</td><td>[[Art. 50(2)]]</td></tr>
+<tr><td>Emotion recognition or biometric categorisation (where lawful)</td><td>Deployer</td><td>Inform the people exposed to it</td><td>[[Art. 50(3)]]</td></tr>
+<tr><td>Deepfake image, audio or video</td><td>Deployer</td><td>Disclose that the content is artificially generated or manipulated</td><td>[[Art. 50(4)]]</td></tr>
+<tr><td>AI-generated text published to inform the public on matters of public interest</td><td>Deployer</td><td>Disclose, unless a human has reviewed it and someone holds editorial responsibility</td><td>[[Art. 50(4)]]</td></tr>
+</table></div>
+<p>The information must be clear and distinguishable and given at the latest at the time of first interaction or exposure [[Art. 50(5)]].</p>
+
+<h2>Step 6: Check US "consequential decision" laws</h2>
+
+<p>US state laws use a different trigger. Instead of a list of use cases, they ask whether AI makes, or is a substantial factor in making, a <b>consequential decision</b> about a person. Colorado's law, as enacted in 2024, defined a consequential decision as one with a material legal or similarly significant effect on the provision, denial, cost or terms of [[SB 24-205]]:</p>
+<ul>
+<li>education enrolment or opportunity;</li>
+<li>employment or an employment opportunity;</li>
+<li>a financial or lending service;</li>
+<li>an essential government service;</li>
+<li>health-care services;</li>
+<li>housing;</li>
+<li>insurance;</li>
+<li>a legal service.</li>
+</ul>
+<p>Colorado's law has been amended and its start date delayed [[?]]. Check the current text before relying on specific duties. The triage question stays useful whatever the final text: <b>does this system make, or substantially influence, a consequential decision about a person?</b> If yes, expect duties such as reasonable care against algorithmic discrimination, impact assessments, notice to the person, an explanation of adverse decisions and a route to appeal or correct data.</p>
+
+<h2>Putting it together: the triage record</h2>
+
+<p>Run every inventory entry through the same sequence and record the answer at each gate. The record is your evidence.</p>
+<ol>
+<li><b>Is it an AI system?</b> [[Art. 3(1)]] If not, record why and stop (other law may still apply).</li>
+<li><b>Is the use prohibited?</b> [[Art. 5]] If yes, stop the use and escalate.</li>
+<li><b>Is it high-risk?</b> Annex I product route, or Annex III use case [[Art. 6]]. If Annex III, does Article 6(3) apply? Is there profiling?</li>
+<li><b>Does Article 50 apply?</b></li>
+<li><b>Which other laws apply?</b> GDPR (automated decisions, DPIA), US consequential-decision laws, NYC LL 144 for hiring, sector rules.</li>
+<li><b>What is our role?</b> (Module 2)</li>
+<li><b>Result:</b> tier, duties, owner, and next review date.</li>
+</ol>
+
+<div class="box exercise" data-minutes="30"><h3>Exercise · 30 minutes</h3>
+<p>Create an inventory of at least five AI systems for your organisation (or a company you know). Include at least one bought tool, one internal build and one generative AI service used by staff. Run each through the seven-step triage and record the result at every gate.</p>
+<p>For any system you classify as <b>not</b> high-risk despite being in an Annex III area, write two or three sentences explaining which part of Article 6(3) applies and why no profiling occurs.</p>
+<p><a href="/templates/ai-inventory.csv" download>Download the inventory and triage template (CSV)</a></p></div>
+
+<div class="box scenario"><h3>Workplace scenario</h3>
+<p>Your contact-centre vendor announces a new feature: real-time "agent wellbeing scores" that analyse employees' voices for signs of frustration and stress, so supervisors can intervene. Operations wants to switch it on next week.</p>
+<p><b>What do you advise?</b> Do not switch it on. Inferring emotions of people in the workplace is prohibited unless it is for medical or safety reasons [[Art. 5(1)(f)]], and "supervisor intervention" is neither. Record the decision in the inventory, tell the vendor, and ask whether the feature can be disabled at contract level. If operations' real goal is safety, such as detecting fatigue, ask the vendor what the system actually infers and get legal review before any use.</p></div>
+
+<div class="box key"><h3>Key takeaways</h3>
+<ul>
+<li>Find AI through several channels, then make discovery part of procurement and change control.</li>
+<li>Screen for prohibitions first. Emotion inference at work and in education is the trap most businesses meet.</li>
+<li>High-risk comes through Annex I products or Annex III uses. Employment and credit are the big ones for companies.</li>
+<li>Article 6(3) can take an Annex III use out of high-risk, but never if it profiles people, and the reasoning must be documented.</li>
+<li>US laws ask a different question: does AI make or substantially influence a consequential decision?</li>
+</ul></div>

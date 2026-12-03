@@ -2115,6 +2115,1766 @@
       "last_reviewed": "2026-12-03",
       "version": "1.1",
       "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-067",
+      "category": "Roles",
+      "difficulty": 1,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "Under the AI Act, which statement defines a deployer?",
+      "options": {
+        "A": "Anyone who develops an AI system",
+        "B": "A person or body using an AI system under its own authority, other than for purely personal non-professional activity",
+        "C": "Any EU company that resells AI",
+        "D": "A person affected by an AI decision"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 3(4) defines a deployer by use under its own authority, excluding purely personal, non-professional use.",
+      "distractor_explanations": {
+        "A": "Developing and placing on the market under your own name describes a provider.",
+        "C": "Reselling describes a distributor.",
+        "D": "Affected persons are protected by the Act but are not deployers."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(4)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-068",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.1",
+      "type": "scenario",
+      "stem": "A bank's data science team builds a credit-scoring model used only inside the bank. No one outside the bank ever receives it. What is the bank's role under the AI Act?",
+      "options": {
+        "A": "Deployer only",
+        "B": "Provider only",
+        "C": "Both provider and deployer",
+        "D": "Neither, because the system is never sold"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Putting a system into service for your own use under your own name makes you its provider; using it under your authority makes you its deployer.",
+      "distractor_explanations": {
+        "A": "The bank also developed and put the system into service, so it is the provider too.",
+        "B": "The bank also uses the system, so it is the deployer too.",
+        "D": "'Putting into service' covers supply for own use; selling is not required."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(3), 3(4), 3(11)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-069",
+      "category": "Roles",
+      "difficulty": 1,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "An EU company brings into the EU market an AI product that carries the name of its Canadian developer. What is the EU company's role?",
+      "options": {
+        "A": "Provider",
+        "B": "Importer",
+        "C": "Deployer",
+        "D": "Authorised representative"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "An importer is located or established in the EU and places on the market a system bearing the name or trademark of a person established outside the EU.",
+      "distractor_explanations": {
+        "A": "The Canadian developer, whose name it carries, is the provider.",
+        "C": "Nothing suggests the company uses the system itself.",
+        "D": "An authorised representative acts under a written mandate from the provider; it does not place the product on the market."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(6)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-070",
+      "category": "Roles",
+      "difficulty": 1,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "A software marketplace makes several AI tools available to EU customers. It did not develop or import them and does not brand them. What is its role?",
+      "options": {
+        "A": "Provider",
+        "B": "Importer",
+        "C": "Distributor",
+        "D": "Deployer"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A distributor is any person in the supply chain, other than the provider or importer, that makes an AI system available on the EU market.",
+      "distractor_explanations": {
+        "A": "It did not develop the systems or brand them.",
+        "B": "It did not place them on the market from outside the EU.",
+        "D": "Making a system available is not using it."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(7)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-071",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "What does 'placing on the market' mean under the AI Act?",
+      "options": {
+        "A": "Every sale of an AI system",
+        "B": "The first making available of an AI system or general-purpose AI model on the EU market",
+        "C": "Advertising an AI system",
+        "D": "Using an AI system internally"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Placing on the market is the first making available. Later supplies are 'making available'.",
+      "distractor_explanations": {
+        "A": "Only the first supply is placing on the market.",
+        "C": "Advertising alone is not making available.",
+        "D": "Internal use is 'putting into service', a separate concept."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(9), 3(10)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-072",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "Why does a system's 'intended purpose' matter so much under the AI Act?",
+      "options": {
+        "A": "It sets the price",
+        "B": "It determines the risk tier and therefore the duties that apply",
+        "C": "It decides who owns the copyright",
+        "D": "It is only relevant for general-purpose models"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The intended purpose, as stated by the provider, drives whether a use falls into Annex III and other tiers, and changing it can change roles under Article 25.",
+      "distractor_explanations": {
+        "A": "Pricing is not regulated by the Act.",
+        "C": "Copyright ownership is not decided by intended purpose.",
+        "D": "Intended purpose matters for all AI systems."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(12)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-073",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.1",
+      "type": "multiple",
+      "stem": "Which duties apply to a deployer of a high-risk AI system?",
+      "options": {
+        "A": "Assign human oversight to people with the necessary competence, training and authority",
+        "B": "Keep the system's automatically generated logs under its control for at least six months",
+        "C": "Carry out the conformity assessment and affix the CE marking",
+        "D": "Draw up the technical documentation"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Article 26 requires deployers to assign competent human oversight and retain logs under their control for at least six months, among other duties.",
+      "distractor_explanations": {
+        "C": "Conformity assessment and CE marking are provider duties.",
+        "D": "Technical documentation is a provider duty."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(2), 26(6)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-074",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.1",
+      "type": "scenario",
+      "stem": "An employer plans to start using a high-risk AI system to allocate shifts and monitor performance. Before using it, whom must the employer inform under the AI Act?",
+      "options": {
+        "A": "Only the national market surveillance authority",
+        "B": "Workers' representatives and the affected workers",
+        "C": "Its shareholders",
+        "D": "No one; informing is the provider's job"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Deployers who are employers must inform workers' representatives and affected workers before putting a high-risk AI system into service at the workplace.",
+      "distractor_explanations": {
+        "A": "This specific duty is to inform workers, not the authority.",
+        "C": "Shareholders are not addressed by this duty.",
+        "D": "This is a deployer duty in its own right."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(7)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-075",
+      "category": "Roles",
+      "difficulty": 3,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "Which list contains ONLY provider duties for high-risk AI systems?",
+      "options": {
+        "A": "Risk management system; technical documentation; quality management system",
+        "B": "Use according to instructions; monitor operation; keep logs for six months",
+        "C": "Inform workers; assign oversight; conduct FRIA",
+        "D": "Disclose deepfakes; label chatbots; keep logs"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Risk management (Art. 9), technical documentation (Art. 11) and quality management (Art. 17) fall on providers.",
+      "distractor_explanations": {
+        "B": "These are deployer duties under Article 26.",
+        "C": "These are deployer duties under Articles 26 and 27.",
+        "D": "This mixes transparency duties and deployer duties."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Arts. 9, 11, 17",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-076",
+      "category": "Roles",
+      "difficulty": 1,
+      "objective": "LO2.2",
+      "type": "single",
+      "stem": "A distributor puts its own trademark on a high-risk AI system that is already on the market. What happens under the AI Act?",
+      "options": {
+        "A": "Nothing changes",
+        "B": "The distributor is considered a provider of that high-risk system",
+        "C": "The original provider loses all duties for every system it sells",
+        "D": "The system becomes prohibited"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Putting your name or trademark on a high-risk system already on the market makes you its provider.",
+      "distractor_explanations": {
+        "A": "Rebranding changes the role.",
+        "C": "The original provider is no longer the provider of that specific system only, and must still cooperate.",
+        "D": "Rebranding does not make a system prohibited."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 25(1)(a)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-077",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.2",
+      "type": "scenario",
+      "stem": "A company configures a general-purpose AI model, with prompts and a scoring rubric, to rank job applicants for its own hiring. Under Article 25, what is the most likely result?",
+      "options": {
+        "A": "It stays a deployer because it wrote no model code",
+        "B": "It becomes the provider of a high-risk AI system, because it gave the system a high-risk intended purpose",
+        "C": "The model's provider becomes responsible for the hiring decisions",
+        "D": "The use is prohibited"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Changing the intended purpose of a non-high-risk system, including a general-purpose system, so that it becomes high-risk makes the operator a provider.",
+      "distractor_explanations": {
+        "A": "The test is the intended purpose, not the amount of code written.",
+        "C": "The model provider is not the provider of the new high-risk system.",
+        "D": "Hiring AI is high-risk, not prohibited."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 25(1)(c); Annex III 4(a)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-078",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.2",
+      "type": "single",
+      "stem": "What is a 'substantial modification' under the AI Act?",
+      "options": {
+        "A": "Any software update",
+        "B": "A change not foreseen or planned in the initial conformity assessment that affects compliance or modifies the intended purpose",
+        "C": "Changing the user interface colours",
+        "D": "Moving the system to a new server"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 3(23) defines substantial modification by reference to the initial conformity assessment and its effect on compliance or intended purpose.",
+      "distractor_explanations": {
+        "A": "Routine updates foreseen by the provider are not substantial modifications.",
+        "C": "Cosmetic changes do not affect compliance.",
+        "D": "Hosting changes do not usually affect compliance or purpose."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(23)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-079",
+      "category": "Roles",
+      "difficulty": 3,
+      "objective": "LO2.2",
+      "type": "single",
+      "stem": "A deployer becomes the provider of a high-risk system under Article 25(1). What is the position of the original provider?",
+      "options": {
+        "A": "It remains jointly the provider with full duties",
+        "B": "It is no longer the provider of that specific system, but must cooperate and supply information and access, unless it clearly ruled out conversion to high-risk use",
+        "C": "It must withdraw the system from the market",
+        "D": "It is fined"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 25(2) relieves the initial provider of provider status for that specific system and imposes a duty to cooperate, subject to the exception for clearly prohibited conversion.",
+      "distractor_explanations": {
+        "A": "The Act moves provider status; it does not double it.",
+        "C": "No withdrawal duty arises from this.",
+        "D": "Nothing in the facts suggests a breach."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 25(2)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-080",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.2",
+      "type": "multiple",
+      "stem": "Which changes could make a deployer the provider of a high-risk AI system? (Select all that apply.)",
+      "options": {
+        "A": "Selling the system under the deployer's own brand",
+        "B": "Retraining the high-risk model in a way not foreseen by the provider's conformity assessment",
+        "C": "Adding single sign-on",
+        "D": "Translating the user manual for staff"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Rebranding and substantial modification are two of the three Article 25(1) triggers.",
+      "distractor_explanations": {
+        "C": "Authentication changes do not affect compliance or intended purpose.",
+        "D": "Translating instructions for internal use is not a substantial modification."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 25(1)(a)-(b)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-081",
+      "category": "Roles",
+      "difficulty": 1,
+      "objective": "LO2.2",
+      "type": "single",
+      "stem": "An employer uses a vendor's high-risk hiring tool exactly as the instructions describe, under the vendor's brand. What is the employer's role?",
+      "options": {
+        "A": "Provider",
+        "B": "Deployer",
+        "C": "Importer",
+        "D": "Distributor"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Using a system under your own authority, without rebranding, substantial modification or a new high-risk purpose, makes you a deployer.",
+      "distractor_explanations": {
+        "A": "None of the Article 25 triggers apply.",
+        "C": "The employer did not place the system on the market.",
+        "D": "The employer does not make the system available to others."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(4)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-082",
+      "category": "Roles",
+      "difficulty": 3,
+      "objective": "LO2.2",
+      "type": "scenario",
+      "stem": "A company writes a role memo concluding 'deployer' for a vendor's chatbot. Six months later, product managers connect the chatbot to the loan-approval workflow so it recommends who gets credit. What should happen?",
+      "options": {
+        "A": "Nothing; the memo is final",
+        "B": "Revisit the memo: the new use may give the system a high-risk intended purpose and make the company a provider",
+        "C": "Ask the vendor to update its marketing",
+        "D": "Stop logging conversations"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Creditworthiness assessment is high-risk under Annex III. Giving a system that purpose can trigger Article 25(1)(c). A new purpose is a classic review trigger.",
+      "distractor_explanations": {
+        "A": "Role memos must be reviewed when purpose changes.",
+        "C": "Vendor marketing does not change the company's own role.",
+        "D": "Reducing logs would undermine compliance and evidence."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 25(1)(c); Annex III 5(b)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-083",
+      "category": "Scope",
+      "difficulty": 1,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "A US company with no EU presence uses AI in the US to score loan applications from people living in France. Does the AI Act apply?",
+      "options": {
+        "A": "No, the company is not established in the EU",
+        "B": "Yes, because the output of the AI system is used in the EU",
+        "C": "Only if the company has EU employees",
+        "D": "Only if the model was trained in the EU"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The Act applies to providers and deployers outside the EU where the output produced by the AI system is used in the EU.",
+      "distractor_explanations": {
+        "A": "Establishment is not required where output is used in the EU.",
+        "C": "EU employees are not the test.",
+        "D": "Training location is not the test."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 2(1)(c)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-084",
+      "category": "Scope",
+      "difficulty": 2,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "A provider established in Singapore wants to sell a high-risk AI system in the EU. What must it do before making the system available?",
+      "options": {
+        "A": "Open an EU subsidiary",
+        "B": "Appoint, by written mandate, an authorised representative established in the EU",
+        "C": "Get approval from the European Commission",
+        "D": "Nothing extra"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Non-EU providers of high-risk systems must appoint an EU authorised representative by written mandate before making the system available.",
+      "distractor_explanations": {
+        "A": "A subsidiary is not required.",
+        "C": "There is no general Commission approval.",
+        "D": "Article 22 imposes this extra step."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 22(1)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-085",
+      "category": "Scope",
+      "difficulty": 2,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "Which of these is OUTSIDE the scope of the AI Act?",
+      "options": {
+        "A": "An AI system developed and put into service solely for scientific research and development",
+        "B": "A hiring tool used by a company in Spain",
+        "C": "A US chatbot whose answers are used by people in Italy",
+        "D": "A credit-scoring system sold to EU banks"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Systems and models developed and put into service solely for scientific R&D are excluded.",
+      "distractor_explanations": {
+        "B": "A deployer in the EU is in scope.",
+        "C": "Output used in the EU brings it into scope.",
+        "D": "Placing on the EU market brings it into scope."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 2(6)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-086",
+      "category": "Scope",
+      "difficulty": 2,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "A person uses an AI image tool at home to make birthday cards for family. Are they a deployer with duties under the AI Act?",
+      "options": {
+        "A": "Yes, everyone who uses AI is a deployer",
+        "B": "No, purely personal non-professional activity is excluded",
+        "C": "Yes, but only for deepfake labelling",
+        "D": "Only if the tool is high-risk"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Natural persons using AI in the course of a purely personal, non-professional activity are excluded from deployer obligations.",
+      "distractor_explanations": {
+        "A": "The definition of deployer excludes purely personal use.",
+        "C": "Deployer transparency duties do not apply to purely personal use.",
+        "D": "The exclusion does not depend on risk tier."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 2(10); Art. 3(4)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-087",
+      "category": "Scope",
+      "difficulty": 3,
+      "objective": "LO2.3",
+      "type": "multiple",
+      "stem": "An AI model is released under a free and open-source licence. In which cases does the AI Act still apply to it?",
+      "options": {
+        "A": "When it is placed on the market or put into service as a high-risk system",
+        "B": "When it falls under Article 5 (prohibited practices)",
+        "C": "Never, open-source is always exempt",
+        "D": "When it is downloaded more than 1,000 times"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "The open-source exclusion does not apply to systems placed on the market or put into service as high-risk, or to those covered by Article 5 or Article 50.",
+      "distractor_explanations": {
+        "C": "The exemption has explicit exceptions.",
+        "D": "Download counts are not a test in the Act."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 2(12)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-088",
+      "category": "Scope",
+      "difficulty": 1,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "Which statement about a company established in the EU that uses an AI system at work is correct?",
+      "options": {
+        "A": "It is a deployer within scope of the AI Act",
+        "B": "It is only in scope if it built the system",
+        "C": "It is only in scope if the provider is in the EU",
+        "D": "It is never in scope"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Deployers established or located in the EU are within scope.",
+      "distractor_explanations": {
+        "B": "Deployers are in scope even if they did not build the system.",
+        "C": "The provider's location does not affect the deployer's scope.",
+        "D": "EU deployers are expressly covered."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 2(1)(b)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-089",
+      "category": "Scope",
+      "difficulty": 2,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "Which activity is excluded from the AI Act by Article 2(8)?",
+      "options": {
+        "A": "Testing in real-world conditions",
+        "B": "Research, testing and development before a system is placed on the market or put into service",
+        "C": "Selling a beta product to customers",
+        "D": "Deploying a pilot to all employees"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Pre-market research, testing and development is excluded, but testing in real-world conditions is not.",
+      "distractor_explanations": {
+        "A": "Real-world testing is expressly not covered by the exclusion.",
+        "C": "Selling, even a beta, is placing on the market.",
+        "D": "Rolling out to employees is putting into service."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 2(8)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-090",
+      "category": "GDPR",
+      "difficulty": 2,
+      "objective": "LO2.1",
+      "type": "scenario",
+      "stem": "An HR software vendor provides a hiring tool to an employer and also uses the employer's candidate data to improve its own model for all customers. How are the roles best described?",
+      "options": {
+        "A": "AI Act: vendor provider, employer deployer. GDPR: employer controller; vendor likely controller for its own model training",
+        "B": "AI Act: employer provider. GDPR: vendor processor only",
+        "C": "AI Act and GDPR roles are always the same",
+        "D": "The vendor has no role under either law"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "AI Act roles follow who built and who uses the system. GDPR roles follow who decides purposes and means; using data for your own model improvement is your own purpose.",
+      "distractor_explanations": {
+        "B": "The employer did not build or brand the tool, and the vendor acts for its own purpose when training.",
+        "C": "The laws ask different questions.",
+        "D": "The vendor is the provider and processes personal data."
+      },
+      "source": {
+        "ref_id": "R-EU-GDPR",
+        "pinpoint": "GDPR Art. 4(7)-(8); AIA Art. 3(3)-(4)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-091",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "What is an 'operator' under the AI Act?",
+      "options": {
+        "A": "Only the provider",
+        "B": "A collective term covering providers, product manufacturers, deployers, authorised representatives, importers and distributors",
+        "C": "The person who presses the button",
+        "D": "A national regulator"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Operator is the umbrella term for the roles in the AI value chain.",
+      "distractor_explanations": {
+        "A": "It covers more than providers.",
+        "C": "It is a legal role, not a person at a console.",
+        "D": "Regulators are market surveillance authorities, not operators."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(8)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-092",
+      "category": "Roles",
+      "difficulty": 2,
+      "objective": "LO2.2",
+      "type": "multiple",
+      "stem": "Which TWO items belong in a role memo for an AI system? (Select all that apply.)",
+      "options": {
+        "A": "Changes made to the system and whether the provider's documentation foresaw them",
+        "B": "A review trigger, such as a new intended purpose or rebranding",
+        "C": "The vendor's share price",
+        "D": "The colour scheme of the interface"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "A defensible memo records the facts that drive the Article 25 analysis and when the analysis must be repeated.",
+      "distractor_explanations": {
+        "C": "Irrelevant to the role analysis.",
+        "D": "Irrelevant to the role analysis."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 25; Module 2 method",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-093",
+      "category": "Scope",
+      "difficulty": 3,
+      "objective": "LO2.3",
+      "type": "multiple",
+      "stem": "A US company sells a high-risk AI system directly to hospitals in the Netherlands. Which statements are correct? (Select all that apply.)",
+      "options": {
+        "A": "The company is a provider within scope",
+        "B": "It must appoint an EU authorised representative before making the system available",
+        "C": "It is out of scope because it has no EU office",
+        "D": "The hospitals become providers automatically"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Placing on the EU market brings a provider into scope wherever established, and non-EU providers of high-risk systems need an EU authorised representative.",
+      "distractor_explanations": {
+        "C": "Establishment outside the EU does not exclude providers who place systems on the EU market.",
+        "D": "Hospitals using the system are deployers unless an Article 25 trigger applies."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 2(1)(a); Art. 22",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-094",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.1",
+      "type": "single",
+      "stem": "Why should an AI inventory use several discovery methods rather than a single survey of department heads?",
+      "options": {
+        "A": "Surveys are illegal",
+        "B": "Each method misses something; surveys miss vendor-added features and individual tool use",
+        "C": "Regulators require exactly five methods",
+        "D": "Inventories must be built by IT only"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Surveys find intentional projects; procurement, vendor questionnaires, IT logs and code reviews find embedded features, shadow use and internal builds.",
+      "distractor_explanations": {
+        "A": "Surveys are lawful and useful.",
+        "C": "No fixed number of methods is required.",
+        "D": "Inventories need business, IT and procurement input."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 4.3; Annex A.4",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-095",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.1",
+      "type": "single",
+      "stem": "Which inventory field most directly drives an AI system's risk tier under the AI Act?",
+      "options": {
+        "A": "The vendor's headquarters",
+        "B": "The intended purpose",
+        "C": "The licence cost",
+        "D": "The programming language"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Risk tiers depend on how and for what a system is used.",
+      "distractor_explanations": {
+        "A": "Vendor location affects scope and roles, not the tier.",
+        "C": "Cost is irrelevant to the tier.",
+        "D": "Technology choices do not set the tier."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 3(12); Art. 6",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-096",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.1",
+      "type": "single",
+      "stem": "What is the best way to keep an AI inventory current after the first build?",
+      "options": {
+        "A": "Rebuild it from scratch every five years",
+        "B": "Add an AI-use question to procurement intake, change management and project approval",
+        "C": "Ask staff to email the compliance team if they remember",
+        "D": "Rely on vendors to notify you"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Embedding the question in existing gateways catches new systems before they go live.",
+      "distractor_explanations": {
+        "A": "Five years is far too long; AI arrives continuously.",
+        "C": "Voluntary reporting misses most changes.",
+        "D": "Vendors may add AI features without telling customers."
+      },
+      "source": {
+        "ref_id": "R-ISO-42001",
+        "pinpoint": "Cl. 8.1",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-097",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.1",
+      "type": "multiple",
+      "stem": "Which TWO fields in an AI inventory are most needed to decide whether GDPR automated-decision rules may apply?",
+      "options": {
+        "A": "Whether the output decides, recommends or assists",
+        "B": "Whether personal data is used",
+        "C": "The vendor's logo",
+        "D": "The server region"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Article 22 GDPR concerns decisions based solely on automated processing of personal data with significant effects.",
+      "distractor_explanations": {
+        "C": "Branding does not affect GDPR analysis.",
+        "D": "Server region matters for transfers, not for Article 22."
+      },
+      "source": {
+        "ref_id": "R-EU-GDPR",
+        "pinpoint": "Art. 22",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-098",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.2",
+      "type": "single",
+      "stem": "In what order should you screen an AI use under the AI Act?",
+      "options": {
+        "A": "Transparency, then high-risk, then prohibited",
+        "B": "Prohibited first, then high-risk, then transparency",
+        "C": "High-risk only",
+        "D": "Any order; the result is the same"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A prohibited use must stop, so checking it first avoids wasted effort on other duties.",
+      "distractor_explanations": {
+        "A": "Checking prohibitions last risks investing in a use that must stop.",
+        "C": "Prohibitions and transparency must also be checked.",
+        "D": "Order matters for efficiency and for escalation."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Arts. 5, 6, 50",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-099",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.2",
+      "type": "scenario",
+      "stem": "A contact-centre vendor offers 'agent wellbeing scores' that infer employees' frustration from their voices so supervisors can intervene. Under the AI Act this is:",
+      "options": {
+        "A": "Minimal risk",
+        "B": "A transparency case only",
+        "C": "A prohibited practice",
+        "D": "High-risk but allowed"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Inferring emotions of natural persons in the workplace is prohibited except for medical or safety reasons.",
+      "distractor_explanations": {
+        "A": "Emotion inference at work is not minimal risk.",
+        "B": "Transparency is not enough where the use is prohibited.",
+        "D": "Emotion recognition is high-risk in other settings, but at work it is prohibited."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 5(1)(f)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-100",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.2",
+      "type": "single",
+      "stem": "Which use is prohibited under Article 5?",
+      "options": {
+        "A": "Biometric categorisation to deduce a person's trade union membership",
+        "B": "Face verification to unlock a phone",
+        "C": "Predicting machine failure in a factory",
+        "D": "Detecting duplicate invoices"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Biometric categorisation to infer sensitive attributes such as trade union membership is prohibited.",
+      "distractor_explanations": {
+        "B": "One-to-one verification of a person's identity is not prohibited.",
+        "C": "Predictive maintenance does not concern people.",
+        "D": "Duplicate detection does not concern a prohibited practice."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 5(1)(g)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-101",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.2",
+      "type": "single",
+      "stem": "A police department wants software that predicts whether a person will commit a crime based solely on their personality profile. Under the AI Act:",
+      "options": {
+        "A": "It is allowed with human oversight",
+        "B": "It is prohibited",
+        "C": "It is minimal risk",
+        "D": "It only needs a transparency notice"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Risk assessments predicting criminal offences based solely on profiling or personality traits are prohibited.",
+      "distractor_explanations": {
+        "A": "Oversight does not cure a prohibited practice; only support for a human assessment based on objective facts is allowed.",
+        "C": "This is not minimal risk.",
+        "D": "Transparency does not make a prohibited practice lawful."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 5(1)(d)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-102",
+      "category": "Risk classification",
+      "difficulty": 3,
+      "objective": "LO3.2",
+      "type": "scenario",
+      "stem": "An online lender's app uses AI to target people in visible financial distress with high-cost loan offers at moments it predicts they are least able to resist, causing significant financial harm. Which prohibition is most relevant?",
+      "options": {
+        "A": "Social scoring",
+        "B": "Exploiting vulnerabilities due to a specific social or economic situation",
+        "C": "Untargeted facial scraping",
+        "D": "Real-time biometric identification"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Exploiting vulnerabilities due to a specific social or economic situation to materially distort behaviour, causing significant harm, is prohibited.",
+      "distractor_explanations": {
+        "A": "Social scoring concerns evaluating people over time leading to detrimental treatment in unrelated contexts.",
+        "C": "No facial images are involved.",
+        "D": "No biometric identification is involved."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 5(1)(b)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-103",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.2",
+      "type": "single",
+      "stem": "An online exam platform for a vocational course infers students' stress and emotions from webcam video to flag 'suspicious' behaviour. What is the main issue?",
+      "options": {
+        "A": "None; proctoring is minimal risk",
+        "B": "Inferring emotions in education is prohibited unless for medical or safety reasons",
+        "C": "It needs only a chatbot label",
+        "D": "It is a general-purpose AI model"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The prohibition on emotion inference covers education institutions as well as workplaces.",
+      "distractor_explanations": {
+        "A": "Emotion inference in education is not minimal risk.",
+        "C": "A label does not cure a prohibited practice.",
+        "D": "The use is a specific application, not a GPAI model."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 5(1)(f)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-104",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "What are the two routes by which an AI system becomes high-risk under Article 6?",
+      "options": {
+        "A": "High cost and large user base",
+        "B": "Safety component of a product under Annex I law needing third-party conformity assessment, or a use listed in Annex III",
+        "C": "Open-source licence and EU hosting",
+        "D": "Any use of personal data"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 6(1) covers the Annex I products route and Article 6(2) the Annex III use-case route.",
+      "distractor_explanations": {
+        "A": "Cost and scale are not tests.",
+        "C": "Licence and hosting are not tests.",
+        "D": "Personal data alone does not make a system high-risk."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 6(1)-(2)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-105",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "Which of these is listed in Annex III (employment)?",
+      "options": {
+        "A": "AI used to monitor and evaluate the performance and behaviour of workers",
+        "B": "AI used to book meeting rooms",
+        "C": "AI used to translate internal newsletters",
+        "D": "AI used to forecast office energy use"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Annex III point 4(b) covers monitoring and evaluating performance and behaviour of persons in work relationships.",
+      "distractor_explanations": {
+        "B": "Room booking does not affect workers' rights.",
+        "C": "Translation is not listed.",
+        "D": "Energy forecasting does not concern people."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Annex III 4(b)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-106",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.3",
+      "type": "scenario",
+      "stem": "An AI tool extracts dates, job titles and employers from CVs into structured fields. It does not score or rank. Which provision may take it out of the high-risk tier?",
+      "options": {
+        "A": "Article 6(3)(a): narrow procedural task",
+        "B": "Article 50(1)",
+        "C": "Article 2(6)",
+        "D": "None; all recruitment AI is high-risk"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A system performing a narrow procedural task, such as converting unstructured into structured data, may not be high-risk if it poses no significant risk and does not profile.",
+      "distractor_explanations": {
+        "B": "Article 50(1) is a transparency duty, not an exception from high-risk.",
+        "C": "Article 2(6) excludes pure scientific R&D.",
+        "D": "Article 6(3) allows exceptions within Annex III areas."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 6(3)(a)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-107",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "An Annex III system performs profiling of natural persons. A provider wants to rely on Article 6(3) to say it is not high-risk. Is that possible?",
+      "options": {
+        "A": "Yes, if it documents its reasoning",
+        "B": "No, a system that performs profiling of natural persons is always considered high-risk",
+        "C": "Yes, if it informs users",
+        "D": "Only if it is open source"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 6(3) states that an Annex III system is always high-risk where it performs profiling of natural persons.",
+      "distractor_explanations": {
+        "A": "Documentation cannot override the profiling rule.",
+        "C": "Informing users is not relevant to this test.",
+        "D": "Open-source status does not change the profiling rule."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 6(3), final subparagraph",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-108",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "A provider concludes that its Annex III system is not high-risk under Article 6(3). What must it do?",
+      "options": {
+        "A": "Nothing further",
+        "B": "Document the assessment before placing the system on the market and register the system",
+        "C": "Obtain CE marking",
+        "D": "Notify every user individually"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 6(4) requires documenting the assessment before placing on the market, and the provider is subject to registration under Article 49(2).",
+      "distractor_explanations": {
+        "A": "Documentation and registration are required.",
+        "C": "CE marking is for high-risk systems.",
+        "D": "No such notification duty applies."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 6(4); Art. 49(2)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-109",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "A bank's AI flags card transactions likely to be fraudulent. Is it high-risk under Annex III point 5(b) (creditworthiness)?",
+      "options": {
+        "A": "Yes, all banking AI is high-risk",
+        "B": "No, AI used to detect financial fraud is expressly excluded from that point",
+        "C": "Yes, because it uses personal data",
+        "D": "Only if it is cloud-hosted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Annex III 5(b) covers creditworthiness and credit scoring but excludes systems used for detecting financial fraud.",
+      "distractor_explanations": {
+        "A": "Annex III lists specific uses, not whole sectors.",
+        "C": "Personal data alone does not make a system high-risk.",
+        "D": "Hosting is irrelevant."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Annex III 5(b)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-110",
+      "category": "Risk classification",
+      "difficulty": 1,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "Which use in insurance is listed in Annex III?",
+      "options": {
+        "A": "Risk assessment and pricing for life and health insurance",
+        "B": "Pricing for car insurance",
+        "C": "Claims-document translation",
+        "D": "Marketing email scheduling"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Annex III 5(c) lists risk assessment and pricing in relation to natural persons for life and health insurance.",
+      "distractor_explanations": {
+        "B": "Motor insurance is not named in this point.",
+        "C": "Translation is not listed.",
+        "D": "Scheduling is not listed."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Annex III 5(c)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-111",
+      "category": "Risk classification",
+      "difficulty": 2,
+      "objective": "LO3.3",
+      "type": "single",
+      "stem": "A university uses AI to decide which applicants are admitted. Under the AI Act this is:",
+      "options": {
+        "A": "Minimal risk",
+        "B": "High-risk under Annex III (education)",
+        "C": "Prohibited",
+        "D": "Out of scope"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "AI used to determine access or admission to educational institutions is listed in Annex III point 3(a).",
+      "distractor_explanations": {
+        "A": "Admission decisions affect rights; they are listed.",
+        "C": "Admission AI is not prohibited.",
+        "D": "Educational institutions in the EU are in scope."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Annex III 3(a)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-112",
+      "category": "Risk classification",
+      "difficulty": 3,
+      "objective": "LO3.3",
+      "type": "multiple",
+      "stem": "Which of these uses are high-risk under Annex III point 4 (employment)? (Select all that apply.)",
+      "options": {
+        "A": "Placing targeted job advertisements",
+        "B": "Allocating tasks based on individual behaviour or personal traits",
+        "C": "Spell-checking job descriptions",
+        "D": "Scheduling interview rooms"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Annex III 4 covers recruitment including targeted job ads, and decisions allocating tasks based on behaviour, traits or characteristics.",
+      "distractor_explanations": {
+        "C": "Spell-checking does not affect candidates' rights.",
+        "D": "Room scheduling does not affect candidates' rights."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Annex III 4(a)-(b)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-113",
+      "category": "Transparency",
+      "difficulty": 1,
+      "objective": "LO3.4",
+      "type": "single",
+      "stem": "Who must ensure that people are informed they are interacting with an AI chatbot?",
+      "options": {
+        "A": "The provider, through the system's design",
+        "B": "Only the end user",
+        "C": "The national regulator",
+        "D": "No one"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Providers must design systems that interact directly with people so that those people are informed, unless it is obvious.",
+      "distractor_explanations": {
+        "B": "End users have no such duty.",
+        "C": "Regulators supervise; they don't provide notices.",
+        "D": "Article 50(1) imposes the duty."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 50(1)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-114",
+      "category": "Transparency",
+      "difficulty": 2,
+      "objective": "LO3.4",
+      "type": "single",
+      "stem": "A provider of an image-generation model must do what with the images it produces?",
+      "options": {
+        "A": "Nothing",
+        "B": "Mark them in a machine-readable format so they are detectable as artificially generated",
+        "C": "Watermark every image visibly with the company logo",
+        "D": "Send copies to the AI Office"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Providers of systems generating synthetic audio, image, video or text must ensure outputs are marked in a machine-readable format and detectable.",
+      "distractor_explanations": {
+        "A": "Article 50(2) imposes a marking duty.",
+        "C": "The duty is machine-readable marking, not a visible logo.",
+        "D": "No such submission is required."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 50(2)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-115",
+      "category": "Transparency",
+      "difficulty": 2,
+      "objective": "LO3.4",
+      "type": "single",
+      "stem": "A news site publishes AI-written articles on a public-interest topic. When is the deployer NOT required to disclose this under Article 50(4)?",
+      "options": {
+        "A": "Never",
+        "B": "When the text has undergone human review or editorial control and someone holds editorial responsibility",
+        "C": "When the article is short",
+        "D": "When readers are in the US"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The text-disclosure duty does not apply where the content has undergone human review or editorial control and a person holds editorial responsibility.",
+      "distractor_explanations": {
+        "A": "There is a specific exception for edited content.",
+        "C": "Length is irrelevant.",
+        "D": "Reader location is not the test for this exception."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 50(4)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-116",
+      "category": "Transparency",
+      "difficulty": 2,
+      "objective": "LO3.4",
+      "type": "single",
+      "stem": "When must Article 50 information be given?",
+      "options": {
+        "A": "Within 30 days",
+        "B": "At the latest at the time of the first interaction or exposure, clearly and distinguishably",
+        "C": "Only if the person asks",
+        "D": "In the annual report"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 50(5) requires the information to be clear and distinguishable and provided at the latest at first interaction or exposure.",
+      "distractor_explanations": {
+        "A": "Later disclosure defeats the purpose.",
+        "C": "Disclosure is proactive.",
+        "D": "An annual report is not timely or targeted."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 50(5)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-117",
+      "category": "Transparency",
+      "difficulty": 3,
+      "objective": "LO3.4",
+      "type": "scenario",
+      "stem": "A shopping-mall operator lawfully uses a biometric categorisation system to estimate visitors' age ranges for footfall analytics. Under Article 50, what must the deployer do?",
+      "options": {
+        "A": "Nothing",
+        "B": "Inform the people exposed to the system",
+        "C": "Ban all minors",
+        "D": "Publish the model weights"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Deployers of emotion recognition or biometric categorisation systems must inform the natural persons exposed to them.",
+      "distractor_explanations": {
+        "A": "Article 50(3) requires information.",
+        "C": "Not a requirement of Article 50.",
+        "D": "No such duty exists."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 50(3)",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-118",
+      "category": "US law",
+      "difficulty": 1,
+      "objective": "LO3.5",
+      "type": "single",
+      "stem": "Under Colorado's AI law as enacted in 2024, what makes an AI system 'high-risk'?",
+      "options": {
+        "A": "Its training data exceeds a size threshold",
+        "B": "It makes, or is a substantial factor in making, a consequential decision",
+        "C": "It is sold in Colorado",
+        "D": "It uses a neural network"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Colorado ties high-risk status to making or substantially influencing consequential decisions about consumers.",
+      "distractor_explanations": {
+        "A": "Data size is not the test.",
+        "C": "Sale location affects jurisdiction, not the definition.",
+        "D": "Technology is not the test."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "SB 24-205, 6-1-1701",
+        "source_register": ""
+      },
+      "verification_status": "VERIFY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-119",
+      "category": "US law",
+      "difficulty": 2,
+      "objective": "LO3.5",
+      "type": "multiple",
+      "stem": "Which areas of decision count as 'consequential decisions' under Colorado's 2024 AI law? (Select all that apply.)",
+      "options": {
+        "A": "Employment",
+        "B": "Housing",
+        "C": "Music recommendations",
+        "D": "Choice of office snacks"
+      },
+      "correct": [
+        "A",
+        "B"
+      ],
+      "explanation": "Consequential decisions include education, employment, financial or lending services, essential government services, health care, housing, insurance and legal services.",
+      "distractor_explanations": {
+        "C": "Entertainment recommendations are not listed.",
+        "D": "Trivial workplace choices are not listed."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "SB 24-205, 6-1-1701(3)",
+        "source_register": ""
+      },
+      "verification_status": "VERIFY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-120",
+      "category": "US law",
+      "difficulty": 2,
+      "objective": "LO3.5",
+      "type": "single",
+      "stem": "Colorado's AI law has been amended and delayed since 2024. What is the right approach when triaging a system today?",
+      "options": {
+        "A": "Ignore Colorado until the law settles",
+        "B": "Ask whether the system makes or substantially influences a consequential decision, then check the current statutory text for the specific duties",
+        "C": "Apply the 2024 text without checking",
+        "D": "Assume the EU AI Act covers Colorado"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The triage question is stable even when details change; specific duties must come from the current text.",
+      "distractor_explanations": {
+        "A": "Ignoring the law risks missing duties once they apply.",
+        "C": "The 2024 text may no longer be accurate.",
+        "D": "The EU AI Act does not govern Colorado law."
+      },
+      "source": {
+        "ref_id": "R-CO-ADMT",
+        "pinpoint": "Current text",
+        "source_register": ""
+      },
+      "verification_status": "VERIFY",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-121",
+      "category": "Risk classification",
+      "difficulty": 3,
+      "objective": "LO3.1",
+      "type": "single",
+      "stem": "Which is the correct order of gates in the Module 3 triage record?",
+      "options": {
+        "A": "Role, transparency, prohibited, AI system",
+        "B": "AI system? Prohibited? High-risk? Transparency? Other laws? Role? Result",
+        "C": "High-risk? AI system? Result",
+        "D": "Other laws? Result"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "First confirm it is an AI system, stop at prohibitions, then high-risk, transparency, other laws, role and the final result.",
+      "distractor_explanations": {
+        "A": "This order checks prohibitions too late.",
+        "C": "Skips prohibitions and transparency.",
+        "D": "Skips the AI Act gates."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Arts. 3, 5, 6, 50",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.1",
+      "sme_approved": false
     }
   ]
 }
