@@ -1,0 +1,55 @@
+# CLAUDE.md: read this first, every session
+
+This repository is the owner's portfolio of online certification and training businesses, run under the umbrella brand **Equality Consultation**. Work lives in `PORTFOLIO/`. The root `README.md` is the owner's GitHub profile: **never edit it.**
+
+**Memory protocol.** This file is the shared memory between sessions.
+1. At the start of a session, read this file and `PORTFOLIO/CHECKLIST.md`.
+2. Before acting on anything here, check Gmail (equalityconsultation@gmail.com) for replies on the open threads below.
+3. Whenever the owner makes a decision, add a dated line to the **Decision log** in the same turn, and update **Open threads** and the checklist.
+4. If the owner says something that conflicts with this file, the owner wins: update the file.
+
+## Standing rules (owner, all still in force)
+- **Claims:** we issue a **Certificate of Completion** only. Never say "certified", "accredited", "certification" or "approved by X" about our own courses. No partner or affiliation claims until a signed agreement exists.
+- **No fabrication:** anything not confirmed is marked UNVERIFIED, with a way to verify it. Primary sources come first. Every business has a `21_SOURCE_REGISTER.md`.
+- **Owner-only actions:** no payments, no signing, no applications submitted, no claiming approval, no deploying or going live, no buying the domain.
+- **Email:** don't send outreach or partner emails without the owner's go-ahead for that specific email. Drafts are fine. CAN-SPAM and TCPA apply: no cold texts or calls.
+- **Credentials:** keys go through `request_credential`, never chat. Treat the owner's personal details as private.
+- **Git:** develop on branch `claude/cool-archimedes-ef3kow`; no pull requests unless asked; no model names in commits or code.
+- **One business at a time:** finish one through to first revenue before going deep on the next (handoff rule; see checklist).
+- **Don't decide for the owner** things they haven't decided. Mark them "candidate" or "to confirm" instead (e.g. course topics).
+
+## Portfolio at a glance
+| # | Business | Folder | Status |
+|---|---|---|---|
+| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Course built (8 modules, 252 items). Partner talks: PECB (accredited) and DPCert (unaccredited) |
+| 02 | AMPP Corrosion & Coatings (merged #14) | `PORTFOLIO/02_AMPP_CORROSION` | Course built (8 modules, 127 items, Pilot). AMPP partner inquiry sent |
+| 03 | BICSI ICT Infrastructure | `PORTFOLIO/03_BICSI_ICT` | Research done; GO via BICSI CEC Provider Program. **No courses chosen yet** |
+| 04+ | ASTM, AEE, NEHA, … (handoff §3 numbering, 26 total) | — | Not started |
+
+Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. A program is added with one line in `PLATFORM/programs.json`. Tests: `cd PORTFOLIO/PLATFORM && python3 -m pytest -q`. Deploy guide: `PLATFORM/DEPLOY.md` (owner approval needed).
+
+## Decision log (newest last)
+- 2026-12-03 · #01: fully online, self-paced, auto-graded; no human grader; companies buy seats; certificate per learner; lean (no paid reviewers).
+- 2026-12-03 · Merge #1, #6 and #18 into business 01.
+- 2026-12-03 · Umbrella brand **Equality Consultation**, domain equalityconsultation.com (not bought). One shared platform for all programs. Cloudflare for domain/DNS/static site; Railway for the app.
+- 2026-12-03 · Main-site UI redesigned (owner asked for better UI).
+- 2026-12-03 · #02: merge #14 into it. Go ahead without expert review for now. Demand check approved. Build the course. Reach out to AMPP (sent).
+- 2026-12-03 · Pitch decks: approved, **lightly tailored per industry**, at least for the AI program. Build only after a prospect replies positively. (Tailoring the curriculum per sector was proposed; **to confirm**.)
+- 2026-12-03 · #03: **no courses decided.** The topic list in `03_BICSI_ICT/07_CURRICULUM.md` is candidates only.
+- 2026-12-03 · AI certification model: **our own course, on our platform; the PECB exam is the built-in final step**; PECB issues the accredited ISO/IEC 42001 certification. Our own exam can never carry the PECB name (ISO/IEC 17024).
+- 2026-12-03 · Trainer route (hire from PECB's network vs certify our own): **undecided.**
+- 2026-12-03 · CPD and IACET **rejected** (not specific or professional enough). Long-term own credential: **ANAB** (ASTM E2659 certificate program, later ISO/IEC 17024).
+- 2026-12-03 · Shared-memory setup: this file plus `PORTFOLIO/CHECKLIST.md`.
+
+## Open threads (who we're waiting on)
+| Thread | Status | Next action |
+|---|---|---|
+| **PECB**: Albert Prelvukaj, noram@pecb.com, Team Leader North America | 10 follow-up questions sent 2026-12-03. Zoom offered 11:30–14:00 ET on **Dec 8, 9 or 10** | Owner accepts the invite. Prepare call notes. **Key question:** can partners use their own course material with the PECB exam, and can we register or deep-link learners from our platform? PECB is closed Dec 25 – Jan 10 |
+| **DPCert**: cert@dpcert.org | Replied 2026-12-03: application must come from an own-domain email; instructors must hold each credential they teach; USD 1,000/yr incl. 20 vouchers. **Unaccredited** | Blocked on domain + mailbox. Signature links pmcert.org: verify before paying |
+| **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03; ticket acknowledged (72 business hours) | Scheduled check 2026-12-10. Record answers in `02_…/04_` and `21_` |
+| **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions **drafted in Gmail, not sent** (names no course topics) | Owner says send / don't send |
+| **IAPP AIGP** | Not contacted. Whether AIGP is ANAB-accredited is UNVERIFIED | Check before using it in marketing |
+
+## Where things are written
+- Each business: 22 files `01_…`–`22_…`. Owner decisions sit in `01_BUSINESS_OVERVIEW.md` §0. Partner and authority facts are in `04_AUTHORIZATION_AND_ACCREDITATION.md` and `21_SOURCE_REGISTER.md`. Gates are in `19_LAUNCH_CHECKLIST.md`.
+- Everything still to do, across all businesses: `PORTFOLIO/CHECKLIST.md`.
