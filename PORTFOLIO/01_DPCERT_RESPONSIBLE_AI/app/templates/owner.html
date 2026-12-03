@@ -19,7 +19,7 @@
   {% if created %}
   <div class="card raised stack" style="--gap:10px;margin-bottom:20px;border-color:var(--accent)">
     <div class="cluster"><span class="pill good">Created</span><h2 style="font-size:20px">{{ created.name }}</h2></div>
-    <p class="muted">{{ created.seats }} seats. Send this admin sign-in link to <b>{{ created.admin_email }}</b>. Anyone with it can manage this company.</p>
+    <p class="muted">{{ created.seats }} seats. {% if created.emailed %}We've emailed the admin link to <b>{{ created.admin_email }}</b>. A copy is below.{% else %}Email sending is off: send this admin link to <b>{{ created.admin_email }}</b> yourself.{% endif %} Anyone with it can manage this company.</p>
     <div class="link-box"><code>{{ created.link }}</code><button class="btn sm" type="button" data-copy="{{ created.link }}">{{ icon('copy') }} Copy</button></div>
   </div>
   {% endif %}

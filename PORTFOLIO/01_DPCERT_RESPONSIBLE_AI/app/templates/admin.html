@@ -6,6 +6,7 @@
   <div class="stack" style="--gap:4px"><div class="eyebrow">Company admin</div><h1 style="font-size:clamp(26px,3vw,34px)">{{ co.name }}</h1></div>
   <div class="cluster" style="--gap:8px"><a class="btn secondary sm" href="/admin/report.csv">{{ icon('download') }} Completion report (CSV)</a></div>
 </div>
+{% if not email_on %}<div class="notice" style="margin-bottom:18px">{{ icon('info') }}<span>Automatic emails are not switched on yet. Use <b>Copy link</b> and send each person their link yourself.</span></div>{% endif %}
 {% if flash %}<div class="notice info" style="margin-bottom:18px">{{ icon('check') }}<span>{{ flash }}</span></div>{% endif %}
 <div class="kpis" style="margin-bottom:24px">
   <div class="card stat"><div class="k">Seats used</div><div class="v">{{ used }}<span class="muted" style="font-size:18px">/{{ co.seats }}</span></div><div class="bar" style="margin-top:10px"><i style="--v:{{ (used / co.seats * 100) if co.seats else 0 }}%"></i></div></div>
@@ -31,7 +32,10 @@
             <td><div class="person"><span class="avatar">{{ r.name|initials }}</span><div><b>{{ r.name }}</b><span>{{ r.email }}</span></div></div></td>
             <td class="prog-cell"><span class="mono" style="font-size:12.5px">{{ r.passed }}/8 modules{% if r.final %} · final {{ r.final }}%{% endif %}</span><div class="bar"><i style="--v:{{ r.passed / 8 * 100 }}%"></i></div></td>
             <td>{% if r.cert %}<span class="pill good">Certified {{ r.cert_date }}</span>{% elif r.passed %}<span class="pill accent">In progress</span>{% elif r.signed_in %}<span class="pill">Signed in</span>{% else %}<span class="pill warn">Invited</span>{% endif %}</td>
-            <td><button class="btn ghost sm" type="button" data-copy="{{ r.link }}" data-copied="Sign-in link for {{ r.name }} copied" title="{{ r.link }}">{{ icon('copy') }} Copy link</button></td>
+            <td><div class="cluster" style="--gap:4px;flex-wrap:nowrap">
+              <button class="btn ghost sm" type="button" data-copy="{{ r.link }}" data-copied="Sign-in link for {{ r.name }} copied" title="Copy sign-in link">{{ icon('copy') }}<span class="sr-only">Copy link for {{ r.name }}</span></button>
+              {% if email_on %}<form method="post" action="/admin/learners/{{ r.id }}/invite"><button class="btn ghost sm" title="{% if r.invite %}Last emailed {{ r.invite.at[:10] }} ({{ r.invite.status }}){% else %}Send invite email{% endif %}">{{ icon('mail') }}<span class="sr-only">Resend invite to {{ r.name }}</span></button></form>{% endif %}
+            </div>{% if r.invite and r.invite.status == 'failed' %}<span class="pill bad" style="margin-top:4px">Email failed</span>{% endif %}</td>
           </tr>
         {% endfor %}
         </tbody>
@@ -46,7 +50,7 @@
     {% if used >= co.seats %}
       <div class="notice">{{ icon('info') }}<span>All {{ co.seats }} seats are used. Email <a href="mailto:{{ CONTACT }}?subject=More%20seats%20for%20{{ co.name|urlencode }}">{{ CONTACT }}</a> to add more.</span></div>
     {% else %}
-    <p class="muted" style="font-size:14px">{{ co.seats - used }} seat{{ 's' if co.seats - used != 1 }} left. Each person gets a personal sign-in link. Copy it from the table and send it to them.</p>
+    <p class="muted" style="font-size:14px">{{ co.seats - used }} seat{{ 's' if co.seats - used != 1 }} left. {% if email_on %}Each person is emailed their own sign-in link automatically.{% else %}Each person gets a personal sign-in link. Copy it from the table and send it to them.{% endif %}</p>
     <div class="tabs" role="tablist">
       <button type="button" role="tab" aria-selected="true" aria-controls="tab-one">One person</button>
       <button type="button" role="tab" aria-selected="false" aria-controls="tab-bulk">Paste a list</button>

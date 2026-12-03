@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>{{ subject }}</title></head>
+<body style="margin:0;padding:0;background:#f3f5f2;font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;color:#0c1a24">
+<div style="display:none;max-height:0;overflow:hidden">{{ preheader }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f5f2;padding:32px 12px"><tr><td align="center">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px">
+<tr><td style="padding:0 4px 18px"><table role="presentation" cellpadding="0" cellspacing="0"><tr>
+<td style="background:#0b6e5b;border-radius:8px;width:28px;height:28px;text-align:center;color:#fff;font-weight:700;font-size:15px;line-height:28px">&#10003;</td>
+<td style="padding-left:10px;font-weight:700;font-size:16px;color:#0c1a24">Governed AI Academy</td></tr></table></td></tr>
+<tr><td style="background:#ffffff;border:1px solid #dbe2de;border-radius:14px;padding:32px 30px">
+{% block content %}{% endblock %}
+</td></tr>
+<tr><td style="padding:18px 6px;font-size:12px;line-height:1.6;color:#5b6b72">
+{% block footer %}{% endblock %}
+You received this because your organisation enrolled you in Governed AI Academy training. Questions? Reply to this email or write to {{ CONTACT }}.
+{% if POSTAL_ADDRESS %}<br>Governed AI Academy · {{ POSTAL_ADDRESS }}{% endif %}
+</td></tr>
+</table></td></tr></table></body></html>

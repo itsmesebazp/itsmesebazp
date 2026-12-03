@@ -86,6 +86,39 @@ class Platform(unittest.TestCase):
         self.assertIn("Not passed yet", r.text)
         self.assertIn("Not yet", lr.get("/learn/certificate").text)
 
+    def test_email_signin_and_invites(self):
+        c = TestClient(main.app)
+        r = c.post("/owner/companies", data={"key": "owner-test", "name": "Mail Co", "admin_email": "boss@mail.co", "seats": 3})
+        admin = TestClient(main.app); admin.get(re.search(r"/login/[\w-]+", r.text).group(0))
+        admin.post("/admin/learners", data={"name": "Eve Mail", "email": "eve@mail.co"})
+        con = main.db()
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM outbox WHERE to_email='eve@mail.co' AND kind='invite'").fetchone()[0], 1)
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM outbox WHERE to_email='boss@mail.co' AND kind='admin_invite'").fetchone()[0], 1)
+        lid = con.execute("SELECT id FROM learners WHERE email='eve@mail.co'").fetchone()[0]
+        admin.post(f"/admin/learners/{lid}/invite")
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM outbox WHERE to_email='eve@mail.co' AND kind='invite'").fetchone()[0], 2)
+        # sign-in page: same answer for unknown emails, one-time link for known ones
+        u = TestClient(main.app)
+        self.assertIn("Check your email", u.post("/signin", data={"email": "nobody@nowhere.co"}).text)
+        self.assertIn("Check your email", u.post("/signin", data={"email": "EVE@mail.co"}).text)
+        tok = con.execute("SELECT token FROM login_links WHERE email='eve@mail.co' ORDER BY created_at DESC").fetchone()[0]
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM outbox WHERE to_email='nobody@nowhere.co'").fetchone()[0], 0)
+        r = u.get(f"/signin/{tok}")
+        self.assertIn("Eve Mail", r.text)  # landed on the learner dashboard
+        self.assertEqual(TestClient(main.app).get(f"/signin/{tok}").status_code, 400)  # one-time
+        for _ in range(4):
+            u.post("/signin", data={"email": "eve@mail.co"})
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM outbox WHERE to_email='eve@mail.co' AND kind='signin'").fetchone()[0], 3)
+
+    def test_mailer_provider(self):
+        from unittest import mock
+        from app import mailer
+        with mock.patch.dict(os.environ, {"EMAIL_PROVIDER": "resend", "EMAIL_API_KEY": "k", "EMAIL_FROM": "A <a@x.co>"}), \
+                mock.patch.object(mailer, "_post", return_value={"id": "abc"}) as post:
+            self.assertEqual(mailer.send(main.db, "t@x.co", "test", "S", "<p>h</p>", "h"), "sent")
+            self.assertEqual(post.call_args[0][0], "https://api.resend.com/emails")
+        self.assertEqual(mailer.send(main.db, "t@x.co", "test", "S", "<p>h</p>", "h"), "logged")
+
 
 if __name__ == "__main__":
     unittest.main()

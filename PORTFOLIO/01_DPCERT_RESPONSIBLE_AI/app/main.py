@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import html
 import hmac
 import io
 import json
@@ -35,7 +36,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlencode
 
-from fastapi import FastAPI, Form, HTTPException, Request
+from fastapi import BackgroundTasks, FastAPI, Form, HTTPException, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
@@ -43,6 +44,8 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 
 import qrcode
 import qrcode.image.svg
+
+from . import mailer
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -68,7 +71,10 @@ CREATE TABLE IF NOT EXISTS final_attempts(id INTEGER PRIMARY KEY, learner_id INT
 CREATE TABLE IF NOT EXISTS certificates(cert_id TEXT PRIMARY KEY, learner_id INTEGER UNIQUE, payload TEXT NOT NULL,
   signature TEXT NOT NULL, issued_at TEXT NOT NULL, revoked_at TEXT);
 CREATE TABLE IF NOT EXISTS audit_log(id INTEGER PRIMARY KEY, at TEXT, actor TEXT, action TEXT, detail TEXT);
+CREATE TABLE IF NOT EXISTS login_links(token TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_id INTEGER NOT NULL,
+  email TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used_at TEXT);
 """
+SCHEMA += mailer.OUTBOX_SCHEMA
 
 
 def now() -> str:
@@ -92,6 +98,8 @@ def base_url() -> str:
 
 APP_DIR = Path(__file__).resolve().parent
 CONTACT = os.environ.get("CONTACT_EMAIL", "equalityconsultation@gmail.com")
+POSTAL_ADDRESS = os.environ.get("POSTAL_ADDRESS", "")
+SIGNIN_MINUTES = 30
 COURSE_TITLE = "AI Governance Practitioner"
 
 app = FastAPI(title="Governed AI Academy", docs_url=None, redoc_url=None, openapi_url=None)
@@ -157,12 +165,37 @@ def _longdate(iso: str) -> str:
 
 
 templates.env.globals.update(ICONS=ICONS, SEAL_POINTS=_seal_points(), ASSET_V=_asset_version(), CONTACT=CONTACT,
+                             POSTAL_ADDRESS=POSTAL_ADDRESS,
                              COURSE_VERSION=COURSE_VERSION)
 templates.env.filters.update(initials=_initials, longdate=_longdate)
 
 
 def render(request: Request, name: str, status_code: int = 200, **ctx):
     return templates.TemplateResponse(request, name, ctx, status_code=status_code)
+
+
+# ------------------------------------------------------------------ email
+def _email(to, kind, subject, template, ref="", **ctx):
+    ctx.update(subject=subject, base=base_url(), module_count=len(MODULES))
+    html_ = templates.get_template(f"email/{template}.html").render(**ctx)
+    text = re.sub(r"[ \t]+", " ", re.sub(r"<[^>]+>", " ", re.sub(r'<a href="([^"]+)"[^>]*>[^<]*</a>', r"\1", html_)))
+    text = "\n".join(line.strip() for line in text.splitlines() if line.strip() and not line.strip().startswith(("{", "<!")))
+    text = html.unescape(text)
+    return lambda: mailer.send(db, to, kind, subject, html_, text, ref)
+
+
+def invite_learner(bg: BackgroundTasks, learner, company_name):
+    bg.add_task(_email(learner["email"], "invite", f"{company_name} enrolled you in AI Governance Practitioner",
+                       "invite_learner", ref=f"learner:{learner['id']}", name=learner["name"].split()[0],
+                       company=company_name, email=learner["email"], link=f"{base_url()}/login/{learner['token']}",
+                       preheader="Your personal link to start the course."))
+
+
+def invite_admin(bg: BackgroundTasks, company):
+    bg.add_task(_email(company["admin_email"], "admin_invite", f"Your team dashboard for {company['name']}",
+                       "invite_admin", ref=f"company:{company['id']}", company=company["name"], seats=company["seats"],
+                       email=company["admin_email"], link=f"{base_url()}/login/{company['admin_token']}",
+                       preheader="Add your team and track their progress."))
 
 
 # ------------------------------------------------------------------ course content prep
@@ -272,13 +305,54 @@ def home(request: Request):
 
 @app.get("/signin", response_class=HTMLResponse)
 def signin(request: Request):
-    return render(request, "message.html", heading="Sign in with your personal link", badge="mail",
-                  eyebrow="Sign in",
-                  body="There are no passwords. Your company admin sends you a personal sign-in link. Open it on "
-                       "this device and you'll stay signed in. Lost your link? Ask your admin to copy it again "
-                       "from their dashboard.",
-                  cta_href=f"mailto:{CONTACT}?subject=Sign-in%20help", cta_label="Contact support",
-                  alt_href="/", alt_label="Home")
+    return render(request, "signin.html", sent=False)
+
+
+@app.post("/signin", response_class=HTMLResponse)
+def signin_request(request: Request, bg: BackgroundTasks, email: str = Form(...)):
+    email = email.strip().lower()
+    con = db()
+    recent = con.execute("SELECT COUNT(*) FROM outbox WHERE to_email=? AND kind='signin' AND at>?",
+                         (email, datetime.fromtimestamp(datetime.now(timezone.utc).timestamp() - 15 * 60,
+                                                        timezone.utc).isoformat(timespec="seconds"))).fetchone()[0]
+    accounts = []
+    if EMAIL_RE.match(email) and recent < 3:
+        found = [("learner", r["id"], f"Course: {r['cname']}", "Sign in to your course") for r in con.execute(
+            "SELECT l.id, c.name cname FROM learners l JOIN companies c ON c.id=l.company_id WHERE l.email=?", (email,))]
+        found += [("admin", r["id"], f"Team dashboard: {r['name']}", "Open team dashboard") for r in con.execute(
+            "SELECT id, name FROM companies WHERE admin_email=?", (email,))]
+        expires = datetime.fromtimestamp(datetime.now(timezone.utc).timestamp() + SIGNIN_MINUTES * 60, timezone.utc)
+        for kind, sid, label, cta in found:
+            tok = secrets.token_urlsafe(32)
+            con.execute("INSERT INTO login_links VALUES (?,?,?,?,?,?,NULL)",
+                        (tok, kind, sid, email, now(), expires.isoformat(timespec="seconds")))
+            accounts.append(dict(label=label, cta=cta, url=f"{base_url()}/signin/{tok}"))
+        con.commit()
+    if accounts:
+        bg.add_task(_email(email, "signin", "Your Governed AI Academy sign-in link", "signin", minutes=SIGNIN_MINUTES,
+                           accounts=accounts, preheader=f"Your link works once and expires in {SIGNIN_MINUTES} minutes."))
+    # Same answer whether or not the address is registered, so the form can't be used to discover accounts.
+    return render(request, "signin.html", sent=True, email=email)
+
+
+@app.get("/signin/{token}")
+def signin_link(request: Request, token: str):
+    con = db()
+    row = con.execute("SELECT * FROM login_links WHERE token=?", (token,)).fetchone()
+    if not row or row["used_at"] or row["expires_at"] < now():
+        return render(request, "message.html", status_code=400, heading="This sign-in link has expired",
+                      badge="clock", tone="bad", eyebrow="Sign in",
+                      body=f"Sign-in links work once and expire after {SIGNIN_MINUTES} minutes. Request a new one.",
+                      cta_href="/signin", cta_label="Get a new link")
+    if row["kind"] == "learner":
+        target = con.execute("SELECT token FROM learners WHERE id=?", (row["subject_id"],)).fetchone()
+    else:
+        target = con.execute("SELECT admin_token AS token FROM companies WHERE id=?", (row["subject_id"],)).fetchone()
+    if not target:
+        raise HTTPException(404, "This account no longer exists.")
+    con.execute("UPDATE login_links SET used_at=? WHERE token=?", (now(), token))
+    con.commit()
+    return login(target["token"])
 
 
 @app.get("/login/{token}")
@@ -312,7 +386,8 @@ def owner_page(request: Request, created=None):
         certified = con.execute("SELECT COUNT(*) FROM certificates ce JOIN learners l ON l.id=ce.learner_id "
                                 "WHERE l.company_id=? AND ce.revoked_at IS NULL", (c["id"],)).fetchone()[0]
         companies.append(dict(c, used=used, certified=certified, link=f"{base_url()}/login/{c['admin_token']}"))
-    return render(request, "owner.html", authed=True, companies=companies, created=created)
+    return render(request, "owner.html", authed=True, companies=companies, created=created,
+                  email_on=mailer.enabled())
 
 
 @app.get("/owner", response_class=HTMLResponse)
@@ -343,7 +418,7 @@ def owner_logout():
 
 
 @app.post("/owner/companies", response_class=HTMLResponse)
-def owner_create(request: Request, name: str = Form(...), admin_email: str = Form(...), seats: int = Form(...),
+def owner_create(request: Request, bg: BackgroundTasks, name: str = Form(...), admin_email: str = Form(...), seats: int = Form(...),
                  key: str = Form("")):
     if not (owner_session(request) or owner_ok(key)):
         raise HTTPException(403, "Wrong owner key.")
@@ -355,8 +430,10 @@ def owner_create(request: Request, name: str = Form(...), admin_email: str = For
                 (name.strip(), seats, admin_email.strip().lower(), tok, now()))
     audit(con, "owner", "create_company", f"{name} seats={seats}")
     con.commit()
+    company = con.execute("SELECT * FROM companies WHERE admin_token=?", (tok,)).fetchone()
+    invite_admin(bg, company)
     created = dict(name=name.strip(), seats=seats, admin_email=admin_email.strip().lower(),
-                   link=f"{base_url()}/login/{tok}")
+                   link=f"{base_url()}/login/{tok}", emailed=mailer.enabled())
     return _with_owner_cookie(owner_page(request, created))
 
 
@@ -382,7 +459,7 @@ def learner_ctx(con, lr, current_key):
 
 # ------------------------------------------------------------------ company admin
 @app.get("/admin", response_class=HTMLResponse)
-def admin(request: Request, added: int | None = None, skipped: int | None = None):
+def admin(request: Request, added: int | None = None, skipped: int | None = None, resent: int | None = None):
     co = need(request, "admin")
     con = db()
     rows, finals = [], []
@@ -390,7 +467,9 @@ def admin(request: Request, added: int | None = None, skipped: int | None = None
         passed, fin, cert = learner_status(con, r["id"])
         if fin:
             finals.append(fin["score"])
-        rows.append(dict(name=r["name"], email=r["email"], passed=len(passed), signed_in=bool(r["first_login_at"]),
+        inv = con.execute("SELECT at, status FROM outbox WHERE ref=? AND kind='invite' ORDER BY id DESC LIMIT 1",
+                          (f"learner:{r['id']}",)).fetchone()
+        rows.append(dict(id=r["id"], invite=dict(inv) if inv else None, name=r["name"], email=r["email"], passed=len(passed), signed_in=bool(r["first_login_at"]),
                          final=round(fin["score"] * 100) if fin else None, cert=bool(cert),
                          cert_date=date.fromisoformat(cert["issued_at"][:10]).strftime("%-d %b %Y") if cert else "",
                          link=f"{base_url()}/login/{r['token']}"))
@@ -402,31 +481,36 @@ def admin(request: Request, added: int | None = None, skipped: int | None = None
     flash = None
     if added is not None:
         flash = f"Added {added} learner{'s' if added != 1 else ''}."
+        if added and mailer.enabled():
+            flash += " Each one has been emailed their sign-in link."
         if skipped:
             flash += f" Skipped {skipped} line{'s' if skipped != 1 else ''} (duplicate, invalid, or no seats left)."
-    return render(request, "admin.html", role="admin", co=co, rows=rows, used=used, k=k, flash=flash,
+    if resent:
+        flash = "Invite sent again." if mailer.enabled() else "Email sending is off, so nothing was sent. Copy the link instead."
+    return render(request, "admin.html", role="admin", email_on=mailer.enabled(), co=co, rows=rows, used=used, k=k, flash=flash,
                   user_name=co["name"], user_sub="Company admin", home_href="/admin")
 
 
 EMAIL_RE = re.compile(r"^[^@\s,<>]+@[^@\s,<>]+\.[^@\s,<>]+$")
 
 
-def _add_learner(con, co, name, email) -> bool:
+def _add_learner(con, co, name, email):
+    """Insert a learner. Returns the new row, or None if invalid or a duplicate."""
     email = email.strip().lower()
     name = name.strip()
     if not name or not EMAIL_RE.match(email):
-        return False
+        return None
     try:
-        con.execute("INSERT INTO learners(company_id, email, name, token, created_at) VALUES (?,?,?,?,?)",
+        cur = con.execute("INSERT INTO learners(company_id, email, name, token, created_at) VALUES (?,?,?,?,?)",
                     (co["id"], email, name, secrets.token_urlsafe(32), now()))
     except sqlite3.IntegrityError:
-        return False
+        return None
     audit(con, f"admin:{co['id']}", "add_learner", email)
-    return True
+    return con.execute("SELECT * FROM learners WHERE id=?", (cur.lastrowid,)).fetchone()
 
 
 @app.post("/admin/learners")
-def admin_add(request: Request, name: str = Form(...), email: str = Form(...)):
+def admin_add(request: Request, bg: BackgroundTasks, name: str = Form(...), email: str = Form(...)):
     co = need(request, "admin")
     con = db()
     used = con.execute("SELECT COUNT(*) FROM learners WHERE company_id=?", (co["id"],)).fetchone()[0]
@@ -434,30 +518,47 @@ def admin_add(request: Request, name: str = Form(...), email: str = Form(...)):
         raise HTTPException(400, "All seats are used.")
     if not EMAIL_RE.match(email.strip()):
         raise HTTPException(400, "That email address doesn't look right.")
-    if not _add_learner(con, co, name, email):
+    row = _add_learner(con, co, name, email)
+    if not row:
         raise HTTPException(400, "That email is already a learner in your company.")
     con.commit()
+    invite_learner(bg, row, co["name"])
     return RedirectResponse("/admin?added=1", status_code=303)
 
 
 @app.post("/admin/learners/bulk")
-def admin_add_bulk(request: Request, lines: str = Form(...)):
+def admin_add_bulk(request: Request, bg: BackgroundTasks, lines: str = Form(...)):
     co = need(request, "admin")
     con = db()
     used = con.execute("SELECT COUNT(*) FROM learners WHERE company_id=?", (co["id"],)).fetchone()[0]
     added = skipped = 0
+    new_rows = []
     for line in lines.splitlines():
         line = line.strip()
         if not line:
             continue
         m = re.match(r"^(.*?)[\s,;\t]*<?([^\s,;<>]+@[^\s,;<>]+)>?$", line)
-        if not m or used >= co["seats"] or not _add_learner(con, co, m.group(1).strip(" ,;\t\"'"), m.group(2)):
+        row = None if not m or used >= co["seats"] else _add_learner(con, co, m.group(1).strip(" ,;\t\"'"), m.group(2))
+        if not row:
             skipped += 1
             continue
+        new_rows.append(row)
         added += 1
         used += 1
     con.commit()
+    for row in new_rows:
+        invite_learner(bg, row, co["name"])
     return RedirectResponse(f"/admin?{urlencode(dict(added=added, skipped=skipped))}", status_code=303)
+
+
+@app.post("/admin/learners/{lid}/invite")
+def admin_resend(request: Request, bg: BackgroundTasks, lid: int):
+    co = need(request, "admin")
+    row = db().execute("SELECT * FROM learners WHERE id=? AND company_id=?", (lid, co["id"])).fetchone()
+    if not row:
+        raise HTTPException(404, "No such learner.")
+    invite_learner(bg, row, co["name"])
+    return RedirectResponse("/admin?resent=1", status_code=303)
 
 
 @app.get("/admin/report.csv")
