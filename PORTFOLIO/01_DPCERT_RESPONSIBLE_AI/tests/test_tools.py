@@ -33,8 +33,8 @@ class QuestionBank(unittest.TestCase):
     def test_scoring_identifies_weakness(self):
         items = qbank.load()
         answers = {i["id"]: i["correct"] for i in items}
-        bad = next(i for i in items if i["objective"] == "LO3.2")
-        answers[bad["id"]] = [k for k in bad["options"] if k not in bad["correct"]][:1]
+        for bad in (i for i in items if i["objective"] == "LO3.2"):
+            answers[bad["id"]] = [k for k in bad["options"] if k not in bad["correct"]][:1]
         r = qbank.score(items, answers)
         self.assertIn("LO3.2", r["weak_objectives"])
         self.assertIn("do not predict or guarantee", r["disclaimer"])
