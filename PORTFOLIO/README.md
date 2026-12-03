@@ -1,5 +1,7 @@
 # Certification & Training Business Portfolio
 
+**Build order:** the AI governance business (01) is first. The other opportunities follow one at a time: 26 in the handoff, minus #6 and #18 merged into 01, leaves 23 more businesses to research and decide on.
+
 Opportunities are worked one at a time. An opportunity is "complete" when its folder holds the full 22-part package and a documented go/no-go.
 
 | # | Opportunity | Status | Decision |
