@@ -1473,9 +1473,9 @@
       "source": {
         "ref_id": "ISO 8501-1",
         "pinpoint": "Equivalents",
-        "source_register": ""
+        "source_register": "Graco 'Surface preparation standards explained'; Dustless Blasting prep-levels chart (SP 6 ↔ Sa 2)"
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
       "version": "1.0",
       "sme_approved": false
@@ -2095,9 +2095,9 @@
       "source": {
         "ref_id": "ISO 8502-4",
         "pinpoint": "3 °C rule",
-        "source_register": ""
+        "source_register": "ISO 8502-4 (1993 and 2017) default: surface ≥ 3 °C above dew point unless agreed otherwise (iso.org catalogue + iteh sample)"
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
       "version": "1.0",
       "sme_approved": false
@@ -2599,9 +2599,9 @@
       "source": {
         "ref_id": "SSPC-PA 2",
         "pinpoint": "Frequency",
-        "source_register": ""
+        "source_register": "SSPC-PA 2 summaries: 3 areas in first 1,000 ft² + 1 per additional 1,000 ft² or portion"
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
       "version": "1.0",
       "sme_approved": false
@@ -2627,9 +2627,9 @@
       "source": {
         "ref_id": "SSPC-PA 2, App. 1",
         "pinpoint": "Level 3",
-        "source_register": ""
+        "source_register": "BlastOne 'SSPC-PA 2 allowances' poster: spot 80% of min / 120% of max (level 3)"
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
       "version": "1.0",
       "sme_approved": false
@@ -2655,9 +2655,9 @@
       "source": {
         "ref_id": "SSPC-PA 2, App. 1",
         "pinpoint": "Worked example",
-        "source_register": ""
+        "source_register": "As PCC-P1-093"
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
       "version": "1.0",
       "sme_approved": false
@@ -2683,9 +2683,9 @@
       "source": {
         "ref_id": "SSPC-PA 2, App. 1",
         "pinpoint": "Worked example",
-        "source_register": ""
+        "source_register": "As PCC-P1-093"
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
       "version": "1.0",
       "sme_approved": false
@@ -2793,11 +2793,11 @@
       "explanation": "Low-voltage wet sponge testing suits thinner films; high voltage is used for thicker films.",
       "distractor_explanations": {},
       "source": {
-        "ref_id": "NACE SP0188",
+        "ref_id": "ASTM D5162 / NACE SP0188",
         "pinpoint": "Method selection",
-        "source_register": ""
+        "source_register": "ASTM D5162: low-voltage wet sponge generally for films up to 0.5 mm (20 mil)"
       },
-      "verification_status": "VERIFY",
+      "verification_status": "VERIFIED-SECONDARY",
       "last_reviewed": "2026-12-03",
       "version": "1.0",
       "sme_approved": false
@@ -3589,6 +3589,949 @@
       "source": {
         "ref_id": "Inspector ethics",
         "pinpoint": "Principles",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-128",
+      "category": "Corrosion basics",
+      "difficulty": 1,
+      "objective": "LO1.2",
+      "type": "single",
+      "stem": "Rust spread fairly evenly over a whole uncoated steel surface, with roughly even metal loss, is:",
+      "options": {
+        "A": "Uniform (general) corrosion",
+        "B": "Pitting corrosion",
+        "C": "Crevice corrosion",
+        "D": "Galvanic corrosion"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Uniform corrosion removes metal at a similar rate across the surface, so remaining thickness can be estimated and allowed for.",
+      "distractor_explanations": {
+        "B": "Pitting is localised and deep, not even.",
+        "D": "Galvanic corrosion needs two different metals in contact."
+      },
+      "source": {
+        "ref_id": "Corrosion fundamentals",
+        "pinpoint": "Forms of corrosion",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-129",
+      "category": "Corrosion basics",
+      "difficulty": 1,
+      "objective": "LO1.3",
+      "type": "single",
+      "stem": "A sacrificial-anode cathodic protection system protects a steel structure by:",
+      "options": {
+        "A": "Connecting a more active metal, such as zinc, aluminium or magnesium, that corrodes instead of the steel",
+        "B": "Painting the steel with a thicker barrier coat",
+        "C": "Heating the steel above the dew point",
+        "D": "Connecting a more noble metal, such as copper, to the steel"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The more active metal becomes the anode and corrodes, so the steel becomes the cathode and is protected.",
+      "distractor_explanations": {
+        "D": "A more noble metal would make the steel the anode and speed up its corrosion."
+      },
+      "source": {
+        "ref_id": "Corrosion fundamentals",
+        "pinpoint": "Cathodic protection",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-130",
+      "category": "Coating systems",
+      "difficulty": 1,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "Which coating component mainly provides colour and hiding, and in some primers corrosion inhibition?",
+      "options": {
+        "A": "Pigment",
+        "B": "Solvent",
+        "C": "Binder (resin)",
+        "D": "Thinner"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Pigments give colour, opacity and, in primers such as zinc-rich, active protection. The binder forms the film; solvent and thinner evaporate.",
+      "distractor_explanations": {
+        "C": "The binder forms the film and controls most properties, but colour comes from pigment."
+      },
+      "source": {
+        "ref_id": "Coating fundamentals",
+        "pinpoint": "Components",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-131",
+      "category": "Coating systems",
+      "difficulty": 2,
+      "objective": "LO2.1",
+      "type": "single",
+      "stem": "Why is a polyurethane often chosen as the topcoat over an epoxy intermediate on exposed steel?",
+      "options": {
+        "A": "It keeps its gloss and colour much better in sunlight",
+        "B": "It cures without any air",
+        "C": "It bonds directly to rusty steel",
+        "D": "It is the only coating that resists water"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Aliphatic polyurethanes resist UV, whereas epoxies chalk and fade in sunlight. The epoxy beneath provides the barrier.",
+      "distractor_explanations": {
+        "D": "Epoxies resist water very well; their weakness is UV."
+      },
+      "source": {
+        "ref_id": "Coating fundamentals",
+        "pinpoint": "Generic types",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-132",
+      "category": "Coating systems",
+      "difficulty": 1,
+      "objective": "LO2.2",
+      "type": "single",
+      "stem": "A conventional alkyd enamel dries and cures mainly by:",
+      "options": {
+        "A": "Reacting with oxygen from the air",
+        "B": "Reacting with a separate curing agent mixed on site",
+        "C": "Absorbing moisture from the air",
+        "D": "Being heated in an oven"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Alkyds cure by oxidation: the drying oils in the resin cross-link with oxygen from the air after the solvent evaporates.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Coating fundamentals",
+        "pinpoint": "Cure mechanisms",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-133",
+      "category": "Coating systems",
+      "difficulty": 1,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "A container of base component is past the shelf life printed on its label. What should the inspector do?",
+      "options": {
+        "A": "Not accept its use unless the manufacturer gives a written extension or retest result, and record it",
+        "B": "Allow it if it looks normal when stirred",
+        "C": "Allow it if the painter adds extra thinner",
+        "D": "Allow it if it is mixed with fresh material"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Expired material may not cure or perform as stated. Only the manufacturer can extend shelf life, and that should be documented.",
+      "distractor_explanations": {
+        "B": "Appearance does not show whether the material will cure properly."
+      },
+      "source": {
+        "ref_id": "Product data sheet",
+        "pinpoint": "Shelf life",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-134",
+      "category": "Coating systems",
+      "difficulty": 2,
+      "objective": "LO2.3",
+      "type": "single",
+      "stem": "A painter mixes half a kit of a two-component epoxy by estimating the amounts by eye. Why is this a problem?",
+      "options": {
+        "A": "The mix ratio may be wrong, so the film may not cure fully or perform as specified",
+        "B": "Half kits always cure faster",
+        "C": "It only affects the colour",
+        "D": "It is not a problem if the induction time is followed"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Two-component coatings cure by a chemical reaction at a set ratio. Mix full kits or measure parts exactly as the PDS states.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Product data sheet",
+        "pinpoint": "Mixing",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-135",
+      "category": "Inspector role",
+      "difficulty": 1,
+      "objective": "LO3.1",
+      "type": "single",
+      "stem": "The coating inspector's core job is to:",
+      "options": {
+        "A": "Observe, measure, record and report whether the work conforms to the specification",
+        "B": "Direct the contractor's crew and choose their methods",
+        "C": "Rewrite the specification when it seems wrong",
+        "D": "Approve changes to the coating system"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The inspector checks conformance and reports it. Directing the work belongs to the contractor; changing the specification belongs to the owner or engineer.",
+      "distractor_explanations": {
+        "D": "Only the owner or their engineer can approve changes."
+      },
+      "source": {
+        "ref_id": "Inspector role",
+        "pinpoint": "Duties",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-136",
+      "category": "Inspector role",
+      "difficulty": 2,
+      "objective": "LO3.2",
+      "type": "single",
+      "stem": "How does a witness point differ from a hold point?",
+      "options": {
+        "A": "Work may continue at a witness point if the inspector was notified but does not attend; at a hold point it may not",
+        "B": "A witness point needs written owner approval; a hold point does not",
+        "C": "There is no difference",
+        "D": "A witness point applies only to safety checks"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A hold point stops work until it is released. A witness point gives the inspector the chance to attend but does not stop the work.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Inspection and test plans",
+        "pinpoint": "Hold and witness points",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-137",
+      "category": "Inspector role",
+      "difficulty": 1,
+      "objective": "LO3.3",
+      "type": "multiple",
+      "stem": "For each inspection activity, what should an ITP state? (Select all that apply.)",
+      "options": {
+        "A": "The reference standard or specification clause",
+        "B": "The acceptance criteria",
+        "C": "How often it is checked",
+        "D": "The inspector's personal preference"
+      },
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "An ITP ties each activity to its reference, acceptance criteria, frequency and responsible party. Personal preferences don't belong in it.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Inspection and test plans",
+        "pinpoint": "ITP content",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-138",
+      "category": "Inspector role",
+      "difficulty": 2,
+      "objective": "LO3.4",
+      "type": "single",
+      "stem": "A contract lists an 'order of precedence' for its documents. This tells you:",
+      "options": {
+        "A": "Which document governs when two documents conflict",
+        "B": "The order in which coats are applied",
+        "C": "Which inspector is senior",
+        "D": "The order of pages in the specification"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "When the specification, drawings and PDS disagree, the order of precedence says which one wins. Still report the conflict.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Contract documents",
+        "pinpoint": "Precedence",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-139",
+      "category": "Surface preparation",
+      "difficulty": 1,
+      "objective": "LO4.1",
+      "type": "single",
+      "stem": "SSPC-SP 1 Solvent Cleaning is used to remove:",
+      "options": {
+        "A": "Visible oil, grease, dirt and similar contaminants",
+        "B": "Mill scale",
+        "C": "Tightly adherent rust",
+        "D": "Old coatings down to bare metal"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Solvent cleaning removes oil, grease and soluble contaminants before mechanical or abrasive cleaning. It doesn't remove rust or mill scale.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "SSPC-SP 1",
+        "pinpoint": "Scope",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-140",
+      "category": "Surface preparation",
+      "difficulty": 2,
+      "objective": "LO4.1",
+      "type": "single",
+      "stem": "After Brush-off Blast Cleaning (SSPC-SP 7 / NACE No. 4), what may remain on the surface?",
+      "options": {
+        "A": "Tightly adherent mill scale, rust and coating",
+        "B": "Nothing: the steel must be bare and uniform",
+        "C": "Only light shadows and stains",
+        "D": "Only loose rust"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Brush-off blast removes loose material only. Tightly adherent mill scale, rust and coating may stay.",
+      "distractor_explanations": {
+        "D": "Loose rust must be removed in brush-off blast cleaning."
+      },
+      "source": {
+        "ref_id": "SSPC-SP 7 / NACE No. 4",
+        "pinpoint": "Definition",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-141",
+      "category": "Surface preparation",
+      "difficulty": 2,
+      "objective": "LO4.2",
+      "type": "single",
+      "stem": "Compared with steel shot, steel grit abrasive generally produces:",
+      "options": {
+        "A": "A sharper, angular profile",
+        "B": "A rounded, peened profile",
+        "C": "No profile at all",
+        "D": "A smoother, polished surface"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Grit is angular and cuts an angular profile. Shot is round and peens the surface into a rounded profile.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Abrasive blasting",
+        "pinpoint": "Abrasive type",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-142",
+      "category": "Surface preparation",
+      "difficulty": 2,
+      "objective": "LO4.4",
+      "type": "single",
+      "stem": "Light rust appears on steel as it dries after waterjetting. What is it, and what applies?",
+      "options": {
+        "A": "Flash rust; it must be within the level the specification allows before coating",
+        "B": "Mill scale; it must always be blasted off",
+        "C": "Blistering; the coating has failed",
+        "D": "Normal patina; it can always be coated over"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Flash rust forms quickly on wet-cleaned steel. Specifications set the allowed flash-rust level, often by reference to the waterjetting standard's grades.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "SSPC-SP WJ / NACE WJ",
+        "pinpoint": "Flash rust",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-143",
+      "category": "Ambient conditions",
+      "difficulty": 1,
+      "objective": "LO5.1",
+      "type": "single",
+      "stem": "Which instrument measures the steel surface temperature directly?",
+      "options": {
+        "A": "A contact surface thermometer (magnetic dial or digital probe)",
+        "B": "A sling psychrometer",
+        "C": "A wet film gauge",
+        "D": "A Bresle patch"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Surface temperature is measured on the steel itself with a contact thermometer. A psychrometer measures air conditions.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Ambient monitoring",
+        "pinpoint": "Instruments",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-144",
+      "category": "Ambient conditions",
+      "difficulty": 2,
+      "objective": "LO5.2",
+      "type": "single",
+      "stem": "Air is 30 °C at 80% RH. Using the Magnus formula, the dew point is closest to:",
+      "options": {
+        "A": "26 °C",
+        "B": "22 °C",
+        "C": "18 °C",
+        "D": "30 °C"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Magnus: γ = ln(0.80) + 17.62 × 30 / (243.12 + 30) ≈ 1.71; dew point = 243.12 × 1.71 / (17.62 − 1.71) ≈ 26.2 °C.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Magnus formula",
+        "pinpoint": "Calculation",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-145",
+      "category": "Ambient conditions",
+      "difficulty": 2,
+      "objective": "LO5.3",
+      "type": "single",
+      "stem": "The PDS sets a maximum RH of 85%. The reading is 88% and the steel is 6 °C above the dew point. Decision?",
+      "options": {
+        "A": "No-go: the RH limit is exceeded even though the dew-point margin is met",
+        "B": "Go: the dew-point margin is more than 3 °C",
+        "C": "Go, if the painter works quickly",
+        "D": "Go, if a thicker coat is applied"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Every limit must be met. Passing the dew-point check does not override the product's RH limit.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Product data sheet",
+        "pinpoint": "Go / no-go",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-146",
+      "category": "Ambient conditions",
+      "difficulty": 2,
+      "objective": "LO5.3",
+      "type": "single",
+      "stem": "The PDS gives a maximum surface temperature of 50 °C. Steel in direct sun measures 58 °C. What applies?",
+      "options": {
+        "A": "No-go: wait, shade the steel or work at a cooler time; too hot a surface risks dry spray and solvent blistering",
+        "B": "Go: hot steel cures faster, which is better",
+        "C": "Go, if extra thinner is added",
+        "D": "Go: only the minimum temperature matters"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Maximum temperature limits matter as much as minimums. Very hot steel flashes solvent off too fast and can trap solvent.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Product data sheet",
+        "pinpoint": "Maximum temperature",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-147",
+      "category": "Film thickness",
+      "difficulty": 1,
+      "objective": "LO6.1",
+      "type": "single",
+      "stem": "When should a wet film (notch) gauge be read?",
+      "options": {
+        "A": "Immediately after application, pressed square into the wet film",
+        "B": "After the film is dry to touch",
+        "C": "After the next coat is applied",
+        "D": "Only on a test panel the next day"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "WFT is read straight away, before solvent evaporates, with the gauge perpendicular to the surface.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "ASTM D4414",
+        "pinpoint": "Wet film gauge",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-148",
+      "category": "Film thickness",
+      "difficulty": 2,
+      "objective": "LO6.1",
+      "type": "single",
+      "stem": "Theoretical spreading rate is 6.0 m²/L. You expect 30% loss from overspray and surface roughness. Practical spreading rate?",
+      "options": {
+        "A": "4.2 m²/L",
+        "B": "7.8 m²/L",
+        "C": "1.8 m²/L",
+        "D": "6.0 m²/L"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Practical rate = theoretical × (1 − loss) = 6.0 × 0.70 = 4.2 m²/L.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Coverage calculation",
+        "pinpoint": "Loss factor",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-149",
+      "category": "Film thickness",
+      "difficulty": 1,
+      "objective": "LO6.2",
+      "type": "single",
+      "stem": "Before taking DFT readings with an electronic gauge, how is its accuracy checked?",
+      "options": {
+        "A": "Against known-thickness reference standards (certified coated standards or shims)",
+        "B": "By comparing it with a wet film gauge",
+        "C": "By measuring bare steel only",
+        "D": "It does not need checking"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "SSPC-PA 2 and the gauge maker require accuracy to be verified on known references before use, and adjustment as the instructions say.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "SSPC-PA 2",
+        "pinpoint": "Gauge verification",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-150",
+      "category": "Film thickness",
+      "difficulty": 1,
+      "objective": "LO6.3",
+      "type": "single",
+      "stem": "A topcoat is applied well below the specified minimum DFT. What is the likely consequence?",
+      "options": {
+        "A": "Weaker barrier protection and earlier failure",
+        "B": "Better adhesion",
+        "C": "Faster, stronger cure with no downside",
+        "D": "No effect, because the primer protects the steel"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Thin films let water and ions through sooner, hide poorly and wear through faster. Low DFT is a nonconformance to report.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Coating fundamentals",
+        "pinpoint": "Low DFT",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-151",
+      "category": "Testing and defects",
+      "difficulty": 2,
+      "objective": "LO7.1",
+      "type": "single",
+      "stem": "How is the test voltage for high-voltage holiday testing normally chosen?",
+      "options": {
+        "A": "From the specification or the coating manufacturer's recommendation for that coating and thickness",
+        "B": "As high as the detector allows",
+        "C": "The same voltage for every coating",
+        "D": "By the painter, on the day"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Voltage depends on coating type and thickness. Too high can damage the film; too low misses holidays.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "NACE SP0188 / ASTM D5162",
+        "pinpoint": "Voltage selection",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-152",
+      "category": "Testing and defects",
+      "difficulty": 2,
+      "objective": "LO7.2",
+      "type": "single",
+      "stem": "ASTM D3359 Method B (cross-cut) is mainly intended for films:",
+      "options": {
+        "A": "Up to about 125 µm (5 mils)",
+        "B": "Thicker than 125 µm (5 mils)",
+        "C": "Only on concrete",
+        "D": "Only on wet paint"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Method B (cross-cut lattice) is for thinner films; Method A (X-cut) is used for thicker films.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "ASTM D3359",
+        "pinpoint": "Method B",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-153",
+      "category": "Testing and defects",
+      "difficulty": 2,
+      "objective": "LO7.3",
+      "type": "single",
+      "stem": "Small holes caused by air or solvent escaping from a porous surface, such as a zinc-rich primer or concrete, are:",
+      "options": {
+        "A": "Pinholes from outgassing",
+        "B": "Fish-eyes",
+        "C": "Orange peel",
+        "D": "Mud cracking"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Air or solvent escaping through the wet film leaves pinholes. A thinned mist coat often seals the surface first.",
+      "distractor_explanations": {
+        "B": "Fish-eyes come from surface contamination such as oil or silicone."
+      },
+      "source": {
+        "ref_id": "Coating defects",
+        "pinpoint": "Pinholing",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-154",
+      "category": "Testing and defects",
+      "difficulty": 1,
+      "objective": "LO7.3",
+      "type": "single",
+      "stem": "A film with a dimpled texture like the skin of an orange is usually caused by:",
+      "options": {
+        "A": "Poor atomisation or wrong viscosity during spraying",
+        "B": "Too much surface profile",
+        "C": "Salt contamination",
+        "D": "Cathodic protection"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Orange peel comes from spray that doesn't flow out: poor atomisation, high viscosity or wrong gun distance.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Coating defects",
+        "pinpoint": "Orange peel",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-155",
+      "category": "Documentation, safety and ethics",
+      "difficulty": 1,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "When should a daily inspection report be written?",
+      "options": {
+        "A": "The same day, from notes made at the time",
+        "B": "At the end of the project, from memory",
+        "C": "Only when something goes wrong",
+        "D": "Only when the owner asks for it"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Contemporaneous records are the most reliable and the most defensible in a dispute.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Inspection records",
+        "pinpoint": "Timing",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-156",
+      "category": "Documentation, safety and ethics",
+      "difficulty": 2,
+      "objective": "LO8.1",
+      "type": "single",
+      "stem": "You find a wrong value in a signed paper inspection record. How should you correct it?",
+      "options": {
+        "A": "Draw a single line through it, write the correct value, and initial and date the change",
+        "B": "Use correction fluid and write over it",
+        "C": "Tear out the page and rewrite it",
+        "D": "Leave it, since it is already signed"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The original entry must stay readable so the record keeps its integrity. Never erase or hide a recorded value.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Inspection records",
+        "pinpoint": "Corrections",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-157",
+      "category": "Documentation, safety and ethics",
+      "difficulty": 1,
+      "objective": "LO8.2",
+      "type": "single",
+      "stem": "Where do you find a coating product's hazards, required PPE and first-aid measures?",
+      "options": {
+        "A": "Its Safety Data Sheet (SDS)",
+        "B": "The surface preparation standard",
+        "C": "The ITP",
+        "D": "The daily report"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Under OSHA's Hazard Communication Standard (29 CFR 1910.1200), every hazardous product must have an SDS available to workers.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "29 CFR 1910.1200",
+        "pinpoint": "SDS",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-158",
+      "category": "Documentation, safety and ethics",
+      "difficulty": 2,
+      "objective": "LO8.2",
+      "type": "single",
+      "stem": "Which ingredient in many two-component polyurethane coatings is a respiratory sensitiser that calls for respiratory protection during spraying?",
+      "options": {
+        "A": "Isocyanates",
+        "B": "Iron oxide pigment",
+        "C": "Water",
+        "D": "Zinc dust"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Isocyanates can cause asthma-like sensitisation. Follow the SDS for respirator type and exposure controls.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Safety Data Sheets",
+        "pinpoint": "Isocyanates",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-159",
+      "category": "Documentation, safety and ethics",
+      "difficulty": 2,
+      "objective": "LO8.3",
+      "type": "single",
+      "stem": "You're asked to inspect a job where a close relative owns the painting contractor. What should you do?",
+      "options": {
+        "A": "Disclose the conflict of interest to your employer or the owner before starting, and follow their decision",
+        "B": "Say nothing and inspect extra strictly",
+        "C": "Say nothing, since you are a professional",
+        "D": "Ask the contractor if they mind"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A conflict of interest must be disclosed so the client can decide. Hiding it undermines every record you sign.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Professional ethics",
+        "pinpoint": "Conflict of interest",
+        "source_register": ""
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "PCC-P1-160",
+      "category": "Documentation, safety and ethics",
+      "difficulty": 1,
+      "objective": "LO8.3",
+      "type": "single",
+      "stem": "The owner asks you to approve a cathodic protection design, which is outside your training. Best response?",
+      "options": {
+        "A": "Explain that it is outside your competence and suggest a qualified specialist",
+        "B": "Approve it to keep the project moving",
+        "C": "Approve it if the design looks neat",
+        "D": "Ask the contractor to approve it instead"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Professionals work only within their competence. Saying so protects the owner, the structure and you.",
+      "distractor_explanations": {},
+      "source": {
+        "ref_id": "Professional ethics",
+        "pinpoint": "Competence",
         "source_register": ""
       },
       "verification_status": "BACKGROUND",

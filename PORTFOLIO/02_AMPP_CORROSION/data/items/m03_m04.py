@@ -72,7 +72,7 @@ ITEMS = [
       "SP 10 allows staining on up to 5% of each unit area; SP 6 allows up to 33%.", "SSPC-SP 10", "Staining limit"),
     Q("LO4.1", S, 2, "Commercial Blast Cleaning (SSPC-SP 6 / NACE No. 3) is roughly equivalent to which ISO 8501-1 grade?",
       ["Sa 1", "Sa 2", "Sa 2½", "Sa 3"], "B",
-      "SP 6 ≈ Sa 2; SP 10 ≈ Sa 2½; SP 5 ≈ Sa 3; SP 7 ≈ Sa 1. Equivalence is approximate.", "ISO 8501-1", "Equivalents", status="VERIFY"),
+      "SP 6 ≈ Sa 2; SP 10 ≈ Sa 2½; SP 5 ≈ Sa 3; SP 7 ≈ Sa 1. Equivalence is approximate.", "ISO 8501-1", "Equivalents", status="VERIFIED-SECONDARY"),
     Q("LO4.1", S, 2, "In the SSPC/NACE blast-cleaning standards, 'staining' means:",
       ["Discoloration such as rust or mill-scale shadows, not remaining rust or mill scale", "Remaining tight mill scale",
        "Remaining old coating", "Oil and grease"], "A",

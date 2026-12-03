@@ -65,3 +65,12 @@ Every factual claim in this package cites an ID from this register. The status v
 | D01 | "AMPP", "NACE", "SSPC" and "CIP" are marks of AMPP. Nominative fair use permits naming them to describe compatibility if no endorsement is implied. | US trademark doctrine (New Kids on the Block v. News America, 9th Cir. 1992) | BACKGROUND. Confirm with counsel (see 17_ L-02). |
 | D02 | FTC Act §5 bars deceptive claims, including implied affiliation and implied credential value. | 15 U.S.C. §45 | BACKGROUND |
 | D03 | SSPC/AMPP and ISO surface-preparation and inspection standards (e.g. SSPC-SP 10, SSPC-PA 2, ISO 8501-1, ISO 8502-3, ASTM D4417) are copyrighted; they may be cited by number and described, not reproduced. | standards publishers' terms | BACKGROUND |
+
+## Question-bank verification sources (added 2026-12-03)
+| ID | Claim | Source | Status |
+|---|---|---|---|
+| Q01 | SSPC-SP 6 / NACE No. 3 (Commercial) ↔ ISO 8501-1 Sa 2; SP 10 ↔ Sa 2½; SP 5 ↔ Sa 3 (corresponding, not identical; stain allowances differ) | graco.com "Surface preparation standards explained"; dustlessblasting.com prep-levels chart | VERIFIED-SECONDARY |
+| Q02 | ISO 8502-4: unless otherwise agreed, steel surface ≥ 3 °C above dew point before painting (1993 and 2017 editions; 1993 withdrawn) | iso.org catalogue 15718; iteh.ai sample of ISO 8502-4:1993 | VERIFIED-SECONDARY |
+| Q03 | SSPC-PA 2: 3 areas of 100 ft² in the first 1,000 ft², plus 1 per additional 1,000 ft² or portion; 5 spots per area, 3 gauge readings per spot | SSPC-PA 2 summaries (slideshare, scribd); KTA | VERIFIED-SECONDARY |
+| Q04 | SSPC-PA 2 restriction level 3 (default): spot measurements 80% of minimum to 120% of maximum | BlastOne "SSPC-PA 2 allowances" poster | VERIFIED-SECONDARY |
+| Q05 | Low-voltage wet sponge generally for films up to 0.5 mm (20 mil); 5–90 V dc units | ASTM D5162 (iteh.ai samples, -08 and -15) | VERIFIED-SECONDARY |

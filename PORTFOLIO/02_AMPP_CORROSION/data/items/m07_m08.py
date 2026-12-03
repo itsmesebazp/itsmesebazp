@@ -12,7 +12,7 @@ ITEMS = [
       "Holidays are discontinuities through the film.", "NACE SP0188", "Definition"),
     Q("LO7.1", T, 2, "Which holiday test method is generally used for thinner films, up to about 500 µm (20 mils)?",
       ["Low-voltage wet sponge", "High-voltage spark", "Pull-off adhesion", "Replica tape"], "A",
-      "Low-voltage wet sponge testing suits thinner films; high voltage is used for thicker films.", "NACE SP0188", "Method selection", status="VERIFY"),
+      "Low-voltage wet sponge testing suits thinner films; high voltage is used for thicker films.", "ASTM D5162 / NACE SP0188", "Method selection", status="VERIFIED-SECONDARY"),
     Q("LO7.1", T, 2, "What is a risk of setting a high-voltage holiday detector too high?",
       ["It can burn through sound coating and create holidays", "It will miss all holidays", "It lowers DFT readings", "It increases surface profile"], "A",
       "Excessive voltage damages good coating; use the voltage given for the measured DFT.", "NACE SP0188", "Voltage"),

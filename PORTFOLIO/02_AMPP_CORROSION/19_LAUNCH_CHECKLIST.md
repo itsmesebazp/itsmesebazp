@@ -19,7 +19,7 @@
 | G-5 | Decide whether to merge handoff #14 into this business | Owner | **Merged 2026-12-03** |
 
 ## 3. Launch steps (after gates)
-1. ~~program.json + 8 lessons + items~~ **done 2026-12-03** (127 items; grow to 160).
+1. ~~program.json + 8 lessons + items~~ **done 2026-12-03** (160 items, 20 per module, reached 2026-12-03).
 2. SME review: **waived for pilot by owner**; required before paid launch at scale.
 3. ~~Certificate extra statement~~ **done**.
 4. ~~Registered; tests pass; site rebuilt~~ **done**.

@@ -1,6 +1,6 @@
 # 09 — Assessments & Exam Bank
 
-**Version:** 1.1 (bank built 2026-12-03: 127 items, 14–18 per module, in `data/question_bank.json`; sources in `data/items/*.py`; 9 items flagged VERIFY: grade equivalents, 3 °C rule, SSPC-PA 2 frequency and level-3 limits, low-voltage threshold. Target of 20 per module still open) · **Effective:** 2026-12-03
+**Version:** 1.2 (2026-12-03: bank at **160 items, 20 per module**, in `data/question_bank.json`; sources in `data/items/*.py`, batch 2 in `m_fill_to_20.py`. The 7 items earlier flagged VERIFY (blast-grade equivalents, 3 °C dew-point rule, SSPC-PA 2 frequency and level-3 limits, low-voltage holiday threshold) are now **VERIFIED-SECONDARY**; the low-voltage threshold source corrected to ASTM D5162. No item is VERIFIED until SME sign-off) · **Effective:** 2026-12-03
 
 - **Bank target:** at least 20 items per module (160 for P1), each tagged `LO<module>.<n>`, in `data/question_bank.json` with the same schema and tooling as 01 (`tools/add_items.py`, `tools/patch_items.py`).
 - **Item types:** single answer, multiple response, numeric calculation (dew point, WFT, spreading rate, DFT averages).

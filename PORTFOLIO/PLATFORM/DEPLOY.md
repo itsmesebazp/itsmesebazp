@@ -64,3 +64,7 @@ Generate secrets with `python3 -c "import secrets; print(secrets.token_urlsafe(4
 
 ## Backups
 Download `/data/platform.db` regularly (Railway volume backups, or a scheduled copy). Certificates must stay verifiable for years.
+
+- **Daily copy:** `python3 tools/backup_db.py --db /data/platform.db --out /data/backups --keep-days 30` (safe while the app runs; checks integrity; keeps the newest copy always). Run it from a Railway cron service or scheduled job **[owner approves at deploy]**.
+- **Off-server copy:** a copy on the same volume doesn't survive losing the volume. Also download a copy weekly, or turn on Railway volume backups.
+- **`CERT_SIGNING_KEY`:** store it in a password manager as well as in Railway. If it's lost, existing certificates can no longer be verified.

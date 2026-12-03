@@ -1,6 +1,6 @@
 # Master checklist
 
-**Updated:** 2026-12-03 · Read with `/CLAUDE.md`. Tick items here as they are done, with the date.
+**Updated:** 2026-12-03 · Read with `/CLAUDE.md`. Tick items here as they are done, with the date. ☑ done · ◐ AI part done, owner part open · ☐ open.
 **Who:** **Owner** = only you can do it (payment, signature, approval, identity). **AI** = Claude can do it. **Both** = AI prepares, you approve.
 
 ## A. Business foundation (these unblock almost everything)
@@ -13,16 +13,16 @@
 | ☐ | A business postal address (virtual mailbox is fine) | Owner | Legally required in every marketing email (CAN-SPAM) |
 | ☐ | Professional liability (E&O) and cyber insurance quotes | Owner | Corporate buyers often require them |
 | ☐ | Have a lawyer review the PECB Reseller Agreement before signing | Owner | Signing PECB |
-| ☐ | Sales tax on online courses: check your state's rules (some states tax digital courses) | Both | Pricing and checkout |
+| ◐ | Sales tax on online courses: check your state's rules (some states tax digital courses). **AI research done 2026-12-03: `SALES_TAX_NOTE.md`.** Owner: confirm with an accountant once the home state is chosen; decide on Stripe Tax | Both | Pricing and checkout |
 
 ## B. Brand and website
 | ☐ | Item | Who |
 |---|---|---|
 | ☐ | B1. Trademark search for "Equality Consultation", and test the name on 2–3 buyers (risk: it may read as diversity/inclusion consulting) | Both |
-| ☐ | Terms of service, privacy policy, refund & cancellation policy pages (DPCert requires published refund terms) | AI drafts, owner approves |
-| ☐ | Access period and price stated on every course page (DPCert requirement) | AI |
-| ☐ | Accessibility check (WCAG 2.1 AA) of the site and app | AI |
-| ☐ | "Report an error" link on lessons | AI |
+| ◐ | Terms of service, privacy policy, refund & cancellation policy pages. **Drafted 2026-12-03** at `/legal/terms`, `/legal/privacy`, `/legal/refunds` (show a Draft banner). Owner + lawyer: approve, then fill the [bracketed] values: legal name, state, refund window (14 days?), modules allowed before refund (2?), data retention (2 years?); set `LEGAL_FINAL=1` | AI drafts, owner approves |
+| ◐ | Access period and price stated on every course page. **Done 2026-12-03** ("Enrol any time · 12 months access", price, refund link). Owner: confirm **12 months** (candidate) | AI |
+| ◐ | Accessibility check (WCAG 2.1 AA). **Automated pass done 2026-12-03: 0 violations** after 1 fix (`PLATFORM/ACCESSIBILITY.md`). Manual keyboard/screen-reader pass still to do before launch | AI |
+| ☑ | "Report an error" link on lessons (2026-12-03) | AI |
 
 ## C. Platform and launch
 | ☐ | Item | Who |
@@ -33,19 +33,19 @@
 | ☐ | Stripe checkout for individuals; invoices for companies | AI builds, owner connects Stripe |
 | ☐ | **Built-in PECB exam step**: "Take your PECB exam" at the end of the course, wired to whatever PECB allows (vouchers / dashboard / link) | AI, after the PECB call |
 | ☐ | Certificate fields for BICSI CECs and Event ID; content lock for recognised courses | AI (when BICSI goes ahead) |
-| ☐ | Data processing agreement template and a one-page security summary for corporate buyers | AI drafts, owner approves |
-| ☐ | Backups for the database; keep `CERT_SIGNING_KEY` safe forever | Both |
+| ◐ | Data processing agreement template and a one-page security summary. **Drafted 2026-12-03** in `PLATFORM/buyer_pack/`. Owner + lawyer approve; [at launch] items must be true before sending | AI drafts, owner approves |
+| ◐ | Backups for the database; keep `CERT_SIGNING_KEY` safe forever. **Backup script done 2026-12-03** (`PLATFORM/tools/backup_db.py`, steps in DEPLOY.md). Owner: schedule it at deploy; store the key in a password manager | Both |
 
 ## D. Business 01: AI Governance (priority #1)
 | ☐ | Item | Who |
 |---|---|---|
 | ☐ | Accept the PECB Zoom (Dec 8–10, 11:30–14:00 ET) | Owner |
-| ☐ | Call notes and questions for PECB | AI (before the call) |
+| ☑ | Call notes and questions for PECB: `01_…/PECB_CALL_NOTES.md` (2026-12-03) | AI (before the call) |
 | ☐ | Decide: hire a trainer from PECB's network, or certify our own | Owner |
 | ☐ | Consider earning the PECB ISO/IEC 42001 Lead Implementer yourself (credibility; first step to trainer) | Owner |
 | ☐ | Decide whether to also offer DPCert (unaccredited, USD 1,000/yr): needs the domain email; verify the pmcert.org link before paying | Owner |
-| ☐ | Confirm whether IAPP AIGP is accredited before mentioning it | AI |
-| ☐ | Pitch deck, lightly tailored per industry | AI |
+| ☑ | IAPP AIGP is **not** accredited (only CIPM, CIPP/E, CIPP/US, CIPT are), checked on iapp.org 2026-12-03 | AI |
+| ☐ | Pitch deck, lightly tailored per industry. **On hold by owner decision: build only after a prospect replies positively** | AI |
 | ☐ | Confirm: should the curriculum also be tailored per sector? | Owner |
 | ☐ | **Demand check:** 10–20 conversations with compliance/privacy leads; first pilot company | Both (owner approves each outreach batch) |
 | ☐ | Re-confirm the primary sources flagged VERIFIED-SECONDARY (EUR-Lex, NYC code, Colorado bill text) | AI |
@@ -55,8 +55,8 @@
 | ☐ | Item | Who |
 |---|---|---|
 | ☐ | AMPP reply (check 2026-12-10) and next steps | AI checks, owner decides |
-| ☐ | Fix or confirm the 9 "VERIFY" questions (standard numbers) | AI |
-| ☐ | Grow the bank to 20 questions per module | AI |
+| ☑ | VERIFY questions: all 7 (not 9) confirmed against secondary sources; one source corrected (2026-12-03) | AI |
+| ☑ | Grow the bank to 20 questions per module: 160 items (2026-12-03) | AI |
 | ☐ | Demand check: 25 waitlist sign-ups or 3 employer "yes" replies | Both |
 | ☐ | Expert review (senior AMPP inspector) before scaling (waived for pilot) | Owner decides |
 
@@ -69,6 +69,6 @@
 | ☐ | Approve and pay the BICSI applications | Owner |
 
 ## G. Later
-- ANAB accreditation of our own certificate program (ASTM E2659): research cost and timeline.
+- ANAB accreditation of our own certificate program (ASTM E2659). **Researched 2026-12-03** (01's 04_ and S60): FA 7304 form, E2659-24, 3–12 months, 5-year accreditation, time-based billing. Fee amounts unpublished: ask ANAB for a quote when ready.
 - Businesses #04 onwards (ASTM next), one at a time, after 01 has a first sale.
 - Scheduled reminder: an earlier check on DPCert/PECB replies fires around 2026-12-06 (the replies already arrived).
