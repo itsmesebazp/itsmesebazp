@@ -5,6 +5,13 @@
 > **Rule:** the business may not advertise, imply or display any approved, authorised, accredited or partner status until a human has confirmed the signed agreement or written approval is on file (`17_LEGAL_AND_COMPLIANCE.md`, Claims Register).
 > **Nothing below has been applied for, paid for or signed.** Application packets are drafts for human review.
 
+## UPDATE 2026-12-03 (night): owner decisions on the certification model
+- **Model chosen:** keep training **in-house** (our own course on our platform) and make the **PECB exam a built-in final step**, so PECB issues the UKAS-accredited ISO/IEC 42001 certification. Our own exam cannot carry the PECB name: under ISO/IEC 17024 the certification body must control the exam and keep it separate from training.
+- **Trainer:** whether to hire from PECB's network or certify our own is **undecided**.
+- **CPD / IACET:** rejected by the owner as not specific or professional enough.
+- **Long-term own credential:** **ANAB** accreditation (the ANSI National Accreditation Board) of our own certificate program under ASTM E2659, or a full ISO/IEC 17024 certification later. Year-2 project; cost UNVERIFIED.
+- **Follow-up sent to PECB 2026-12-03** (Albert Prelvukaj). It asks 10 questions: own course material with the PECB exam; wording; whether a self-paced course needs a trainer; registering learners from our platform (dashboard, vouchers, API); deep-linking into the PECB Exams app; proctoring and turnaround; partner visibility of results; fees (exam-only, eLearning plus exam, per live day, volume); retake and maintenance fees; a copy of the Reseller Agreement. **Zoom offered for 11:30–14:00 ET on Dec 8, 9 or 10.**
+
 ## UPDATE 2026-12-03 (evening): PECB replied [S33a]; accreditation comparison
 **PECB (Albert Prelvukaj, Team Leader North America, noram@pecb.com) answered all 8 questions:**
 1. **Pricing:** a fee per candidate per training day, not a revenue share. The fee covers official materials, the exam, certification services, grading and one free retake. We set our own price and margin.
