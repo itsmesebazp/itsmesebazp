@@ -2,6 +2,15 @@
 
 **Version:** 1.0 · **Decision date:** 2026-12-02
 
+## 0. Revised decision (v1.1, 2026-12-03)
+With the owner's lean, fully online, auto-graded model, the cash barrier is gone (about USD 120 start, about USD 20/month). The decision changes from "validation sprint first" to **GO: build and soft-launch**, with these conditions:
+1. Customer demand is still unproven. The revenue figures in `16_` are assumptions. Owner time spent on outreach replaces ad spend.
+2. Launch P1 + P2 first. P3 is renamed "AIGP Practice Tests". IAPP states that only its Official Training Partners may deliver IAPP certification *training*, so we sell practice and study tools, not "AIGP training".
+3. Outbound emails go from the project email account once it is connected, with owner approval per campaign (CAN-SPAM).
+4. Next build step: real sign-in for company seats (company admin adds learners; each learner gets their own record and certificate; employer report export).
+
+Human tasks that remain, as owner duties not costs: approve outreach campaigns; reply to sales conversations; sign any agreement (PECB, IAPP); fix errors that learners report.
+
 ## 1. Go / no-go scoring (handoff §19)
 | Criterion | DPCert model | Pivoted model | Rationale (pivoted) |
 |---|---|---|---|

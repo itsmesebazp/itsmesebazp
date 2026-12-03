@@ -4,6 +4,24 @@
 **Version:** 1.0 · **Effective:** 2026-12-02 · **Status:** Autonomy Level 1 (Research) complete; Level 2 (Build) assets started
 **Decision:** see §6 and `19_LAUNCH_CHECKLIST.md` → **DPCert pathway: HOLD. Pivoted business: CONDITIONAL GO.**
 
+## 0. Owner decisions (v1.1, 2026-12-03). These override anything below that conflicts.
+| Decision | Effect |
+|---|---|
+| **All courses fully online, self-paced** | Live clinics removed. P1 is 8 lessons + 8 auto-graded module quizzes + a 20-question final. |
+| **No human grader** | All assessment is automatic (multiple choice, multiple response, calculation). Artefact rubrics are dropped from the pass requirement. Templates remain as downloads. |
+| **Company buys access; each learner gets their own certificate automatically** | Gates: active seat + confirmed sign-in + 8/8 modules + final ≥ 75% (`tools/certificate_service.py`). Certificate text says "Certificate of Completion" with the non-accreditation statement (see §0a). |
+| **Lean operation** | Owner + AI do the work; no paid reviewers or contractors. Cash cost about USD 120 to start and about USD 20/month (`python3 tools/financial_model.py --lean`). |
+| **Merge #1, #6 (ISO AI Governance) and #18 (IAPP Privacy & AI Governance)** | One business: AI governance and privacy training. Folders 06 and 18 will not be built separately. |
+| **IAPP considered instead of DPCert** | See `04_` §3 and `IAPP_APPLICATION_ANSWERS.md`. |
+
+**Working prototype:** `site/course.html` (built by `python3 site/build.py`), published privately at https://claude.ai/artifact/A4U3B1ozpuZTf2TAQHNyXG
+
+### 0a. Why the certificate says "Certificate", not "Certification"
+Learners still get a certificate. The word "certification" usually signals an independently accredited credential (e.g. ISO/IEC 17024). Using it for an unaccredited course invites deceptive-advertising complaints (FTC Act §5) and makes corporate buyers distrust the product. "Certificate in AI Governance Practice" is the industry-standard term. It can become an accredited certificate (ASTM E2659) later.
+
+### 0b. Risk the owner has accepted
+No independent expert reviews the content before launch. Mitigation without cost: every rule cites its article or clause, secondary-source items are flagged "verify", and a public "report an error" link is planned.
+
 ## 1. The headline finding
 
 The handoff assumes DPCert is a credential owner with a training-partner programme. **That could not be verified.** The only public trace of DPCert is one self-reported LinkedIn mention of a "Responsible AI Foundation (RAIF) Certification from DPCert" [S01]. I found no official website, legal entity, accreditation, exam specification, fee schedule or partner programme [S02]. The name also collides with unrelated PKI documents and a California Medi-Cal form [S03]. "Responsible AI Foundation" is used by at least two other unrelated organisations [S04].

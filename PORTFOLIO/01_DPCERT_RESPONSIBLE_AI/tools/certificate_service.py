@@ -17,15 +17,15 @@ from dataclasses import dataclass, asdict
 
 ALPHABET = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ"  # no 0/O/1/I ambiguity
 REQUIREMENTS = {
-    # product: (min final score, artefacts required, live attendance required)
-    "P1": (0.75, 3, True),
-    "P2": (0.80, 0, False),
-    "P3": (0.0, 0, False),   # completion of study plan + 2 simulations; score not a pass standard
+    # product: (min final score, modules that must be passed). All grading is automatic (owner decision 2026-12-03).
+    "P1": (0.75, 8),
+    "P2": (0.80, 1),
+    "P3": (0.0, 1),   # practice-test product: completion only, no pass standard
 }
 TITLES = {
     "P1": "AI Governance Practitioner",
     "P2": "AI Literacy for Teams",
-    "P3": "AIGP Exam Readiness (independent preparation course)",
+    "P3": "AIGP Practice Tests (independent study tool)",
 }
 STATEMENT = ("This Certificate of Completion confirms that the named person completed the course and met "
              "its assessment requirements. It is not a professional certification, licence or accredited "
@@ -65,24 +65,21 @@ def new_cert_id(product: str, year: str) -> str:
     return f"GAA-{product}-{year}-" + "".join(secrets.choice(ALPHABET) for _ in range(6))
 
 
-def check_eligibility(product: str, final_score: float, artefacts_passed: int, attended_live: bool,
-                      identity_confirmed: bool, payment_cleared: bool, sme_signoff: bool) -> list[str]:
+def check_eligibility(product: str, final_score: float, modules_passed: int,
+                      identity_confirmed: bool, seat_active: bool) -> list[str]:
+    """Fully automatic gates. seat_active = individual paid, or the employer assigned a seat."""
     if product not in REQUIREMENTS:
         return [f"product {product} is not issued by us (P4 certificates are issued by PECB)"]
-    min_score, arts, live = REQUIREMENTS[product]
+    min_score, mods = REQUIREMENTS[product]
     problems = []
     if final_score < min_score:
         problems.append(f"final score {final_score:.0%} below {min_score:.0%}")
-    if artefacts_passed < arts:
-        problems.append(f"{artefacts_passed}/{arts} artefacts passed")
-    if live and not attended_live:
-        problems.append("live clinic attendance not recorded")
+    if modules_passed < mods:
+        problems.append(f"{modules_passed}/{mods} module quizzes passed")
     if not identity_confirmed:
-        problems.append("learner identity not confirmed")
-    if not payment_cleared:
-        problems.append("payment not cleared")
-    if product == "P1" and not sme_signoff:
-        problems.append("artefact grading sign-off missing")
+        problems.append("learner email/sign-in not confirmed")
+    if not seat_active:
+        problems.append("no active paid or employer-assigned seat")
     return problems
 
 

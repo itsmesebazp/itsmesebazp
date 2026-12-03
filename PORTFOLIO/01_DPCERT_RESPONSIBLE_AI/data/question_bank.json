@@ -1059,6 +1059,70 @@
       "last_reviewed": "2026-12-02",
       "version": "1.0",
       "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-034",
+      "category": "Vendors",
+      "difficulty": 2,
+      "objective": "LO6.1",
+      "type": "single",
+      "stem": "You are about to buy a high-risk AI system. Which document should your due-diligence request ask the provider for first, because the AI Act requires providers to supply it?",
+      "options": {
+        "A": "The model's full training dataset",
+        "B": "Instructions for use, including intended purpose, accuracy levels, known risks and human-oversight measures",
+        "C": "The provider's board minutes",
+        "D": "A GDPR data processing agreement only"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 13 requires high-risk AI systems to come with instructions for use that state, among other things, the intended purpose, level of accuracy, known risk circumstances and human-oversight measures. Deployers rely on these to meet their own Article 26 duties.",
+      "distractor_explanations": {
+        "A": "Not something providers must hand to deployers.",
+        "C": "Irrelevant to AI Act duties.",
+        "D": "A DPA covers GDPR processor terms; it does not replace Article 13 information."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 13(3)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
+    },
+    {
+      "id": "GAA-P1-035",
+      "category": "Vendors",
+      "difficulty": 2,
+      "objective": "LO6.3",
+      "type": "single",
+      "stem": "After deployment, on what basis must a deployer monitor the operation of a high-risk AI system under Article 26?",
+      "options": {
+        "A": "Its own marketing goals",
+        "B": "The provider's instructions for use",
+        "C": "Only customer complaints",
+        "D": "No monitoring is required once the system is purchased"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Article 26(5) requires deployers to monitor the operation of the high-risk AI system on the basis of the instructions for use and, where relevant, to inform the provider.",
+      "distractor_explanations": {
+        "A": "Not the legal basis for monitoring.",
+        "C": "Complaints are one input, not the required basis.",
+        "D": "Deployers have ongoing monitoring duties."
+      },
+      "source": {
+        "ref_id": "R-EU-AIA",
+        "pinpoint": "Art. 26(5)",
+        "source_register": "S13"
+      },
+      "verification_status": "BACKGROUND",
+      "last_reviewed": "2026-12-03",
+      "version": "1.0",
+      "sme_approved": false
     }
   ]
 }

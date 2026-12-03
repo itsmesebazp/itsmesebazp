@@ -4,16 +4,16 @@ Opportunities are worked one at a time. An opportunity is "complete" when its fo
 
 | # | Opportunity | Status | Decision |
 |---|---|---|---|
-| 01 | DPCert Responsible AI & Data Protection | **Package complete (v1.0, 2026-12-02)** | DPCert model HOLD; pivot CONDITIONAL GO (validation sprint) |
+| 01 | **AI Governance & Privacy** (merged #1 DPCert, #6 ISO AI Governance, #18 IAPP Privacy & AI Governance) | **Package v1.1 + working course prototype** | DPCert HOLD; merged business **GO (lean soft launch)** |
 | 02 | AMPP Corrosion, Protective Coatings & Inspection | Not started | — |
 | 03 | BICSI Telecommunications & Infrastructure | Not started | — |
 | 04 | ASTM Technical Standards & Materials Testing | Not started | — |
 | 05 | AEE Energy Management & Auditing | Not started | — |
-| 06 | ISO Management Systems & AI Governance | Not started: **heavy overlap with 01**, consider merging | — |
+| 06 | ISO Management Systems & AI Governance | **Merged into 01** (owner decision 2026-12-03) | — |
 | 07 | NEHA Environmental Health CE | Not started | — |
-| 08–26 | See handoff list | Not started | — |
+| 08–26 | See handoff list (#18 IAPP Privacy merged into 01) | Not started | — |
 
 ## Notes for the portfolio owner
 1. **Numbering mismatch in the handoff:** §3 lists 26 opportunities, but the §4 folder example lists 25. It drops "AMPP Industrial Inspection & Maintenance Specialties" (#14) and shifts later numbers. This portfolio will follow the **§3 numbering** (26 folders) unless told otherwise.
-2. **Overlap:** #01 (Responsible AI), #06 (ISO AI governance) and #18 (IAPP Privacy & AI Governance) target the same buyers. Opportunity 01's package recommends evaluating them as a single business.
+2. **Merged (2026-12-03):** #01, #06 and #18 target the same buyers, so they now form one business in folder 01.
 3. **Research limits:** the 2026-12-02 research session could use web search but not direct page fetches. Each package's Source Register marks what still needs primary-source confirmation.

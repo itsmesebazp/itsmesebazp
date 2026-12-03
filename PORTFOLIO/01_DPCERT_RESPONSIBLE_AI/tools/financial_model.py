@@ -89,6 +89,18 @@ MONTHLY_FIXED = {
 }
 CORPORATE_SALES_COMMISSION = 0.10   # on P1 corp + P2
 
+# LEAN profile (owner decision 2026-12-03): owner + AI do the work, all online, auto-graded,
+# no paid expert reviewers, no live clinics, no sales commission. Cash items only.
+STARTUP_LEAN = {
+    "domain_name_1yr": 20,
+    "company_formation_state_filing_typical": 100,   # varies by state (UNVERIFIED for owner's state)
+}
+MONTHLY_FIXED_LEAN = {
+    "web_hosting_with_logins_and_database_free_tier": 0,  # e.g. free tiers; paid tier ~25/mo once usage grows
+    "business_email": 0,                                   # existing Gmail
+    "ai_tutor_api_usage": 20,
+}
+
 
 @dataclass
 class MonthRow:
@@ -107,9 +119,20 @@ def ramp(month: int, ramp_months: int) -> float:
     return min(1.0, month / ramp_months)
 
 
+LEAN = False
+
+
+def startup_costs() -> dict:
+    return STARTUP_LEAN if LEAN else STARTUP
+
+
+def monthly_fixed() -> dict:
+    return MONTHLY_FIXED_LEAN if LEAN else MONTHLY_FIXED
+
+
 def run(s: Scenario) -> list[MonthRow]:
     rows: list[MonthRow] = []
-    cumulative = -sum(STARTUP.values())
+    cumulative = -sum(startup_costs().values())
     literacy_cohorts: dict[int, float] = {}
     for m in range(1, MONTHS + 1):
         r = ramp(m, s.ramp_months)
@@ -136,21 +159,22 @@ def run(s: Scenario) -> list[MonthRow]:
             gross * PAYMENT_FEE
             + rev["p4_42001"] * P4_PARTNER_COST_SHARE
             + (p1i + p1c + p3) * AI_TUTOR_COST_PER_LEARNER
-            + (p1i + p1c) * LIVE_CLINIC_COST_PER_P1
-            + (rev["p1_corporate"] + rev["p2_literacy"]) * CORPORATE_SALES_COMMISSION
+            + (0 if LEAN else (p1i + p1c) * LIVE_CLINIC_COST_PER_P1)
+            + (0 if LEAN else (rev["p1_corporate"] + rev["p2_literacy"]) * CORPORATE_SALES_COMMISSION)
             + p4 * 150.0  # trainer delivery cost per P4 learner (ASSUMPTION)
         )
-        fixed = sum(MONTHLY_FIXED.values())
-        net = net_rev - cogs - fixed - s.marketing_per_month
+        fixed = sum(monthly_fixed().values())
+        mkt = 0 if LEAN else s.marketing_per_month
+        net = net_rev - cogs - fixed - mkt
         cumulative += net
-        rows.append(MonthRow(m, round(net_rev, 2), round(cogs, 2), fixed, s.marketing_per_month,
+        rows.append(MonthRow(m, round(net_rev, 2), round(cogs, 2), fixed, mkt,
                              round(net, 2), round(cumulative, 2), round(p1i + p1c + p2_new + p2_renew + p3 + p4, 1),
                              {k: round(v, 2) for k, v in rev.items()}))
     return rows
 
 
 def summarize(s: Scenario, rows: list[MonthRow]) -> dict:
-    startup = sum(STARTUP.values())
+    startup = sum(startup_costs().values())
     y1 = rows[:12]
     y2 = rows[12:24]
     rev_y1 = sum(r.revenue for r in y1)
@@ -163,14 +187,14 @@ def summarize(s: Scenario, rows: list[MonthRow]) -> dict:
     # break-even P1-equivalent learners per month at steady state
     unit_contrib = PRICE["p1_corp_seat"] * (1 - REFUND_RATE - PAYMENT_FEE - CORPORATE_SALES_COMMISSION) \
         - AI_TUTOR_COST_PER_LEARNER - LIVE_CLINIC_COST_PER_P1
-    be_units = math.ceil((sum(MONTHLY_FIXED.values()) + s.marketing_per_month) / unit_contrib)
+    be_units = math.ceil((sum(monthly_fixed().values()) + (0 if LEAN else s.marketing_per_month)) / unit_contrib)
     # CAC / LTV, corporate account (ASSUMPTIONS): 1 account = 4 P1 seats + 150 literacy seats
     acct_first_year = 4 * PRICE["p1_corp_seat"] + 150 * PRICE["p2_literacy_seat"]
     acct_contrib_margin = 0.72
     expected_years = 1 / (1 - s.renewal_rate_p2)
     ltv = acct_first_year * acct_contrib_margin * (0.6 + 0.4 * expected_years)  # P1 mostly one-off; literacy recurs
     accounts_per_month = s.p2_literacy_seats_new / 150
-    cac = s.marketing_per_month * 0.7 / max(accounts_per_month, 0.1) + 1500  # +human sales time per won account
+    cac = (0 if LEAN else s.marketing_per_month * 0.7 / max(accounts_per_month, 0.1) + 1500)  # lean: owner time, not cash
     return {
         "scenario": s.name,
         "startup_costs": round(startup),
@@ -178,7 +202,7 @@ def summarize(s: Scenario, rows: list[MonthRow]) -> dict:
         "revenue_y2": round(rev_y2),
         "monthly_revenue_m24": round(rows[-1].revenue),
         "gross_margin_y2_pct": round(100 * (rev_y2 - cogs_y2) / rev_y2, 1) if rev_y2 else 0,
-        "contribution_after_marketing_y2_pct": round(100 * (rev_y2 - cogs_y2 - 12 * s.marketing_per_month) / rev_y2, 1) if rev_y2 else 0,
+        "contribution_after_marketing_y2_pct": round(100 * (rev_y2 - cogs_y2 - sum(r.marketing for r in y2)) / rev_y2, 1) if rev_y2 else 0,
         "profit_y1": round(sum(r.net for r in y1)),
         "profit_y2": round(sum(r.net for r in y2)),
         "first_profitable_month": first_positive,
@@ -187,13 +211,16 @@ def summarize(s: Scenario, rows: list[MonthRow]) -> dict:
         "breakeven_p1_corp_seat_equivalents_per_month": be_units,
         "corporate_account_cac": round(cac),
         "corporate_account_ltv": round(ltv),
-        "ltv_to_cac": round(ltv / cac, 2),
-        "cac_payback_months": round(cac / (acct_first_year * acct_contrib_margin / 12), 1),
+        "ltv_to_cac": round(ltv / cac, 2) if cac else "n/a (no cash CAC)",
+        "cac_payback_months": round(cac / (acct_first_year * acct_contrib_margin / 12), 1) if cac else 0,
     }
 
 
 def main() -> None:
-    out = Path(__file__).resolve().parent.parent / "data" / "financial_scenarios.csv"
+    global LEAN
+    import sys
+    LEAN = "--lean" in sys.argv
+    out = Path(__file__).resolve().parent.parent / "data" / ("financial_scenarios_lean.csv" if LEAN else "financial_scenarios.csv")
     summaries = []
     with out.open("w", newline="") as f:
         w = csv.writer(f)
@@ -208,7 +235,7 @@ def main() -> None:
     print(f"{'metric':<{width}}  " + "  ".join(f"{s['scenario']:>13}" for s in summaries))
     for k in keys[1:]:
         print(f"{k:<{width}}  " + "  ".join(f"{str(s[k]):>13}" for s in summaries))
-    print(f"\nmonthly fixed costs: {sum(MONTHLY_FIXED.values())}  startup: {sum(STARTUP.values())}")
+    print(f"\nprofile: {'LEAN' if LEAN else 'STANDARD'}  monthly fixed: {sum(monthly_fixed().values())}  startup: {sum(startup_costs().values())}")
     print(f"wrote {out}")
 
 

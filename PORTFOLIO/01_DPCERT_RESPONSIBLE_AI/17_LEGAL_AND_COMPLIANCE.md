@@ -28,7 +28,7 @@
 | CR-02 | "Certified", "certification", "credential", "accredited" about P1/P2/P3 | ❌ | Never (until E2659 accreditation granted for a specific programme) |
 | CR-03 | "Designed to support AI literacy measures under Article 4 of the EU AI Act" | ✅ | After SME confirms amended wording [S11] |
 | CR-04 | "Makes you compliant with the EU AI Act" / "AI Act certified" | ❌ | Never |
-| CR-05 | "Prepares you for the IAPP AIGP exam" | ✅ | With "independent; not affiliated with or endorsed by the IAPP; AIGP is an IAPP trademark" |
+| CR-05 | "Practice tests for the IAPP AIGP exam" | ✅ | With "independent; not affiliated with or endorsed by the IAPP; AIGP is an IAPP trademark". Never "AIGP training" or "official": IAPP says only its Official Training Partners deliver IAPP certification training (iapp.org/train). |
 | CR-06 | "Pass guarantee" / "guaranteed to pass" | ❌ | Never |
 | CR-07 | "Official", "authorised" or "approved" training provider (any body) | ❌ | Only after written approval on file and approved wording |
 | CR-08 | "PECB Partner" / PECB logos | ❌ → ✅ | Only after the Partner Agreement is signed; follow its brand rules |

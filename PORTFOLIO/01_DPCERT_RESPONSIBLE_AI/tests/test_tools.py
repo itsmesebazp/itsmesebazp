@@ -15,8 +15,7 @@ import lead_scoring as ls  # noqa: E402
 import qbank  # noqa: E402
 
 os.environ.setdefault("CERT_SIGNING_KEY", "test-only-key")
-GATES_OK = dict(final_score=0.8, artefacts_passed=3, attended_live=True, identity_confirmed=True,
-                payment_cleared=True, sme_signoff=True)
+GATES_OK = dict(final_score=0.8, modules_passed=8, identity_confirmed=True, seat_active=True)
 
 
 class QuestionBank(unittest.TestCase):
@@ -54,7 +53,7 @@ class Certificates(unittest.TestCase):
 
     def test_ineligible_blocked(self):
         with self.assertRaises(cs.IneligibleError):
-            cs.issue("Ada", "P1", "1.0", "2027-03-01", **{**GATES_OK, "attended_live": False})
+            cs.issue("Ada", "P1", "1.0", "2027-03-01", **{**GATES_OK, "modules_passed": 7})
 
     def test_cannot_issue_pecb_or_dpcert(self):
         with self.assertRaises(cs.IneligibleError):
