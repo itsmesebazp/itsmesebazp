@@ -15,23 +15,34 @@ Env vars:
     CERT_SIGNING_KEY   HMAC key for certificates (keep forever; rotating breaks old verification)
     DB_PATH            SQLite file (default app/academy.db)
     BASE_URL           public URL used in invite links (default http://localhost:8000)
+    CONTACT_EMAIL      sales contact shown on the site
 """
 from __future__ import annotations
 
 import csv
-import html
+import hashlib
+import hmac
 import io
 import json
 import os
+import math
 import random
+import re
 import secrets
 import sqlite3
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
+from urllib.parse import urlencode
 
 from fastapi import FastAPI, Form, HTTPException, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response
+from fastapi.staticfiles import StaticFiles
+from fastapi.templating import Jinja2Templates
+from starlette.exceptions import HTTPException as StarletteHTTPException
+
+import qrcode
+import qrcode.image.svg
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -79,54 +90,116 @@ def base_url() -> str:
     return os.environ.get("BASE_URL", "http://localhost:8000").rstrip("/")
 
 
-app = FastAPI(title="Governed AI Academy", docs_url=None, redoc_url=None)
-e = html.escape
+APP_DIR = Path(__file__).resolve().parent
+CONTACT = os.environ.get("CONTACT_EMAIL", "equalityconsultation@gmail.com")
+COURSE_TITLE = "AI Governance Practitioner"
 
-# ------------------------------------------------------------------ page shell
-CSS = """
-:root{--bg:#f5f7f8;--surface:#fff;--ink:#15212b;--muted:#56656f;--line:#d9e0e4;--accent:#0d6b61;--accent-soft:#e2f1ee;
---flag:#9a5b00;--flag-soft:#fbf0dc;--good:#1d7a3a;--bad:#b3261e}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1519;--surface:#151f25;--ink:#e4eaed;--muted:#9aa9b2;--line:#26343c;
---accent:#4cc0b0;--accent-soft:#16302d;--flag:#e3a84f;--flag-soft:#2e2414;--good:#5cc97f;--bad:#f08a80;color-scheme:dark}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif}
-.wrap{max-width:960px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left))}
-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:20px}
-.brand{font:700 19px 'Space Grotesk',system-ui,sans-serif;color:var(--ink);text-decoration:none}
-h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;letter-spacing:-.01em;text-wrap:balance}
-h1{font-size:28px;margin:0 0 8px}p,li{max-width:70ch}
-.eyebrow{font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
-.cite{font:500 11.5px 'JetBrains Mono',monospace;color:var(--accent);background:var(--accent-soft);padding:2px 6px;border-radius:4px;white-space:nowrap}
-.verify{font:500 11.5px 'JetBrains Mono',monospace;color:var(--flag);background:var(--flag-soft);padding:2px 6px;border-radius:4px}
-.box,.q{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:16px 18px;margin-top:14px}
-.scenario{border-left:3px solid var(--accent)}
-.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-.btn,button{display:inline-block;font:600 14px Inter,system-ui,sans-serif;padding:11px 16px;border-radius:7px;background:var(--accent);color:var(--bg);border:0;cursor:pointer;text-decoration:none}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-input[type=text],input[type=email],input[type=number],input[type=password]{font:15px Inter,system-ui,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--ink);width:100%;max-width:420px}
-label.opt{display:grid;grid-template-columns:20px 1fr;gap:8px;padding:8px 10px;border:1px solid var(--line);border-radius:7px;margin-top:6px;cursor:pointer}
-.right{border-color:var(--good)!important}.wrong{border-color:var(--bad)!important}
-.pill{font:600 12px Inter,sans-serif;padding:4px 9px;border-radius:20px}
-.pass{color:var(--good);background:color-mix(in srgb,var(--good) 14%,transparent)}.fail{color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,transparent)}
-nav a,.brand:hover{color:var(--accent)}.muted{color:var(--muted)}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
-.cert{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:clamp(20px,5vw,44px);margin-top:18px}
-.cert .name{font:700 clamp(26px,5vw,38px)/1.15 'Space Grotesk',sans-serif;margin:12px 0 4px}
-code{font:13px 'JetBrains Mono',monospace;word-break:break-all}
-"""
-FONTS = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600'
-         '&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500&display=swap">')
+app = FastAPI(title="Governed AI Academy", docs_url=None, redoc_url=None, openapi_url=None)
+app.mount("/static", StaticFiles(directory=APP_DIR / "static"), name="static")
+templates = Jinja2Templates(directory=APP_DIR / "templates")
+
+# ------------------------------------------------------------------ template globals
+ICONS = {
+    "check": '<path d="M20 6 9 17l-5-5"/>',
+    "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    "arrow-left": '<path d="M19 12H5M11 18l-6-6 6-6"/>',
+    "book": '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6"/>',
+    "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    "shield": '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+    "award": '<circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7.5 5-3 5 3-1.5-7.5"/>',
+    "users": '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/>',
+    "download": '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+    "copy": '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',
+    "search": '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+    "x": '<path d="M18 6 6 18M6 6l12 12"/>',
+    "lock": '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+    "quiz": '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+    "printer": '<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>',
+    "linkedin": '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>',
+    "info": '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/>',
+    "plus": '<path d="M12 5v14M5 12h14"/>',
+    "logout": '<path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H4"/>',
+    "home": '<path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/>',
+    "moon": '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
+    "scale": '<path d="M12 4v16M7 20h10M5 8h14M5 8l-3 6a3 3 0 0 0 6 0zM19 8l-3 6a3 3 0 0 0 6 0z"/>',
+    "building": '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/>',
+    "mail": '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+}
 
 
-def page(title: str, body: str, nav: str = "") -> HTMLResponse:
-    return HTMLResponse(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Governed AI Academy</title>
-{FONTS}<style>{CSS}</style></head><body><div class="wrap">
-<header><a class="brand" href="/">Governed AI Academy</a><nav class="muted">{nav}</nav></header>
-{body}
-<p class="muted" style="margin-top:40px;font-size:12px">Training content is general education, not legal advice.
-Certificates confirm course completion; they are not accredited professional certifications.</p>
-</div></body></html>""")
+def _seal_points(n=36, r1=58, r2=53.5):
+    pts = []
+    for i in range(n * 2):
+        r = r1 if i % 2 == 0 else r2
+        a = math.pi * i / n
+        pts.append(f"{60 + r * math.cos(a):.2f},{60 + r * math.sin(a):.2f}")
+    return " ".join(pts)
+
+
+def _asset_version():
+    h = hashlib.sha256()
+    for f in sorted((APP_DIR / "static").glob("*")):
+        h.update(f.read_bytes())
+    return h.hexdigest()[:10]
+
+
+def _initials(name: str) -> str:
+    parts = [p for p in re.split(r"\s+", (name or "").strip()) if p]
+    return ((parts[0][0] + (parts[-1][0] if len(parts) > 1 else "")) if parts else "?").upper()
+
+
+def _longdate(iso: str) -> str:
+    try:
+        d = date.fromisoformat(iso[:10])
+        return f"{d.day} {d.strftime('%B %Y')}"
+    except (ValueError, TypeError):
+        return iso
+
+
+templates.env.globals.update(ICONS=ICONS, SEAL_POINTS=_seal_points(), ASSET_V=_asset_version(), CONTACT=CONTACT,
+                             COURSE_VERSION=COURSE_VERSION)
+templates.env.filters.update(initials=_initials, longdate=_longdate)
+
+
+def render(request: Request, name: str, status_code: int = 200, **ctx):
+    return templates.TemplateResponse(request, name, ctx, status_code=status_code)
+
+
+# ------------------------------------------------------------------ course content prep
+def prep_lesson(raw: str):
+    toc = []
+
+    def h2(m):
+        n = len(toc) + 1
+        toc.append((f"s{n}", re.sub(r"<[^>]+>", "", m.group(1))))
+        return f'<h2 id="s{n}" data-n="{n}">{m.group(1)}</h2>'
+
+    out = re.sub(r"<h2>(.*?)</h2>", h2, raw)
+    cites = list(dict.fromkeys(re.findall(r'<span class="cite">(.*?)</span>', raw)))
+    return out, toc, cites
+
+
+def module_items(n: int):
+    return [q for q in BANK.values() if q["objective"].startswith(f"LO{n}.")]
+
+
+LESSONS = {m["n"]: prep_lesson(m["html"]) for m in MODULES}
+MODULE_META = [dict(n=m["n"], title=m["title"], minutes=m["minutes"], qcount=len(module_items(m["n"])),
+                    cites=LESSONS[m["n"]][2]) for m in MODULES]
+TOTAL_HOURS = round(sum(m["minutes"] for m in MODULES) / 60)
+
+
+def qr_svg(url: str) -> str:
+    img = qrcode.make(url, image_factory=qrcode.image.svg.SvgPathImage, border=1)
+    svg = img.to_string(encoding="unicode")
+    return re.sub(r"^<\?xml[^>]*>\s*", "", svg)
+
+
+def hours_label(minutes: int) -> str:
+    if minutes <= 0:
+        return "0 min"
+    h, m = divmod(minutes, 60)
+    return f"{h} h {m} min" if h and m else f"{h} h" if h else f"{m} min"
 
 
 # ------------------------------------------------------------------ auth helpers
@@ -153,22 +226,59 @@ def need(request: Request, role: str):
 
 def owner_ok(key: str) -> bool:
     expected = os.environ.get("OWNER_KEY")
-    return bool(expected) and secrets.compare_digest(key, expected)
+    return bool(expected) and bool(key) and secrets.compare_digest(key, expected)
+
+
+def owner_cookie_value() -> str:
+    return hmac.new(os.environ.get("OWNER_KEY", "").encode(), b"gaa-owner-session", hashlib.sha256).hexdigest()
+
+
+def owner_session(request: Request) -> bool:
+    v = request.cookies.get("gaa_owner", "")
+    return bool(os.environ.get("OWNER_KEY")) and bool(v) and secrets.compare_digest(v, owner_cookie_value())
+
+
+def secure_cookies() -> bool:
+    return base_url().startswith("https")
+
+
+@app.exception_handler(StarletteHTTPException)
+async def http_error(request: Request, exc: StarletteHTTPException):
+    copy = {
+        401: ("Sign in with your personal link", "Your company admin sends each learner a personal sign-in link. "
+              "Open that link on this device to continue.", "lock"),
+        403: ("Access denied", str(exc.detail or "You don't have access to this page."), "lock"),
+        404: ("Page not found", str(exc.detail) if exc.detail and exc.detail != "Not Found" else
+              "We couldn't find that page.", "search"),
+    }
+    heading, body, badge = copy.get(exc.status_code, ("Something needs attention", str(exc.detail), "info"))
+    if exc.status_code == 401:
+        body = f"{exc.detail} {body}"
+    back = request.headers.get("referer") if exc.status_code == 400 else None
+    return render(request, "message.html", status_code=exc.status_code, heading=heading, body=body, badge=badge,
+                  tone="bad", eyebrow=f"Error {exc.status_code}", cta_href=back or "/",
+                  cta_label="Go back" if back else "Go to home page")
 
 
 # ------------------------------------------------------------------ public
 @app.get("/", response_class=HTMLResponse)
-def home():
-    mods = "".join(f"<li>{e(m['title'])}</li>" for m in MODULES)
-    return page("AI Governance Practitioner", f"""
-<div class="eyebrow">Online · self-paced · auto-graded</div>
-<h1>AI Governance Practitioner</h1>
-<p>Train your team to run AI governance across the EU AI Act, GDPR, the NIST AI RMF, ISO/IEC 42001 and US state law.
-Every rule is tied to its article or clause. Each learner who passes receives their own certificate, verifiable online.</p>
-<ol>{mods}</ol>
-<div class="box"><b>For companies:</b> buy seats, add your people, and download a completion report for your auditors.
-Contact <code>equalityconsultation@gmail.com</code>.</div>
-<div class="row"><a class="btn ghost" href="/verify">Verify a certificate</a></div>""")
+def home(request: Request):
+    sample = dict(learner_name="Alex Morgan", course_title=COURSE_TITLE, cert_id="GAA-P1-2026-SAMPLE",
+                  issued_on=date.today().isoformat(), course_version=COURSE_VERSION,
+                  statement="Sample certificate. It confirms course completion and assessment performance. "
+                            "It is not a professional certification and is not accredited.")
+    return render(request, "landing.html", modules=MODULE_META, total_hours=TOTAL_HOURS, sample_cert=sample)
+
+
+@app.get("/signin", response_class=HTMLResponse)
+def signin(request: Request):
+    return render(request, "message.html", heading="Sign in with your personal link", badge="mail",
+                  eyebrow="Sign in",
+                  body="There are no passwords. Your company admin sends you a personal sign-in link. Open it on "
+                       "this device and you'll stay signed in. Lost your link? Ask your admin to copy it again "
+                       "from their dashboard.",
+                  cta_href=f"mailto:{CONTACT}?subject=Sign-in%20help", cta_label="Contact support",
+                  alt_href="/", alt_label="Home")
 
 
 @app.get("/login/{token}")
@@ -182,8 +292,7 @@ def login(token: str):
         con.execute("UPDATE learners SET first_login_at=? WHERE id=?", (now(), lr["id"]))
         con.commit()
     resp = RedirectResponse("/learn" if lr else "/admin", status_code=303)
-    resp.set_cookie("gaa", token, httponly=True, samesite="lax", max_age=60 * 60 * 24 * 180,
-                    secure=base_url().startswith("https"))
+    resp.set_cookie("gaa", token, httponly=True, samesite="lax", max_age=60 * 60 * 24 * 180, secure=secure_cookies())
     return resp
 
 
@@ -195,20 +304,48 @@ def logout():
 
 
 # ------------------------------------------------------------------ owner console
+def owner_page(request: Request, created=None):
+    con = db()
+    companies = []
+    for c in con.execute("SELECT * FROM companies ORDER BY created_at DESC"):
+        used = con.execute("SELECT COUNT(*) FROM learners WHERE company_id=?", (c["id"],)).fetchone()[0]
+        certified = con.execute("SELECT COUNT(*) FROM certificates ce JOIN learners l ON l.id=ce.learner_id "
+                                "WHERE l.company_id=? AND ce.revoked_at IS NULL", (c["id"],)).fetchone()[0]
+        companies.append(dict(c, used=used, certified=certified, link=f"{base_url()}/login/{c['admin_token']}"))
+    return render(request, "owner.html", authed=True, companies=companies, created=created)
+
+
 @app.get("/owner", response_class=HTMLResponse)
-def owner_form():
-    return page("Owner console", """<h1>Owner console</h1><p>Create a customer company and its seats.</p>
-<form method="post" action="/owner/companies" class="box">
-<p><label>Owner key<br><input type="password" name="key" required></label></p>
-<p><label>Company name<br><input type="text" name="name" required></label></p>
-<p><label>Admin email<br><input type="email" name="admin_email" required></label></p>
-<p><label>Seats purchased<br><input type="number" name="seats" min="1" value="10" required></label></p>
-<button>Create company</button></form>""")
+def owner_form(request: Request):
+    if owner_session(request):
+        return owner_page(request)
+    return render(request, "owner.html", authed=False)
+
+
+def _with_owner_cookie(resp):
+    resp.set_cookie("gaa_owner", owner_cookie_value(), httponly=True, samesite="strict", max_age=60 * 60 * 12,
+                    secure=secure_cookies())
+    return resp
+
+
+@app.post("/owner/login")
+def owner_login(key: str = Form(...)):
+    if not owner_ok(key):
+        raise HTTPException(403, "Wrong owner key.")
+    return _with_owner_cookie(RedirectResponse("/owner", status_code=303))
+
+
+@app.get("/owner/logout")
+def owner_logout():
+    resp = RedirectResponse("/", status_code=303)
+    resp.delete_cookie("gaa_owner")
+    return resp
 
 
 @app.post("/owner/companies", response_class=HTMLResponse)
-def owner_create(key: str = Form(...), name: str = Form(...), admin_email: str = Form(...), seats: int = Form(...)):
-    if not owner_ok(key):
+def owner_create(request: Request, name: str = Form(...), admin_email: str = Form(...), seats: int = Form(...),
+                 key: str = Form("")):
+    if not (owner_session(request) or owner_ok(key)):
         raise HTTPException(403, "Wrong owner key.")
     if seats < 1:
         raise HTTPException(400, "Seats must be at least 1.")
@@ -218,52 +355,74 @@ def owner_create(key: str = Form(...), name: str = Form(...), admin_email: str =
                 (name.strip(), seats, admin_email.strip().lower(), tok, now()))
     audit(con, "owner", "create_company", f"{name} seats={seats}")
     con.commit()
-    link = f"{base_url()}/login/{tok}"
-    return page("Company created", f"""<h1>{e(name)} created</h1><p>{seats} seats. Send this admin sign-in link to
-<b>{e(admin_email)}</b>. Anyone with the link can manage this company, so send it only to them.</p>
-<div class="box"><code>{e(link)}</code></div><div class="row"><a class="btn ghost" href="/owner">Create another</a></div>""")
+    created = dict(name=name.strip(), seats=seats, admin_email=admin_email.strip().lower(),
+                   link=f"{base_url()}/login/{tok}")
+    return _with_owner_cookie(owner_page(request, created))
 
 
-# ------------------------------------------------------------------ company admin
+# ------------------------------------------------------------------ status helpers
 def learner_status(con, lid):
     passed = {r["module"] for r in con.execute("SELECT module FROM module_results WHERE learner_id=? AND passed=1", (lid,))}
-    fin = con.execute("SELECT score FROM final_attempts WHERE learner_id=? AND passed=1 ORDER BY submitted_at LIMIT 1",
+    fin = con.execute("SELECT score FROM final_attempts WHERE learner_id=? AND passed=1 ORDER BY score DESC LIMIT 1",
                       (lid,)).fetchone()
     cert = con.execute("SELECT cert_id, issued_at FROM certificates WHERE learner_id=? AND revoked_at IS NULL",
                        (lid,)).fetchone()
     return passed, fin, cert
 
 
+def learner_ctx(con, lr, current_key):
+    """Sidebar and progress data shared by every learner page."""
+    best = {r["module"]: r["best"] for r in con.execute(
+        "SELECT module, MAX(score) best FROM module_results WHERE learner_id=? GROUP BY module", (lr["id"],))}
+    passed, fin, cert = learner_status(con, lr["id"])
+    nav = [dict(m, passed=m["n"] in passed, best=best.get(m["n"])) for m in MODULE_META]
+    return dict(role="learner", current=current_key, nav_modules=nav, final_passed=bool(fin), home_href="/learn",
+                user_name=lr["name"], user_sub="Learner", passed=passed, fin=fin, cert=cert, best=best)
+
+
+# ------------------------------------------------------------------ company admin
 @app.get("/admin", response_class=HTMLResponse)
-def admin(request: Request):
+def admin(request: Request, added: int | None = None, skipped: int | None = None):
     co = need(request, "admin")
     con = db()
-    rows = con.execute("SELECT * FROM learners WHERE company_id=? ORDER BY name", (co["id"],)).fetchall()
-    trs = []
-    for r in rows:
+    rows, finals = [], []
+    for r in con.execute("SELECT * FROM learners WHERE company_id=? ORDER BY name", (co["id"],)).fetchall():
         passed, fin, cert = learner_status(con, r["id"])
-        status = (f'<span class="pill pass">Certified {e(cert["issued_at"][:10])}</span>' if cert else
-                  f"{len(passed)}/8 modules" + (" · final passed" if fin else ""))
-        link = f"{base_url()}/login/{r['token']}"
-        trs.append(f"<tr><td>{e(r['name'])}<br><span class='muted'>{e(r['email'])}</span></td><td>{status}</td>"
-                   f"<td>{'signed in' if r['first_login_at'] else 'not yet'}</td>"
-                   f"<td><details><summary>Show link</summary><code>{e(link)}</code></details></td></tr>")
+        if fin:
+            finals.append(fin["score"])
+        rows.append(dict(name=r["name"], email=r["email"], passed=len(passed), signed_in=bool(r["first_login_at"]),
+                         final=round(fin["score"] * 100) if fin else None, cert=bool(cert),
+                         cert_date=date.fromisoformat(cert["issued_at"][:10]).strftime("%-d %b %Y") if cert else "",
+                         link=f"{base_url()}/login/{r['token']}"))
     used = len(rows)
-    return page("Company admin", f"""
-<div class="eyebrow">Company admin</div><h1>{e(co['name'])}</h1>
-<p>{used} of {co['seats']} seats used.</p>
-<form method="post" action="/admin/learners" class="box">
-<h3 style="margin-top:0">Add a learner</h3>
-<p><label>Full name<br><input type="text" name="name" required></label></p>
-<p><label>Work email<br><input type="email" name="email" required></label></p>
-<button {'disabled' if used >= co['seats'] else ''}>Add learner</button>
-{'<p class="muted">All seats are used. Contact us to add more.</p>' if used >= co['seats'] else ''}
-</form>
-<h2>Learners</h2><div class="tablewrap"><table><tr><th>Learner</th><th>Progress</th><th>Signed in</th><th>Personal link</th></tr>
-{''.join(trs) or '<tr><td colspan=4 class="muted">No learners yet. Add your first one above.</td></tr>'}</table></div>
-<div class="row"><a class="btn ghost" href="/admin/report.csv">Download completion report (CSV)</a></div>
-<p class="muted">Send each person their own link. Each link signs in one learner only.</p>""",
-                nav='<a href="/logout">Sign out</a>')
+    certified = sum(r["cert"] for r in rows)
+    k = dict(signed_in=sum(r["signed_in"] for r in rows), in_progress=sum(1 for r in rows if r["passed"] and not r["cert"]),
+             certified=certified, cert_rate=round(certified / used * 100) if used else 0,
+             avg_final=f"{round(sum(finals) / len(finals) * 100)}%" if finals else "–")
+    flash = None
+    if added is not None:
+        flash = f"Added {added} learner{'s' if added != 1 else ''}."
+        if skipped:
+            flash += f" Skipped {skipped} line{'s' if skipped != 1 else ''} (duplicate, invalid, or no seats left)."
+    return render(request, "admin.html", role="admin", co=co, rows=rows, used=used, k=k, flash=flash,
+                  user_name=co["name"], user_sub="Company admin", home_href="/admin")
+
+
+EMAIL_RE = re.compile(r"^[^@\s,<>]+@[^@\s,<>]+\.[^@\s,<>]+$")
+
+
+def _add_learner(con, co, name, email) -> bool:
+    email = email.strip().lower()
+    name = name.strip()
+    if not name or not EMAIL_RE.match(email):
+        return False
+    try:
+        con.execute("INSERT INTO learners(company_id, email, name, token, created_at) VALUES (?,?,?,?,?)",
+                    (co["id"], email, name, secrets.token_urlsafe(32), now()))
+    except sqlite3.IntegrityError:
+        return False
+    audit(con, f"admin:{co['id']}", "add_learner", email)
+    return True
 
 
 @app.post("/admin/learners")
@@ -273,14 +432,32 @@ def admin_add(request: Request, name: str = Form(...), email: str = Form(...)):
     used = con.execute("SELECT COUNT(*) FROM learners WHERE company_id=?", (co["id"],)).fetchone()[0]
     if used >= co["seats"]:
         raise HTTPException(400, "All seats are used.")
-    try:
-        con.execute("INSERT INTO learners(company_id, email, name, token, created_at) VALUES (?,?,?,?,?)",
-                    (co["id"], email.strip().lower(), name.strip(), secrets.token_urlsafe(32), now()))
-    except sqlite3.IntegrityError:
+    if not EMAIL_RE.match(email.strip()):
+        raise HTTPException(400, "That email address doesn't look right.")
+    if not _add_learner(con, co, name, email):
         raise HTTPException(400, "That email is already a learner in your company.")
-    audit(con, f"admin:{co['id']}", "add_learner", email)
     con.commit()
-    return RedirectResponse("/admin", status_code=303)
+    return RedirectResponse("/admin?added=1", status_code=303)
+
+
+@app.post("/admin/learners/bulk")
+def admin_add_bulk(request: Request, lines: str = Form(...)):
+    co = need(request, "admin")
+    con = db()
+    used = con.execute("SELECT COUNT(*) FROM learners WHERE company_id=?", (co["id"],)).fetchone()[0]
+    added = skipped = 0
+    for line in lines.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        m = re.match(r"^(.*?)[\s,;\t]*<?([^\s,;<>]+@[^\s,;<>]+)>?$", line)
+        if not m or used >= co["seats"] or not _add_learner(con, co, m.group(1).strip(" ,;\t\"'"), m.group(2)):
+            skipped += 1
+            continue
+        added += 1
+        used += 1
+    con.commit()
+    return RedirectResponse(f"/admin?{urlencode(dict(added=added, skipped=skipped))}", status_code=303)
 
 
 @app.get("/admin/report.csv")
@@ -302,111 +479,119 @@ def admin_report(request: Request):
 
 
 # ------------------------------------------------------------------ learner
-def q_html(q, i, graded=None):
-    multi = len(q["correct"]) > 1
-    opts = []
-    for k, v in q["options"].items():
-        cls = ""
-        if graded is not None:
-            if k in q["correct"]:
-                cls = "right"
-            elif k in graded:
-                cls = "wrong"
-        chk = "checked" if graded and k in graded else ""
-        opts.append(f'<label class="opt {cls}"><input type="{"checkbox" if multi else "radio"}" name="{q["id"]}" '
-                    f'value="{k}" {chk} {"disabled" if graded is not None else ""}><span>{e(v)}</span></label>')
-    fb = ""
-    if graded is not None:
-        ok = sorted(graded) == sorted(q["correct"])
-        why = "".join(f"<br><b>Why not {k}:</b> {e(q['distractor_explanations'].get(k, ''))}"
-                      for k in graded if k not in q["correct"])
-        fb = f'<p class="muted"><b>{"Correct." if ok else "Not quite."}</b> {e(q["explanation"])}{why}</p>'
-    return (f'<div class="q"><div class="muted" style="font-size:12px">Question {i + 1}'
-            f'{" · select all that apply" if multi else ""} · {e(q["source"]["pinpoint"])}</div>'
-            f'<b>{e(q["stem"])}</b>{"".join(opts)}{fb}</div>')
-
-
 async def answers(request: Request, ids):
     form = await request.form()
     return {i: sorted(form.getlist(i)) for i in ids}
 
 
-def score(ans):
-    right = sum(1 for i, a in ans.items() if a == sorted(BANK[i]["correct"]))
-    return right / len(ans) if ans else 0.0
+def grade(ans):
+    items = [dict(q=BANK[i], given=a, ok=a == sorted(BANK[i]["correct"])) for i, a in ans.items()]
+    right = sum(r["ok"] for r in items)
+    return (right / len(items) if items else 0.0), right, items
 
 
 @app.get("/learn", response_class=HTMLResponse)
 def learn(request: Request):
     lr = need(request, "learner")
     con = db()
-    passed, fin, cert = learner_status(con, lr["id"])
-    done = '<span class="pill pass">Passed</span>'
-    items = "".join(
-        f'<tr><td>M{m["n"]}</td><td><a href="/learn/module/{m["n"]}">{e(m["title"])}</a></td>'
-        f'<td>{done if m["n"] in passed else "Not yet"}</td></tr>' for m in MODULES)
-    nxt = ("/learn/certificate" if fin else "/learn/final" if len(passed) == 8 else
-           f"/learn/module/{min(set(MOD) - passed)}")
-    label = "View certificate" if fin else "Take final assessment" if len(passed) == 8 else "Continue"
-    return page("My course", f"""<div class="eyebrow">Welcome</div><h1>{e(lr['name'])}</h1>
-<p>{len(passed)} of 8 modules passed.{' Final passed.' if fin else ''}</p>
-<div class="tablewrap"><table><tr><th></th><th>Module</th><th>Status</th></tr>{items}</table></div>
-<div class="row"><a class="btn" href="{nxt}">{label}</a></div>""", nav='<a href="/logout">Sign out</a>')
+    ctx = learner_ctx(con, lr, "home")
+    passed, fin = ctx["passed"], ctx["fin"]
+    remaining = sum(m["minutes"] for m in MODULE_META if m["n"] not in passed)
+    if fin:
+        nxt = dict(eyebrow="Course complete", title="Your certificate is ready",
+                   sub="View, print or share it, or add it to LinkedIn.", href="/learn/certificate", cta="View certificate")
+    elif len(passed) == 8:
+        nxt = dict(eyebrow="All modules passed", title="Take the final assessment",
+                   sub=f"{FINAL_ITEMS} questions from across the course. Pass mark 75%.", href="/learn/final",
+                   cta="Start final")
+    else:
+        m = MOD[min(set(MOD) - passed)]
+        started = m["n"] in ctx["best"]
+        nxt = dict(eyebrow=f"{'Continue' if passed or started else 'Start here'} · Module {m['n']}", title=m["title"],
+                   sub=f"{m['minutes']} min read, then a short quiz.", href=f"/learn/module/{m['n']}",
+                   cta="Continue" if passed or started else "Start module")
+    bests = [ctx["best"][n] for n in passed]
+    progress = (len(passed) + (1 if fin else 0)) / 9
+    return render(request, "dashboard.html", learner=lr, next=nxt, passed_count=len(passed), progress=progress,
+                  remaining_label=hours_label(remaining),
+                  avg_label=f"{round(sum(bests) / len(bests) * 100)}%" if bests else "–",
+                  final_pct=round(fin["score"] * 100) if fin else None, **ctx)
 
 
 @app.get("/learn/module/{n}", response_class=HTMLResponse)
 def module(n: int, request: Request):
-    need(request, "learner")
-    m = MOD.get(n)
-    if not m:
+    lr = need(request, "learner")
+    if n not in MOD:
         raise HTTPException(404, "No such module.")
-    qs = [q for q in BANK.values() if q["objective"].startswith(f"LO{n}.")]
+    ctx = learner_ctx(db(), lr, n)
+    html_, toc, cites = LESSONS[n]
+    m = ctx["nav_modules"][n - 1]
+    return render(request, "lesson.html", m=m, lesson_html=html_, toc=toc, cites=cites, **ctx)
+
+
+@app.get("/learn/module/{n}/quiz", response_class=HTMLResponse)
+def module_quiz(n: int, request: Request):
+    lr = need(request, "learner")
+    if n not in MOD:
+        raise HTTPException(404, "No such module.")
+    qs = module_items(n)
     random.shuffle(qs)
-    body = "".join(q_html(q, i) for i, q in enumerate(qs))
-    return page(m["title"], f"""<div class="eyebrow">Module {n} of 8 · {m['minutes']} min</div><h1>{e(m['title'])}</h1>
-{m['html']}<h2>Module {n} quiz</h2><p class="muted">Pass mark 75%. You can retake it as often as you need.</p>
-<form method="post">{body}<input type="hidden" name="_ids" value="{','.join(q['id'] for q in qs)}">
-<div class="row"><button>Submit answers</button><a class="btn ghost" href="/learn">Back to my course</a></div></form>""",
-                nav='<a href="/learn">My course</a>')
+    ctx = learner_ctx(db(), lr, n)
+    return render(request, "quiz.html", items=qs, action=f"/learn/module/{n}/quiz", intro=False,
+                  eyebrow=f"Module {n} quiz · pass mark 75%", heading=MOD[n]["title"],
+                  crumb=f"Module {n} quiz", submit_label="Submit answers", **ctx)
 
 
-@app.post("/learn/module/{n}", response_class=HTMLResponse)
+@app.post("/learn/module/{n}/quiz", response_class=HTMLResponse)
 async def module_submit(n: int, request: Request):
     lr = need(request, "learner")
     if n not in MOD:
-        raise HTTPException(404)
-    valid = [q["id"] for q in BANK.values() if q["objective"].startswith(f"LO{n}.")]
-    ans = await answers(request, valid)
-    pct = score(ans)
+        raise HTTPException(404, "No such module.")
+    ans = await answers(request, [q["id"] for q in module_items(n)])
+    pct, right, items = grade(ans)
     ok = pct >= PASS
     con = db()
     con.execute("INSERT INTO module_results VALUES (?,?,?,?,?)", (lr["id"], n, pct, int(ok), now()))
     con.commit()
-    review = "".join(q_html(BANK[i], k, a) for k, (i, a) in enumerate(ans.items()))
-    nxt = (f'<a class="btn" href="/learn/module/{n + 1}">Next: module {n + 1}</a>' if ok and n < 8 else
-           '<a class="btn" href="/learn/final">Go to final assessment</a>' if ok else
-           f'<a class="btn" href="/learn/module/{n}">Retake</a>')
-    return page("Result", f"""<h1>{round(pct * 100)}% <span class="pill {'pass' if ok else 'fail'}">
-{'Module passed' if ok else 'Not passed yet'}</span></h1><div class="row">{nxt}</div>{review}""",
-                nav='<a href="/learn">My course</a>')
+    ctx = learner_ctx(con, lr, n)
+    all_done = len(ctx["passed"]) == 8
+    if ok:
+        nxt = ("/learn/final", "Go to the final assessment") if all_done else (
+            (f"/learn/module/{min(set(MOD) - ctx['passed'])}", "Next module"))
+        headline, sub = f"Module {n} passed.", ("All eight modules done. The final assessment is unlocked."
+                                                 if all_done else "Nice work. Review anything you missed, then keep going.")
+    else:
+        nxt = (f"/learn/module/{n}/quiz", "Retake the quiz")
+        headline, sub = "Not quite there yet.", f"You need 75% to pass. Review the lesson and the explanations below, then try again."
+    return render(request, "result.html", pct=pct, right=right, total=len(items), ok=ok, pass_label="Module passed",
+                  headline=headline, sub=sub, next_href=nxt[0], next_label=nxt[1],
+                  back_href=f"/learn/module/{n}", back_label="Back to the lesson", review_items=items,
+                  crumb=f"Module {n} result", **ctx)
+
+
+@app.post("/learn/module/{n}", include_in_schema=False)
+async def module_submit_legacy(n: int, request: Request):
+    return await module_submit(n, request)
 
 
 @app.get("/learn/final", response_class=HTMLResponse)
 def final(request: Request):
     lr = need(request, "learner")
     con = db()
-    passed, fin, _ = learner_status(con, lr["id"])
-    if len(passed) < 8:
-        return page("Final", f"<h1>Pass all 8 modules first</h1><p>You have passed {len(passed)} of 8.</p>"
-                             '<a class="btn" href="/learn">Back to my course</a>')
+    ctx = learner_ctx(con, lr, "final")
+    if len(ctx["passed"]) < 8:
+        left = 8 - len(ctx["passed"])
+        return render(request, "message.html", layout="app_base.html", heading="Pass all 8 modules first",
+                      badge="lock", eyebrow="Final assessment",
+                      body=f"You have passed {len(ctx['passed'])} of 8 modules. {left} to go, then the final unlocks.",
+                      cta_href="/learn", cta_label="Back to my course", **ctx)
     items = random.sample(list(BANK), min(FINAL_ITEMS, len(BANK)))
     cur = con.execute("INSERT INTO final_attempts(learner_id, items, started_at) VALUES (?,?,?)",
                       (lr["id"], json.dumps(items), now()))
     con.commit()
-    body = "".join(q_html(BANK[i], k) for k, i in enumerate(items))
-    return page("Final assessment", f"""<div class="eyebrow">{len(items)} questions · pass mark 75%</div>
-<h1>Final assessment</h1><form method="post" action="/learn/final/{cur.lastrowid}">{body}
-<div class="row"><button>Submit final assessment</button></div></form>""")
+    return render(request, "quiz.html", items=[BANK[i] for i in items], action=f"/learn/final/{cur.lastrowid}",
+                  intro=True, eyebrow=f"Final assessment · {len(items)} questions", heading=COURSE_TITLE,
+                  crumb="Final assessment", submit_label="Submit final assessment", **ctx)
 
 
 @app.post("/learn/final/{attempt_id}", response_class=HTMLResponse)
@@ -418,42 +603,46 @@ async def final_submit(attempt_id: int, request: Request):
     if not att:
         raise HTTPException(400, "This attempt was already submitted. Start a new one.")
     ans = await answers(request, json.loads(att["items"]))
-    pct = score(ans)
+    pct, right, items = grade(ans)
     ok = pct >= PASS
     con.execute("UPDATE final_attempts SET score=?, passed=?, submitted_at=? WHERE id=?", (pct, int(ok), now(), attempt_id))
     con.commit()
-    review = "".join(q_html(BANK[i], k, a) for k, (i, a) in enumerate(ans.items()))
-    nxt = ('<a class="btn" href="/learn/certificate">Get your certificate</a>' if ok else
-           '<a class="btn" href="/learn/final">Try a new set of questions</a>')
-    return page("Final result", f"""<h1>{round(pct * 100)}% <span class="pill {'pass' if ok else 'fail'}">
-{'Passed' if ok else 'Not passed yet'}</span></h1><div class="row">{nxt}</div>{review}""")
+    ctx = learner_ctx(con, lr, "final")
+    if ok:
+        nxt, headline, sub = ("/learn/certificate", "Get your certificate"), "You passed the final assessment.", \
+            "Your certificate is ready. It has its own ID and can be checked by anyone."
+    else:
+        nxt, headline, sub = ("/learn/final", "Try a new set of questions"), "Not passed this time.", \
+            "You need 75%. Review the explanations below. A new attempt draws different questions."
+    return render(request, "result.html", pct=pct, right=right, total=len(items), ok=ok, pass_label="Passed",
+                  headline=headline, sub=sub, next_href=nxt[0], next_label=nxt[1], back_href="/learn",
+                  back_label="Back to my course", review_items=items, crumb="Final result", **ctx)
 
 
-def cert_card(c: dict, status: str = "") -> str:
-    return f"""<div class="cert"><div class="eyebrow">Certificate of Completion {status}</div>
-<div class="name">{e(c['learner_name'])}</div><div>has completed the course and passed its assessments in</div>
-<h2 style="margin:6px 0">{e(c['course_title'])}</h2>
-<div class="tablewrap"><table><tr><th>Certificate ID</th><th>Issued</th><th>Course version</th><th>Issued by</th></tr>
-<tr><td><code>{e(c['cert_id'])}</code></td><td>{e(c['issued_on'])}</td><td>{e(c['course_version'])}</td>
-<td>Governed AI Academy</td></tr></table></div>
-<p class="muted" style="font-size:12px">{e(c['statement'])}</p>
-<p class="muted" style="font-size:12px">Check it at {e(base_url())}/verify/{e(c['cert_id'])}</p></div>"""
+def linkedin_url(p: dict) -> str:
+    d = date.fromisoformat(p["issued_on"])
+    return "https://www.linkedin.com/profile/add?" + urlencode(dict(
+        startTask="CERTIFICATION_NAME", name=f"Certificate of Completion: {p['course_title']}",
+        organizationName="Governed AI Academy", issueYear=d.year, issueMonth=d.month,
+        certUrl=f"{base_url()}/verify/{p['cert_id']}", certId=p["cert_id"]))
 
 
 @app.get("/learn/certificate", response_class=HTMLResponse)
 def my_certificate(request: Request):
     lr = need(request, "learner")
     con = db()
+    ctx = learner_ctx(con, lr, "cert")
     row = con.execute("SELECT payload FROM certificates WHERE learner_id=?", (lr["id"],)).fetchone()
+    passed, fin = ctx["passed"], ctx["fin"]
     if not row:
-        passed, fin, _ = learner_status(con, lr["id"])
         try:
             c = certs.issue(lr["name"], "P1", COURSE_VERSION, date.today().isoformat(),
                             final_score=fin["score"] if fin else 0.0, modules_passed=len(passed),
                             identity_confirmed=bool(lr["first_login_at"]), seat_active=lr["company_id"] is not None)
         except certs.IneligibleError as ex:
-            return page("Certificate", f"<h1>Not yet</h1><p>To get your certificate: {e(str(ex))}.</p>"
-                                       '<a class="btn" href="/learn">Back to my course</a>')
+            return render(request, "message.html", layout="app_base.html", heading="Not yet", badge="award",
+                          eyebrow="Certificate", body=f"To get your certificate: {ex}.", cta_href="/learn",
+                          cta_label="Back to my course", **ctx)
         payload = {k: getattr(c, k) for k in ("cert_id", "learner_name", "product", "course_title", "course_version",
                                               "issued_on", "statement")}
         con.execute("INSERT INTO certificates VALUES (?,?,?,?,?,NULL)",
@@ -461,28 +650,35 @@ def my_certificate(request: Request):
         audit(con, f"learner:{lr['id']}", "certificate_issued", c.cert_id)
         con.commit()
         row = {"payload": json.dumps(payload)}
-    return page("Your certificate", "<h1>Congratulations</h1>" + cert_card(json.loads(row["payload"])),
-                nav='<a href="/learn">My course</a>')
+        ctx = learner_ctx(con, lr, "cert")
+    p = json.loads(row["payload"])
+    url = f"{base_url()}/verify/{p['cert_id']}"
+    return render(request, "certificate.html", p=p, qr=qr_svg(url), verify_url=url, linkedin_url=linkedin_url(p),
+                  final_pct=round(fin["score"] * 100) if fin else "–", **ctx)
 
 
 @app.get("/verify", response_class=HTMLResponse)
-def verify_form(id: str = ""):
-    if id:
-        return RedirectResponse(f"/verify/{id.strip()}", status_code=303)
-    return page("Verify a certificate", """<h1>Verify a certificate</h1><form class="box" method="get" action="/verify">
-<p><label>Certificate ID<br><input type="text" name="id" placeholder="GAA-P1-2027-XXXXXX" required></label></p>
-<button>Check</button></form>""")
+def verify_form(request: Request, id: str = ""):
+    if id.strip():
+        return RedirectResponse(f"/verify/{id.strip().upper()}", status_code=303)
+    return render(request, "verify.html", cert_id=None)
 
 
 @app.get("/verify/{cert_id}", response_class=HTMLResponse)
-def verify(cert_id: str):
+def verify(request: Request, cert_id: str):
     con = db()
     row = con.execute("SELECT * FROM certificates WHERE cert_id=?", (cert_id,)).fetchone()
     if not row:
-        return page("Not found", f"<h1>No certificate found</h1><p>There is no certificate with ID <code>{e(cert_id)}</code>. "
-                                 "Check the ID and try again.</p>")
+        return render(request, "verify.html", status_code=404, cert_id=cert_id, found=False)
     p = json.loads(row["payload"])
     c = certs.Certificate(**p, signature=row["signature"])
     ok, why = certs.verify(c, revoked={cert_id} if row["revoked_at"] else set())
-    pill = '<span class="pill pass">Valid</span>' if ok else f'<span class="pill fail">Not valid: {e(why)}</span>'
-    return page("Certificate check", f"<h1>Certificate check {pill}</h1>" + cert_card(p))
+    url = f"{base_url()}/verify/{cert_id}"
+    return render(request, "verify.html", cert_id=cert_id, found=True, ok=ok, why=why, p=p, qr=qr_svg(url),
+                  verify_url=url)
+
+
+@app.get("/healthz", include_in_schema=False)
+def healthz():
+    db().execute("SELECT 1")
+    return {"ok": True}

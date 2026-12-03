@@ -1,0 +1,67 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}{{ co.name }} · Team{% endblock %}
+{% block main %}
+<div class="topbar">
+  <div class="stack" style="--gap:4px"><div class="eyebrow">Company admin</div><h1 style="font-size:clamp(26px,3vw,34px)">{{ co.name }}</h1></div>
+  <div class="cluster" style="--gap:8px"><a class="btn secondary sm" href="/admin/report.csv">{{ icon('download') }} Completion report (CSV)</a></div>
+</div>
+{% if flash %}<div class="notice info" style="margin-bottom:18px">{{ icon('check') }}<span>{{ flash }}</span></div>{% endif %}
+<div class="kpis" style="margin-bottom:24px">
+  <div class="card stat"><div class="k">Seats used</div><div class="v">{{ used }}<span class="muted" style="font-size:18px">/{{ co.seats }}</span></div><div class="bar" style="margin-top:10px"><i style="--v:{{ (used / co.seats * 100) if co.seats else 0 }}%"></i></div></div>
+  <div class="card stat"><div class="k">Signed in</div><div class="v">{{ k.signed_in }}</div><div class="s">of {{ used }} invited</div></div>
+  <div class="card stat"><div class="k">In progress</div><div class="v">{{ k.in_progress }}</div><div class="s">At least one module passed</div></div>
+  <div class="card stat"><div class="k">Certified</div><div class="v">{{ k.certified }}</div><div class="s">{{ k.cert_rate }}% of team</div></div>
+  <div class="card stat"><div class="k">Avg final score</div><div class="v">{{ k.avg_final }}</div><div class="s">Passing attempts</div></div>
+</div>
+
+<div class="grid-2" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start">
+  <div class="card table-card">
+    <div class="table-tools">
+      <h2 style="font-size:18px;align-self:center">Team</h2>
+      <label class="sr-only" for="q">Search team</label>
+      <input class="input" id="q" type="search" placeholder="Search by name or email" data-filter="tbody tr.learner-row">
+    </div>
+    <div class="tablewrap">
+      <table class="data">
+        <thead><tr><th>Learner</th><th>Progress</th><th>Status</th><th><span class="sr-only">Sign-in link</span></th></tr></thead>
+        <tbody>
+        {% for r in rows %}
+          <tr class="learner-row">
+            <td><div class="person"><span class="avatar">{{ r.name|initials }}</span><div><b>{{ r.name }}</b><span>{{ r.email }}</span></div></div></td>
+            <td class="prog-cell"><span class="mono" style="font-size:12.5px">{{ r.passed }}/8 modules{% if r.final %} · final {{ r.final }}%{% endif %}</span><div class="bar"><i style="--v:{{ r.passed / 8 * 100 }}%"></i></div></td>
+            <td>{% if r.cert %}<span class="pill good">Certified {{ r.cert_date }}</span>{% elif r.passed %}<span class="pill accent">In progress</span>{% elif r.signed_in %}<span class="pill">Signed in</span>{% else %}<span class="pill warn">Invited</span>{% endif %}</td>
+            <td><button class="btn ghost sm" type="button" data-copy="{{ r.link }}" data-copied="Sign-in link for {{ r.name }} copied" title="{{ r.link }}">{{ icon('copy') }} Copy link</button></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      {% if not rows %}<div class="empty">{{ icon('users') }}<p>No learners yet. Add your team on the right.</p></div>{% endif %}
+      <div class="empty" id="no-match" hidden><p>No one matches that search.</p></div>
+    </div>
+  </div>
+
+  <div class="card stack" style="--gap:14px">
+    <h2 style="font-size:18px">Add people</h2>
+    {% if used >= co.seats %}
+      <div class="notice">{{ icon('info') }}<span>All {{ co.seats }} seats are used. Email <a href="mailto:{{ CONTACT }}?subject=More%20seats%20for%20{{ co.name|urlencode }}">{{ CONTACT }}</a> to add more.</span></div>
+    {% else %}
+    <p class="muted" style="font-size:14px">{{ co.seats - used }} seat{{ 's' if co.seats - used != 1 }} left. Each person gets a personal sign-in link. Copy it from the table and send it to them.</p>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" aria-controls="tab-one">One person</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="tab-bulk">Paste a list</button>
+    </div>
+    <form id="tab-one" role="tabpanel" method="post" action="/admin/learners" class="stack" style="--gap:12px">
+      <label class="field">Full name<input class="input" name="name" required autocomplete="off"></label>
+      <label class="field">Work email<input class="input" type="email" name="email" required autocomplete="off"></label>
+      <button class="btn">{{ icon('plus') }} Add learner</button>
+    </form>
+    <form id="tab-bulk" role="tabpanel" method="post" action="/admin/learners/bulk" class="stack" style="--gap:12px" hidden>
+      <label class="field">One person per line: name, email<textarea class="input" name="lines" required placeholder="Ada Lovelace, ada@example.com&#10;Alan Turing, alan@example.com"></textarea></label>
+      <button class="btn">{{ icon('plus') }} Add everyone</button>
+    </form>
+    {% endif %}
+  </div>
+</div>
+<p class="legal-note">Each link signs in one learner only. Anyone with a link can use that seat, so send each link only to its owner.</p>
+{% endblock %}

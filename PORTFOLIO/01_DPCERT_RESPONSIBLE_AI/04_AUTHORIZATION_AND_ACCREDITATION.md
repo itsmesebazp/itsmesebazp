@@ -5,11 +5,20 @@
 > **Rule:** the business may not advertise, imply or display any approved, authorised, accredited or partner status until a human has confirmed the signed agreement or written approval is on file (`17_LEGAL_AND_COMPLIANCE.md`, Claims Register).
 > **Nothing below has been applied for, paid for or signed.** Application packets are drafts for human review.
 
+## UPDATE 2026-12-03: DPCert verified; pathway now OPEN
+DPCert Global Institute (dpcert.org) is a real, **unaccredited** certification body with a clear, cheap partner programme [S05–S09d]:
+- **Cost:** USD 1,000/year, including 20 exam vouchers (USD 2,000 retail value). Further vouchers cost USD 50.
+- **Instructor:** the founder needs one DPCert credential. RAIF costs USD 100.
+- **Approval:** automatic checklist (syllabus mapped to domains; published dates, prices and cancellation terms; never present as DPCert).
+- **Who certifies:** learners earn a real DPCert credential (RAIF/RAIP/DPAI) by passing DPCert's own exam. We never issue it and never see the questions.
+
+Our course maps closely: P1 Practitioner → **RAIP**; P2 Literacy → **RAIF**. **Recommended product:** our course + DPCert exam voucher bundled. Every employee gets **our** Certificate of Completion when they finish the course, and a **DPCert certification** when they pass DPCert's exam. The questions emailed to DPCert are listed in S09d.
+
 ## Pathway matrix (handoff §6 A–F)
 
 | Pathway | Applicable body | Status | Who awards learner credential | Recommended? |
 |---|---|---|---|---|
-| A. Authorised training provider (DPCert) | DPCert | **UNVERIFIED: credential owner not identified** [S01, S02] | DPCert (if it exists) | HOLD |
+| A. Authorised training provider (DPCert) | DPCert Global Institute | **Verified 2026-12-03:** ATO programme, USD 1,000/yr incl. 20 vouchers; not accredited [S05–S09d] | DPCert | **Yes: recommended bundle. Needs owner approval to pay.** |
 | A. Authorised training provider (AIGP) | IAPP Official Training Partner | OTP exists [S32]; AIGP coverage **UNVERIFIED** | IAPP | Apply in Year 1 after traction (IAPP weighs reputation and marketing plan) |
 | A. Authorised training provider (ISO/IEC 42001) | PECB Partner | Verified programme [S33] | PECB | **Yes, Phase P4** |
 | B. Approved CE provider | IAPP CPE: IAPP-certified holders claim CPE for qualifying education | **UNVERIFIED** whether pre-approval is needed | n/a (CPE hours) | Investigate |
@@ -22,6 +31,8 @@
 ---
 
 ## 1. DPCert (Responsible AI Foundation, "RAIF")
+
+> **Superseded:** the findings below date from 2026-12-02, before dpcert.org could be fetched. The UPDATE section at the top of this file replaces them.
 
 | Field | Finding |
 |---|---|

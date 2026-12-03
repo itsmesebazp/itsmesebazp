@@ -1,0 +1,169 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon, certificate with context %}
+{% block title %}AI Governance Practitioner, online training for teams{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Online · self-paced · auto-graded</div>
+      <h1 style="margin-top:16px">AI governance training that shows its <em>sources</em>.</h1>
+      <p class="lede">Train your team to run AI governance across the EU AI Act, GDPR, the NIST AI RMF, ISO/IEC 42001 and US state law. Every rule is tied to its article or clause, and every learner who passes gets their own verifiable certificate.</p>
+      <div class="cluster">
+        <a class="btn" href="mailto:{{ CONTACT }}?subject=Team%20seats%3A%20AI%20Governance%20Practitioner">Get team access <span class="arrow">{{ icon('arrow') }}</span></a>
+        <a class="btn secondary" href="#curriculum">See the curriculum</a>
+      </div>
+      <div class="hero-meta">
+        <span>{{ icon('clock') }} About {{ total_hours }} hours</span>
+        <span>{{ icon('book') }} 8 modules</span>
+        <span>{{ icon('shield') }} Certificate for each learner</span>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="preview" aria-hidden="true">
+        <div class="preview-bar"><div class="dots"><i></i><i></i><i></i></div><span class="mono">Module 2 · Roles and scope</span><span>12 min left</span></div>
+        <div class="preview-body">
+          <div class="preview-main">
+            <div class="eyebrow" style="font-size:11px">§ 1</div>
+            <h4>When a deployer becomes a provider</h4>
+            <p>Article 25(1) shifts provider duties onto a deployer that puts its own name on a high-risk system <span class="cite">Art. 25(1)(a)</span>, makes a substantial modification <span class="cite">Art. 25(1)(b)</span>, or changes its intended purpose <span class="cite">Art. 25(1)(c)</span>.</p>
+            <p>The Act also reaches companies outside the EU when the system's output is used in the EU <span class="cite">Art. 2(1)(c)</span>.</p>
+          </div>
+          <div class="preview-margin">
+            <div><b>Source</b>Reg. (EU) 2024/1689</div>
+            <div><b>Defined in</b>Art. 3(3), 3(4)</div>
+            <div><b>Also see</b>ISO/IEC 42001 cl. 4.3</div>
+          </div>
+        </div>
+        <div class="preview-foot"><span class="mono" style="font-size:12px;color:var(--muted)">Progress</span><div class="bar"><i style="--v:62%"></i></div><span class="pill accent">Quiz next</span></div>
+      </div>
+      <div class="hero-cert" aria-hidden="true">{{ certificate(sample_cert, uid="hero") }}</div>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Frameworks covered">
+  <div class="container">
+    <span class="lab">What the course covers</span>
+    <ul><li>EU AI Act</li><li>GDPR</li><li>NIST AI RMF</li><li>ISO/IEC 42001</li><li>Colorado AI Act</li><li>NYC Local Law 144</li></ul>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Why it's different</div>
+      <h2>Built like an annotated statute, not a slide deck.</h2>
+      <p>Compliance teams need to know where a rule comes from. Our lessons cite the article or clause in the margin, so learners can check every claim against the source.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="card feature"><div class="fi">{{ icon('scale') }}</div><h3>Every rule cited</h3><p>Article and clause chips on every duty, a source list for each lesson, and flags on anything that still rests on secondary sources.</p></div>
+      <div class="card feature"><div class="fi">{{ icon('quiz') }}</div><h3>Graded on the server</h3><p>Scenario questions with explanations for every wrong answer. Answers never reach the browser, and each final draws a fresh set of questions.</p></div>
+      <div class="card feature"><div class="fi">{{ icon('award') }}</div><h3>Verifiable certificates</h3><p>Each learner who passes gets a signed certificate with its own ID and QR code. Anyone can check it on our verification page.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="teams">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">For teams</div>
+      <h2>From purchase to certified team, with no one to schedule.</h2>
+      <p>Everything runs online. There are no live sessions to book and no human grader to wait for.</p>
+    </div>
+    <div class="steps">
+      <div class="card step"><h3>Buy seats</h3><p class="muted" style="margin-top:6px">Your company buys the number of seats it needs. You get an admin dashboard.</p></div>
+      <div class="card step"><h3>Add your people</h3><p class="muted" style="margin-top:6px">Paste a list of names and emails. Each person gets their own sign-in link.</p></div>
+      <div class="card step"><h3>Track and export</h3><p class="muted" style="margin-top:6px">Watch progress live, then download a completion report with certificate IDs for your auditors.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="curriculum">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Curriculum · v{{ COURSE_VERSION }}</div>
+      <h2>AI Governance Practitioner</h2>
+      <p>Eight modules, each with a graded quiz. Pass all eight, then pass the final assessment (75%) to earn your certificate.</p>
+    </div>
+    <div class="modules-list">
+    {% for m in modules %}
+      <div class="module-row">
+        <div class="num">{{ '%02d' % m.n }}</div>
+        <div>
+          <h3>{{ m.title }}</h3>
+          <div class="meta">{{ m.minutes }} min · {{ m.qcount }} quiz questions</div>
+          <div class="refs">{% for c in m.cites[:3] %}<span class="cite">{{ c }}</span>{% endfor %}</div>
+        </div>
+      </div>
+    {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="certificate">
+  <div class="container hero-grid">
+    <div class="stack">
+      <div class="eyebrow">The certificate</div>
+      <h2>One certificate per learner, checkable by anyone.</h2>
+      <p style="color:var(--ink-2);font-size:17px">Each certificate carries a unique ID, the course version and a QR code that opens its verification page. Learners can print it, save it as a PDF or add it to LinkedIn.</p>
+      <p class="honest">Plain wording, on purpose: this is a <b>Certificate of Completion</b>. It confirms course completion and assessment performance. It is not a professional certification and is not accredited.</p>
+      <div><a class="btn secondary" href="/verify">Verify a certificate</a></div>
+    </div>
+    <div class="cert-preview">{{ certificate(sample_cert, uid="sec") }}</div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Pricing</div>
+      <h2>Simple per-seat pricing.</h2>
+      <p>Prices in US dollars. Each seat includes the full course, quizzes, the final assessment and a certificate.</p>
+    </div>
+    <div class="pricing">
+      <div class="card plan">
+        <h3>Individual</h3>
+        <div class="price">$695</div>
+        <p class="muted">For one professional.</p>
+        <ul>{% for f in ["All 8 modules and quizzes", "Final assessment with retakes", "Verifiable certificate"] %}<li>{{ icon('check') }}<span>{{ f }}</span></li>{% endfor %}</ul>
+        <a class="btn secondary" href="mailto:{{ CONTACT }}?subject=Individual%20seat">Enquire</a>
+      </div>
+      <div class="card plan featured">
+        <div class="cluster" style="justify-content:space-between"><h3>Team</h3><span class="pill accent">Most popular</span></div>
+        <div class="price">$575 <small>/ seat</small></div>
+        <p class="muted">For 5 or more people.</p>
+        <ul>{% for f in ["Everything in Individual", "Admin dashboard and bulk invites", "Completion report (CSV) for auditors", "A certificate for every learner who passes"] %}<li>{{ icon('check') }}<span>{{ f }}</span></li>{% endfor %}</ul>
+        <a class="btn" href="mailto:{{ CONTACT }}?subject=Team%20seats">Get team access</a>
+      </div>
+      <div class="card plan">
+        <h3>AI literacy</h3>
+        <div class="price">$36 <small>/ seat / year</small></div>
+        <p class="muted">Short course for all staff. Coming soon.</p>
+        <ul>{% for f in ["Plain-language AI literacy course", "Supports AI literacy programmes", "Company-wide completion tracking"] %}<li>{{ icon('check') }}<span>{{ f }}</span></li>{% endfor %}</ul>
+        <a class="btn secondary" href="mailto:{{ CONTACT }}?subject=AI%20literacy%20waitlist">Join the waitlist</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" style="padding-top:0">
+  <div class="container" style="max-width:860px">
+    <div class="section-head"><div class="eyebrow">FAQ</div><h2>Questions buyers ask</h2></div>
+    <div class="faq">
+      <details><summary>Is this an accredited certification?</summary><p>No. You receive a Certificate of Completion from Governed AI Academy. It confirms that you completed the course and passed its graded assessments. It is not a professional certification and is not accredited, and we say so on the certificate.</p></details>
+      <details><summary>Does this make my company compliant with the EU AI Act?</summary><p>No course can do that on its own. The course trains people to run an AI governance programme. The AI Act addresses AI literacy of staff in Article 4. Check the current consolidated text, because the 2026 amendments changed parts of the Act. Training records like our completion report can support an AI literacy programme.</p></details>
+      <details><summary>How is the assessment graded?</summary><p>Automatically, on our server. Each module has a quiz with a 75% pass mark and unlimited retakes. The final assessment draws a fresh set of questions on each attempt and also needs 75%.</p></details>
+      <details><summary>How do people sign in?</summary><p>Each learner gets a personal sign-in link from their company admin. There are no passwords to manage.</p></details>
+      <details><summary>Is it legal advice?</summary><p>No. The course is general education. For decisions about a specific system, consult qualified counsel.</p></details>
+      <details><summary>How current is the content?</summary><p>Each certificate records the course version. We review content when the law changes, and lessons flag any statement that still needs confirmation against the primary source.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="container" style="margin-top:24px">
+  <div class="cta-band">
+    <div><h2>Get your team trained and certified this quarter.</h2><p>Tell us how many seats you need. We'll set up your company's admin dashboard and send your sign-in link.</p></div>
+    <a class="btn" href="mailto:{{ CONTACT }}?subject=Team%20seats">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a>
+  </div>
+</section>
+{% endblock %}

@@ -17,6 +17,20 @@ Every factual claim in this package cites an ID from this register. Use the stat
 
 ## A. Credential owner — DPCert
 
+> **UPDATE 2026-12-03 (direct fetch of dpcert.org, VERIFIED-PRIMARY).** The rows S01/S02 below are superseded. DPCert exists and is reachable:
+>
+> | ID | Fact | Source |
+> |---|---|---|
+> | S05 | DPCert Global Institute, dpcert.org, "issuing credentials since 2022"; 599 credentials issued; holders in 23 countries; exams in EN/PT/ES | dpcert.org/en/about |
+> | S06 | **Not accredited**: DPCert states it is not accredited by any accreditation body and designs its scheme "with reference to" ISO/IEC 17024; not affiliated with the EU, ISO or any DPA | dpcert.org/en/faq; /en/about |
+> | S07 | Six certifications, each USD 100, 50 questions, 70% fixed pass mark, online, no proctor, never expires, no renewal fees: RAIF (60 min), RAIP (60 min), RAIL (150 min, needs RAIP or DPAI), DPAI (120 min), AUDAI (150 min, needs RAIP or DPAI), RAI-X (60 min). RAIF pass rate 64% over the last 12 months (99 exams). | /en/certifications/* |
+> | S08 | RAIF domains: AI fundamentals 16%; Risks and harms 20%; Principles and frameworks 20%; Data protection basics for AI 14%; Responsible use at work 20%; Roles and accountability 10% | /en/certifications/responsible-ai-foundation |
+> | S09 | RAIP domains: Lifecycle and inventory 16%; Risk and impact assessment 20%; Regulatory landscape 14%; Data governance for AI 16%; Technical controls 14%; Transparency and documentation 10%; Third-party and vendor AI 10% | /en/certifications/responsible-ai-practitioner |
+> | S09a | **Approved Training Partner (organisation):** approved automatically by checklist. Requirements: syllabus mapped to published domains; instructors hold ≥1 valid DPCert credential (RAIF counts); published course dates, prices and cancellation terms; agreement never to present as DPCert or issue its credentials (partners never see exam items). **Fee USD 1,000/year incl. 20 exam vouchers** issued in names of nominated students; extra vouchers **50% off** (USD 50); vouchers never expire. Individual instructors: listed after review, no annual audit. Directory listing; annual review against the blueprint. | /en/partners/apply; /en/training |
+> | S09b | Team vouchers retail: 5–9 = 10% off, 10–24 = 15%, 25–49 = 20%, 50+ = proposal | /en/for-teams |
+> | S09c | Contacts: support@dpcert.org (support, partners, appeals); privacy@dpcert.org (DPO); WhatsApp | /en/legal; /en/contact |
+> | S09d | Questions on self-paced courses, bundling, voucher issuing, wording and instructor scope sent to support@dpcert.org on 2026-12-03; awaiting reply | email |
+
 | ID | Claim | Source | Status | How to verify |
 |---|---|---|---|---|
 | S01 | A credential named "Responsible AI Foundation (RAIF) Certification" attributed to "DPCert" exists | A single LinkedIn profile post (linkedin.com/in/bharti-kumari-3ab247128), via search extract | **UNVERIFIED** (one self-reported mention) | Get the official DPCert website, legal entity name and registration country. Ask DPCert for the scheme document, exam specification, fee schedule and partner agreement. |

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="app">
+  <aside class="side" aria-label="Course navigation">
+    {{ logo(home_href|default('/')) }}
+    {% if role == 'learner' %}
+    <div class="side-section">
+      <div class="side-label">Course</div>
+      <a class="item" href="/learn"{% if current == 'home' %} aria-current="page"{% endif %}><span class="status-dot">{{ icon('home') }}</span><span class="t">Overview</span><span class="r"></span></a>
+      {% for m in nav_modules %}
+      <a class="item" href="/learn/module/{{ m.n }}"{% if current == m.n %} aria-current="page"{% endif %} title="{{ m.title }}">
+        <span class="status-dot{% if m.passed %} done{% elif current == m.n %} current{% endif %}">{% if m.passed %}{{ icon('check') }}{% else %}{{ m.n }}{% endif %}</span>
+        <span class="t">{{ m.title }}</span><span class="r mono muted" style="font-size:11.5px">{% if m.best is not none %}{{ (m.best * 100)|round|int }}%{% endif %}</span>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="side-section">
+      <div class="side-label">Assessment</div>
+      <a class="item" href="/learn/final"{% if current == 'final' %} aria-current="page"{% endif %}><span class="status-dot{% if final_passed %} done{% endif %}">{% if final_passed %}{{ icon('check') }}{% elif nav_modules|selectattr('passed')|list|length < 8 %}{{ icon('lock') }}{% else %}{{ icon('quiz') }}{% endif %}</span><span class="t">Final assessment</span><span class="r"></span></a>
+      <a class="item" href="/learn/certificate"{% if current == 'cert' %} aria-current="page"{% endif %}><span class="status-dot{% if final_passed %} done{% endif %}">{{ icon('award') }}</span><span class="t">Certificate</span><span class="r"></span></a>
+    </div>
+    {% elif role == 'admin' %}
+    <div class="side-section">
+      <div class="side-label">Company</div>
+      <a class="item" href="/admin" aria-current="page"><span class="status-dot">{{ icon('users') }}</span><span class="t">Team</span><span class="r"></span></a>
+      <a class="item" href="/admin/report.csv"><span class="status-dot">{{ icon('download') }}</span><span class="t">Completion report</span><span class="r"></span></a>
+      <a class="item side-hide-sm" href="/verify"><span class="status-dot">{{ icon('shield') }}</span><span class="t">Verify a certificate</span><span class="r"></span></a>
+    </div>
+    {% endif %}
+    <div class="user">
+      <span class="avatar">{{ user_name|initials }}</span>
+      <div style="min-width:0;flex:1"><b style="display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ user_name }}</b><span class="muted" style="font-size:12.5px">{{ user_sub }}</span></div>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">{{ icon('moon') }}</button>
+      <a class="icon-btn" href="/logout" aria-label="Sign out" title="Sign out">{{ icon('logout') }}</a>
+    </div>
+  </aside>
+  <main class="main">
+    {% block main %}{% endblock %}
+  </main>
+</div>
+{% endblock %}

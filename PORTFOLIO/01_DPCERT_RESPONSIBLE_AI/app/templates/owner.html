@@ -1,0 +1,41 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Owner console{% endblock %}
+{% block main %}
+<div class="container" style="padding-block:40px 20px">
+  {% if not authed %}
+  <div class="center-card" style="margin:40px auto">
+    <div class="badge">{{ icon('lock') }}</div>
+    <h1 style="font-size:32px">Owner console</h1>
+    <p class="muted">Enter the owner key to manage customer companies.</p>
+    <form method="post" action="/owner/login" class="stack" style="width:100%;max-width:360px">
+      <label class="sr-only" for="key">Owner key</label>
+      <input class="input" id="key" type="password" name="key" placeholder="Owner key" required>
+      <button class="btn">Sign in</button>
+    </form>
+  </div>
+  {% else %}
+  <div class="topbar"><div class="stack" style="--gap:4px"><div class="eyebrow">Owner console</div><h1 style="font-size:32px">Customers</h1></div><a class="btn ghost sm" href="/owner/logout">{{ icon('logout') }} Sign out</a></div>
+  {% if created %}
+  <div class="card raised stack" style="--gap:10px;margin-bottom:20px;border-color:var(--accent)">
+    <div class="cluster"><span class="pill good">Created</span><h2 style="font-size:20px">{{ created.name }}</h2></div>
+    <p class="muted">{{ created.seats }} seats. Send this admin sign-in link to <b>{{ created.admin_email }}</b>. Anyone with it can manage this company.</p>
+    <div class="link-box"><code>{{ created.link }}</code><button class="btn sm" type="button" data-copy="{{ created.link }}">{{ icon('copy') }} Copy</button></div>
+  </div>
+  {% endif %}
+  <div class="grid-2" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start">
+    <div class="card table-card"><div class="tablewrap"><table class="data">
+      <thead><tr><th>Company</th><th>Seats</th><th>Certified</th><th>Admin link</th></tr></thead>
+      <tbody>{% for c in companies %}<tr><td><b>{{ c.name }}</b><div class="muted" style="font-size:13px">{{ c.admin_email }} · {{ c.created_at[:10] }}</div></td><td class="mono">{{ c.used }}/{{ c.seats }}</td><td class="mono">{{ c.certified }}</td><td><button class="btn ghost sm" type="button" data-copy="{{ c.link }}">{{ icon('copy') }} Copy</button></td></tr>{% endfor %}</tbody>
+    </table>{% if not companies %}<div class="empty">{{ icon('building') }}<p>No customers yet.</p></div>{% endif %}</div></div>
+    <form method="post" action="/owner/companies" class="card stack" style="--gap:12px">
+      <h2 style="font-size:18px">New customer</h2>
+      <label class="field">Company name<input class="input" name="name" required></label>
+      <label class="field">Admin email<input class="input" type="email" name="admin_email" required></label>
+      <label class="field">Seats purchased<input class="input" type="number" name="seats" min="1" value="10" required></label>
+      <button class="btn">{{ icon('plus') }} Create company</button>
+    </form>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

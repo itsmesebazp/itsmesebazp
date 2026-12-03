@@ -41,9 +41,10 @@ class Platform(unittest.TestCase):
         lr.get(learner_link)
         self.assertIn("Pass all 8 modules first", lr.get("/learn/final").text)
         for n in range(1, 9):
-            html = lr.get(f"/learn/module/{n}").text
+            self.assertIn("Module %d quiz" % n, lr.get(f"/learn/module/{n}").text)
+            html = lr.get(f"/learn/module/{n}/quiz").text
             self.assertNotIn('"correct"', html)  # answers never sent to the browser
-            r = lr.post(f"/learn/module/{n}", data=correct_form(html, main.BANK))
+            r = lr.post(f"/learn/module/{n}/quiz", data=correct_form(html, main.BANK))
             self.assertIn("Module passed", r.text)
         html = lr.get("/learn/final").text
         attempt = re.search(r'/learn/final/(\d+)', html).group(0)
@@ -57,6 +58,22 @@ class Platform(unittest.TestCase):
         self.assertIn("No certificate found", TestClient(main.app).get("/verify/GAA-P1-2026-NOPE00").text)
         report = admin.get("/admin/report.csv").text
         self.assertIn(cert_id, report)
+        self.assertIn("<svg", cert_page)  # QR code rendered
+        self.assertIn("Certified", admin.get("/admin").text)
+
+    def test_bulk_add_and_pages(self):
+        c = TestClient(main.app)
+        for path in ("/", "/verify", "/signin", "/owner", "/static/app.css", "/static/app.js", "/healthz"):
+            self.assertEqual(c.get(path).status_code, 200, path)
+        self.assertEqual(c.get("/nope").status_code, 404)
+        r = c.post("/owner/companies", data={"key": "owner-test", "name": "Z", "admin_email": "z@z.com", "seats": 3})
+        self.assertIn("Customers", c.get("/owner").text)  # owner session cookie set
+        admin = TestClient(main.app); admin.get(re.search(r"/login/[\w-]+", r.text).group(0))
+        r = admin.post("/admin/learners/bulk", data={"lines": "Ann One, ann@z.com\nBad line\nBen Two <ben@z.com>\n"
+                                                              "Ann Dup, ann@z.com\nCal Three, cal@z.com\nDee Four, dee@z.com"})
+        self.assertIn("Added 3 learners", r.text)
+        self.assertIn("Skipped 3", r.text)
+        self.assertIn("Ben Two", r.text)
 
     def test_wrong_answers_fail(self):
         c = TestClient(main.app)
@@ -65,7 +82,7 @@ class Platform(unittest.TestCase):
         admin.post("/admin/learners", data={"name": "Cy", "email": "cy@y.com"})
         link = re.search(r"/login/[\w-]+", admin.get("/admin").text.split("Cy")[1]).group(0)
         lr = TestClient(main.app); lr.get(link)
-        r = lr.post("/learn/module/1", data={})
+        r = lr.post("/learn/module/1/quiz", data={})
         self.assertIn("Not passed yet", r.text)
         self.assertIn("Not yet", lr.get("/learn/certificate").text)
 
