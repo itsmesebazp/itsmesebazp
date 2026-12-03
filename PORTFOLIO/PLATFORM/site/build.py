@@ -40,7 +40,7 @@ def build(learn: str, out: Path) -> list[Path]:
         path.write_text(env.get_template(template).render(**common, **ctx), encoding="utf-8")
         written.append(path)
 
-    page(out / "index.html", "home.html")
+    page(out / "index.html", "home.html", **main.home_ctx())
     for P in main.PROGRAMS.values():
         page(out / P.slug / "index.html", main.program_template(P), **main.program_page_ctx(P))
     page(out / "404.html", "message.html", heading="Page not found", badge="search", tone="bad", eyebrow="Error 404",

@@ -299,7 +299,13 @@ async def http_error(request: Request, exc: StarletteHTTPException):
 # ------------------------------------------------------------------ public pages
 @app.get("/", response_class=HTMLResponse)
 def home(request: Request):
-    return render(request, "home.html")
+    return render(request, "home.html", **home_ctx())
+
+
+def home_ctx() -> dict:
+    first = next(iter(PROGRAMS.values()))
+    return dict(hero_cert=sample_cert(first), hero_P=first,
+                total_items=sum(len(p.bank) for p in PROGRAMS.values()))
 
 
 def program_page_ctx(P: programs.Program) -> dict:

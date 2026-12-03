@@ -3,6 +3,8 @@
   "code": "AIG",
   "title": "AI Governance Practitioner",
   "short": "AI Governance",
+  "color": "#0b8a71",
+  "icon": "scale",
   "version": "1.1-draft",
   "status": "draft",
   "pass_mark": 0.75,

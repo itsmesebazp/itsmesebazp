@@ -83,6 +83,8 @@ class Program:
     price_from: str
     content_dir: Path
     cert_line: str = ""
+    color: str = "#0b8a71"
+    icon: str = "book"
     modules: list = field(default_factory=list)
     bank: dict = field(default_factory=dict)
 
@@ -153,7 +155,8 @@ def load_program(content_dir: Path) -> Program:
     bank = {q["id"]: q for q in json.loads((content_dir / "data" / "question_bank.json").read_text())["items"]}
     p = Program(content_dir=content_dir, bank=bank, **{k: meta[k] for k in (
         "slug", "code", "title", "short", "version", "status", "pass_mark", "module_quiz_items", "final_items",
-        "tagline", "summary", "audience", "frameworks", "price_from")}, cert_line=meta.get("cert_line", ""))
+        "tagline", "summary", "audience", "frameworks", "price_from")}, cert_line=meta.get("cert_line", ""),
+                color=meta.get("color", "#0b8a71"), icon=meta.get("icon", "book"))
     for m in meta["modules"]:
         f = content_dir / "site" / "lessons" / f"m{m['n']:02d}.html"
         raw = expand(f.read_text(encoding="utf-8")) if f.exists() else "<p>This lesson is being written.</p>"
