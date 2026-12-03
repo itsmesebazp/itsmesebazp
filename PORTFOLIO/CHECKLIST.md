@@ -48,7 +48,7 @@
 | ☐ | Pitch deck, lightly tailored per industry. **On hold by owner decision: build only after a prospect replies positively** | AI |
 | ☐ | Confirm: should the curriculum also be tailored per sector? | Owner |
 | ☐ | **Demand check:** 10–20 conversations with compliance/privacy leads; first pilot company | Both (owner approves each outreach batch) |
-| ☐ | Re-confirm the primary sources flagged VERIFIED-SECONDARY (EUR-Lex, NYC code, Colorado bill text) | AI |
+| ◐ | Re-confirm primary sources (2026-12-03): **NYC LL144 rules and Texas TRAIGA now VERIFIED-PRIMARY; Colorado bill VERIFIED-PRIMARY except the 1 Jan 2027 effective date.** A reported **lawsuit/stay on the Colorado law** is unverified: check it before launch (lessons now flag the date). Still open: EU AI Act dates after the Omnibus (EUR-Lex consolidated 27/07/2026 not readable by fetch) and ISO/IEC 42005/42006 status (iso.org blocks fetch): check both in a browser | AI |
 | ☐ | Expert review before charging corporate customers at scale (currently waived) | Owner decides |
 
 ## E. Business 02: AMPP Coatings
