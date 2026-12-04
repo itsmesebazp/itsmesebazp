@@ -63,6 +63,7 @@ from . import tutor
 
 APP_DIR = Path(__file__).resolve().parent
 BRAND = os.environ.get("BRAND_NAME", "Equality Consultation")
+BRAND_TAGLINE = os.environ.get("BRAND_TAGLINE", "Compliance and technical training")
 CONTACT = os.environ.get("CONTACT_EMAIL", "equalityconsultation@gmail.com")
 POSTAL_ADDRESS = os.environ.get("POSTAL_ADDRESS", "")
 SIGNIN_MINUTES = 30
@@ -218,7 +219,7 @@ LEGAL = dict(
 LEGAL_PAGES = ("terms", "privacy", "refunds")
 templates.env.globals.update(**LEGAL)
 templates.env.globals.update(ICONS=ICONS, SEAL_POINTS=_seal_points(), ASSET_V=_asset_version(), CONTACT=CONTACT,
-                             POSTAL_ADDRESS=POSTAL_ADDRESS, BRAND=BRAND, LEARN="", STATIC="/static",
+                             POSTAL_ADDRESS=POSTAL_ADDRESS, BRAND=BRAND, BRAND_TAGLINE=BRAND_TAGLINE, LEARN="", STATIC="/static",
                              PROGRAM_LIST=list(PROGRAMS.values()))
 templates.env.filters.update(initials=_initials, longdate=_longdate)
 

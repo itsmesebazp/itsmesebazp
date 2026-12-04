@@ -7,7 +7,7 @@
 {%- endmacro %}
 
 {% macro logo(href="/") -%}
-<a class="logo" href="{{ href }}">{{ logo_mark() }}<span>{{ BRAND }}</span></a>
+<a class="logo" href="{{ href }}">{{ logo_mark() }}<span class="logo-text">{{ BRAND }}<small>{{ BRAND_TAGLINE }}</small></span></a>
 {%- endmacro %}
 
 {% macro ring(pct, label, sub="", size=132) -%}

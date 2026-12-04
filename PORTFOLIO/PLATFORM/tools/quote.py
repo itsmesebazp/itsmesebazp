@@ -106,7 +106,7 @@ def render(q: dict) -> str:
   @media print{{@page{{size:letter;margin:.5in}} body{{background:#fff;color:#14211d}} .stamp{{-webkit-print-color-adjust:exact;print-color-adjust:exact}}}}
 </style></head><body><main class="page">
 {stamp}
-<div class="brand">{e(q['brand'])} · Quote</div>
+<div class="brand">{e(q['brand'])} · Compliance and technical training · Quote</div>
 <h1>{e(P.title)}: team training for {e(q['company'])}</h1>
 <div class="meta"><div><b>Quote</b>{e(q['quote_no'])}</div><div><b>Date</b>{q['quoted_on']:%d %B %Y}</div>
 <div><b>Valid until</b>{q['valid_until']:%d %B %Y}</div><div><b>Prepared for</b>{e(q['contact'] or q['company'])}</div></div>
