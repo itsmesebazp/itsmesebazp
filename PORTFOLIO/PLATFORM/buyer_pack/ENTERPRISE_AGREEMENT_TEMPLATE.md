@@ -23,7 +23,7 @@
 
 ### 3. Fees and payment
 3.1 **Fees are payable in full in advance.** The Provider invoices on signature. Access is activated when payment is received. Invoices are due within **[15]** days.
-3.2 **Minimum order:** **[5]** seats or **USD [2,500]**, whichever is higher, per Order Form.
+3.2 **Minimum order:** **[5]** seats or **USD [2,475]**, whichever is higher, per Order Form.
 3.3 **All seats ordered are payable whether or not they are used.** Fees are non-refundable and non-cancellable except as set out in §3.4, §2.4, §9.3 and §10.2.
 3.4 **14-day cancellation:** unused seats may be cancelled for a full refund within **14 days** of the invoice date. Third-party items already issued (for example exam vouchers) follow the third party's own refund rules and are otherwise non-refundable.
 3.5 **Taxes and charges:** fees exclude sales, use, VAT and similar taxes, bank charges, wire fees and currency conversion costs, which the Customer pays (except taxes on the Provider's income). If the Customer must withhold tax, it increases the payment so the Provider receives the full invoiced amount.

@@ -1329,7 +1329,7 @@ def stripe_signature_ok(payload: bytes, header: str, secret: str, tolerance: int
 
 
 def buy_ctx(P, **kw):
-    return dict(P=P, min_seats=P.min_seats, price=P.seat_price, **kw)
+    return dict(P=P, min_seats=P.min_seats, price=P.seat_price, tiers=P.tiers, max_seats=P.max_online_seats, **kw)
 
 
 @app.get("/{slug}/buy", response_class=HTMLResponse)
@@ -1350,11 +1350,12 @@ def buy_start(request: Request, slug: str, company: str = Form(""), admin_email:
     error = ("Enter your company name." if not form["company"] else
              "Enter a valid email address for the person who will manage seats." if not EMAIL_RE.match(form["admin_email"]) else
              f"The minimum online order is {P.min_seats} seats." if seats < P.min_seats else
-             "Online orders are limited to 500 seats. Email us for larger orders." if seats > 500 else
+             f"Online orders are limited to {P.max_online_seats} seats. Email us for a quote." if seats > P.max_online_seats else
              "Please accept the Terms of Service and Refund terms." if terms != "yes" else "")
     if error:
         return render(request, "buy.html", status_code=400, **buy_ctx(P, form=form, error=error))
-    amount = seats * P.seat_price * 100
+    unit = P.price_for(seats)
+    amount = seats * unit * 100
     con = db()
     oid = con.execute("INSERT INTO orders(program, seats, amount_cents, company, admin_email, status, created_at) "
                       "VALUES (?,?,?,?,?,?,?)", (P.slug, seats, amount, form["company"], form["admin_email"],
@@ -1363,7 +1364,7 @@ def buy_start(request: Request, slug: str, company: str = Form(""), admin_email:
     data = {"mode": "payment", "client_reference_id": str(oid), "customer_email": form["admin_email"],
             "success_url": f"{base_url()}/buy/done?order={oid}", "cancel_url": f"{base_url()}/{P.slug}/buy",
             "line_items[0][quantity]": str(seats), "line_items[0][price_data][currency]": "usd",
-            "line_items[0][price_data][unit_amount]": str(P.seat_price * 100),
+            "line_items[0][price_data][unit_amount]": str(unit * 100),
             "line_items[0][price_data][product_data][name]": f"{P.title}: one learner seat ({P.access_period} access)",
             "metadata[order_id]": str(oid), "metadata[program]": P.slug,
             "invoice_creation[enabled]": "true", "billing_address_collection": "required",

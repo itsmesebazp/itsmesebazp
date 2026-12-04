@@ -54,7 +54,7 @@ Generate secrets with `python3 -c "import secrets; print(secrets.token_urlsafe(4
 ## 5. Online checkout with Stripe (owner, optional; off by default)
 Companies can already buy by email and invoice. Online checkout is built and tested but **switched off** until all of these are done:
 1. **Owner decides the online price** per program and adds it to that program's `course/program.json`, e.g.
-   `"checkout": {"seat_price_usd": 575, "min_seats": 5, "min_order_usd": 2500}`. (The contract's minimum order is 5 seats or USD 2,500; whichever needs more seats applies.) Programs with status `coming-soon` can't be bought.
+   `"checkout": {"seat_price_usd": 495, "min_seats": 5, "tiers": [[10, 445], [25, 395]], "max_online_seats": 49}` (AI program, owner-confirmed 2026-12-04). `tiers` lists [from seats, USD per seat]; `min_order_usd` is optional; orders above `max_online_seats` are quoted by email. Programs with status `coming-soon` can't be bought.
 2. Create a Stripe account in the business's name (after the LLC and bank account exist). Owner only.
 3. Stripe → Developers → Webhooks → add endpoint `https://learn.equalityconsultation.com/stripe/webhook`, events `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.expired`. Copy its signing secret.
 4. On Railway set `STRIPE_SECRET_KEY` (use a **test-mode** key first) and `STRIPE_WEBHOOK_SECRET`. Keys never go in the repo or the chat.

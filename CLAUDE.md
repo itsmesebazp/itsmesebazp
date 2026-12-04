@@ -49,14 +49,16 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · Waiting-period list done by AI (nothing live, nothing sent): PECB mapping (`01_…/PECB_42001_LI_MAPPING.md`; bridge-track options A/B/C **not decided**), exam step pre-built (off), Stripe checkout built (off; **online seat prices not set: owner decides**), coatings waitlist built (off), accessibility keyboard/reflow pass (3 fixes), prospects + drafts (`01_…/PROSPECTS.md`), `LLC_FORMATION_GUIDE.md`, `TRADEMARK_CHECK.md`.
 - 2026-12-04 · Owner: the goal is **also to sell to large companies for multiple seats** (not only mid-market). Target = mid-market **and** large enterprises (2,000+). Enterprise needs (LMS/SCORM export, SSO, procurement terms, all-staff literacy course) listed as candidates; **which to build: to confirm**.
 - 2026-12-04 · Owner (update): **mid-market first for now; large-company scale later.** Enterprise items (literacy course, SCORM export, SSO, PO terms, volume tiers) deferred until after first revenue.
+- 2026-12-04 · Owner: **seat prices confirmed** from market research: **$495/seat (5–9), $445 (10–24), $395 (25–49), quote 50+; minimum 5 seats** (`01_…/reports/AI governance training seat pricing.md`). Sales sheet `01_…/sales/SALES_SHEET.html`. Individual price and course name still **to confirm**.
+- 2026-12-04 · Owner: **send BICSI** fee-schedule email (hold lifted; sent). **Follow-up to Albert** (PECB) sent asking him to confirm Dec 8 (or Dec 9/10) and send the Zoom invite.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|
-| **PECB**: Albert Prelvukaj, noram@pecb.com, Team Leader North America | 10 follow-up questions sent 2026-12-03. **Dec 8 (11:30–14:00 ET) confirmed to Albert 2026-12-04; waiting for his Zoom invite** | Owner joins the call. Call notes ready: `01_…/PECB_CALL_NOTES.md`. **Key question:** can partners use their own course material with the PECB exam, and can we register or deep-link learners from our platform? PECB is closed Dec 25 – Jan 10 |
+| **PECB**: Albert Prelvukaj, noram@pecb.com, Team Leader North America | 10 follow-up questions sent 2026-12-03. Dec 8 (11:30–14:00 ET) proposed 2026-12-04; **no confirmation yet; follow-up sent 2026-12-04 (also offered Dec 9/10)** | Owner joins the call. Call notes ready: `01_…/PECB_CALL_NOTES.md`. **Key question:** can partners use their own course material with the PECB exam, and can we register or deep-link learners from our platform? PECB is closed Dec 25 – Jan 10 |
 | **DPCert**: cert@dpcert.org | Replied 2026-12-03: application must come from an own-domain email; instructors must hold each credential they teach; USD 1,000/yr incl. 20 vouchers. **Unaccredited** | Blocked on domain + mailbox. Signature links pmcert.org: verify before paying |
 | **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03. Ticket closed 2026-12-04 with no answer. **Follow-up sent 2026-12-04** | Scheduled check 2026-12-10. Record answers in `02_…/04_` and `21_` |
-| **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions drafted in Gmail. **Owner: hold (2026-12-04)** | Revisit when business 03 becomes active (after 01 has first revenue) |
+| **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions **sent 2026-12-04** (owner lifted hold) | Record the fee schedule and answers in `03_…/04_` and `21_` when they reply |
 | **IAPP AIGP** | Not contacted. **AIGP is not ANAB-accredited** (iapp.org checked 2026-12-03; only CIPM, CIPP/E, CIPP/US, CIPT are) | Never call AIGP "accredited" |
 
 ## Where things are written

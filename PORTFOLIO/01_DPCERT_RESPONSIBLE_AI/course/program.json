@@ -21,7 +21,8 @@
     "Colorado ADMT law",
     "NYC Local Law 144"
   ],
-  "price_from": "$575 / seat",
+  "price_from": "$495 / seat",
+  "checkout": {"seat_price_usd": 495, "min_seats": 5, "tiers": [[10, 445], [25, 395]], "max_online_seats": 49},
   "access_period": "12 months",
   "cert_line": "Eight modules covering the EU AI Act, GDPR, NIST AI RMF, ISO/IEC 42001 and US state AI law, with a final assessment.",
   "modules": [

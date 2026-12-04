@@ -5,21 +5,22 @@
 <div class="center-page"><div class="center-card" style="max-width:560px;text-align:left;align-items:stretch">
   <div class="eyebrow">{{ P.title }}</div>
   <h1 style="font-size:clamp(26px,3.4vw,34px)">Buy seats for your team</h1>
-  <p class="muted">${{ '{:,}'.format(price) }} per seat · {{ P.access_period }} of access per learner · minimum {{ min_seats }} seats. You pay securely on Stripe's page; sales tax is added there where it applies. We email the person who manages seats a dashboard link once payment is confirmed.</p>
+  <p class="muted">{% if tiers|length > 1 %}{% for n, p in tiers %}{% if loop.first %}${{ '{:,}'.format(p) }} per seat{% else %}, ${{ '{:,}'.format(p) }} from {{ n }} seats{% endif %}{% endfor %}{% else %}${{ '{:,}'.format(price) }} per seat{% endif %} · {{ P.access_period }} of access per learner · minimum {{ min_seats }} seats. You pay securely on Stripe's page; sales tax is added there where it applies. We email the person who manages seats a dashboard link once payment is confirmed.</p>
   {% if error %}<div class="card" role="alert" style="border-color:var(--bad);padding:12px 14px">{{ error }}</div>{% endif %}
   <form method="post" class="stack" style="--gap:14px" id="buyform">
     <label class="field">Company name<input class="input" name="company" required maxlength="120" autocomplete="organization" value="{{ form.company or '' }}"></label>
     <label class="field">Email of the person who will manage seats<input class="input" type="email" name="admin_email" required autocomplete="email" value="{{ form.admin_email or '' }}"></label>
-    <label class="field">Number of seats<input class="input" type="number" name="seats" id="seats" required min="{{ min_seats }}" max="500" value="{{ form.seats or min_seats }}" aria-describedby="total"></label>
-    <p id="total" aria-live="polite" style="margin:0"><b>Total before tax: $<span id="tot">{{ '{:,}'.format((form.seats or min_seats) * price) }}</span></b></p>
+    <label class="field">Number of seats<input class="input" type="number" name="seats" id="seats" required min="{{ min_seats }}" max="{{ max_seats }}" value="{{ form.seats or min_seats }}" aria-describedby="total"></label>
+    <p id="total" aria-live="polite" style="margin:0"><b>Total before tax: $<span id="tot">{{ '{:,}'.format((form.seats or min_seats) * P.price_for(form.seats or min_seats)) }}</span></b></p>
     <label class="cluster" style="--gap:10px;align-items:flex-start;flex-wrap:nowrap"><input type="checkbox" name="terms" value="yes" required style="margin-top:4px">
       <span>I agree to the <a href="/legal/terms">Terms of Service</a> and the <a href="/legal/refunds">Refund &amp; cancellation terms</a> on behalf of my company. Unused seats can be cancelled for a full refund within 14 days.</span></label>
     <button class="btn">{{ icon('lock') }} Continue to secure payment</button>
-    <p class="muted" style="font-size:13.5px;margin:0">Need an invoice, a purchase order or more than 500 seats? <a href="mailto:{{ CONTACT }}?subject={{ ('Team seats: ' ~ P.title)|urlencode }}">Email us</a>.</p>
+    <p class="muted" style="font-size:13.5px;margin:0">Need an invoice, a purchase order or more than {{ max_seats }} seats? <a href="mailto:{{ CONTACT }}?subject={{ ('Team seats: ' ~ P.title)|urlencode }}">Email us</a>.</p>
   </form>
 </div></div>
 <script>
-(function(){var s=document.getElementById('seats'),t=document.getElementById('tot'),p={{ price }};
-s.addEventListener('input',function(){var n=parseInt(s.value,10)||0;t.textContent=(n*p).toLocaleString('en-US')});})();
+(function(){var s=document.getElementById('seats'),t=document.getElementById('tot'),tiers={{ tiers|tojson }};
+function per(n){var p=0;tiers.forEach(function(x){if(n>=x[0])p=x[1]});return p}
+s.addEventListener('input',function(){var n=parseInt(s.value,10)||0;t.textContent=(n*per(n)).toLocaleString('en-US')});})();
 </script>
 {% endblock %}

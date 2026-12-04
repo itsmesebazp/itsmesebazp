@@ -303,7 +303,14 @@ class Checkout(unittest.TestCase):
         self.assertEqual(DEMO.min_seats, 3)  # $250 minimum at $100 a seat
         c = TestClient(main.app)
         self.assertIn('/demo/buy"', c.get("/demo").text)
-        self.assertEqual(c.get("/ai-governance/buy").status_code, 404)  # no online price set
+        main.PROGRAMS["ai-governance"] = replace(AIG, checkout={})  # a program with no online price
+        try:
+            self.assertEqual(c.get("/ai-governance/buy").status_code, 404)
+        finally:
+            main.PROGRAMS["ai-governance"] = AIG
+        if AIG.status != "coming-soon":  # the real AI program shows its volume tiers
+            buy = c.get("/ai-governance/buy").text
+            self.assertIn("$495 per seat, $445 from 10 seats, $395 from 25 seats", buy)
         form = {"company": "Paycorp", "admin_email": "boss@paycorp.com", "seats": 2, "terms": "yes"}
         self.assertEqual(c.post("/demo/buy", data=form).status_code, 400)
         self.assertEqual(c.post("/demo/buy", data=dict(form, seats=3, terms="")).status_code, 400)
@@ -372,3 +379,13 @@ class ReviewSeat(unittest.TestCase):
         with self.assertRaises(SystemExit):  # same company twice
             demo_seat.create(SimpleNamespace(company="Prospect Co", admin_email="x@prospect.example", learner=None,
                                              program="ai-governance", seats=1))
+
+
+class Tiers(unittest.TestCase):
+    def test_volume_tiers(self):
+        P = replace(DEMO, checkout={"seat_price_usd": 495, "min_seats": 5, "tiers": [[25, 395], [10, 445]],
+                                    "max_online_seats": 49})
+        self.assertEqual([P.price_for(n) for n in (5, 9, 10, 24, 25, 49)], [495, 495, 445, 445, 395, 395])
+        self.assertEqual(P.tiers, [(1, 495), (10, 445), (25, 395)])
+        self.assertEqual((P.min_seats, P.max_online_seats), (5, 49))
+        self.assertEqual(replace(DEMO, checkout={}).tiers, [])

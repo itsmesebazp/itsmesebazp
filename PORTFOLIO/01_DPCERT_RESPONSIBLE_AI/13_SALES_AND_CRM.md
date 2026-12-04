@@ -5,7 +5,7 @@
 ## 1. Price list (ASSUMPTIONS, test in validation sprint)
 | Product | Individual | Corporate |
 |---|---|---|
-| P1 Practitioner | USD 695 | 2–4 seats USD 625 · 5–9 USD 575 · 10+ USD 525 |
+| P1 Practitioner | USD 695 (to confirm) | **Owner-confirmed 2026-12-04:** 5–9 seats USD 495 · 10–24 USD 445 · 25–49 USD 395 · 50+ quote; minimum 5 seats. (Basis: `reports/AI governance training seat pricing.md`) |
 | P2 Literacy | — | USD 36/seat/yr (min 50) · 500+ seats USD 28 · enterprise quote > 2,000 |
 | P3 AIGP Readiness | USD 349 (exam fee paid to IAPP separately) | 5+ seats USD 299 |
 | P4 42001 LI | after PECB agreement | — |

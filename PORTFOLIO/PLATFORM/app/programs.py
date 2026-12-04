@@ -109,6 +109,26 @@ class Program:
         return int(self.checkout.get("seat_price_usd") or 0)
 
     @property
+    def tiers(self) -> list:
+        """Volume price tiers as [(from_seats, usd_per_seat), ...], lowest first; the first is the list price.
+        program.json: "checkout": {"seat_price_usd": 495, "tiers": [[10, 445], [25, 395]], ...}"""
+        extra = sorted((int(n), int(p)) for n, p in (self.checkout.get("tiers") or []))
+        return [(1, self.seat_price)] + extra if self.seat_price else []
+
+    def price_for(self, seats: int) -> int:
+        """Per-seat price in whole USD for an order of this many seats."""
+        price = 0
+        for n, p in self.tiers:
+            if seats >= n:
+                price = p
+        return price
+
+    @property
+    def max_online_seats(self) -> int:
+        """Largest order the online checkout takes; bigger orders are quoted by email."""
+        return int(self.checkout.get("max_online_seats") or 500)
+
+    @property
     def min_seats(self) -> int:
         """Fewest seats an online order may have: the larger of min_seats and what min_order_usd implies."""
         n = int(self.checkout.get("min_seats") or 1)
