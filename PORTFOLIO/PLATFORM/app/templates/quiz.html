@@ -18,8 +18,8 @@
     <div class="cluster"><button class="btn" type="button" data-begin>Begin assessment <span class="arrow">{{ icon('arrow') }}</span></button><a class="btn ghost" href="{{ P.base }}">Not now</a></div>
   </section>
   {% endif %}
-  <form method="post" action="{{ action }}" data-quiz{% if intro %} data-gated{% endif %}>
-    <div class="quiz-head"><div><div class="eyebrow">{{ eyebrow }}</div><h1 style="font-size:24px;margin-top:6px">{{ heading }}</h1></div><span class="muted mono" style="font-size:13px" data-count></span></div>
+  <form method="post" action="{{ action }}" data-quiz{% if intro %} data-gated{% endif %}{% if deadline %} data-deadline="{{ deadline }}"{% endif %}>
+    <div class="quiz-head"><div><div class="eyebrow">{{ eyebrow }}</div><h1 style="font-size:24px;margin-top:6px">{{ heading }}</h1></div><div class="stack" style="--gap:2px;text-align:right">{% if deadline %}<span class="pill warn mono" role="timer" aria-live="off" data-timer>{{ P.sim_minutes }}:00 left</span>{% endif %}<span class="muted mono" style="font-size:13px" data-count></span></div></div>
     <div class="quiz-progress" aria-hidden="true"></div>
     {% for q in items %}{{ question(q, loop.index0, items|length) }}{% endfor %}
     <div class="quiz-nav">

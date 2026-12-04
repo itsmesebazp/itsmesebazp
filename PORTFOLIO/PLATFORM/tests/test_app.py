@@ -389,3 +389,132 @@ class Tiers(unittest.TestCase):
         self.assertEqual(P.tiers, [(1, 495), (10, 445), (25, 395)])
         self.assertEqual((P.min_seats, P.max_online_seats), (5, 49))
         self.assertEqual(replace(DEMO, checkout={}).tiers, [])
+
+
+class PracticeAndAnalytics(unittest.TestCase):
+    def test_practice_weak_areas_and_timed_simulation(self):
+        _, admin = new_company("Practice Co", "it@practice.example", 2)
+        admin.post("/admin/learners", data={"program": "ai-governance", "name": "Pat Practice", "email": "pat@practice.example"})
+        lr = learner_client(admin, "Pat Practice")
+        P = AIG
+        # a wrong module-1 quiz creates weak areas; it never counts as a pass
+        html = lr.get(f"{P.base}/module/1/quiz").text
+        action = re.search(rf'action="({P.base}/module/1/quiz/\d+)"', html).group(1)
+        lr.post(action, data={})
+        prog_page = lr.get(f"{P.base}/progress").text
+        self.assertIn("Weak", prog_page)
+        self.assertIn("Re-read Module 1", prog_page)
+        # practise the weak areas: items all come from module 1
+        html = lr.post(f"{P.base}/practice", data={"mode": "weak", "size": "10"}).text
+        ids = set(QID.findall(html))
+        self.assertTrue(ids and all(P.bank[i]["objective"].startswith("LO1.") for i in ids))
+        action = re.search(rf'action="({P.base}/practice/\d+)"', html).group(1)
+        res = lr.post(action, data=correct_form(html, P)).text
+        self.assertIn("did not count towards your certificate", res)
+        self.assertIn("not a prediction", res)
+        self.assertEqual(lr.post(action, data={}).status_code, 400)  # no double submit
+        # practice never passes a module
+        lid = main.db().execute("SELECT id FROM learners WHERE email='pat@practice.example'").fetchone()[0]
+        self.assertEqual(main.learner_status(main.db(), lid, P.slug)[0], set())
+        # timed simulation: final-length set with a deadline and a visible timer
+        html = lr.post(f"{P.base}/practice", data={"mode": "timed"}).text
+        self.assertEqual(len(set(QID.findall(html))), P.final_items)
+        self.assertIn("data-deadline=", html)
+        self.assertIn("data-timer", html)
+        # module-only practice
+        html = lr.post(f"{P.base}/practice", data={"mode": "practice", "module": "3", "size": "20"}).text
+        self.assertTrue(all(P.bank[i]["objective"].startswith("LO3.") for i in set(QID.findall(html))))
+        # strangers can't see someone's progress
+        self.assertIn(TestClient(main.app).get(f"{P.base}/progress", follow_redirects=False).status_code, (303, 401, 403))
+
+    def test_glossary_public_and_in_course(self):
+        pub = TestClient(main.app).get("/ai-governance/glossary")
+        self.assertEqual(pub.status_code, 200)
+        self.assertIn("Deployer", pub.text)
+        self.assertIn("Art. 3(4)", pub.text)
+        self.assertNotIn("certified", pub.text.lower())
+        self.assertEqual(TestClient(main.app).get("/demo/glossary").status_code, 404)  # no glossary file
+        for t in AIG.glossary:
+            self.assertTrue(t["definition"] and t["ref_id"] and t["pinpoint"] and t["module"] in AIG.mod, t["term"])
+
+
+class Diagnostic(unittest.TestCase):
+    def test_public_diagnostic_is_stateless_and_reserved(self):
+        c = TestClient(main.app)
+        html = c.get("/ai-governance/diagnostic").text
+        ids = list(dict.fromkeys(QID.findall(html)))
+        self.assertEqual(sorted(ids), sorted(AIG.diagnostic))
+        self.assertEqual(len({AIG.bank[i]["objective"].split(".")[0] for i in ids}), AIG.n_modules)  # every module
+        before = main.db().execute("SELECT COUNT(*) FROM item_responses").fetchone()[0]
+        res = c.post("/ai-governance/diagnostic", data={"ids": ",".join(ids), **correct_form(html, AIG)}).text
+        self.assertIn(f"{len(ids)} of {len(ids)} correct", res)
+        self.assertIn("does not predict", res)
+        self.assertEqual(main.db().execute("SELECT COUNT(*) FROM item_responses").fetchone()[0], before)  # nothing stored
+        # reserved items never appear in quizzes, practice pools or the final
+        for m in AIG.modules:
+            self.assertFalse({q["id"] for q in AIG.module_items(m["n"])} & set(AIG.diagnostic))
+        for _ in range(20):
+            self.assertFalse(set(AIG.draw_final()) & set(AIG.diagnostic))
+        self.assertEqual(c.get("/demo/diagnostic").status_code, 404)
+        # tampered ids fall back to the reserved set rather than exposing other bank items
+        res = c.post("/ai-governance/diagnostic", data={"ids": "GAA-P1-200"}).text
+        self.assertNotIn("GAA-P1-200", res)
+
+
+class Reminders(unittest.TestCase):
+    def test_nudges_and_digest_are_idempotent(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import reminders
+        from datetime import datetime, timedelta, timezone
+        _, admin = new_company("Nudge Co", "it@nudge.example", 3)
+        admin.post("/admin/learners", data={"program": "ai-governance", "name": "Nia Nudge", "email": "nia@nudge.example"})
+        con = main.db()
+        lid = con.execute("SELECT id FROM learners WHERE email='nia@nudge.example'").fetchone()[0]
+        later = datetime.now(timezone.utc) + timedelta(days=8)
+        mine = lambda due: [r for r in due if r["to"] in ("nia@nudge.example", "it@nudge.example")]
+        self.assertEqual({r["kind"] for r in mine(reminders.plan(main, datetime.now(timezone.utc)))}, {"admin_digest"})
+        due = mine(reminders.run(send=True, today=later))
+        self.assertEqual(sorted(r["kind"] for r in due), ["admin_digest", "nudge_start"])
+        self.assertIn("/login/", due[1]["ctx"]["link"] if due[1]["kind"] == "nudge_start" else due[0]["ctx"]["link"])
+        self.assertEqual(mine(reminders.plan(main, later)), [])  # nothing twice
+        logged = con.execute("SELECT COUNT(*) FROM outbox WHERE to_email='nia@nudge.example' AND kind='nudge_start'").fetchone()[0]
+        self.assertEqual(logged, 1)
+        # once signed in and idle for 3 weeks: a "continue" nudge; finished learners get nothing
+        con.execute("UPDATE learners SET first_login_at=? WHERE id=?", ("2026-01-01T00:00:00+00:00", lid))
+        con.commit()
+        self.assertEqual([r["kind"] for r in mine(reminders.plan(main, later))], ["nudge_continue"])
+
+
+class SalesTools(unittest.TestCase):
+    def test_quote_policy(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import quote
+        from datetime import date
+        q = quote.build_quote(AIG, "Acme", "Head of Privacy", 12, date(2026, 12, 4))
+        self.assertEqual((q["unit"], q["total"], q["needs_approval"]), (445, 5340, False))
+        html = quote.render(q)
+        self.assertIn("$5,340", html)
+        self.assertNotIn("OWNER APPROVAL NEEDED", html)
+        self.assertNotIn("certified", html.lower())
+        d = quote.build_quote(AIG, "Acme", "", 12, date(2026, 12, 4), discount_pct=10)
+        self.assertTrue(d["needs_approval"])
+        self.assertIn("OWNER APPROVAL NEEDED", quote.render(d))
+        self.assertFalse(quote.build_quote(AIG, "Acme", "", 12, date(2026, 12, 4), discount_pct=10,
+                                           owner_approved=True)["needs_approval"])
+        with self.assertRaises(ValueError):
+            quote.build_quote(AIG, "Acme", "", 3, date(2026, 12, 4))  # below the minimum
+        with self.assertRaises(ValueError):
+            quote.build_quote(AIG, "Acme", "", 60, date(2026, 12, 4))  # 50+ needs the owner's price
+        self.assertTrue(quote.build_quote(AIG, "Acme", "", 60, date(2026, 12, 4), unit_price=350)["needs_approval"])
+
+    def test_acquisition_dashboard(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import acquisition_dashboard as ad
+        m = ad.metrics(ROOT.parent / "01_DPCERT_RESPONSIBLE_AI")
+        k = dict(m["kpis"])
+        self.assertGreater(k["Leads discovered"], 0)
+        self.assertIsNone(k["Customer lifetime value"])  # never estimated
+        if not k["Outreach sent"]:
+            self.assertIsNone(k["Response rate"])
+        self.assertEqual(m["funnel"][0][1], len(m["accounts"]))
+        self.assertIn("Customer acquisition dashboard", ad.render(m))

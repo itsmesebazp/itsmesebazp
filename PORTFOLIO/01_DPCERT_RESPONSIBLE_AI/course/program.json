@@ -22,7 +22,21 @@
     "NYC Local Law 144"
   ],
   "price_from": "$495 / seat",
-  "checkout": {"seat_price_usd": 495, "min_seats": 5, "tiers": [[10, 445], [25, 395]], "max_online_seats": 49},
+  "checkout": {
+    "seat_price_usd": 495,
+    "min_seats": 5,
+    "tiers": [
+      [
+        10,
+        445
+      ],
+      [
+        25,
+        395
+      ]
+    ],
+    "max_online_seats": 49
+  },
   "access_period": "12 months",
   "cert_line": "Eight modules covering the EU AI Act, GDPR, NIST AI RMF, ISO/IEC 42001 and US state AI law, with a final assessment.",
   "modules": [
@@ -58,5 +72,23 @@
       "n": 8,
       "title": "Run, monitor and improve"
     }
+  ],
+  "diagnostic_items": [
+    "GAA-P1-009",
+    "GAA-P1-031",
+    "GAA-P1-001",
+    "GAA-P1-029",
+    "GAA-P1-003",
+    "GAA-P1-004",
+    "GAA-P1-011",
+    "GAA-P1-013",
+    "GAA-P1-015",
+    "GAA-P1-017",
+    "GAA-P1-028",
+    "GAA-P1-034",
+    "GAA-P1-020",
+    "GAA-P1-021",
+    "GAA-P1-022",
+    "GAA-P1-024"
   ]
 }

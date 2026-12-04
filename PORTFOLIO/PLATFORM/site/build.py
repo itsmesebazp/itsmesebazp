@@ -43,6 +43,8 @@ def build(learn: str, out: Path) -> list[Path]:
     page(out / "index.html", "home.html", **main.home_ctx())
     for P in main.PROGRAMS.values():
         page(out / P.slug / "index.html", main.program_template(P), **main.program_page_ctx(P))
+        if P.glossary:
+            page(out / P.slug / "glossary" / "index.html", "glossary.html", layout="site_base.html", **main.glossary_ctx(P))
     for name in main.LEGAL_PAGES:
         page(out / "legal" / name / "index.html", f"legal/{name}.html")
     page(out / "404.html", "message.html", heading="Page not found", badge="search", tone="bad", eyebrow="Error 404",
@@ -52,7 +54,8 @@ def build(learn: str, out: Path) -> list[Path]:
             shutil.copy2(f, out / "static" / f.name)
     (out / "_redirects").write_text(
         f"/signin {learn}/signin 302\n/verify {learn}/verify 302\n/verify/* {learn}/verify/:splat 302\n"
-        f"/learn {learn}/learn 302\n/learn/* {learn}/learn/:splat 302\n")
+        f"/learn {learn}/learn 302\n/learn/* {learn}/learn/:splat 302\n"
+        + "".join(f"/{P.slug}/diagnostic {learn}/{P.slug}/diagnostic 302\n" for P in main.PROGRAMS.values() if P.diagnostic))
     (out / "_headers").write_text(
         "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
         "  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n"

@@ -1,0 +1,16 @@
+{% extends "email/_layout.html" %}
+{% block content %}
+<p style="margin:0 0 6px;font:500 12px monospace;letter-spacing:.12em;text-transform:uppercase;color:#0b6e5b">Monthly training summary</p>
+<h1 style="margin:0 0 14px;font-size:22px;line-height:1.25">{{ company }}: {{ program.title }}</h1>
+<table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;font-size:15px;line-height:1.7;color:#2a3a44">
+<tr><td>Seats used</td><td align="right"><b>{{ k.enrolled }} of {{ k.seats }}</b></td></tr>
+<tr><td>Completed (certificate issued)</td><td align="right"><b>{{ k.completed }}</b></td></tr>
+<tr><td>In progress</td><td align="right"><b>{{ k.in_progress }}</b></td></tr>
+<tr><td>Not started</td><td align="right"><b>{{ k.not_started }}</b></td></tr>
+{% if refresh %}<tr><td>Annual refresh due in the next 60 days</td><td align="right"><b>{{ refresh|length }}</b></td></tr>{% endif %}
+</table>
+{% if refresh %}<p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#2a3a44">Refresh due soon: {{ refresh|join(', ') }}.</p>{% endif %}
+{% if k.not_started %}<p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#2a3a44">People who haven't started get up to {{ max_nudges }} friendly reminders from us. A word from you usually helps more.</p>{% endif %}
+{% with url=link, label="Open the completion report" %}{% include "email/_button.html" %}{% endwith %}
+{% endblock %}
+{% block footer %}You get this summary once a month as your company's training administrator.<br>{% endblock %}

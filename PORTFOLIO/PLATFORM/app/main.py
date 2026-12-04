@@ -33,12 +33,13 @@ import hmac
 import io
 import json
 import math
+import random
 import os
 import re
 import secrets
 import sqlite3
 import time
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import base64
 import urllib.error
@@ -95,6 +96,11 @@ CREATE TABLE IF NOT EXISTS orders(id INTEGER PRIMARY KEY, program TEXT NOT NULL,
   stripe_session TEXT UNIQUE, company_id INTEGER, created_at TEXT NOT NULL, paid_at TEXT);
 CREATE TABLE IF NOT EXISTS waitlist(id INTEGER PRIMARY KEY, program TEXT NOT NULL, email TEXT NOT NULL,
   company TEXT, seats INTEGER, consent_at TEXT NOT NULL, removed_at TEXT, UNIQUE(program, email));
+CREATE TABLE IF NOT EXISTS practice_attempts(id INTEGER PRIMARY KEY, learner_id INTEGER NOT NULL, program TEXT NOT NULL,
+  kind TEXT NOT NULL, items TEXT NOT NULL, score REAL, started_at TEXT NOT NULL, deadline_at TEXT, submitted_at TEXT);
+CREATE TABLE IF NOT EXISTS item_responses(learner_id INTEGER NOT NULL, program TEXT NOT NULL, kind TEXT NOT NULL,
+  attempt_id INTEGER, item_id TEXT NOT NULL, correct INTEGER NOT NULL, at TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS item_responses_learner ON item_responses(learner_id, program);
 CREATE TABLE IF NOT EXISTS login_links(token TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_id INTEGER NOT NULL,
   email TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used_at TEXT);
 """ + mailer.OUTBOX_SCHEMA
@@ -750,196 +756,6 @@ def admin_report_page(request: Request, program: str = ""):
     return render(request, "report.html", **completion_report_ctx(con, co, cp, P))
 
 
-# ------------------------------------------------------------------ learner status
-def learner_status(con, lid, slug):
-    passed = {r["module"] for r in con.execute(
-        "SELECT module FROM module_results WHERE learner_id=? AND program=? AND passed=1", (lid, slug))}
-    fin = con.execute("SELECT score FROM final_attempts WHERE learner_id=? AND program=? AND passed=1 "
-                      "ORDER BY score DESC LIMIT 1", (lid, slug)).fetchone()
-    cert = con.execute("SELECT cert_id, issued_at FROM certificates WHERE learner_id=? AND program=? "
-                       "AND revoked_at IS NULL", (lid, slug)).fetchone()
-    return passed, fin, cert
-
-
-def enrolled(con, lid):
-    return [PROGRAMS[r["program"]] for r in con.execute(
-        "SELECT program FROM enrollments WHERE learner_id=? ORDER BY created_at", (lid,)) if r["program"] in PROGRAMS]
-
-
-def learner_ctx(con, lr, P: programs.Program, current_key):
-    """Sidebar and progress data shared by every learner page."""
-    best = {r["module"]: r["best"] for r in con.execute(
-        "SELECT module, MAX(score) best FROM module_results WHERE learner_id=? AND program=? GROUP BY module",
-        (lr["id"], P.slug))}
-    passed, fin, cert = learner_status(con, lr["id"], P.slug)
-    nav = [dict(m, passed=m["n"] in passed, best=best.get(m["n"])) for m in P.modules]
-    return dict(role="learner", P=P, current=current_key, nav_modules=nav, final_passed=bool(fin),
-                home_href=P.base, user_name=lr["name"], user_sub="Learner", passed=passed, fin=fin, cert=cert,
-                best=best, other_programs=[q for q in enrolled(con, lr["id"]) if q.slug != P.slug])
-
-
-def need_enrolled(request: Request, slug: str):
-    lr = need(request, "learner")
-    P = prog(slug)
-    if not db().execute("SELECT 1 FROM enrollments WHERE learner_id=? AND program=?", (lr["id"], slug)).fetchone():
-        raise HTTPException(403, "You're not enrolled in this program. Ask your company admin for a seat.")
-    return lr, P
-
-
-# ------------------------------------------------------------------ company admin
-def admin_program(con, co, slug):
-    progs = company_programs(con, co["id"])
-    if not progs:
-        raise HTTPException(403, "Your company has no programs yet. Contact us to buy seats.")
-    cp = next((x for x in progs if x["program"] == slug), progs[0])
-    return progs, cp, cp["P"]
-
-
-@app.get("/admin", response_class=HTMLResponse)
-def admin(request: Request, program: str = "", added: int | None = None, skipped: int | None = None,
-          resent: int | None = None):
-    co = need(request, "admin")
-    con = db()
-    progs, cp, P = admin_program(con, co, program)
-    rows, finals = [], []
-    for r in con.execute("SELECT l.* FROM learners l JOIN enrollments e ON e.learner_id=l.id "
-                         "WHERE l.company_id=? AND e.program=? ORDER BY l.name", (co["id"], P.slug)).fetchall():
-        passed, fin, cert = learner_status(con, r["id"], P.slug)
-        if fin:
-            finals.append(fin["score"])
-        inv = con.execute("SELECT at, status FROM outbox WHERE ref=? AND kind='invite' ORDER BY id DESC LIMIT 1",
-                          (f"learner:{r['id']}:{P.slug}",)).fetchone()
-        rows.append(dict(id=r["id"], invite=dict(inv) if inv else None, name=r["name"], email=r["email"],
-                         passed=len(passed), signed_in=bool(r["first_login_at"]),
-                         final=round(fin["score"] * 100) if fin else None, cert=bool(cert),
-                         cert_date=date.fromisoformat(cert["issued_at"][:10]).strftime("%-d %b %Y") if cert else "",
-                         link=f"{base_url()}/login/{r['token']}"))
-    used = len(rows)
-    certified = sum(r["cert"] for r in rows)
-    k = dict(signed_in=sum(r["signed_in"] for r in rows), in_progress=sum(1 for r in rows if r["passed"] and not r["cert"]),
-             certified=certified, cert_rate=round(certified / used * 100) if used else 0,
-             avg_final=f"{round(sum(finals) / len(finals) * 100)}%" if finals else "–")
-    flash = None
-    if added is not None:
-        flash = f"Added {added} learner{'s' if added != 1 else ''} to {P.title}."
-        if added and mailer.enabled():
-            flash += " Each one has been emailed their sign-in link."
-        if skipped:
-            flash += f" Skipped {skipped} line{'s' if skipped != 1 else ''} (already enrolled, invalid, or no seats left)."
-    if resent:
-        flash = "Invite sent again." if mailer.enabled() else "Email sending is off, so nothing was sent. Copy the link instead."
-    return render(request, "admin.html", role="admin", email_on=mailer.enabled(), co=co, seats=cp["seats"], P=P,
-                  progs=progs, rows=rows, used=used, k=k, flash=flash, user_name=co["name"],
-                  user_sub="Company admin", home_href="/admin")
-
-
-EMAIL_RE = re.compile(r"^[^@\s,<>]+@[^@\s,<>]+\.[^@\s,<>]+$")
-
-
-def _enroll(con, co, name, email, P):
-    """Add a learner to the company if new, then enrol them in P. Returns the learner row, or None if the
-    input is invalid or they are already enrolled."""
-    email = email.strip().lower()
-    name = name.strip()
-    if not name or not EMAIL_RE.match(email):
-        return None
-    row = con.execute("SELECT * FROM learners WHERE company_id=? AND email=?", (co["id"], email)).fetchone()
-    if not row:
-        cur = con.execute("INSERT INTO learners(company_id, email, name, token, created_at) VALUES (?,?,?,?,?)",
-                          (co["id"], email, name, secrets.token_urlsafe(32), now()))
-        row = con.execute("SELECT * FROM learners WHERE id=?", (cur.lastrowid,)).fetchone()
-    try:
-        con.execute("INSERT INTO enrollments VALUES (?,?,?)", (row["id"], P.slug, now()))
-    except sqlite3.IntegrityError:
-        return None
-    audit(con, f"admin:{co['id']}", "enroll", f"{email} {P.slug}")
-    return row
-
-
-def _admin_back(P, **q):
-    return RedirectResponse(f"/admin?{urlencode(dict(program=P.slug, **q))}", status_code=303)
-
-
-@app.post("/admin/learners")
-def admin_add(request: Request, bg: BackgroundTasks, name: str = Form(...), email: str = Form(...),
-              program: str = Form("")):
-    co = need(request, "admin")
-    con = db()
-    _, cp, P = admin_program(con, co, program)
-    if seats_used(con, co["id"], P.slug) >= cp["seats"]:
-        raise HTTPException(400, f"All {P.title} seats are used.")
-    if not EMAIL_RE.match(email.strip()):
-        raise HTTPException(400, "That email address doesn't look right.")
-    row = _enroll(con, co, name, email, P)
-    if not row:
-        raise HTTPException(400, f"That person is already enrolled in {P.title}.")
-    con.commit()
-    invite_learner(bg, row, co["name"], P)
-    return _admin_back(P, added=1)
-
-
-@app.post("/admin/learners/bulk")
-def admin_add_bulk(request: Request, bg: BackgroundTasks, lines: str = Form(...), program: str = Form("")):
-    co = need(request, "admin")
-    con = db()
-    _, cp, P = admin_program(con, co, program)
-    used = seats_used(con, co["id"], P.slug)
-    added = skipped = 0
-    new_rows = []
-    for line in lines.splitlines():
-        line = line.strip()
-        if not line:
-            continue
-        m = re.match(r"^(.*?)[\s,;\t]*<?([^\s,;<>]+@[^\s,;<>]+)>?$", line)
-        row = None if not m or used >= cp["seats"] else _enroll(con, co, m.group(1).strip(" ,;\t\"'"), m.group(2), P)
-        if not row:
-            skipped += 1
-            continue
-        new_rows.append(row)
-        added += 1
-        used += 1
-    con.commit()
-    for row in new_rows:
-        invite_learner(bg, row, co["name"], P)
-    return _admin_back(P, added=added, skipped=skipped)
-
-
-@app.post("/admin/learners/{lid}/invite")
-def admin_resend(request: Request, bg: BackgroundTasks, lid: int, program: str = Form("")):
-    co = need(request, "admin")
-    con = db()
-    _, _, P = admin_program(con, co, program)
-    row = con.execute("SELECT l.* FROM learners l JOIN enrollments e ON e.learner_id=l.id "
-                      "WHERE l.id=? AND l.company_id=? AND e.program=?", (lid, co["id"], P.slug)).fetchone()
-    if not row:
-        raise HTTPException(404, "No such learner.")
-    invite_learner(bg, row, co["name"], P)
-    return _admin_back(P, resent=1)
-
-
-@app.get("/admin/report.csv")
-def admin_report(request: Request, program: str = ""):
-    co = need(request, "admin")
-    con = db()
-    progs, _, _ = admin_program(con, co, program)
-    selected = [cp["P"] for cp in progs if not program or cp["program"] == program]
-    out = io.StringIO()
-    w = csv.writer(out)
-    w.writerow(["program", "name", "email", "modules_passed", "modules_total", "final_passed", "final_score",
-                "certificate_id", "certificate_issued", "course_version", "refresh_due", "external_exam"])
-    for P in selected:
-        for r in con.execute("SELECT l.* FROM learners l JOIN enrollments e ON e.learner_id=l.id "
-                             "WHERE l.company_id=? AND e.program=? ORDER BY l.name", (co["id"], P.slug)):
-            passed, fin, cert = learner_status(con, r["id"], P.slug)
-            issued = cert["issued_at"][:10] if cert else ""
-            refresh = f"{int(issued[:4]) + 1}{issued[4:]}" if issued else ""
-            w.writerow([P.title, r["name"], r["email"], len(passed), P.n_modules, bool(fin),
-                        round(fin["score"] * 100) if fin else "", cert["cert_id"] if cert else "", issued,
-                        P.version, refresh, EXAM_STATUSES.get((exam_status(con, r["id"], P.slug) or {"status": ""})["status"], "")])
-    return Response(out.getvalue(), media_type="text/csv",
-                    headers={"Content-Disposition": f'attachment; filename="completion-report-{date.today()}.csv"'})
-
-
 # ------------------------------------------------------------------ learner
 async def answers(request: Request, ids):
     form = await request.form()
@@ -1037,6 +853,7 @@ async def module_submit(slug: str, n: int, attempt_id: int, request: Request):
     ok = pct >= P.pass_mark
     con.execute("UPDATE module_attempts SET submitted_at=? WHERE id=?", (now(), attempt_id))
     con.execute("INSERT INTO module_results VALUES (?,?,?,?,?,?)", (lr["id"], P.slug, n, pct, int(ok), now()))
+    record_responses(con, lr["id"], P.slug, "module", attempt_id, items)
     con.commit()
     ctx = learner_ctx(con, lr, P, n)
     all_done = len(ctx["passed"]) == P.n_modules
@@ -1087,6 +904,7 @@ async def final_submit(slug: str, attempt_id: int, request: Request):
     pct, right, items = grade(P, ans)
     ok = pct >= P.pass_mark
     con.execute("UPDATE final_attempts SET score=?, passed=?, submitted_at=? WHERE id=?", (pct, int(ok), now(), attempt_id))
+    record_responses(con, lr["id"], P.slug, "final", attempt_id, items)
     con.commit()
     ctx = learner_ctx(con, lr, P, "final")
     if ok:
@@ -1098,6 +916,160 @@ async def final_submit(slug: str, attempt_id: int, request: Request):
     return render(request, "result.html", pct=pct, right=right, total=len(items), ok=ok, pass_label="Passed",
                   headline=headline, sub=sub, next_href=nxt[0], next_label=nxt[1], back_href=P.base,
                   back_label="Back to my course", review_items=items, crumb="Final result", **ctx)
+
+
+# ------------------------------------------------------------------ practice, timed simulation, progress analytics
+# Practice never counts towards completion: it only feeds the learner's own analytics and study plan.
+PRACTICE_SIZES = (10, 20)
+WEAK_MIN_ANSWERS = 3  # a topic needs this many answers before we call it weak or strong
+
+
+def record_responses(con, lid, slug, kind, attempt_id, items):
+    at = now()
+    con.executemany("INSERT INTO item_responses VALUES (?,?,?,?,?,?,?)",
+                    [(lid, slug, kind, attempt_id, r["q"]["id"], int(r["ok"]), at) for r in items])
+
+
+def module_of(q) -> int:
+    return int(q["objective"][2:].split(".")[0])
+
+
+def learner_analytics(con, lid, P: programs.Program) -> dict:
+    """Accuracy per topic (module + question category), weak areas, and a study plan. Uses every graded answer."""
+    topics = {}
+    for r in con.execute("SELECT item_id, correct FROM item_responses WHERE learner_id=? AND program=?", (lid, P.slug)):
+        q = P.bank.get(r["item_id"])
+        if not q:
+            continue  # item retired from the bank since it was answered
+        t = topics.setdefault((module_of(q), q["category"]), dict(n=module_of(q), category=q["category"], seen=0, right=0))
+        t["seen"] += 1
+        t["right"] += r["correct"]
+    rows = sorted(topics.values(), key=lambda t: (t["n"], t["category"]))
+    for t in rows:
+        t["pct"] = round(t["right"] / t["seen"] * 100)
+        t["title"] = P.mod[t["n"]]["title"] if t["n"] in P.mod else f"Module {t['n']}"
+    rated = [t for t in rows if t["seen"] >= WEAK_MIN_ANSWERS]
+    weak = sorted([t for t in rated if t["pct"] < P.pass_pct], key=lambda t: (t["pct"], -t["seen"]))
+    strong = [t for t in rated if t["pct"] >= 90]
+    passed, fin, _ = learner_status(con, lid, P.slug)
+    sims = con.execute("SELECT score FROM practice_attempts WHERE learner_id=? AND program=? AND kind='timed' "
+                       "AND submitted_at IS NOT NULL ORDER BY id DESC LIMIT 3", (lid, P.slug)).fetchall()
+    last_final = con.execute("SELECT score, passed FROM final_attempts WHERE learner_id=? AND program=? "
+                             "AND submitted_at IS NOT NULL ORDER BY id DESC LIMIT 1", (lid, P.slug)).fetchone()
+    plan = []
+    for t in weak[:5]:
+        plan.append(dict(text=f"Re-read Module {t['n']} ({t['title']}), focusing on {t['category'].lower()}: "
+                              f"{t['right']} of {t['seen']} right so far ({t['pct']}%).",
+                         href=f"{P.base}/module/{t['n']}", cta="Open the lesson"))
+    if weak:
+        plan.append(dict(text="Then take a practice set on your weak areas to check the gap has closed.",
+                         href=f"{P.base}/practice", cta="Practice weak areas"))
+    for m in P.modules:
+        if m["n"] not in passed and not any(t["n"] == m["n"] for t in weak[:5]):
+            plan.append(dict(text=f"Pass Module {m['n']}: {m['title']} ({m['minutes']} min read, then the quiz).",
+                             href=f"{P.base}/module/{m['n']}", cta="Start"))
+    if len(passed) == P.n_modules and not fin:
+        sim_ok = len(sims) >= 2 and all(r["score"] >= P.pass_mark for r in sims[:2])
+        plan.append(dict(text=("Your last two timed simulations were at or above the pass mark. You may be ready for "
+                               "the final assessment." if sim_ok else
+                               f"Take a timed simulation of the final ({P.final_items} questions). We suggest waiting "
+                               "until two simulations in a row reach the pass mark before you attempt the final."),
+                         href=f"{P.base}/final" if sim_ok else f"{P.base}/practice",
+                         cta="Go to the final" if sim_ok else "Take a timed simulation"))
+    retake = None
+    if last_final and not last_final["passed"]:
+        retake = ("Your last final attempt did not reach the pass mark. Work through the weak areas above first, then "
+                  "take a timed simulation. A new final attempt draws different questions.")
+    answered = sum(t["seen"] for t in rows)
+    return dict(topics=rows, weak=weak, strong=strong, plan=plan, retake=retake, answered=answered,
+                overall=round(sum(t["right"] for t in rows) / answered * 100) if answered else None,
+                sims=[round(r["score"] * 100) for r in sims], min_answers=WEAK_MIN_ANSWERS)
+
+
+def weak_item_pool(con, lid, P):
+    weak = learner_analytics(con, lid, P)["weak"]
+    keys = {(t["n"], t["category"]) for t in weak}
+    return [q for q in P.bank.values() if (module_of(q), q["category"]) in keys and q["id"] not in P.diagnostic]
+
+
+@app.get("/learn/{slug}/progress", response_class=HTMLResponse)
+def progress_page(request: Request, slug: str):
+    lr, P = need_enrolled(request, slug)
+    con = db()
+    ctx = learner_ctx(con, lr, P, "progress")
+    return render(request, "progress.html", A=learner_analytics(con, lr["id"], P), **ctx)
+
+
+@app.get("/learn/{slug}/practice", response_class=HTMLResponse)
+def practice_page(request: Request, slug: str):
+    lr, P = need_enrolled(request, slug)
+    con = db()
+    ctx = learner_ctx(con, lr, P, "practice")
+    return render(request, "practice.html", sizes=PRACTICE_SIZES, n_weak=len(weak_item_pool(con, lr["id"], P)),
+                  sim_minutes=P.sim_minutes, **ctx)
+
+
+@app.post("/learn/{slug}/practice", response_class=HTMLResponse)
+async def practice_start(request: Request, slug: str):
+    lr, P = need_enrolled(request, slug)
+    form = await request.form()
+    mode = form.get("mode", "practice")
+    con = db()
+    deadline = None
+    if mode == "timed":
+        ids = P.draw_final()
+        deadline = (datetime.now(timezone.utc) + timedelta(minutes=P.sim_minutes)).isoformat(timespec="seconds")
+        eyebrow = f"Timed simulation · {len(ids)} questions · {P.sim_minutes} minutes · does not count"
+    else:
+        size = int(form.get("size") or PRACTICE_SIZES[0])
+        size = size if size in PRACTICE_SIZES else PRACTICE_SIZES[0]
+        if mode == "weak":
+            pool = weak_item_pool(con, lr["id"], P)
+            if not pool:
+                return RedirectResponse(f"{P.base}/practice", status_code=303)
+        else:
+            n = int(form.get("module") or 0)
+            pool = P.module_items(n) if n in P.mod else [q for m in P.modules for q in P.module_items(m["n"])]
+        qs = programs.spread(pool, min(size, len(pool)))
+        random.shuffle(qs)
+        ids = [q["id"] for q in qs]
+        eyebrow = f"Practice · {len(ids)} questions · does not count"
+    cur = con.execute("INSERT INTO practice_attempts(learner_id, program, kind, items, started_at, deadline_at) "
+                      "VALUES (?,?,?,?,?,?)", (lr["id"], P.slug, "timed" if mode == "timed" else "practice",
+                                               json.dumps(ids), now(), deadline))
+    con.commit()
+    ctx = learner_ctx(con, lr, P, "practice")
+    return render(request, "quiz.html", items=[P.bank[i] for i in ids], action=f"{P.base}/practice/{cur.lastrowid}",
+                  intro=False, eyebrow=eyebrow, heading="Timed simulation" if deadline else "Practice set",
+                  crumb="Practice", submit_label="Submit and see results", deadline=deadline, **ctx)
+
+
+@app.post("/learn/{slug}/practice/{attempt_id}", response_class=HTMLResponse)
+async def practice_submit(slug: str, attempt_id: int, request: Request):
+    lr, P = need_enrolled(request, slug)
+    con = db()
+    att = con.execute("SELECT * FROM practice_attempts WHERE id=? AND learner_id=? AND program=? AND submitted_at IS NULL",
+                      (attempt_id, lr["id"], P.slug)).fetchone()
+    if not att:
+        raise HTTPException(400, "This practice set was already submitted. Start a new one.")
+    ans = await answers(request, json.loads(att["items"]))
+    pct, right, items = grade(P, ans)
+    con.execute("UPDATE practice_attempts SET score=?, submitted_at=? WHERE id=?", (pct, now(), attempt_id))
+    record_responses(con, lr["id"], P.slug, att["kind"], attempt_id, items)
+    con.commit()
+    ctx = learner_ctx(con, lr, P, "practice")
+    late = ""
+    if att["deadline_at"] and datetime.now(timezone.utc) > datetime.fromisoformat(att["deadline_at"]) + timedelta(seconds=30):
+        late = " You went over the time limit, so treat this score with care."
+    ok = pct >= P.pass_mark
+    return render(request, "result.html", pct=pct, right=right, total=len(items), ok=ok,
+                  pass_label="At or above the pass mark",
+                  headline="Practice result" if att["kind"] == "practice" else "Timed simulation result",
+                  sub=("This did not count towards your certificate. Practice scores are a guide, not a prediction "
+                       "of your final result." + late),
+                  next_href=f"{P.base}/progress", next_label="See my weak areas and study plan",
+                  back_href=f"{P.base}/practice", back_label="Another practice set", review_items=items,
+                  crumb="Practice result", **ctx)
 
 
 def linkedin_url(p: dict) -> str:
@@ -1513,6 +1485,61 @@ def legal_page(request: Request, name: str):
     if name not in LEGAL_PAGES:
         raise HTTPException(404)
     return render(request, f"legal/{name}.html")
+
+
+# ------------------------------------------------------------------ free diagnostic (public, nothing stored)
+# A short check across every module, from items reserved for it (never used in quizzes or the final).
+# Nothing about the visitor is stored: grading is stateless, and there is no email gate.
+def diagnostic_program(slug):
+    P = prog(slug)
+    if not P.diagnostic:
+        raise HTTPException(404, "This program has no diagnostic.")
+    return P
+
+
+@app.get("/{slug}/diagnostic", response_class=HTMLResponse)
+def diagnostic_page(request: Request, slug: str):
+    P = diagnostic_program(slug)
+    ids = random.sample(P.diagnostic, len(P.diagnostic))
+    return render(request, "diagnostic.html", P=P, items=[P.bank[i] for i in ids], ids=",".join(ids))
+
+
+@app.post("/{slug}/diagnostic", response_class=HTMLResponse)
+async def diagnostic_submit(request: Request, slug: str):
+    P = diagnostic_program(slug)
+    form = await request.form()
+    ids = [i for i in str(form.get("ids", "")).split(",") if i in P.diagnostic] or P.diagnostic
+    pct, right, items = grade(P, {i: sorted(form.getlist(i)) for i in ids})
+    by_mod = {}
+    for r in items:
+        m = by_mod.setdefault(module_of(r["q"]), dict(right=0, seen=0))
+        m["seen"] += 1
+        m["right"] += r["ok"]
+    rows = [dict(n=n, title=P.mod[n]["title"], minutes=P.mod[n]["minutes"], **v) for n, v in sorted(by_mod.items())]
+    return render(request, "diagnostic.html", P=P, result=True, pct=round(pct * 100), right=right, total=len(items),
+                  rows=rows, gaps=[r for r in rows if r["right"] < r["seen"]], review_items=items)
+
+
+# ------------------------------------------------------------------ glossary (public for search, and inside the course)
+def glossary_ctx(P):
+    if not P.glossary:
+        raise HTTPException(404, "This program has no glossary yet.")
+    letters = sorted({t["term"][0].upper() for t in P.glossary})
+    lib = P.content_dir / "data" / "reference_library.json"
+    refs = {r["ref_id"]: r for r in json.loads(lib.read_text())} if lib.exists() else {}
+    return dict(P=P, terms=P.glossary, letters=letters, refs=refs)
+
+
+@app.get("/{slug}/glossary", response_class=HTMLResponse)
+def glossary_public(request: Request, slug: str):
+    return render(request, "glossary.html", layout="site_base.html", **glossary_ctx(prog(slug)))
+
+
+@app.get("/learn/{slug}/glossary", response_class=HTMLResponse)
+def glossary_learner(request: Request, slug: str):
+    lr, P = need_enrolled(request, slug)
+    return render(request, "glossary.html", layout="app_base.html", **glossary_ctx(P),
+                  **{k: v for k, v in learner_ctx(db(), lr, P, "glossary").items() if k != "P"})
 
 
 # Registered last so it never shadows the routes above.

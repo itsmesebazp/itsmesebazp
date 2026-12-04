@@ -90,6 +90,7 @@ class Program:
     checkout: dict = field(default_factory=dict)  # {"seat_price_usd": 575, "min_seats": 5, "min_order_usd": 2500}
     color: str = "#0b8a71"
     icon: str = "book"
+    diagnostic: list = field(default_factory=list)  # item ids reserved for the free public diagnostic
     modules: list = field(default_factory=list)
     bank: dict = field(default_factory=dict)
 
@@ -122,6 +123,11 @@ class Program:
             if seats >= n:
                 price = p
         return price
+
+    @property
+    def sim_minutes(self) -> int:
+        """Time limit for the timed practice simulation of the final (the real final is untimed)."""
+        return math.ceil(self.final_items * 1.5)
 
     @property
     def max_online_seats(self) -> int:
@@ -166,12 +172,19 @@ class Program:
         return self.content_dir / "site" / "worksheets"
 
     @property
+    def glossary(self) -> list:
+        """Optional data/glossary.json: [{term, definition, ref_id, pinpoint, module}], sorted by term."""
+        f = self.content_dir / "data" / "glossary.json"
+        return json.loads(f.read_text())["terms"] if f.exists() else []
+
+    @property
     def landing(self) -> Path:
         return self.content_dir / "course" / "landing.html"
 
     # ---------------------------------------------------------------- questions
     def module_items(self, n: int):
-        return [q for q in self.bank.values() if q["objective"].startswith(f"LO{n}.")]
+        # items reserved for the public diagnostic are never used in quizzes, practice or the final
+        return [q for q in self.bank.values() if q["objective"].startswith(f"LO{n}.") and q["id"] not in self.diagnostic]
 
     def draw_module_quiz(self, n: int):
         qs = spread(self.module_items(n), self.module_quiz_items)
@@ -187,7 +200,7 @@ class Program:
             chosen += spread(self.module_items(n), per + (1 if i < extra else 0))
         short = self.final_items - len(chosen)
         if short > 0:
-            rest = [q for q in self.bank.values() if q not in chosen]
+            rest = [q for q in self.bank.values() if q not in chosen and q["id"] not in self.diagnostic]
             chosen += random.sample(rest, min(short, len(rest)))
         random.shuffle(chosen)
         return [q["id"] for q in chosen]
@@ -202,7 +215,8 @@ def load_program(content_dir: Path) -> Program:
                 cert_statement=meta.get("cert_statement", ""),
                 access_period=meta.get("access_period", "12 months"),
                 external_exam=meta.get("external_exam", {}), checkout=meta.get("checkout", {}),
-                color=meta.get("color", "#0b8a71"), icon=meta.get("icon", "book"))
+                color=meta.get("color", "#0b8a71"), icon=meta.get("icon", "book"),
+                diagnostic=[i for i in meta.get("diagnostic_items", []) if i in bank])
     for m in meta["modules"]:
         f = content_dir / "site" / "lessons" / f"m{m['n']:02d}.html"
         raw = expand(f.read_text(encoding="utf-8")) if f.exists() else "<p>This lesson is being written.</p>"

@@ -1,0 +1,37 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Practice{% endblock %}
+{% block main %}
+<div class="topbar"><div class="crumbs"><a href="{{ P.base }}">{{ P.short }}</a> / Practice</div></div>
+<div class="stack" style="--gap:6px;margin-bottom:22px">
+  <div class="eyebrow">Does not count towards your certificate</div>
+  <h1 style="font-size:clamp(26px,3.2vw,36px)">Practice</h1>
+  <p class="muted">Random questions from the course bank, with explanations and sources afterwards. Use them as often as you like. A practice score is a guide, not a prediction of your final result.</p>
+</div>
+<div class="grid-2" style="gap:18px">
+  <form class="card stack" style="--gap:12px" method="post" action="{{ P.base }}/practice">
+    <input type="hidden" name="mode" value="practice">
+    <h2 style="font-size:19px">Practice set</h2>
+    <label class="stack" style="--gap:4px"><span>Topic</span>
+      <select class="input" name="module"><option value="0">Whole course</option>{% for m in P.modules %}<option value="{{ m.n }}">Module {{ m.n }}: {{ m.title }}</option>{% endfor %}</select></label>
+    <label class="stack" style="--gap:4px"><span>Questions</span>
+      <select class="input" name="size">{% for s in sizes %}<option>{{ s }}</option>{% endfor %}</select></label>
+    <button class="btn" type="submit">Start practice <span class="arrow">{{ icon('arrow') }}</span></button>
+  </form>
+  <div class="stack" style="--gap:18px">
+    <form class="card stack" style="--gap:10px" method="post" action="{{ P.base }}/practice">
+      <input type="hidden" name="mode" value="weak"><input type="hidden" name="size" value="{{ sizes[0] }}">
+      <h2 style="font-size:19px">My weak areas</h2>
+      {% if n_weak %}<p class="muted">{{ sizes[0] }} questions drawn only from the topics where you are below the pass mark.</p>
+      <button class="btn secondary" type="submit">Practise weak areas</button>
+      {% else %}<p class="muted">No weak areas yet. Topics appear once you have answered at least a few questions on them. <a href="{{ P.base }}/progress">See my progress</a></p>{% endif %}
+    </form>
+    <form class="card stack" style="--gap:10px" method="post" action="{{ P.base }}/practice">
+      <input type="hidden" name="mode" value="timed">
+      <h2 style="font-size:19px">Timed simulation of the final</h2>
+      <p class="muted">{{ P.final_items }} questions from the whole course, {{ sim_minutes }} minutes. The clock starts when you press the button and the set is submitted when time runs out. (The real final has no time limit.)</p>
+      <button class="btn secondary" type="submit">{{ icon('clock') }} Start the {{ sim_minutes }}-minute simulation</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

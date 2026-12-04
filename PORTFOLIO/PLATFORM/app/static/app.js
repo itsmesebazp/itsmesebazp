@@ -130,6 +130,20 @@
       submit.disabled = true; submit.textContent = 'Grading…';
     });
     addEventListener('beforeunload', e => { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+    /* timed simulation: count down to the server's deadline, warn at 5 and 1 minutes, then submit */
+    const timer = $('[data-timer]', form);
+    if (form.dataset.deadline && timer) {
+      const end = Date.parse(form.dataset.deadline);
+      const tick = () => {
+        const left = Math.max(0, Math.round((end - Date.now()) / 1000));
+        timer.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')} left`;
+        if (left === 300 || left === 60) { timer.setAttribute('aria-live', 'assertive'); setTimeout(() => timer.setAttribute('aria-live', 'off'), 2000); }
+        if (left > 0) return;
+        clearInterval(iv); dirty = false; submit.disabled = true; submit.textContent = 'Time is up. Grading…';
+        HTMLFormElement.prototype.submit.call(form);
+      };
+      const iv = setInterval(tick, 1000); tick();
+    }
     show(0);
   });
 
