@@ -17,6 +17,8 @@
 4. Evidence that the course is interactive: our knowledge checks and module quizzes with feedback.
 5. A vendor-neutral, non-promotional statement.
 
+**BICSI answers (2026-12-04, A02b):** seat time comes from a timed agenda for the whole course; the certificate must clearly show the BICSI Course ID and CEC value (issued after recognition); our verification link and QR code are fine. The fee schedule was not attached: ask again when courses are chosen.
+
 ## 3. Platform changes needed
 - `program.json` gets `cecs` and `bicsi_event_id`, printed on the certificate (about half a day of work).
 - Completion gating already exists (all modules plus the final). BICSI requires that credit be denied to people who don't complete [A07].

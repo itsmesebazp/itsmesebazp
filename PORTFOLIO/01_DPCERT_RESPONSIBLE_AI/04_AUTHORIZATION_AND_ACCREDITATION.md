@@ -147,7 +147,7 @@ Our course maps closely: P1 Practitioner → **RAIP**; P2 Literacy → **RAIF**.
 
 * No external approval needed to issue a certificate stating that a named person completed a named course on a date with a passing assessment score.
 * **It must not** be called a "certification", "certified", "credential" or "accredited", and must not use any third party's marks except as factual reference (see the certificate template in `14_AUTOMATION_ARCHITECTURE.md` §G).
-* Allowed wording: "Certificate of Completion: AI Governance Practitioner. Issued by [Company]. This certificate confirms course completion and assessment performance. It is not a professional certification and is not accredited."
+* Allowed wording: "Certificate of Completion: Running AI Governance. Issued by [Company]. This certificate confirms course completion and assessment performance. It is not a professional certification and is not accredited."
 
 ## 5. Path to owning a credential
 Year 2+: run Opportunity #23 (ANAB ASTM E2659 accredited certificate programme) using P1 as the candidate programme. P1 is already built with E2659-style elements: needs analysis, learning outcomes mapped to assessment, documented pass standard and records. See `18_QUALITY_ASSURANCE.md` §4.

@@ -100,7 +100,7 @@ Each party keeps the other's non-public information confidential, uses it only f
 | Customer legal name, address | [ ] |
 | Customer administrator (name, email) | [ ] |
 | Billing contact; PO number if needed | [ ] |
-| Course(s) and release date | [e.g. AI Governance Practitioner, released / expected (date)] |
+| Course(s) and release date | [e.g. Running AI Governance, released / expected (date)] |
 | Number of seats (minimum [5]) | [ ] |
 | List price per seat / discount / net price per seat | [ ] / [ ]% / [ ] |
 | Third-party items (separate line, pass-through, §1.3 and §3.8(b)) | [e.g. exam vouchers: qty × price, or none] |

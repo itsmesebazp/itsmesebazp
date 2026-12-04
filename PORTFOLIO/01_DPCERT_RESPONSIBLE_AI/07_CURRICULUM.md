@@ -29,7 +29,7 @@
 | Level | Product | Audience | Why it exists | Hours |
 |---|---|---|---|---|
 | 1 Fundamentals | **P2 AI Literacy for Teams** | All staff using AI; role tracks: General, People Managers, HR/Recruiting, Engineering/Product, Customer-facing | Supports AI Act Art. 4 literacy measures [S11]; safe-use behaviours | 1.5 |
-| 2 Applied | **P1 AI Governance Practitioner** | Privacy, compliance, legal, risk staff running the programme | Builds the programme: inventory → classify → assess → control → monitor | About 8 (as built, self-paced; no live sessions) |
+| 2 Applied | **P1 Running AI Governance** | Privacy, compliance, legal, risk staff running the programme | Builds the programme: inventory → classify → assess → control → monitor | About 8 (as built, self-paced; no live sessions) |
 | 3 Professional | **P3 AIGP Exam Readiness** | Individuals sitting IAPP AIGP | Exam-domain coverage, practice and diagnostics (independent, not IAPP-affiliated) | 20–30 self-study |
 | 4 Specialist | **P4 ISO/IEC 42001 Lead Implementer (PECB)** | AIMS implementers | Recognised personnel certification via PECB | 5 days (PECB format) |
 
@@ -37,7 +37,7 @@ Level 3 is *not* a superset of Level 2. Level 2 is programme operation; Level 3 
 
 ---
 
-## P1 — AI Governance Practitioner (Level 2)
+## P1 — Running AI Governance (Level 2)
 
 **Description:** a hands-on course that takes a learner from "we use AI" to a documented, defensible AI governance programme across EU, US and international frameworks.
 **Prerequisites:** working knowledge of data protection basics (GDPR or US privacy). Diagnostic pre-test offered.

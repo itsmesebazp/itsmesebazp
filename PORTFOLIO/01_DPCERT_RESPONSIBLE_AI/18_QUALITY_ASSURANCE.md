@@ -19,7 +19,7 @@
 ## 2. Course version record (template)
 | Field | Example |
 |---|---|
-| Course | P1 AI Governance Practitioner |
+| Course | P1 Running AI Governance |
 | Version | 1.0.0 (semver: major = learning-outcome change; minor = content update; patch = fix) |
 | Effective date | — |
 | Review date | effective + 3 months |

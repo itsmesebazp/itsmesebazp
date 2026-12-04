@@ -1,4 +1,4 @@
-# Sales kit (AI Governance Practitioner)
+# Sales kit (Running AI Governance)
 
 | File | What it is | Use |
 |---|---|---|

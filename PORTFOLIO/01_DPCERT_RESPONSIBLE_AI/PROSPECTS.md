@@ -71,7 +71,7 @@ Hi {first name or "there"},
 
 Congratulations on {Company}'s ISO/IEC 42001 certificate ({month year}).
 
-At the first surveillance audit, auditors usually ask how you show that people working on or with AI are competent and aware (clauses 7.2 and 7.3). We run a self-paced online course, *AI Governance Practitioner*, that takes about 8 hours. It covers the EU AI Act, US state rules (NYC, Colorado, Texas), ISO/IEC 42001 and NIST AI RMF. Each learner gets a Certificate of Completion with a public verification link, and you get a printable completion report you can file as a record of the training. Team seats start at USD 495.
+At the first surveillance audit, auditors usually ask how you show that people working on or with AI are competent and aware (clauses 7.2 and 7.3). We run a self-paced online course, *Running AI Governance*, that takes about 8 hours. It covers the EU AI Act, US state rules (NYC, Colorado, Texas), ISO/IEC 42001 and NIST AI RMF. Each learner gets a Certificate of Completion with a public verification link, and you get a printable completion report you can file as a record of the training. Team seats start at USD 495.
 
 Would a free seat for you to review the course be useful? If it's not relevant, just say so and I won't follow up.
 

@@ -19,7 +19,7 @@
 ```
 
 ## 2. Landing page: P1 (copy draft)
-**H1:** AI Governance Practitioner: build the programme, not just pass the quiz
+**H1:** Running AI Governance: build the programme, not just pass the quiz (renamed 2026-12-04)
 **Sub:** About 8 hours online, self-paced (computed from lesson length, exercises and quizzes). Leave with your AI inventory, an integrated impact assessment and a control set mapped to the EU AI Act, NIST AI RMF, ISO/IEC 42001, GDPR and Colorado's 2027 law.
 **Proof points (only verifiable ones):** sources dated and listed for every lesson · updated for the 2026 AI Act amendments and Colorado SB 26-189 · instructor credentials listed by name *(only once hired)*.
 **Credential box (mandatory):** "You'll receive a Certificate of Completion from [Company]. This is not a professional certification or an accredited credential. If you want a professional certification, see our AIGP Exam Readiness course (IAPP awards the AIGP)."
