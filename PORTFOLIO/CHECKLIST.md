@@ -1,6 +1,6 @@
 # Master checklist
 
-**Updated:** 2026-12-03 · Read with `/CLAUDE.md`. Tick items here as they are done, with the date. ☑ done · ◐ AI part done, owner part open · ☐ open.
+**Updated:** 2026-12-04 · Read with `/CLAUDE.md`. Tick items here as they are done, with the date. ☑ done · ◐ AI part done, owner part open · ☐ open.
 **Who:** **Owner** = only you can do it (payment, signature, approval, identity). **AI** = Claude can do it. **Both** = AI prepares, you approve.
 
 ## A. Business foundation (these unblock almost everything)
@@ -40,7 +40,7 @@
 ## D. Business 01: AI Governance (priority #1)
 | ☐ | Item | Who |
 |---|---|---|
-| ◐ | PECB Zoom: **Mon Dec 8**, 11:30–14:00 ET, confirmed to Albert 2026-12-04; waiting for his invite | Owner |
+| ◐ | PECB Zoom: **Mon Dec 8**, 11:30–14:00 ET proposed; Albert hasn't confirmed. **Follow-up sent 2026-12-04** (also offered Dec 9/10) | Owner |
 | ☑ | Call notes and questions for PECB: `01_…/PECB_CALL_NOTES.md` (2026-12-03) | AI (before the call) |
 | ☐ | Decide: hire a trainer from PECB's network, or certify our own | Owner |
 | ☐ | Consider earning the PECB ISO/IEC 42001 Lead Implementer yourself (credibility; first step to trainer) | Owner |
@@ -66,7 +66,7 @@
 ## F. Business 03: BICSI
 | ☐ | Item | Who |
 |---|---|---|
-| ☑ | Fee-schedule email: **hold** (owner, 2026-12-04); stays in Gmail drafts | Owner |
+| ☑ | Fee-schedule email: owner lifted the hold; **sent 2026-12-04** (auto-reply received). Record the answers in `03_…/04_` and `21_` | Owner |
 | ☐ | **Choose the pilot courses** (candidates in `03_BICSI_ICT/07_CURRICULUM.md`) | Owner |
 | ☐ | Build the chosen courses; prepare the BICSI application pack | AI |
 | ☐ | Approve and pay the BICSI applications | Owner |

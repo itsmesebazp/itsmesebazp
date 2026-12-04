@@ -4,7 +4,7 @@
 
 ## The business, in four lines
 - **What:** self-paced online training courses (AI governance, industrial coatings). Learners get a Certificate of Completion. No live teaching.
-- **Who pays:** mainly companies buying seats for staff (invoice, or card through Stripe); some individuals later. Price range USD 145–695 per seat (not final).
+- **Who pays:** mainly companies buying seats for staff (invoice, or card through Stripe); some individuals later. AI course team price USD 495 per seat (5–9 seats), 445 (10–24), 395 (25–49), confirmed 2026-12-04; individual price not set yet. Minimum company order 5 seats (USD 2,475).
 - **Where:** owner works from [state]; customers anywhere in the US, some possibly in the EU/UK.
 - **Stage:** no revenue yet. First sales expected in 2027. Costs are small: hosting (~USD 10–30/month), domain, email, software, possibly a partner exam fee per learner (e.g. PECB) that is passed through to the customer.
 

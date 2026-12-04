@@ -23,7 +23,7 @@
 **Sub:** About 8 hours online, self-paced (computed from lesson length, exercises and quizzes). Leave with your AI inventory, an integrated impact assessment and a control set mapped to the EU AI Act, NIST AI RMF, ISO/IEC 42001, GDPR and Colorado's 2027 law.
 **Proof points (only verifiable ones):** sources dated and listed for every lesson · updated for the 2026 AI Act amendments and Colorado SB 26-189 · instructor credentials listed by name *(only once hired)*.
 **Credential box (mandatory):** "You'll receive a Certificate of Completion from [Company]. This is not a professional certification or an accredited credential. If you want a professional certification, see our AIGP Exam Readiness course (IAPP awards the AIGP)."
-**CTA:** Start free diagnostic · Buy USD 695 · Team pricing
+**CTA:** Ask for a free review seat · Team pricing from USD 495/seat (owner-confirmed 2026-12-04)
 
 ## 3. SEO plan
 | Cluster | Pillar | Supporting pages | Intent |
@@ -40,4 +40,4 @@ Rules: every factual statement cites a primary source; each article shows "last 
 Free diagnostic (built from `qbank.practice_test`, SME-approved items only), AI inventory template, crosswalk PDF, "Art. 4 literacy evidence checklist".
 
 ## 5. Experimentation
-Monthly A/B tests on landing H1 / price display / CTA; one variable at a time; min 300 visitors per arm or 4 weeks; record in `20_` experiment log. Pricing tests: P1 USD 595 / 695 / 795; corporate seat floor.
+Monthly A/B tests on landing H1 / price display / CTA; one variable at a time; min 300 visitors per arm or 4 weeks; record in `20_` experiment log. Pricing tests: team list price is owner-confirmed (USD 495 / 445 / 395 tiers, 2026-12-04); test only with owner approval. Individual price **to confirm**.
