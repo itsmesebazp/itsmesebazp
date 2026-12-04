@@ -41,6 +41,8 @@
 | J-10 Renewals | Daily | Day-300/330 reminders | Accounts > USD 10k reviewed |
 | J-11 Backups / audit export | Nightly | CRM + certificate registry export | — |
 
+**As built (2026-12-04), J-08:** `PLATFORM/tools/source_watch.py` fingerprints each official page in `data/reference_library.json` (text only, scripts stripped) and lists changed, unreachable and missing-URL sources with the questions and glossary terms that cite each, in `reports/SOURCE_WATCH.md`. It never edits content. Baseline recorded 2026-12-04: 7 pages fingerprinted; EUR-Lex (bot check) and ISO (403) must be checked by hand (RB-04a); ISO/IEC 42005 and 42006 still have no verified URL. Feeds and the impact ticket are not automated; run it monthly.
+
 **As built (2026-12-04):** J-10 is `PLATFORM/tools/reminders.py` (run daily; learner nudges and a monthly admin digest; idempotent through the outbox). J-05 scoring is `tools/lead_scoring.py`; the J-01–J-04 discovery feeds are not automated yet (prospects were found and verified by hand from public sources, `PROSPECTS.md`). Dashboard: `PLATFORM/tools/acquisition_dashboard.py`.
 
 ## 3. Enrollment workflow (E)

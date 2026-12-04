@@ -52,3 +52,5 @@ Domain overview → key terms → "exam traps" (original) → 20-item drill → 
 
 ## 5. Instructor materials (P1 live clinics)
 Clinic 1 "Triage lab": facilitator runs 3 fictional inventories, learners classify in breakout rooms, then debrief against the answer rationale. Clinic 2 "Assessment review": peer review of artefact A2 with the rubric. Facilitator guide includes timing, a "don't give legal advice" script and escalation rules for learner-specific legal questions.
+
+**As built (2026-12-04), study guide:** `/learn/<program>/study-guide` builds a printable study guide from the course itself: per module, the objectives, key ideas, section outline, glossary terms and the sources cited. Learners print it or save it as PDF from the browser; it always matches the current course version. Video is not built (not needed for an auto-graded text course; candidate only).

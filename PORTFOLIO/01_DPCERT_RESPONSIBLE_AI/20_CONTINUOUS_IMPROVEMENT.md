@@ -5,7 +5,7 @@
 ## 1. Monitoring inputs
 | Input | Source / job | Cadence |
 |---|---|---|
-| Law and standard changes | J-08 (EUR-Lex, AI Office, NIST, ISO, Colorado AG rulemaking due before 1 Jan 2027 [S19], state legislatures, MeitY DPDP phases [S22]) | Daily feed / monthly digest |
+| Law and standard changes | J-08 (EUR-Lex, AI Office, NIST, ISO, Colorado AG rulemaking due before 1 Jan 2027 [S19], state legislatures, MeitY DPDP phases [S22]). Built: `PLATFORM/tools/source_watch.py` (page fingerprints, report lists affected questions and glossary terms); EUR-Lex and ISO by hand (`22_` RB-04a) | Monthly, and before each release |
 | Credential-owner changes | IAPP AIGP BoK and handbook; PECB course updates; DPCert (if verified) | Monthly |
 | Competitor pricing and products | J-07 | Monthly |
 | Reviews and complaints | J-07 + support tickets | Monthly |

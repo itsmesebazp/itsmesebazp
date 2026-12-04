@@ -1507,6 +1507,27 @@ def legal_page(request: Request, name: str):
     return render(request, f"legal/{name}.html")
 
 
+# ------------------------------------------------------------------ printable study guide (from the lessons themselves)
+def study_guide(P: programs.Program) -> list[dict]:
+    out = []
+    for m in P.modules:
+        h = m["html"]
+        obj = re.search(r'<div class="box objectives"[^>]*>.*?<ul>(.*?)</ul>', h, re.S)
+        keys = [re.sub(r"^\s*<h3>[^<]*</h3>", "", k).strip()
+                for k in re.findall(r'<div class="box key"[^>]*>(.*?)</div>', h, re.S)]
+        out.append(dict(n=m["n"], title=m["title"], minutes=m["minutes"], objectives=obj.group(1) if obj else "",
+                        key_ideas=keys, sections=[t for _, t in m["toc"]], cites=m["cites"][:8],
+                        terms=[t for t in P.glossary if t["module"] == m["n"]]))
+    return out
+
+
+@app.get("/learn/{slug}/study-guide", response_class=HTMLResponse)
+def study_guide_page(request: Request, slug: str):
+    lr, P = need_enrolled(request, slug)
+    return render(request, "study_guide.html", guide=study_guide(P), learner=lr,
+                  **{k: v for k, v in learner_ctx(db(), lr, P, "guide").items() if k != "learner"})
+
+
 # ------------------------------------------------------------------ course tutor (off unless TUTOR_ON=1)
 # Questions and answers are kept in tutor_log so a person can review a sample every week (15_ §4).
 TUTOR_CLIENT = None  # tests inject a fake client here

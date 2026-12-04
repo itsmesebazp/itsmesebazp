@@ -15,7 +15,7 @@
 | 8 | Independent certification-body pathway | Document | `04_` (ANAB / ASTM E2659, later ISO/IEC 17024) |
 | 9 | Industry knowledge base | Built | `06_INDUSTRY_KNOWLEDGE_BASE.md`, `data/reference_library.json`, `21_SOURCE_REGISTER.md`, `data/glossary.json` (43 sourced terms) |
 | 10 | Curriculum and learning objectives | Built | `07_CURRICULUM.md`, `data/crosswalk.csv`, 8 lessons in `site/lessons/` |
-| 11 | Student learning materials | Built | Lessons, 8 worksheet templates (`site/worksheets/`), glossary (public and in-course). Not built: a separate printable study guide, video |
+| 11 | Student learning materials | Built | Lessons, 8 worksheet templates (`site/worksheets/`), glossary (public and in-course), printable study guide (`/learn/ai-governance/study-guide`). Not built: video (candidate) |
 | 12 | Assessment question bank | Built | `data/question_bank.json` (252 items, every §9 field), `tools/qbank.py validate`; 16 items reserved for the public diagnostic |
 | 13 | Website structure and landing pages | Built | `course/landing.html`, main site (`PLATFORM/site/build.py`), `/help`, `/ai-governance/glossary`, `/ai-governance/diagnostic` |
 | 14 | Customer acquisition strategy | Document + Built | `11_`, `12_`; free diagnostic and glossary (lead magnets, SEO); drafts in `PROSPECTS.md` |
@@ -30,7 +30,7 @@
 | 23 | Legal and compliance register | Document; Owner | `17_` (compliance + claims registers), legal page drafts, buyer pack (contract, DPA, security summary). Lawyer review is an owner action |
 | 24 | Financial model | Built | `16_`, `tools/financial_model.py`, `data/financial_scenarios*.csv` (three scenarios) |
 | 25 | Launch checklist | Document | `19_` §3, `PORTFOLIO/CHECKLIST.md` |
-| 26 | Ongoing maintenance procedures | Document | `20_CONTINUOUS_IMPROVEMENT.md`, `18_QUALITY_ASSURANCE.md`, `22_` |
+| 26 | Ongoing maintenance procedures | Document + Built | `20_CONTINUOUS_IMPROVEMENT.md`, `18_QUALITY_ASSURANCE.md`, `22_` (RB-04a), source watch `PLATFORM/tools/source_watch.py` → `reports/SOURCE_WATCH.md` |
 | 27 | Human intervention requirements | Document | `22_` human-intervention register, `PORTFOLIO/OWNER_DECISIONS.md` |
 | 28 | Risk register | Document | `19_` §4 |
 | 29 | Go/no-go recommendation | Document | `19_` §1 and §5 (revised decision §0) |

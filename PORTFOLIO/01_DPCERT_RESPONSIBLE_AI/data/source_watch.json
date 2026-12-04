@@ -1,0 +1,37 @@
+{
+ "R-CO-ADMT": {
+  "fingerprint": "8060a51a4ff8e4e4e8f8b7b12b59c538409bde16b18181390705cacb9d3f2755",
+  "reviewed": "2026-12-04",
+  "url": "https://leg.colorado.gov/bills/sb26-189"
+ },
+ "R-IN-DPDP": {
+  "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reviewed": "2026-12-04",
+  "url": "https://www.meity.gov.in"
+ },
+ "R-NIST-GAI": {
+  "fingerprint": "4e744b00e1e9df3386952ebea51c2208b21dfa1f26dcf5a17a8ab132f9ef1d4c",
+  "reviewed": "2026-12-04",
+  "url": "https://doi.org/10.6028/NIST.AI.600-1"
+ },
+ "R-NIST-RMF": {
+  "fingerprint": "e37201c6eae94ed6715c75639f7e488851dbf8f58f1008a1a4a8d19ac8d86282",
+  "reviewed": "2026-12-04",
+  "url": "https://doi.org/10.6028/NIST.AI.100-1"
+ },
+ "R-NYC-144": {
+  "fingerprint": "a50974fd163c25cddbc7619fc37a29df2e8fa2da009cfaa1b85d74ccb7288b7c",
+  "reviewed": "2026-12-04",
+  "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+ },
+ "R-OECD": {
+  "fingerprint": "7a57e54cacdea83b0dde3bd587810a47c9d10b2ff7ae8252110393cadeb798ea",
+  "reviewed": "2026-12-04",
+  "url": "https://oecd.ai/en/ai-principles"
+ },
+ "R-TX-TRAIGA": {
+  "fingerprint": "f3ab98b63df6424bd8cb3dd805ddbe9e9fbf723c35cc2c1a49b1e8ad64aea812",
+  "reviewed": "2026-12-04",
+  "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149"
+ }
+}

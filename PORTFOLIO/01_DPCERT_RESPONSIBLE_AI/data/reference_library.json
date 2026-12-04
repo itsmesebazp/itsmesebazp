@@ -19,9 +19,9 @@
   },
   {
     "ref_id": "R-EU-OMNI",
-    "title": "Digital Omnibus on AI (amending Regulation 2024/1689)",
+    "title": "Regulation (EU) 2026/1744, Digital Omnibus on AI (amending Regulation 2024/1689)",
     "issuer": "European Union",
-    "url": "UNVERIFIED: locate OJ reference",
+    "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
     "version": "2026",
     "effective_or_published": "2026-07-27",
     "status": "current",
@@ -29,8 +29,8 @@
     "source_register": [
       "S11"
     ],
-    "last_checked": "2026-12-02",
-    "checked_by": "AI research (search extracts only; primary re-check pending R-1)"
+    "last_checked": "2026-12-04",
+    "checked_by": "AI: OJ text fetched 2026-12-04 from the EU Publications Office (CELEX 32026R1744; title \"amending Regulations (EU) 2024/1689 ... (Digital Omnibus on AI)\"). EUR-Lex itself showed a bot check; open the ELI link in a browser to confirm"
   },
   {
     "ref_id": "R-EU-GDPR",
@@ -141,7 +141,7 @@
     "ref_id": "R-CO-ADMT",
     "title": "Colorado SB 26-189 (repeal and re-enactment of SB 24-205)",
     "issuer": "State of Colorado",
-    "url": "https://leg.colorado.gov (bill page: verify)",
+    "url": "https://leg.colorado.gov/bills/sb26-189",
     "version": "Signed 2026-05-14",
     "effective_or_published": "2027-01-01",
     "status": "current",
@@ -149,8 +149,8 @@
     "source_register": [
       "S19"
     ],
-    "last_checked": "2026-12-02",
-    "checked_by": "AI research (search extracts only; primary re-check pending R-1)"
+    "last_checked": "2026-12-04",
+    "checked_by": "AI: official bill page fetched 2026-12-04 (title confirmed); bill text and dates still to re-read (R-1)"
   },
   {
     "ref_id": "R-NYC-144",
@@ -171,16 +171,16 @@
     "ref_id": "R-TX-TRAIGA",
     "title": "Texas HB 149 (TRAIGA)",
     "issuer": "State of Texas",
-    "url": "UNVERIFIED",
-    "version": "UNVERIFIED",
-    "effective_or_published": null,
-    "status": "verify",
+    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+    "version": "89(R) HB 149, signed 2025-06-22",
+    "effective_or_published": "2026-01-01",
+    "status": "current",
     "access": "free",
     "source_register": [
       "S21"
     ],
-    "last_checked": "2026-12-02",
-    "checked_by": "AI research (search extracts only; primary re-check pending R-1)"
+    "last_checked": "2026-12-04",
+    "checked_by": "AI: official bill history fetched 2026-12-03 and 2026-12-04 (signed 22 Jun 2025; \"Effective on 1/1/26\"; S21)"
   },
   {
     "ref_id": "R-IN-DPDP",

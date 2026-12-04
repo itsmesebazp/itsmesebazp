@@ -18,6 +18,7 @@
 | Learner and admin reminders | `cd PLATFORM && python3 tools/reminders.py` (dry run) · `--send` daily on the server |
 | Corporate quote | `cd PLATFORM && python3 tools/quote.py --program ai-governance --company "…" --seats 12` |
 | Acquisition dashboard | `cd PLATFORM && python3 tools/acquisition_dashboard.py --business ../01_DPCERT_RESPONSIBLE_AI --out ../01_DPCERT_RESPONSIBLE_AI/reports/ACQUISITION_DASHBOARD.html` |
+| Source watch (monthly, and before each content release) | `cd PLATFORM && python3 tools/source_watch.py --business ../01_DPCERT_RESPONSIBLE_AI` → `reports/SOURCE_WATCH.md`; after a person re-reads a changed source, re-run with `--accept` |
 | Tutor answer review (weekly) | `sqlite3 platform.db "SELECT at, question, status, answer FROM tutor_log ORDER BY random() LIMIT 20"` |
 
 ## Procedures
@@ -28,6 +29,8 @@
 **RB-03: Unsubscribe / erasure.** Add to `suppression` immediately; process within 10 business days (CAN-SPAM) or the statutory deadline for erasure; audit-log the action.
 
 **RB-04: Content change release.** Follow `20_` §2; bump version; regenerate item pools; publish law-tracker entry.
+
+**RB-04a: Monthly source check.** Run the source watch. For every "changed" row, re-read the source and open a `20_` §2 change if the substance changed. For "could not check" rows (EUR-Lex and ISO block automated requests), check by hand: EUR-Lex → the act → "Current consolidated version" date and any new amending act; ISO → the standard page "Life cycle" (stage, amendments). Fill any "no official URL" rows from the issuer's own site and record them in `21_`.
 
 **RB-05: Certificate revocation.** Human decision only; set `revoked_at` and reason; verification page shows "revoked".
 

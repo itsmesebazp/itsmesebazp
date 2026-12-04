@@ -1,5 +1,6 @@
 """End-to-end tests of the platform: owner -> company -> admin -> learner -> certificate -> verify,
 with two programs registered (the real AI governance program and a tiny demo program)."""
+import json
 import os
 import re
 import sys
@@ -582,3 +583,49 @@ class AccessPeriod(unittest.TestCase):
         self.assertEqual(r.status_code, 403)
         self.assertIn("stays valid", r.text)
         self.assertEqual(lr.get(f"{AIG.base}/certificate").status_code, 200)
+
+
+class StudyGuide(unittest.TestCase):
+    def test_guide_built_from_lessons(self):
+        g = main.study_guide(AIG)
+        self.assertEqual(len(g), AIG.n_modules)
+        self.assertTrue(all(x["objectives"] and x["sections"] for x in g))
+        self.assertTrue(any(x["key_ideas"] for x in g))
+        _, admin = new_company("Guide Co", "it@guide.example", 1)
+        admin.post("/admin/learners", data={"program": "ai-governance", "name": "Gus Guide", "email": "gus@guide.example"})
+        page = learner_client(admin, "Gus Guide").get(f"{AIG.base}/study-guide").text
+        self.assertIn("Key ideas", page)
+        self.assertIn("Module 8:", page)
+
+
+class SourceWatch(unittest.TestCase):
+    def test_detects_change_and_failure_without_editing_content(self):
+        import shutil
+        sys.path.insert(0, str(ROOT / "tools"))
+        import source_watch as sw
+        biz = Path(tempfile.mkdtemp()) / "biz"
+        shutil.copytree(ROOT.parent / "01_DPCERT_RESPONSIBLE_AI" / "data", biz / "data")
+        (biz / "data" / "source_watch.json").unlink(missing_ok=True)
+        bank_before = (biz / "data" / "question_bank.json").read_text()
+        pages = {}
+
+        def fetcher(url):
+            if "nyc" in url:
+                raise OSError("blocked")
+            return pages.get(url, "<html><body>Article 4 text v1</body></html>")
+
+        first = sw.run(biz, fetcher=fetcher, today="2026-12-04")
+        self.assertTrue(first["new"] and not first["changed"])
+        self.assertTrue(all(not x["ref"]["url"].startswith("http") for x in first["no_url"]))  # placeholders listed, not fetched
+        refs = json.loads((biz / "data" / "reference_library.json").read_text())
+        eu = next(r for r in refs if r["ref_id"] == "R-EU-AIA")["url"]
+        pages[eu] = "<html><body><script>x()</script>Article 4 text v2</body></html>"
+        second = sw.run(biz, fetcher=fetcher, today="2026-12-05")
+        self.assertEqual([c["ref"]["ref_id"] for c in second["changed"]], ["R-EU-AIA"])
+        self.assertIn("questions", second["report"])
+        self.assertIn("AI literacy", second["report"])  # glossary terms that cite the changed source
+        self.assertTrue(any("nyc" in f["ref"]["url"] for f in second["failed"]) or not any("nyc" in (r.get("url") or "") for r in refs))
+        self.assertEqual(len(sw.run(biz, fetcher=fetcher, today="2026-12-05")["changed"]), 1)  # still flagged until accepted
+        sw.run(biz, accept=True, fetcher=fetcher, today="2026-12-06")
+        self.assertEqual(sw.run(biz, fetcher=fetcher)["changed"], [])
+        self.assertEqual((biz / "data" / "question_bank.json").read_text(), bank_before)  # never edits content

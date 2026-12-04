@@ -58,6 +58,8 @@
 | ☐ | Owner: switch on the AI tutor? Needs an Anthropic API key (billed per question) and `TUTOR_ON=1` (`PLATFORM/DEPLOY.md` §8) | Owner |
 | ☐ | Schedule `tools/reminders.py --send` daily at deploy (`DEPLOY.md` §7) | AI, after deploy |
 | ✓ | 12-month access enforced (2026-12-04): after it ends, lessons and quizzes close; the certificate page and verification stay open; no reminders are sent | AI |
+- [x] Source watch built (`PLATFORM/tools/source_watch.py`, monthly; EUR-Lex and ISO by hand per `22_` RB-04a). Baseline 2026-12-04. ISO/IEC 42005 and 42006 still need official URLs (2026-12-04)
+- [x] Printable study guide in the course (2026-12-04)
 
 ## E. Business 02: AMPP Coatings
 | ☐ | Item | Who |
