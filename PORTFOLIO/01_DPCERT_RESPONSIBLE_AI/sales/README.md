@@ -2,6 +2,7 @@
 
 | File | What it is | Use |
 |---|---|---|
+| `SALES_SHEET.html` | One-page sales sheet. **Prices are a proposal, not confirmed** (basis: `../reports/AI governance training seat pricing.md`). Placeholders: contact email, website, postal address | Open in a browser → Print → Save as PDF (one Letter page; the draft banner doesn't print). Only send once the owner confirms prices and the placeholders are filled |
 | `SAMPLE_COMPLETION_REPORT.html` | The completion report a customer's admin gets, filled with a **fictional** company (marked SAMPLE) | Attach to a reply, or open and "Print → Save as PDF". Regenerate after course changes: `cd PLATFORM && python3 tools/demo_seat.py sample --program ai-governance --out ../01_DPCERT_RESPONSIBLE_AI/sales/SAMPLE_COMPLETION_REPORT.html` |
 
 ## Free review seat for a prospect (after they say yes)
