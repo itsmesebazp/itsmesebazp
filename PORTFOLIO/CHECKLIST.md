@@ -9,7 +9,7 @@
 | ☐ | Form the company (LLC or similar) and get the registration certificate. **Step-by-step guide ready: `LLC_FORMATION_GUIDE.md`; operating agreement draft and accountant brief in `company/`** (home state recommended; EIN free at irs.gov; BOI report no longer needed for US companies) | Owner | PECB reseller agreement, Stripe, contracts |
 | ☐ | Get an EIN (US tax ID) and open a business bank account | Owner | Stripe payouts, invoicing |
 | ☐ | Buy **equalityconsultation.com** (check the trademark first, item B1) | Owner | DPCert application, professional email, site launch |
-| ☐ | Set up a mailbox on the domain (e.g. Google Workspace) | Owner (AI can guide) | DPCert; email deliverability |
+| ☐ | Set up a mailbox on the domain (e.g. Google Workspace). **Step-by-step guide ready: `DOMAIN_AND_EMAIL_SETUP.md`** (domain, mailbox, SPF/DKIM/DMARC, platform email via Resend) | Owner (AI can guide) | DPCert; email deliverability |
 | ☐ | A business postal address (virtual mailbox is fine) | Owner | Legally required in every marketing email (CAN-SPAM) |
 | ☐ | Professional liability (E&O) and cyber insurance quotes | Owner | Corporate buyers often require them |
 | ☐ | Have a lawyer review the PECB Reseller Agreement before signing | Owner | Signing PECB |
@@ -29,7 +29,7 @@
 |---|---|---|
 | ☐ | Approve hosting: Cloudflare (domain, DNS, main site) and Railway (app); add keys through the secure credential form | Owner |
 | ☐ | Deploy the app and main site (`PLATFORM/DEPLOY.md`); smoke-test | AI, after approval |
-| ☐ | Transactional email provider for login links and invites | Both |
+| ◐ | Transactional email provider for login links and invites. **App supports Resend/Postmark; setup steps in `DOMAIN_AND_EMAIL_SETUP.md` §4** | Both |
 | ◐ | Stripe checkout for individuals; invoices for companies. **Built and tested 2026-12-04, switched off** (`/<program>/buy`; access only after Stripe's signed webhook; Stripe sends the invoice). Owner: set the online seat price per program, create Stripe after the LLC + bank, add keys on Railway (`PLATFORM/DEPLOY.md` §5) | AI builds, owner connects Stripe |
 | ◐ | **Built-in PECB exam step**: "Take your PECB exam" at the end of the course, wired to whatever PECB allows (vouchers / dashboard / link). **Pre-built and tested 2026-12-04, off** (all three modes; owner console `/owner/exams`; status in the employer report). After the call: set `external_exam` in the AI program's program.json | AI, after the PECB call |
 | ☐ | Certificate fields for BICSI CECs and Event ID; content lock for recognised courses | AI (when BICSI goes ahead) |

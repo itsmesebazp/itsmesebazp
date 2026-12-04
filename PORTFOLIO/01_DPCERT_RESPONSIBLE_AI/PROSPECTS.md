@@ -22,13 +22,12 @@ Two signals that are public and checkable:
 ### First batch (fits our 100–1,999 target)
 | # | Company | Signal (confirmed) | Headcount (est.) | Contact route (company's own site) | Angle |
 |---|---|---|---|---|---|
-| 1 | **Seeq** (industrial AI, remote-first) | 42001 certified, effective 9 Nov 2026; CB A-LIGN (ANAB-accredited). Scope includes **governance of AI tools used by Seeq employees** | ~250–330 | Find by hand (seeq.com) | Staff-awareness evidence; their scope explicitly covers employees' AI use |
+| 1 | **Seeq** (industrial AI, remote-first) | 42001 certified, effective 9 Nov 2026; CB A-LIGN (ANAB-accredited). Scope includes **governance of AI tools used by Seeq employees** | ~250–330 | info@seeq.com (on Seeq's AWS Marketplace listing; confirm on seeq.com) | Staff-awareness evidence; their scope explicitly covers employees' AI use |
 | 2 | **Coveo** (AI search, Montréal; sells into EU) | 42001 certified, CB Schellman, 10 Nov 2026 (search result; page blocked) | ~750–800 | coveo.com/en/contact · info@coveo.com (published on homepage) | Awareness + EU AI Act Art. 4 literacy |
 | 3 | **Bandwidth** (cloud comms, NYSE: BAND) | 42001 certified, products and operations worldwide, 20 Aug 2026 | ~1,100 | bandwidth.com/contact · /talk-to-an-expert | Awareness and internal-audit skills |
 | 4 | **Greenhouse** (hiring software) | 42001 certified, 25 Feb 2026. Hiring AI: NYC LL144 / Colorado relevant | ~650–860 | greenhouse.com/contact · partner resource centre (/greenhouse-partner-resource-center) | **Two angles:** seats for own staff; referral partnership for their customers |
 | 5 | **SOCi** (marketing platform, San Diego, remote) | 42001 certified, 23 Jan 2025. First recertification due by early 2028 | ~500–560 | Find by hand (soci.ai) | Awareness evidence before recertification |
 | 6 | **Eleos Health** (behavioural-health AI) | 42001 certified, 12 Nov 2025; CB Mastermind | ~200–250 | eleos.health/contact-us | Healthcare: HIPAA plus AI governance |
-| 7 | **Seismic** (sales enablement, San Diego) | 42001 certified, 22 Jul 2025; sells to financial services, life sciences, insurance | ~1,300–1,500 (merged with Highspot Aug 2026 per one job listing, **UNVERIFIED**; may now be >2,000) | seismic.com/contact | Regulated customers; check size after merger |
 | 8 | **HeyMarvin** (research software, Oakland) | 42001 certified, Oct 2025 (search result; page blocked) | ~51–200 | heymarvin.com/contact | Small: 5–10 seats; founder-level contact |
 
 ### Partnership route (they reach many employers)
@@ -44,6 +43,7 @@ Two signals that are public and checkable:
 | Orion Innovation | Company says 6,200+ associates; 42001 certified (Oct 2026). Seats for consultants, or reseller |
 | TeamViewer | 42001 certified (Nov 2026). German HQ: EU outreach needs a legitimate-interest note (`11_` §5); headcount not checked |
 | Pega | 42001 certified (Feb 2026). Headcount not checked |
+| Seismic | 42001 certified (Jul 2025). **Moved here 2026-12-04:** merger with Highspot closed 18 Aug 2026; Highspot alone ~1,024 staff, so the combined company is likely >2,000 (UNVERIFIED). Contact: seismic.com/contact |
 
 ### Scores (`python3 tools/lead_scoring.py score data/prospects.json`, 2026-12-04)
 | Tier | Score | Account | Route |
@@ -51,14 +51,15 @@ Two signals that are public and checkable:
 | **HOT** | 64 | Greenhouse | seats + partnership |
 | WARM | 57 | Harver (pymetrics) | partnership |
 | WARM | 49 | Gem | partnership |
-| WARM | 40 | Coveo, Bandwidth, SOCi, Seismic | seats |
+| WARM | 40 | Coveo, Bandwidth, SOCi | seats |
 | WARM | 38 | Seeq, Eleos Health | seats |
 | WARM | 38 | Cornerstone OnDemand | partnership (later) |
+| WARM | 34 | Seismic (enterprise, later) | seats |
 | WARM | 30 | HeyMarvin | seats |
 
-Weights are the documented assumptions in `lead_scoring.py` (recalibrate after real wins and losses). Only Greenhouse reaches HOT, because it has two need signals (42001 + hiring AI). **Suggested first batch for your approval:** Greenhouse, Harver, Gem (Draft B), then Coveo, Bandwidth, Seeq, Eleos (Draft A).
+Weights are the documented assumptions in `lead_scoring.py` (recalibrate after real wins and losses). Only Greenhouse reaches HOT, because it has two need signals (42001 + hiring AI). **Suggested first batch for your approval:** Greenhouse, Harver, Gem (Draft B), then Coveo, Bandwidth, Seeq, Eleos (Draft A). Attach `sales/SALES_SHEET.html` (as PDF) only when a prospect asks for details, and offer a review seat (`sales/README.md`).
 
-**Still to do per account before sending:** log in the CRM sheet; for "find by hand", open the site and note the contact URL; re-check Seismic's size after the Highspot merger.
+**Still to do per account before sending:** log in the CRM sheet; for "find by hand", open the site and note the contact URL; Seismic re-checked 2026-12-04 (moved to enterprise/later).
 
 ## 3. Email drafts (not sent; owner approves each one)
 Claims check: Certificate of Completion only; no "certified", "accredited" or partner wording about our course; no PECB mention until an agreement is signed.
@@ -70,7 +71,7 @@ Hi {first name or "there"},
 
 Congratulations on {Company}'s ISO/IEC 42001 certificate ({month year}).
 
-At the first surveillance audit, auditors usually ask how you show that people working on or with AI are competent and aware (clauses 7.2 and 7.3). We run a self-paced online course, *AI Governance Practitioner*, that teams finish in about {hours} hours. It covers the EU AI Act, US state rules (NYC, Colorado, Texas), ISO/IEC 42001 and NIST AI RMF. Each learner gets a Certificate of Completion with a public verification link, and you get a completion report you can file as evidence.
+At the first surveillance audit, auditors usually ask how you show that people working on or with AI are competent and aware (clauses 7.2 and 7.3). We run a self-paced online course, *AI Governance Practitioner*, that takes about 8 hours. It covers the EU AI Act, US state rules (NYC, Colorado, Texas), ISO/IEC 42001 and NIST AI RMF. Each learner gets a Certificate of Completion with a public verification link, and you get a printable completion report you can file as a record of the training. Team seats start at USD 495.
 
 Would a free seat for you to review the course be useful? If it's not relevant, just say so and I won't follow up.
 

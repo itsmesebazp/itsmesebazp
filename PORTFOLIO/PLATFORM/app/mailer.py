@@ -6,7 +6,7 @@ Providers (env EMAIL_PROVIDER):
     postmark  https://postmarkapp.com  (EMAIL_API_KEY = Postmark server token)
 
 EMAIL_FROM must be an address on a domain verified with the provider,
-e.g. "Governed AI Academy <learn@yourdomain.com>".
+e.g. "Equality Consultation <learn@send.yourdomain.com>" (see PORTFOLIO/DOMAIN_AND_EMAIL_SETUP.md).
 Every attempt is written to the `outbox` table (status sent / logged / failed).
 """
 from __future__ import annotations

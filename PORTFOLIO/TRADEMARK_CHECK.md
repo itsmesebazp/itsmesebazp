@@ -36,3 +36,24 @@
 ## Sources
 - USPTO fees: https://www.uspto.gov/trademarks/trademark-fee-information · https://www.uspto.gov/trademarks/fees-payment-information/summary-2025-trademark-fee-changes
 - Similar names: eventbrite.ca/o/equality-consulting-30354977790 · canadianequality.ca/who-we-are · clutch.co/profile/equality-group · open.endole.co.uk/insight/brand/245271-the-equality-practice
+
+## 5. Course name: "AI Governance Practitioner" is crowded (2026-12-04)
+Web search found the same or near-identical name used by at least five others (none checked on USPTO):
+
+| Who | Name used | Note |
+|---|---|---|
+| Independent (Udemy prep courses) | "AI Governance Practitioner Certification (AGPC™)", Practitioner and Lead levels | Udemy page says trademark claimed by an individual, **application pending (UNVERIFIED)** |
+| CyberEdX on Maven | "AI Governance Practitioner Certification + AIGP Cert Prep" | $1,297 live cohort (verified 2026-12-04) |
+| Cyera | "Certified AI Governance Practitioner" | Vendor certification |
+| Act Now Training (UK) | "AI Governance Practitioner Certificate" | 4-day course + online assessment |
+| ISC2 | "AI Security Practitioner: Governance & Compliance" | Similar, not identical |
+
+**Risk:** buyers may confuse our course with these, and the pending AGPC™ mark could be used against us if it registers. "Practitioner" next to "Certification" in competitors' names also pulls our course toward a claim we may not make. **Recommendation: rename before launch (owner decides).** The platform and sheet only need the title changed in `course/program.json`, `course/landing.html` and `sales/SALES_SHEET.html`.
+
+**Candidate names (candidates only, each needs a 10-minute web + USPTO check before choosing):**
+1. **AI Governance in Practice**: EU AI Act, ISO/IEC 42001 and US Law (descriptive; weak as a mark, but low conflict risk)
+2. **Running AI Governance** (plain, action-led; fits the course's "build and run the programme" content)
+3. **AI Governance Operations** (fits compliance/risk buyers)
+4. **Applied AI Governance** (common phrase; check for conflicts)
+
+Sources (search 2026-12-04): udemy.com/course/ai-governance-practitioner-certification-practitionerlevel/ · udemy.com/course/ai-governance-practitioner-certification-lead-level/ · maven.com/cyberedx/aigp · cyera.com/certification/ai-governance-practitioner · localgovernmentlawyer.co.uk/events/information-law/ai-governance-practitioner-certificate-act-now-3 · isc2.org/professional-development/certificates/ai-sec-pract-gov-compliance

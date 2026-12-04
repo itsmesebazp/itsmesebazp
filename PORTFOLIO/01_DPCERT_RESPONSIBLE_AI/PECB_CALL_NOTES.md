@@ -28,6 +28,8 @@ From PECB's public exam pages (not from Albert):
 
 **New since the email (PECB handbook, 2026-12-04; see `PECB_42001_LI_MAPPING.md`):** anyone can take the Lead exam without a PECB course for USD 1,000 + USD 500 certification fee. Partner-trained candidates get attempt, retake, certification fee and first-year AMF included, within 12 months. The credential level (Provisional / Implementer / Lead) depends on experience. **Our current course covers only part of the six exam domains:** decide on the bridge track after hearing K1.
 
+**Our own prices (confirmed 2026-12-04), for context if asked:** the course is USD 495 per seat (5–9 seats), 445 (10–24), 395 (25–49), quote above 50; minimum 5 seats. The PECB exam would be **added on top** for learners who want the ISO/IEC 42001 credential. Public comparison: PECB-partner Lead Implementer eLearning with exam sells for roughly USD 560–900 (UNVERIFIED; `reports/AI governance training seat pricing.md`), so "our course + exam" must stay competitive with that. Don't share our margin.
+
 ## 2. Agenda (30 min)
 1. **2 min.** Who we are: an online training company building a self-paced ISO/IEC 42001 program for companies that buy seats for their staff.
 2. **5 min.** Our model in one sentence: *"Our own course on our own platform; when learners finish, the PECB exam is the next step inside the same flow; PECB certifies."* Ask if that works.
@@ -52,6 +54,8 @@ Ask the top three even if time runs out.
 | K11 | If our own material covers all **six competency domains**, does it qualify for the partner route? What is the **partner per-candidate price for exam + certification only**, vs the public USD 1,500? | Decides option A in the mapping and our margin | |
 | K12 | Can partners also offer the **ISO/IEC 42001 Foundation** exam (no experience needed; 40 questions, 1 hour per a third-party guide, UNVERIFIED) the same way, as an entry-level option bundled with a short awareness course? Partner price? | A cheaper, all-staff route; owner hasn't decided to offer it | |
 | K10 | Can we have a **copy of the Reseller Agreement** to read before committing? | Lawyer review before signing | |
+| K13 | **Corporate bundles:** a company buys 5–25 seats of our course, and only some learners go on to the exam. Can we buy exam vouchers **only for those who take it**, and do unused vouchers expire? | Our seats are USD 495/445/395 (confirmed); the exam must be an optional add-on or a separate tier | |
+| K14 | Is there a **partner price list** we can quote from (USD), and how much notice before PECB changes it? | Our contract passes price increases through | |
 
 ## 4. Numbers to write down
 | Item | Amount |
