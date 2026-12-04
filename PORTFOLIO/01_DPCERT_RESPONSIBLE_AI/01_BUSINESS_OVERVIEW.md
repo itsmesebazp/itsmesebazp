@@ -49,7 +49,7 @@ The package is therefore built as a **DPCert-independent business** that can add
 
 ## 3. Best initial target market
 
-**Primary beachhead:** *mid-market B2B SaaS and fintech or HR-tech companies (100–2,000 employees) that sell AI-enabled products into the EU or into US consequential-decision use cases (hiring, lending, insurance, housing).*
+**Targets (owner, 2026-12-04): mid-market and large companies buying multiple seats.** Original beachhead: *mid-market B2B SaaS and fintech or HR-tech companies (100–2,000 employees) that sell AI-enabled products into the EU or into US consequential-decision use cases (hiring, lending, insurance, housing).*
 
 Why this segment:
 1. **A legal trigger with a date.** Colorado SB 26-189 applies from 1 Jan 2027 to ADMT in consequential decisions [S19]. The AI Act literacy measures already apply [S10, S11]. NYC LL 144 covers hiring tools [S20].

@@ -38,12 +38,12 @@ Two signals that are public and checkable:
 | 10 | **Gem** (recruiting software) | LL144 audit of "AI Ranking" by BABL AI, 12 Nov 2024 | 51–200 (LinkedIn band) | gem.com/contact · trust.gem.com | Referral, as #9 |
 | 11 | **Cornerstone OnDemand** (learning platform) | 42001 certified, 6 Jan 2025 | Large | cornerstoneondemand.com/partners/ | Content partnership (list our course in their marketplace; research their content-partner terms first) |
 
-### Parked (too big or a poor fit for a first sale)
-| Company | Why parked |
+### Enterprise (2,000+): back in scope, owner 2026-12-04 (large companies buying many seats)
+| Company | Note |
 |---|---|
-| Orion Innovation | Company says 6,200+ associates; well above target. Revisit as a reseller/partner later |
-| TeamViewer | Large, German HQ (EU outreach needs a legitimate-interest note, `11_` §5); headcount not checked |
-| Pega | Large enterprise; headcount not checked |
+| Orion Innovation | Company says 6,200+ associates; 42001 certified (Oct 2026). Seats for consultants, or reseller |
+| TeamViewer | 42001 certified (Nov 2026). German HQ: EU outreach needs a legitimate-interest note (`11_` §5); headcount not checked |
+| Pega | 42001 certified (Feb 2026). Headcount not checked |
 
 ### Scores (`python3 tools/lead_scoring.py score data/prospects.json`, 2026-12-04)
 | Tier | Score | Account | Route |
@@ -53,7 +53,7 @@ Two signals that are public and checkable:
 | WARM | 49 | Gem | partnership |
 | WARM | 40 | Coveo, Bandwidth, SOCi, Seismic | seats |
 | WARM | 38 | Seeq, Eleos Health | seats |
-| WARM | 38 | Cornerstone OnDemand | partnership |
+| WARM | 44 | Cornerstone OnDemand (rescored: large companies now in scope) | partnership |
 | WARM | 30 | HeyMarvin | seats |
 
 Weights are the documented assumptions in `lead_scoring.py` (recalibrate after real wins and losses). Only Greenhouse reaches HOT, because it has two need signals (42001 + hiring AI). **Suggested first batch for your approval:** Greenhouse, Harver, Gem (Draft B), then Coveo, Bandwidth, Seeq, Eleos (Draft A).

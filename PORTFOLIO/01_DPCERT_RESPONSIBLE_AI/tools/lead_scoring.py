@@ -31,7 +31,7 @@ SIGNAL_POINTS = {
 }
 INDUSTRY_POINTS = {"hr_tech": 12, "fintech": 12, "insurtech": 12, "health_tech": 8, "saas": 8,
                    "public_sector": 6, "consulting": 4}
-SIZE_POINTS = {"1-99": 2, "100-499": 10, "500-1999": 12, "2000+": 6}  # beachhead = mid-market
+SIZE_POINTS = {"1-99": 2, "100-499": 10, "500-1999": 12, "2000+": 12}  # owner 2026-12-04: large companies are targets too
 HOT, WARM = 60, 30
 STALE_DAYS = 180
 
