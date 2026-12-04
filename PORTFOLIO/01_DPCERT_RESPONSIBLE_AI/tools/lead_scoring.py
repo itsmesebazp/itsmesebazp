@@ -4,7 +4,8 @@
 Points are awarded ONLY for evidence rows (signal + source_url). No evidence => no points.
 This enforces the handoff rule "do not invent purchase intent".
 
-    python3 tools/lead_scoring.py demo      # builds an in-memory DB with FICTIONAL sample data and scores it
+    python3 tools/lead_scoring.py demo                         # FICTIONAL sample data
+    python3 tools/lead_scoring.py score data/prospects.json    # real prospect file (public evidence only)
 """
 from __future__ import annotations
 
@@ -101,8 +102,29 @@ def demo() -> None:
             print(f"           - {r}")
 
 
+def score_file(path: str) -> None:
+    import json
+    data = json.loads(Path(path).read_text())
+    con = sqlite3.connect(":memory:")
+    con.executescript(SCHEMA.read_text())
+    day = data["observed_at"]
+    for i, a in enumerate(data["accounts"], 1):
+        con.execute("INSERT INTO accounts(account_id, company_name, website, industry, employee_band, source_url, "
+                    "discovered_at, discovered_by) VALUES (?,?,?,?,?,?,?,?)",
+                    (i, a["name"], a["website"], a["industry"], a["band"], a["evidence"][0][2], day, "manual"))
+        con.executemany("INSERT INTO evidence(account_id, signal, detail, source_url, observed_at) VALUES (?,?,?,?,?)",
+                        [(i, sig, det, url, day) for sig, det, url in a["evidence"]])
+    route = {a["name"]: a.get("route", "seats") for a in data["accounts"]}
+    for name, pts, tier, reasons in score_all(con, day):
+        print(f"{tier:5} {pts:3}  {name}  [{route[name]}]")
+        for r in reasons:
+            print(f"           - {r.split(' (http')[0]}")
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "demo":
         demo()
+    elif len(sys.argv) > 2 and sys.argv[1] == "score":
+        score_file(sys.argv[2])
     else:
         print(__doc__)
