@@ -52,6 +52,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · Owner: **seat prices confirmed** from market research: **$495/seat (5–9), $445 (10–24), $395 (25–49), quote 50+; minimum 5 seats** (`01_…/reports/AI governance training seat pricing.md`). Sales sheet `01_…/sales/SALES_SHEET.html`. Individual price and course name still **to confirm**.
 - 2026-12-04 · Owner: **send BICSI** fee-schedule email (hold lifted; sent). **Follow-up to Albert** (PECB) sent asking him to confirm Dec 8 (or Dec 9/10) and send the Zoom invite.
 
+- 2026-12-04 · Owner: **hold business 03 (BICSI) course building until AI Governance (01) makes its first sale.** C1 + C2 remain the suggested pilot (candidates, not chosen). #04 ASTM also waits.
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|

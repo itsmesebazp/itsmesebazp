@@ -34,4 +34,4 @@ Everything Claude could do without you is done. This is the full list of what's 
 ## 4. Deliberately not started (your earlier decisions)
 - Pitch deck: only after a prospect replies positively.
 - Enterprise items (literacy course, SCORM, SSO, volume terms): after first revenue.
-- Business 03 courses and anything for #04+: after business 01's first sale (one business at a time).
+- Business 03 courses and anything for #04+: after business 01's first sale (one business at a time; confirmed again 2026-12-04). BICSI pilot suggestion C1 + C2 is a candidate only.

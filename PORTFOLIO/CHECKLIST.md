@@ -81,4 +81,5 @@
 ## G. Later
 - ANAB accreditation of our own certificate program (ASTM E2659). **Researched 2026-12-03** (01's 04_ and S60): FA 7304 form, E2659-24, 3–12 months, 5-year accreditation, time-based billing. Fee amounts unpublished: ask ANAB for a quote when ready.
 - Businesses #04 onwards (ASTM next), one at a time, after 01 has a first sale.
+- Business 03 (BICSI) course building: **on hold until 01's first sale** (owner, 2026-12-04). Then choose courses (suggested pilot C1 + C2) and apply per course via the BICSI portal.
 - Scheduled reminder: an earlier check on DPCert/PECB replies fires around 2026-12-06 (the replies already arrived).
