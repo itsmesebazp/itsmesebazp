@@ -19,8 +19,8 @@
 | ☐ | Item | Who |
 |---|---|---|
 | ☐ | B1. Trademark search for "Equality Consultation", and test the name on 2–3 buyers (risk: it may read as diversity/inclusion consulting) | Both |
-| ◐ | Terms of service, privacy policy, refund & cancellation policy pages. **Drafted 2026-12-03** at `/legal/terms`, `/legal/privacy`, `/legal/refunds` (show a Draft banner). Owner + lawyer: approve, then fill the [bracketed] values: legal name, state, refund window (14 days?), modules allowed before refund (2?), data retention (2 years?); set `LEGAL_FINAL=1` | AI drafts, owner approves |
-| ◐ | Access period and price stated on every course page. **Done 2026-12-03** ("Enrol any time · 12 months access", price, refund link). Owner: confirm **12 months** (candidate) | AI |
+| ◐ | Terms of service, privacy policy, refund & cancellation policy pages. **Drafted 2026-12-03** at `/legal/terms`, `/legal/privacy`, `/legal/refunds` (show a Draft banner). Owner confirmed 2026-12-04: 14-day refund (≤ 2 modules), 2-year retention. Still open: legal name and state (after forming the company), lawyer review, then set `LEGAL_FINAL=1` | AI drafts, owner approves |
+| ◐ | Access period and price stated on every course page. **Done 2026-12-03** ("Enrol any time · 12 months access", price, refund link). 12 months confirmed by owner 2026-12-04 | AI |
 | ◐ | Accessibility check (WCAG 2.1 AA). **Automated pass done 2026-12-03: 0 violations** after 1 fix (`PLATFORM/ACCESSIBILITY.md`). Manual keyboard/screen-reader pass still to do before launch | AI |
 | ☑ | "Report an error" link on lessons (2026-12-03) | AI |
 
@@ -33,6 +33,7 @@
 | ☐ | Stripe checkout for individuals; invoices for companies | AI builds, owner connects Stripe |
 | ☐ | **Built-in PECB exam step**: "Take your PECB exam" at the end of the course, wired to whatever PECB allows (vouchers / dashboard / link) | AI, after the PECB call |
 | ☐ | Certificate fields for BICSI CECs and Event ID; content lock for recognised courses | AI (when BICSI goes ahead) |
+| ◐ | **Contract for companies buying seats** (Training Services Agreement + Order Form). **Drafted 2026-12-04**: `PLATFORM/buyer_pack/ENTERPRISE_AGREEMENT_TEMPLATE.md`. Owner + lawyer review, together with the DPA and Terms | AI drafts, owner approves |
 | ◐ | Data processing agreement template and a one-page security summary. **Drafted 2026-12-03** in `PLATFORM/buyer_pack/`. Owner + lawyer approve; [at launch] items must be true before sending | AI drafts, owner approves |
 | ◐ | Backups for the database; keep `CERT_SIGNING_KEY` safe forever. **Backup script done 2026-12-03** (`PLATFORM/tools/backup_db.py`, steps in DEPLOY.md). Owner: schedule it at deploy; store the key in a password manager | Both |
 
@@ -48,13 +49,13 @@
 | ☐ | Pitch deck, lightly tailored per industry. **On hold by owner decision: build only after a prospect replies positively** | AI |
 | ☐ | Confirm: should the curriculum also be tailored per sector? | Owner |
 | ☐ | **Demand check:** 10–20 conversations with compliance/privacy leads; first pilot company | Both (owner approves each outreach batch) |
-| ◐ | Re-confirm primary sources (2026-12-03): **NYC LL144 rules and Texas TRAIGA now VERIFIED-PRIMARY; Colorado bill VERIFIED-PRIMARY except the 1 Jan 2027 effective date.** A reported **lawsuit/stay on the Colorado law** is unverified: check it before launch (lessons now flag the date). Still open: EU AI Act dates after the Omnibus (EUR-Lex consolidated 27/07/2026 not readable by fetch) and ISO/IEC 42005/42006 status (iso.org blocks fetch): check both in a browser | AI |
+| ◐ | Re-confirm primary sources (2026-12-04): NYC, Texas, **Colorado (signed act: effective 1 Jan 2027; enforcement on hold by federal court order, X.AI LLC v. Weiser)** and **EU AI Act dates (Commission pages)** are VERIFIED-PRIMARY. ISO/IEC 42005/42006 published 2025 (secondary from iso.org listing). Before launch: check the X.AI v. Weiser case status | AI |
 | ☐ | Expert review before charging corporate customers at scale (currently waived) | Owner decides |
 
 ## E. Business 02: AMPP Coatings
 | ☐ | Item | Who |
 |---|---|---|
-| ☐ | AMPP reply (check 2026-12-10) and next steps | AI checks, owner decides |
+| ☐ | AMPP reply (check 2026-12-10) and next steps. **Ticket closed 2026-12-04 with no answer; follow-up drafted in Gmail (not sent).** Owner: send or hold | AI checks, owner decides |
 | ☑ | VERIFY questions: all 7 (not 9) confirmed against secondary sources; one source corrected (2026-12-03) | AI |
 | ☑ | Grow the bank to 20 questions per module: 160 items (2026-12-03) | AI |
 | ☐ | Demand check: 25 waitlist sign-ups or 3 employer "yes" replies | Both |
@@ -63,7 +64,7 @@
 ## F. Business 03: BICSI
 | ☐ | Item | Who |
 |---|---|---|
-| ☐ | Send or hold the fee-schedule email (in Gmail drafts) | Owner |
+| ☑ | Fee-schedule email: **hold** (owner, 2026-12-04); stays in Gmail drafts | Owner |
 | ☐ | **Choose the pilot courses** (candidates in `03_BICSI_ICT/07_CURRICULUM.md`) | Owner |
 | ☐ | Build the chosen courses; prepare the BICSI application pack | AI |
 | ☐ | Approve and pay the BICSI applications | Owner |

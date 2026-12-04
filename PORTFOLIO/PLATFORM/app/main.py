@@ -185,9 +185,9 @@ LEGAL = dict(
     LEGAL_ENTITY=os.environ.get("LEGAL_ENTITY", "[company legal name, to confirm]"),
     LEGAL_STATE=os.environ.get("LEGAL_STATE", "[state of registration, to confirm]"),
     LEGAL_HOSTS=os.environ.get("LEGAL_HOSTS", "Railway and Cloudflare"),
-    LEGAL_RETENTION=os.environ.get("LEGAL_RETENTION", "[2 years, to confirm]"),
-    REFUND_DAYS=os.environ.get("REFUND_DAYS", "[14, to confirm]"),
-    REFUND_MODULES=os.environ.get("REFUND_MODULES", "[2, to confirm]"),
+    LEGAL_RETENTION=os.environ.get("LEGAL_RETENTION", "2 years"),
+    REFUND_DAYS=os.environ.get("REFUND_DAYS", "14"),
+    REFUND_MODULES=os.environ.get("REFUND_MODULES", "2"),
 )
 LEGAL_PAGES = ("terms", "privacy", "refunds")
 templates.env.globals.update(**LEGAL)

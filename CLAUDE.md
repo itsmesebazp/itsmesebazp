@@ -40,18 +40,19 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-03 · Trainer route (hire from PECB's network vs certify our own): **undecided.**
 - 2026-12-03 · CPD and IACET **rejected** (not specific or professional enough). Long-term own credential: **ANAB** (ASTM E2659 certificate program, later ISO/IEC 17024).
 - 2026-12-03 · Shared-memory setup: this file plus `PORTFOLIO/CHECKLIST.md`.
+- 2026-12-04 · Course access period **12 months**. Refunds: **full refund within 14 days** if no more than **2 modules** done and no final attempt. Data retention: **2 years** after access ends (certificate records kept so they stay verifiable). Legal pages still need a lawyer before `LEGAL_FINAL=1`.
+- 2026-12-04 · BICSI fee-schedule email: **hold** (stays a Gmail draft).
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|
 | **PECB**: Albert Prelvukaj, noram@pecb.com, Team Leader North America | 10 follow-up questions sent 2026-12-03. Zoom offered 11:30–14:00 ET on **Dec 8, 9 or 10** | Owner accepts the invite. Call notes ready: `01_…/PECB_CALL_NOTES.md`. **Key question:** can partners use their own course material with the PECB exam, and can we register or deep-link learners from our platform? PECB is closed Dec 25 – Jan 10 |
 | **DPCert**: cert@dpcert.org | Replied 2026-12-03: application must come from an own-domain email; instructors must hold each credential they teach; USD 1,000/yr incl. 20 vouchers. **Unaccredited** | Blocked on domain + mailbox. Signature links pmcert.org: verify before paying |
-| **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03; ticket acknowledged (72 business hours) | Scheduled check 2026-12-10. Record answers in `02_…/04_` and `21_` |
-| **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions **drafted in Gmail, not sent** (names no course topics) | Owner says send / don't send |
+| **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03. **Ticket marked "Resolved" 2026-12-04 with no answer in the email** | Owner decides whether to open a new ticket (follow-up draft in Gmail). Scheduled check 2026-12-10 still runs |
+| **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions drafted in Gmail. **Owner: hold (2026-12-04)** | Revisit when business 03 becomes active (after 01 has first revenue) |
 | **IAPP AIGP** | Not contacted. **AIGP is not ANAB-accredited** (iapp.org checked 2026-12-03; only CIPM, CIPP/E, CIPP/US, CIPT are) | Never call AIGP "accredited" |
 
 ## Where things are written
 - Each business: 22 files `01_…`–`22_…`. Owner decisions sit in `01_BUSINESS_OVERVIEW.md` §0. Partner and authority facts are in `04_AUTHORIZATION_AND_ACCREDITATION.md` and `21_SOURCE_REGISTER.md`. Gates are in `19_LAUNCH_CHECKLIST.md`.
 - Everything still to do, across all businesses: `PORTFOLIO/CHECKLIST.md`.
-- Legal page drafts: `PLATFORM/app/templates/legal/` (Draft banner until `LEGAL_FINAL=1`; [bracketed] values await the owner). Buyer pack (DPA, security summary): `PLATFORM/buyer_pack/`. Sales tax: `PORTFOLIO/SALES_TAX_NOTE.md`. Accessibility: `PLATFORM/ACCESSIBILITY.md`. Backups: `PLATFORM/tools/backup_db.py`.
-- **Candidates awaiting owner confirmation** (shown on draft pages, not decided): 12-month access period; 14-day refund window with up to 2 modules done; 2-year data retention.
+- Legal page drafts: `PLATFORM/app/templates/legal/` (Draft banner until `LEGAL_FINAL=1`; [bracketed] values await the owner). Buyer pack (contract + order form, DPA, security summary): `PLATFORM/buyer_pack/`. Sales tax: `PORTFOLIO/SALES_TAX_NOTE.md`. Accessibility: `PLATFORM/ACCESSIBILITY.md`. Backups: `PLATFORM/tools/backup_db.py`.
