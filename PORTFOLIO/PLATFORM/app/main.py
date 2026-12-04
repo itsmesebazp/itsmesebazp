@@ -681,7 +681,7 @@ def admin_report(request: Request, program: str = ""):
     out = io.StringIO()
     w = csv.writer(out)
     w.writerow(["program", "name", "email", "modules_passed", "modules_total", "final_passed", "final_score",
-                "certificate_id", "certificate_issued", "course_version", "refresh_due"])
+                "certificate_id", "certificate_issued", "course_version", "refresh_due", "external_exam"])
     for P in selected:
         for r in con.execute("SELECT l.* FROM learners l JOIN enrollments e ON e.learner_id=l.id "
                              "WHERE l.company_id=? AND e.program=? ORDER BY l.name", (co["id"], P.slug)):
@@ -690,7 +690,7 @@ def admin_report(request: Request, program: str = ""):
             refresh = f"{int(issued[:4]) + 1}{issued[4:]}" if issued else ""
             w.writerow([P.title, r["name"], r["email"], len(passed), P.n_modules, bool(fin),
                         round(fin["score"] * 100) if fin else "", cert["cert_id"] if cert else "", issued,
-                        P.version, refresh])
+                        P.version, refresh, EXAM_STATUSES.get((exam_status(con, r["id"], P.slug) or {"status": ""})["status"], "")])
     return Response(out.getvalue(), media_type="text/csv",
                     headers={"Content-Disposition": f'attachment; filename="completion-report-{date.today()}.csv"'})
 
@@ -921,6 +921,126 @@ def verify(request: Request, cert_id: str):
 def healthz():
     db().execute("SELECT 1")
     return {"ok": True, "programs": list(PROGRAMS)}
+
+
+# ------------------------------------------------------------------ built-in third-party exam step
+# Switched on per program in program.json, e.g. for PECB once a signed agreement exists:
+#   "external_exam": {"enabled": true, "mode": "voucher" | "dashboard" | "link", "provider": "PECB",
+#                     "name": "PECB ISO/IEC 42001 Lead Implementer exam", "url": "https://...", "steps": ["...", "..."]}
+# voucher:   the owner loads exam codes; each learner who finishes the course gets one, once.
+# dashboard: the learner asks for a seat; the owner registers them in the provider's partner dashboard.
+# link:      the learner registers with the provider directly.
+EXAM_STATUSES = {"requested": "Requested", "voucher_issued": "Voucher issued", "registered": "Registered",
+                 "passed": "Passed", "not_passed": "Not passed yet"}
+
+
+def exam_status(con, lid, slug):
+    return con.execute("SELECT * FROM exam_status WHERE learner_id=? AND program=?", (lid, slug)).fetchone()
+
+
+def set_exam_status(con, lid, slug, status, note=""):
+    con.execute("INSERT INTO exam_status VALUES (?,?,?,?,?) ON CONFLICT(learner_id, program) "
+                "DO UPDATE SET status=excluded.status, updated_at=excluded.updated_at, note=excluded.note",
+                (lid, slug, status, now(), note))
+
+
+def need_exam(request: Request, slug: str):
+    lr, P = need_enrolled(request, slug)
+    if not P.exam_on:
+        raise HTTPException(404, "This program has no exam step.")
+    return lr, P
+
+
+@app.get("/learn/{slug}/exam", response_class=HTMLResponse)
+def exam_page(request: Request, slug: str):
+    lr, P = need_exam(request, slug)
+    con = db()
+    ctx = learner_ctx(con, lr, P, "exam")
+    voucher = con.execute("SELECT code, assigned_at FROM exam_vouchers WHERE learner_id=? AND program=?",
+                          (lr["id"], P.slug)).fetchone()
+    st = exam_status(con, lr["id"], P.slug)
+    return render(request, "exam.html", X=P.external_exam, voucher=voucher, st=st,
+                  st_label=EXAM_STATUSES.get(st["status"], "") if st else "", ready=bool(ctx["cert"] or ctx.get("fin")), **ctx)
+
+
+@app.post("/learn/{slug}/exam")
+def exam_request(request: Request, bg: BackgroundTasks, slug: str):
+    lr, P = need_exam(request, slug)
+    con = db()
+    if not learner_status(con, lr["id"], P.slug)[1]:  # a passed final; the certificate itself is issued on first view
+        raise HTTPException(400, "Finish the course and pass the final assessment first.")
+    mode = P.external_exam["mode"]
+    have = con.execute("SELECT 1 FROM exam_vouchers WHERE learner_id=? AND program=?", (lr["id"], P.slug)).fetchone()
+    if mode == "voucher" and not have:
+        cur = con.execute("UPDATE exam_vouchers SET learner_id=?, assigned_at=? WHERE id=(SELECT id FROM exam_vouchers "
+                          "WHERE program=? AND learner_id IS NULL ORDER BY id LIMIT 1) AND learner_id IS NULL",
+                          (lr["id"], now(), P.slug))
+        if cur.rowcount:
+            set_exam_status(con, lr["id"], P.slug, "voucher_issued")
+            audit(con, f"learner:{lr['id']}", "exam_voucher_issued", P.slug)
+        else:  # none left: queue the request and tell the owner
+            set_exam_status(con, lr["id"], P.slug, "requested", "no voucher left")
+    elif mode == "dashboard" and not exam_status(con, lr["id"], P.slug):
+        set_exam_status(con, lr["id"], P.slug, "requested")
+    else:
+        return RedirectResponse(f"{P.base}/exam", status_code=303)
+    con.commit()
+    st = exam_status(con, lr["id"], P.slug)
+    if st["status"] == "requested":
+        bg.add_task(mailer.send, db, CONTACT, "exam_request", f"Exam request: {lr['name']} ({P.code})",
+                    f"<p>{html.escape(lr['name'])} ({html.escape(lr['email'])}) finished {html.escape(P.title)} "
+                    f"and is waiting for their {html.escape(P.external_exam.get('provider', ''))} exam. "
+                    f"Open {base_url()}/owner/exams.</p>",
+                    f"{lr['name']} ({lr['email']}) finished {P.title} and is waiting for their exam. "
+                    f"Open {base_url()}/owner/exams.", f"exam:{lr['id']}:{P.slug}")
+    return RedirectResponse(f"{P.base}/exam", status_code=303)
+
+
+@app.get("/owner/exams", response_class=HTMLResponse)
+def owner_exams(request: Request):
+    need_owner(request)
+    con = db()
+    progs = []
+    for P in PROGRAMS.values():
+        if not P.external_exam:
+            continue
+        free = con.execute("SELECT COUNT(*) FROM exam_vouchers WHERE program=? AND learner_id IS NULL", (P.slug,)).fetchone()[0]
+        rows = [dict(r) for r in con.execute(
+            "SELECT s.*, l.name, l.email, c.name AS company FROM exam_status s JOIN learners l ON l.id=s.learner_id "
+            "LEFT JOIN companies c ON c.id=l.company_id WHERE s.program=? ORDER BY s.status='requested' DESC, "
+            "s.updated_at DESC", (P.slug,))]
+        progs.append(dict(P=P, free=free, rows=rows))
+    return render(request, "owner_exams.html", progs=progs, statuses=EXAM_STATUSES)
+
+
+@app.post("/owner/exams/vouchers")
+def owner_add_vouchers(request: Request, program: str = Form(...), codes: str = Form(...)):
+    need_owner(request)
+    P = prog(program)
+    con = db()
+    added = 0
+    for code in {c.strip() for c in re.split(r"[\s,;]+", codes) if c.strip()}:
+        try:
+            con.execute("INSERT INTO exam_vouchers(program, code, added_at) VALUES (?,?,?)", (P.slug, code, now()))
+            added += 1
+        except sqlite3.IntegrityError:
+            pass
+    audit(con, "owner", "exam_vouchers_added", f"{P.slug} n={added}")
+    con.commit()
+    return RedirectResponse("/owner/exams", status_code=303)
+
+
+@app.post("/owner/exams/status")
+def owner_exam_status(request: Request, learner_id: int = Form(...), program: str = Form(...), status: str = Form(...)):
+    need_owner(request)
+    P = prog(program)
+    if status not in EXAM_STATUSES:
+        raise HTTPException(400, "Unknown status.")
+    con = db()
+    set_exam_status(con, learner_id, P.slug, status)
+    audit(con, "owner", "exam_status", f"learner={learner_id} {P.slug} {status}")
+    con.commit()
+    return RedirectResponse("/owner/exams", status_code=303)
 
 
 @app.get("/legal/{name}", response_class=HTMLResponse)

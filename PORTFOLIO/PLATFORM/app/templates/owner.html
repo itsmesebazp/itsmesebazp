@@ -15,7 +15,7 @@
     </form>
   </div>
   {% else %}
-  <div class="topbar"><div class="stack" style="--gap:4px"><div class="eyebrow">Owner console</div><h1 style="font-size:32px">Customers</h1></div><a class="btn ghost sm" href="/owner/logout">{{ icon('logout') }} Sign out</a></div>
+  <div class="topbar"><div class="stack" style="--gap:4px"><div class="eyebrow">Owner console</div><h1 style="font-size:32px">Customers</h1></div><div class="cluster" style="--gap:6px"><a class="btn ghost sm" href="/owner/exams">{{ icon('award') }} Exams</a><a class="btn ghost sm" href="/owner/logout">{{ icon('logout') }} Sign out</a></div></div>
   {% if created %}
   <div class="card raised stack" style="--gap:10px;margin-bottom:20px;border-color:var(--accent)">
     <div class="cluster"><span class="pill good">Created</span><h2 style="font-size:20px">{{ created.name }}</h2></div>

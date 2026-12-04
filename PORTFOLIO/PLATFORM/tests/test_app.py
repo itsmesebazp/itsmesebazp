@@ -37,9 +37,12 @@ def new_company(name, email, seats, program="ai-governance"):
 
 
 def learner_client(admin, name, program="ai-governance"):
-    page = admin.get(f"/admin?program={program}").text
+    # Look the learner up in the database: splitting the admin page on a short name such as "Cy" could
+    # match inside a random token on the page and pick up the wrong sign-in link.
+    tok = main.db().execute("SELECT token FROM learners WHERE name=? ORDER BY id DESC LIMIT 1", (name,)).fetchone()[0]
+    assert f"/login/{tok}" in admin.get(f"/admin?program={program}").text  # the admin sees this learner's link
     lr = TestClient(main.app)
-    lr.get(re.search(r"/login/[\w-]+", page.split(name)[1]).group(0))
+    lr.get(f"/login/{tok}")
     return lr
 
 
@@ -221,3 +224,46 @@ class Legal(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExamStep(unittest.TestCase):
+    def test_voucher_flow(self):
+        owner = TestClient(main.app)
+        owner.post("/owner/login", data={"key": "owner-test"})
+        _, admin = new_company("Ex Co", "x@exco.com", 2, program="demo")
+        admin.post("/admin/learners", data={"name": "Eva Exam", "email": "eva@exco.com", "program": DEMO.slug})
+        admin.post("/admin/learners", data={"name": "Ned Next", "email": "ned@exco.com", "program": DEMO.slug})
+        lr = learner_client(admin, "Eva Exam", "demo")
+        # Not finished yet: no exam step
+        lr.post(f"{DEMO.base}/exam")
+        self.assertIsNone(main.db().execute("SELECT 1 FROM exam_vouchers WHERE code='V-1'").fetchone())
+        self.assertEqual(owner.post("/owner/exams/vouchers", data={"program": "demo", "codes": "V-1\nV-1\n"}).status_code, 200)
+        complete(lr, DEMO)
+        self.assertIn("TestBoard", lr.get(f"{DEMO.base}/certificate").text)
+        lr.post(f"{DEMO.base}/exam")
+        lr.post(f"{DEMO.base}/exam")  # a second click must not take a second voucher
+        page = lr.get(f"{DEMO.base}/exam").text
+        self.assertIn("V-1", page)
+        self.assertIn("independently", page)
+        # Second learner: the only voucher is gone, so they are queued and the owner is told
+        ned = learner_client(admin, "Ned Next", "demo")
+        complete(ned, DEMO)
+        ned.post(f"{DEMO.base}/exam")
+        con = main.db()
+        nid = con.execute("SELECT id FROM learners WHERE email='ned@exco.com'").fetchone()[0]
+        self.assertEqual(main.exam_status(con, nid, "demo")["status"], "requested")
+        self.assertNotIn("V-1", ned.get(f"{DEMO.base}/exam").text)
+        self.assertIn("Ned Next", owner.get("/owner/exams").text)
+        owner.post("/owner/exams/status", data={"learner_id": nid, "program": "demo", "status": "passed"})
+        self.assertEqual(main.exam_status(main.db(), nid, "demo")["status"], "passed")
+        self.assertEqual(owner.post("/owner/exams/status", data={"learner_id": nid, "program": "demo",
+                                                                 "status": "bogus"}).status_code, 400)
+        self.assertIn(main.EXAM_STATUSES["passed"], admin.get("/admin/report.csv").text)
+
+    def test_no_exam_program(self):
+        _, admin = new_company("NoEx", "n@noex.com", 1)
+        admin.post("/admin/learners", data={"name": "Nia Noex", "email": "nia@noex.com", "program": AIG.slug})
+        lr = learner_client(admin, "Nia Noex")
+        self.assertEqual(lr.get(f"{AIG.base}/exam").status_code, 404)
+        anon = TestClient(main.app)
+        self.assertNotIn("External exams", anon.get("/owner/exams").text)  # owner only

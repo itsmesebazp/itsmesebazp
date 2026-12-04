@@ -1,4 +1,39 @@
-{"slug": "demo", "code": "DEM", "title": "Demo Program", "short": "Demo", "version": "0.1", "status": "coming-soon",
- "pass_mark": 0.5, "module_quiz_items": 2, "final_items": 2, "tagline": "A two-module test program.",
- "summary": "Used only by the tests.", "audience": "Testers", "frameworks": ["Testing"], "price_from": "$1 / seat",
- "modules": [{"n": 1, "title": "Demo one"}, {"n": 2, "title": "Demo two"}]}
+{
+ "slug": "demo",
+ "code": "DEM",
+ "title": "Demo Program",
+ "short": "Demo",
+ "version": "0.1",
+ "status": "coming-soon",
+ "pass_mark": 0.5,
+ "module_quiz_items": 2,
+ "final_items": 2,
+ "tagline": "A two-module test program.",
+ "summary": "Used only by the tests.",
+ "audience": "Testers",
+ "frameworks": [
+  "Testing"
+ ],
+ "price_from": "$1 / seat",
+ "modules": [
+  {
+   "n": 1,
+   "title": "Demo one"
+  },
+  {
+   "n": 2,
+   "title": "Demo two"
+  }
+ ],
+ "external_exam": {
+  "enabled": true,
+  "mode": "voucher",
+  "provider": "TestBoard",
+  "name": "TestBoard demo exam",
+  "url": "https://example.org/exam",
+  "steps": [
+   "Create an account",
+   "Enter your voucher"
+  ]
+ }
+}
