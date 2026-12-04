@@ -5,9 +5,9 @@
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <div class="eyebrow">Online · self-paced · auto-graded</div>
+      <div class="eyebrow">For privacy, compliance, legal and risk teams</div>
       <h1 style="margin-top:16px">AI governance training that shows its <em>sources</em>.</h1>
-      <p class="lede">Train your team to run AI governance across the EU AI Act, GDPR, the NIST AI RMF, ISO/IEC 42001 and US state law. Every rule is tied to its article or clause, and every learner who passes gets their own verifiable certificate.</p>
+      <p class="lede">New AI rules are close: Colorado’s from 1&nbsp;January&nbsp;2027, the EU AI Act’s high-risk duties from December&nbsp;2027. {{ P.title }} teaches the people who own AI risk to build and run the programme those rules expect, with every rule tied to its article or clause.</p>
       <div class="cluster">
         {% if checkout_on(P) %}<a class="btn" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats <span class="arrow">{{ icon('arrow') }}</span></a>{% else %}<a class="btn" href="mailto:{{ CONTACT }}?subject=Team%20seats%3A%20Running%20AI%20Governance">Get team access <span class="arrow">{{ icon('arrow') }}</span></a>{% endif %}
         <a class="btn secondary" href="{{ LEARN }}/{{ P.slug }}/diagnostic">Take the free 10-minute diagnostic</a>
@@ -16,7 +16,7 @@
       <div class="hero-meta">
         <span>{{ icon('clock') }} About {{ total_hours }} hours</span>
         <span>{{ icon('book') }} {{ P.n_modules }} modules</span>
-        <span>{{ icon('shield') }} Certificate for each learner</span>
+        <span>{{ icon('shield') }} Certificate of Completion for each learner</span>
       </div>
     </div>
     <div style="position:relative">
@@ -54,12 +54,12 @@
     <div class="section-head">
       <div class="eyebrow">Why it's different</div>
       <h2>Built like an annotated statute, not a slide deck.</h2>
-      <p>Compliance teams need to know where a rule comes from. Our lessons cite the article or clause in the margin, so learners can check every claim against the source.</p>
+      <p>Your team will be asked “where does it say that?” by auditors, customers and their own lawyers. Our lessons cite the article or clause next to each duty, so learners can answer, and check every claim against the source.</p>
     </div>
     <div class="feature-grid">
       <div class="card feature"><div class="fi">{{ icon('scale') }}</div><h3>Every rule cited</h3><p>Article and clause chips on every duty, a source list for each lesson, and flags on anything that still rests on secondary sources.</p></div>
-      <div class="card feature"><div class="fi">{{ icon('quiz') }}</div><h3>Graded on the server</h3><p>Scenario questions with explanations for every wrong answer. Answers never reach the browser, and each final draws a fresh set of questions.</p></div>
-      <div class="card feature"><div class="fi">{{ icon('award') }}</div><h3>Verifiable certificates</h3><p>Each learner who passes gets a signed certificate with its own ID and QR code. Anyone can check it on our verification page.</p></div>
+      <div class="card feature"><div class="fi">{{ icon('quiz') }}</div><h3>Real scenarios, fairly graded</h3><p>Questions are workplace scenarios, with an explanation for every wrong answer. Grading happens on our server, and each final draws a fresh set.</p></div>
+      <div class="card feature"><div class="fi">{{ icon('award') }}</div><h3>Templates your team keeps</h3><p>Eight working templates, from an AI inventory and impact assessment to a vendor questionnaire and an AI literacy plan, ready to adapt to your company.</p></div>
     </div>
   </div>
 </section>
@@ -68,13 +68,13 @@
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">For teams</div>
-      <h2>From purchase to a trained team, with no one to schedule.</h2>
-      <p>Everything runs online. There are no live sessions to book and no human grader to wait for.</p>
+      <h2>From order to a trained team, with nothing to schedule.</h2>
+      <p>Everything runs online, and you end up with evidence of training: useful for ISO/IEC 42001 (clauses 7.2 and 7.3) and for the AI literacy measures in Article 4 of the EU AI Act.</p>
     </div>
     <div class="steps">
-      <div class="card step"><h3>Buy seats</h3><p class="muted" style="margin-top:6px">Your company buys the number of seats it needs. You get an admin dashboard.</p></div>
+      <div class="card step"><h3>Order seats</h3><p class="muted" style="margin-top:6px">Five seats minimum. Once payment arrives, your administrator gets a team dashboard.</p></div>
       <div class="card step"><h3>Add your people</h3><p class="muted" style="margin-top:6px">Paste a list of names and emails. Each person gets their own sign-in link.</p></div>
-      <div class="card step"><h3>Track and export</h3><p class="muted" style="margin-top:6px">Watch progress live, then download a completion report with certificate IDs for your auditors.</p></div>
+      <div class="card step"><h3>Track and export</h3><p class="muted" style="margin-top:6px">See progress as it happens, then download a completion report with every certificate ID for your training records.</p></div>
     </div>
   </div>
 </section>
@@ -130,17 +130,17 @@
         <a class="btn secondary" href="mailto:{{ CONTACT }}?subject=Individual%20seat">Enquire</a>
       </div>
       <div class="card plan featured">
-        <div class="cluster" style="justify-content:space-between"><h3>Team</h3><span class="pill accent">Most popular</span></div>
+        <div class="cluster" style="justify-content:space-between"><h3>Team</h3><span class="pill accent">For 5+ people</span></div>
         <div class="price">$495 <small>/ seat</small></div>
-        <p class="muted">For 5 or more people. $445 from 10 seats, $395 from 25; 50+ by quote.</p>
+        <p class="muted">$445 from 10 seats, $395 from 25; 50+ by quote. Ten seats fit under a typical $5,000 company-card limit.</p>
         <ul>{% for f in ["Everything in Individual", "Admin dashboard and bulk invites", "Printable completion report (and CSV)", "A certificate for every learner who passes"] %}<li>{{ icon('check') }}<span>{{ f }}</span></li>{% endfor %}</ul>
         <a class="btn" href="mailto:{{ CONTACT }}?subject=Team%20seats">Get team access</a>
       </div>
       <div class="card plan">
-        <h3>AI literacy</h3>
-        <div class="price">$36 <small>/ seat / year</small></div>
-        <p class="muted">Short course for all staff. Coming soon.</p>
-        <ul>{% for f in ["Plain-language AI literacy course", "Supports AI literacy programmes", "Company-wide completion tracking"] %}<li>{{ icon('check') }}<span>{{ f }}</span></li>{% endfor %}</ul>
+        <h3>AI Literacy for Teams</h3>
+        <div class="price" style="font-size:26px">Coming soon</div>
+        <p class="muted">About 90 minutes, for everyone who uses AI at work.</p>
+        <ul>{% for f in ["Safe, everyday use of AI tools", "Designed to support your AI literacy measures under Article 4", "Company-wide completion records"] %}<li>{{ icon('check') }}<span>{{ f }}</span></li>{% endfor %}</ul>
         <a class="btn secondary" href="mailto:{{ CONTACT }}?subject=AI%20literacy%20waitlist">Join the waitlist</a>
       </div>
     </div>
@@ -154,7 +154,8 @@
       <details><summary>Is this an accredited certification?</summary><p>No. You receive a Certificate of Completion from {{ BRAND }}. It confirms that you completed the course and passed its graded assessments. It is not a professional certification and is not accredited, and we say so on the certificate.</p></details>
       <details><summary>Does this make my company compliant with the EU AI Act?</summary><p>No course can do that on its own. The course trains people to run an AI governance programme. The AI Act addresses AI literacy of staff in Article 4. Check the current consolidated text, because the 2026 amendments changed parts of the Act. Training records like our completion report can support an AI literacy programme.</p></details>
       <details><summary>How is the assessment graded?</summary><p>Automatically, on our server. Each module has a quiz with a 75% pass mark and unlimited retakes. The final assessment draws a fresh set of questions on each attempt and also needs 75%.</p></details>
-      <details><summary>How do people sign in?</summary><p>Each learner gets a personal sign-in link from their company admin. There are no passwords to manage.</p></details>
+      <details><summary>How do people sign in?</summary><p>When your administrator adds someone, we email them a personal sign-in link. There are no passwords to manage.</p></details>
+      <details><summary>How long is access, and what about refunds?</summary><p>Each seat gives 12 months of access. A seat is fully refundable within 14 days if the learner has done no more than two modules and has not attempted the final assessment.</p></details>
       <details><summary>Is it legal advice?</summary><p>No. The course is general education. For decisions about a specific system, consult qualified counsel.</p></details>
       <details><summary>How current is the content?</summary><p>Each certificate records the course version. We review content when the law changes, and lessons flag any statement that still needs confirmation against the primary source.</p></details>
     </div>
@@ -163,7 +164,7 @@
 
 <section class="container" style="margin-top:24px">
   <div class="cta-band">
-    <div><h2>Get your team trained this quarter, with a certificate of completion for each person.</h2><p>Tell us how many seats you need. We'll set up your company's admin dashboard and send your sign-in link.</p></div>
+    <div><h2>Start with five seats for the people who own AI risk.</h2><p>Tell us how many seats you need. We’ll set up your team dashboard and send your administrator a sign-in link. Not sure where your team stands? Take the free diagnostic first.</p></div>
     <a class="btn" href="mailto:{{ CONTACT }}?subject=Team%20seats">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a>
   </div>
 </section>

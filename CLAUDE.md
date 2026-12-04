@@ -58,6 +58,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · Owner: **family name = "Equality Consultation"** (not Clauseline). Course names: three candidate sets given (`TRADEMARK_CHECK.md` §6); **to confirm**. "AI Governance in Practice" dropped: The Corporate Governance Institute sells "Certificate in Implementing AI Governance in Practice" at 495.
 - 2026-12-04 · Owner: **course names chosen (set 1):** Level 1 **AI Literacy for Teams**, Level 2 **Running AI Governance** (renamed from "AI Governance Practitioner" on site, sales sheet, quote, sample report, deck, ANAB draft), Level 3 **AI Governance Exam Readiness**. Levels 1 and 3 are still unbuilt candidates. USPTO check still to do.
 - 2026-12-04 · Owner: **add tagline "Compliance and technical training"** under the Equality Consultation name (site header, footer and page titles; sales sheet; quotes). Set by `BRAND_TAGLINE`; hidden in the phone header only.
+- 2026-12-04 · Owner: UI stays; **website wording rewritten** (home + AI course page): buyer-focused copy, rule deadlines, records for auditors. Removed unsupported claims ("Most popular", unset $36 literacy price, "seats move with your team", "same day"). Added access/refund FAQ.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |

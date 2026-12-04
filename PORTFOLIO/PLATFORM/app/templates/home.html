@@ -1,22 +1,22 @@
 {% extends "site_base.html" %}
 {% from "_macros.html" import icon, certificate with context %}
-{% block title %}Online professional training for teams{% endblock %}
+{% block title %}Online compliance and technical training for teams{% endblock %}
 {% block main %}
 <section class="xhero">
   <div class="xhero-bg" aria-hidden="true"></div>
   <div class="container xhero-grid">
     <div class="xhero-copy">
-      <div class="xhero-kicker"><span class="dot"></span>Online · self-paced · auto-graded</div>
-      <h1>Training your team <span class="hl">finishes</span>.<br>Certificates anyone can <span class="hl">check</span>.</h1>
-      <p class="lede">{{ BRAND }} builds focused online programs for professional teams. Every lesson cites its sources, every quiz is graded automatically, and every learner who passes gets a signed certificate with its own public verification page.</p>
+      <div class="xhero-kicker"><span class="dot"></span>Online · self-paced · built for teams</div>
+      <h1>Training your team <span class="hl">finishes</span>.<br>Records you can <span class="hl">show</span>.</h1>
+      <p class="lede">{{ BRAND }} trains compliance, privacy and technical teams on the laws and standards they work under. Every rule is tied to its source, every learner is assessed, and you get a completion record you can put in front of an auditor or a customer.</p>
       <div class="cluster">
         <a class="btn xbtn" href="#programs">Browse programs <span class="arrow">{{ icon('arrow') }}</span></a>
         <a class="btn xbtn-ghost" href="mailto:{{ CONTACT }}?subject=Team%20training">Talk to us</a>
       </div>
       <ul class="xhero-points">
-        <li>{{ icon('check') }} No live sessions to schedule</li>
-        <li>{{ icon('check') }} No human grader to wait for</li>
-        <li>{{ icon('check') }} Team dashboard and audit-ready report</li>
+        <li>{{ icon('check') }} Every rule tied to its article or clause</li>
+        <li>{{ icon('check') }} Self-paced, with nothing to schedule</li>
+        <li>{{ icon('check') }} Team dashboard and completion report</li>
       </ul>
     </div>
     <div class="xhero-visual" aria-hidden="true">
@@ -38,10 +38,10 @@
   </div>
   <div class="container">
     <dl class="xfacts">
-      <div><dt>{{ PROGRAM_LIST|length }}</dt><dd>program{{ 's' if PROGRAM_LIST|length != 1 }} open, more in development</dd></div>
-      <div><dt>{{ total_items }}</dt><dd>original, sourced assessment questions</dd></div>
-      <div><dt>100%</dt><dd>online and automatically graded</dd></div>
-      <div><dt>1 link</dt><dd>to verify any certificate we issue</dd></div>
+      <div><dt>{{ PROGRAM_LIST|length }}</dt><dd>program{{ 's' if PROGRAM_LIST|length != 1 }} built, more in development</dd></div>
+      <div><dt>{{ total_items }}</dt><dd>original questions, each traced to its source</dd></div>
+      <div><dt>100%</dt><dd>online, at each learner’s own pace</dd></div>
+      <div><dt>1 page</dt><dd>to check any certificate we issue</dd></div>
     </dl>
   </div>
 </section>
@@ -50,8 +50,8 @@
   <div class="container">
     <div class="section-head center">
       <div class="eyebrow">Programs</div>
-      <h2>Pick a program. Train the whole team.</h2>
-      <p>Each program has its own curriculum, graded quizzes, final assessment and certificate. One company account can hold seats in several.</p>
+      <h2>Choose a program for your team.</h2>
+      <p>Each program has its own lessons, graded quizzes, final assessment and Certificate of Completion. One company account can hold seats in several programs.</p>
     </div>
     <div class="xprograms">
     {% for q in PROGRAM_LIST %}
@@ -77,7 +77,7 @@
       <div class="xprogram xprogram-next">
         <span class="xp-icon">{{ icon('plus') }}</span>
         <h3>More programs on the way</h3>
-        <p>We add one program at a time, researched, written and checked before it opens. Tell us what your team needs next.</p>
+        <p>We build one program at a time and check it against the primary sources before it opens. Tell us which rules your team works under.</p>
         <a class="btn secondary sm" href="mailto:{{ CONTACT }}?subject=Program%20request">Request a program</a>
       </div>
     </div>
@@ -88,13 +88,13 @@
   <div class="container xsplit">
     <div class="stack" style="--gap:14px">
       <div class="eyebrow">How it works for teams</div>
-      <h2>From purchase to a trained team, with nobody to schedule.</h2>
-      <p class="muted" style="font-size:17px">Everything runs online. Your admin adds people, they learn at their own pace, and you get a record you can hand to an auditor.</p>
+      <h2>From order to a trained team, with nothing to schedule.</h2>
+      <p class="muted" style="font-size:17px">Your administrator adds people, they study at their own pace, and you end up with a record of who completed what, and when.</p>
       <ol class="xsteps">
-        <li><b>Buy seats</b><span>Choose one or more programs and how many seats. You get a team dashboard the same day we set you up.</span></li>
+        <li><b>Order seats</b><span>Tell us the program and how many seats. Once payment arrives, your administrator gets a team dashboard.</span></li>
         <li><b>Add your people</b><span>Paste a list of names and emails. Each person is emailed a personal sign-in link. No passwords.</span></li>
-        <li><b>They learn and pass</b><span>Short lessons with sources, a graded quiz per module and a final assessment. Retakes draw new questions.</span></li>
-        <li><b>Track and export</b><span>Watch progress live and download a completion report with every certificate ID.</span></li>
+        <li><b>They learn and are assessed</b><span>Short, sourced lessons, a graded quiz after each module and a final assessment. Retakes draw new questions.</span></li>
+        <li><b>Track and file</b><span>See progress as it happens, then download a completion report with every certificate ID for your training records.</span></li>
       </ol>
     </div>
     <div class="xmock" aria-hidden="true">
@@ -121,13 +121,13 @@
   <div class="container">
     <div class="section-head center">
       <div class="eyebrow">Why teams choose us</div>
-      <h2>Built for people who have to prove it.</h2>
+      <h2>Built for teams that have to show their work.</h2>
     </div>
     <div class="xfeatures">
       <div class="xfeature"><span class="xf-icon">{{ icon('scale') }}</span><h3>Sources, not slogans</h3><p>Lessons tie each rule to the law, standard or clause it comes from. Anything that still needs confirming is flagged, not hidden.</p></div>
-      <div class="xfeature"><span class="xf-icon">{{ icon('quiz') }}</span><h3>Graded on our server</h3><p>Answers never reach the browser. Every attempt draws a fresh set, with an explanation for each wrong option.</p></div>
+      <div class="xfeature"><span class="xf-icon">{{ icon('quiz') }}</span><h3>Assessment you can trust</h3><p>Scenario questions graded on our server, so answers can’t be looked up in the page. Every retake draws a fresh set, with an explanation for each wrong option.</p></div>
       <div class="xfeature"><span class="xf-icon">{{ icon('award') }}</span><h3>One certificate per learner</h3><p>Signed, versioned and QR-coded. Learners can print it, save it as a PDF or add it to LinkedIn in one click.</p></div>
-      <div class="xfeature"><span class="xf-icon">{{ icon('users') }}</span><h3>Made for teams</h3><p>Bulk invites, live progress and a completion report your auditors can read. Seats move with your team.</p></div>
+      <div class="xfeature"><span class="xf-icon">{{ icon('users') }}</span><h3>Made for teams</h3><p>Bulk invites, live progress, reminders for people who stall, and a completion report your auditors can read.</p></div>
       <div class="xfeature"><span class="xf-icon">{{ icon('clock') }}</span><h3>Honest study time</h3><p>Hours are calculated from the actual lessons, exercises and questions, not rounded up for the brochure.</p></div>
       <div class="xfeature"><span class="xf-icon">{{ icon('book') }}</span><h3>Kept current</h3><p>Content is versioned and reviewed when the rules change. Each certificate records the version its holder passed.</p></div>
     </div>
@@ -156,6 +156,7 @@
     <div class="faq">
       <details><summary>Are these accredited certifications?</summary><p>No. We issue Certificates of Completion. They confirm that a person completed the course and passed its graded assessments. Where a program prepares people for a third party's certification, we say so on the program page, and that certification is issued by the third party, not by us.</p></details>
       <details><summary>How does grading work?</summary><p>Automatically, on our server. Each module has a quiz, and each program has a final assessment with a published pass mark. Retakes draw a different set of questions.</p></details>
+      <details><summary>How long do learners have, and can we get a refund?</summary><p>Each seat gives 12 months of access. A seat is fully refundable within 14 days if the learner has done no more than two modules and has not attempted the final assessment.</p></details>
       <details><summary>Can one company buy several programs?</summary><p>Yes. One company account can hold seats in any number of programs, and one admin manages them all.</p></details>
       <details><summary>How do people sign in?</summary><p>Each learner gets a personal sign-in link by email. If they lose it, they enter their email on the sign-in page and we send a new one. There are no passwords.</p></details>
       <details><summary>Is the content legal or professional advice?</summary><p>No. It is general education. For decisions about a specific situation, consult a qualified professional.</p></details>
@@ -168,7 +169,7 @@
     <div class="xhero-bg" aria-hidden="true"></div>
     <div class="xcta-inner">
       <h2>Train your team this quarter.</h2>
-      <p>Tell us the program and the number of seats. We'll set up your dashboard and send your sign-in link.</p>
+      <p>Tell us which program and how many seats. We’ll set up your team dashboard and send your administrator a sign-in link.</p>
     </div>
     <div class="cluster xcta-inner"><a class="btn xbtn" href="mailto:{{ CONTACT }}?subject=Team%20seats">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a><a class="btn xbtn-ghost" href="#programs">See programs</a></div>
   </div>
