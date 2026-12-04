@@ -33,14 +33,14 @@
 | ☐ | Stripe checkout for individuals; invoices for companies | AI builds, owner connects Stripe |
 | ☐ | **Built-in PECB exam step**: "Take your PECB exam" at the end of the course, wired to whatever PECB allows (vouchers / dashboard / link) | AI, after the PECB call |
 | ☐ | Certificate fields for BICSI CECs and Event ID; content lock for recognised courses | AI (when BICSI goes ahead) |
-| ◐ | **Contract for companies buying seats** (Training Services Agreement + Order Form). **Drafted 2026-12-04**: `PLATFORM/buyer_pack/ENTERPRISE_AGREEMENT_TEMPLATE.md`. Owner + lawyer review, together with the DPA and Terms | AI drafts, owner approves |
+| ◐ | **Contract for companies buying seats** (Training Services Agreement + Order Form). **v2 profit-first, with date-change rights, 2026-12-04**: `PLATFORM/buyer_pack/ENTERPRISE_AGREEMENT_TEMPLATE.md`. Owner + lawyer review, together with the DPA and Terms | AI drafts, owner approves |
 | ◐ | Data processing agreement template and a one-page security summary. **Drafted 2026-12-03** in `PLATFORM/buyer_pack/`. Owner + lawyer approve; [at launch] items must be true before sending | AI drafts, owner approves |
 | ◐ | Backups for the database; keep `CERT_SIGNING_KEY` safe forever. **Backup script done 2026-12-03** (`PLATFORM/tools/backup_db.py`, steps in DEPLOY.md). Owner: schedule it at deploy; store the key in a password manager | Both |
 
 ## D. Business 01: AI Governance (priority #1)
 | ☐ | Item | Who |
 |---|---|---|
-| ☐ | Accept the PECB Zoom (Dec 8–10, 11:30–14:00 ET) | Owner |
+| ◐ | PECB Zoom: **Mon Dec 8**, 11:30–14:00 ET, confirmed to Albert 2026-12-04; waiting for his invite | Owner |
 | ☑ | Call notes and questions for PECB: `01_…/PECB_CALL_NOTES.md` (2026-12-03) | AI (before the call) |
 | ☐ | Decide: hire a trainer from PECB's network, or certify our own | Owner |
 | ☐ | Consider earning the PECB ISO/IEC 42001 Lead Implementer yourself (credibility; first step to trainer) | Owner |
@@ -55,7 +55,7 @@
 ## E. Business 02: AMPP Coatings
 | ☐ | Item | Who |
 |---|---|---|
-| ☐ | AMPP reply (check 2026-12-10) and next steps. **Ticket closed 2026-12-04 with no answer; follow-up drafted in Gmail (not sent).** Owner: send or hold | AI checks, owner decides |
+| ☐ | AMPP reply (check 2026-12-10) and next steps. **Ticket closed 2026-12-04 with no answer; follow-up sent 2026-12-04.** | AI checks, owner decides |
 | ☑ | VERIFY questions: all 7 (not 9) confirmed against secondary sources; one source corrected (2026-12-03) | AI |
 | ☑ | Grow the bank to 20 questions per module: 160 items (2026-12-03) | AI |
 | ☐ | Demand check: 25 waitlist sign-ups or 3 employer "yes" replies | Both |

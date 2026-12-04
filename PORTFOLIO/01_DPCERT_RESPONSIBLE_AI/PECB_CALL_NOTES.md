@@ -1,7 +1,7 @@
 # PECB call: notes and agenda
 
 **With:** Albert Prelvukaj, Team Leader North America, PECB (noram@pecb.com)
-**When:** Zoom, offered for 11:30–14:00 ET on Dec 8, 9 or 10, 2026 (owner accepts the invite)
+**When:** Zoom, **Monday Dec 8, 2026**, between 11:30 and 14:00 ET (confirmed to Albert 2026-12-04; exact time comes with his invite)
 **Our goal:** confirm that we can run **our own self-paced course on our own platform** with the **PECB ISO/IEC 42001 exam as the built-in final step**, and get the numbers we need to price it.
 **Prepared:** 2026-12-03. Background is in `04_AUTHORIZATION_AND_ACCREDITATION.md` (UPDATE sections) and `21_SOURCE_REGISTER.md` (S33, S33a, S33b).
 
