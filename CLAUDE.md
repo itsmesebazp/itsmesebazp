@@ -46,6 +46,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · Company contract: **profit-first** (pay in advance, minimum order, unused seats expire, pass-through price increases, Additional Work billed, auto-renewal, remedies = access extensions) and **Provider may change dates** with notice. Keeps 12-month access and 14-day cancellation of unused seats.
 - 2026-12-04 · Owner: "do all you can until completion" on the waiting-period list: PECB domain mapping, PECB exam step (pre-built), prospect list + email drafts (not sent), Stripe checkout (not connected), LLC guide, trademark check, manual accessibility checks, coatings waitlist (not live).
 
+- 2026-12-04 · Waiting-period list done by AI (nothing live, nothing sent): PECB mapping (`01_…/PECB_42001_LI_MAPPING.md`; bridge-track options A/B/C **not decided**), exam step pre-built (off), Stripe checkout built (off; **online seat prices not set: owner decides**), coatings waitlist built (off), accessibility keyboard/reflow pass (3 fixes), prospects + drafts (`01_…/PROSPECTS.md`), `LLC_FORMATION_GUIDE.md`, `TRADEMARK_CHECK.md`.
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|

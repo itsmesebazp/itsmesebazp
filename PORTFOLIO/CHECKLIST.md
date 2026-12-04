@@ -6,7 +6,7 @@
 ## A. Business foundation (these unblock almost everything)
 | ☐ | Item | Who | Unblocks |
 |---|---|---|---|
-| ☐ | Form the company (LLC or similar) and get the registration certificate | Owner | PECB reseller agreement, Stripe, contracts |
+| ☐ | Form the company (LLC or similar) and get the registration certificate. **Step-by-step guide ready: `LLC_FORMATION_GUIDE.md`** (home state recommended; EIN free at irs.gov; BOI report no longer needed for US companies) | Owner | PECB reseller agreement, Stripe, contracts |
 | ☐ | Get an EIN (US tax ID) and open a business bank account | Owner | Stripe payouts, invoicing |
 | ☐ | Buy **equalityconsultation.com** (check the trademark first, item B1) | Owner | DPCert application, professional email, site launch |
 | ☐ | Set up a mailbox on the domain (e.g. Google Workspace) | Owner (AI can guide) | DPCert; email deliverability |
@@ -18,10 +18,10 @@
 ## B. Brand and website
 | ☐ | Item | Who |
 |---|---|---|
-| ☐ | B1. Trademark search for "Equality Consultation", and test the name on 2–3 buyers (risk: it may read as diversity/inclusion consulting) | Both |
+| ◐ | B1. Trademark search for "Equality Consultation", and test the name on 2–3 buyers (risk: it may read as diversity/inclusion consulting). **Web screening done 2026-12-04 (`TRADEMARK_CHECK.md`): no exact match; similar names are all DEI consultancies.** Owner: 15-min direct USPTO search (steps in the file), then decide the name | Both |
 | ◐ | Terms of service, privacy policy, refund & cancellation policy pages. **Drafted 2026-12-03** at `/legal/terms`, `/legal/privacy`, `/legal/refunds` (show a Draft banner). Owner confirmed 2026-12-04: 14-day refund (≤ 2 modules), 2-year retention. Still open: legal name and state (after forming the company), lawyer review, then set `LEGAL_FINAL=1` | AI drafts, owner approves |
 | ◐ | Access period and price stated on every course page. **Done 2026-12-03** ("Enrol any time · 12 months access", price, refund link). 12 months confirmed by owner 2026-12-04 | AI |
-| ◐ | Accessibility check (WCAG 2.1 AA). **Automated pass done 2026-12-03: 0 violations** after 1 fix (`PLATFORM/ACCESSIBILITY.md`). Manual keyboard/screen-reader pass still to do before launch | AI |
+| ◐ | Accessibility check (WCAG 2.1 AA). Automated pass 2026-12-03; **browser-driven keyboard, reflow (320 px) and phone-width checks 2026-12-04: pass after 3 fixes** (skip link, quiz focus, sidebar link names). Left for a person: screen-reader pass (~30 min), one real phone (`PLATFORM/ACCESSIBILITY.md`) | AI / owner |
 | ☑ | "Report an error" link on lessons (2026-12-03) | AI |
 
 ## C. Platform and launch
@@ -30,8 +30,8 @@
 | ☐ | Approve hosting: Cloudflare (domain, DNS, main site) and Railway (app); add keys through the secure credential form | Owner |
 | ☐ | Deploy the app and main site (`PLATFORM/DEPLOY.md`); smoke-test | AI, after approval |
 | ☐ | Transactional email provider for login links and invites | Both |
-| ☐ | Stripe checkout for individuals; invoices for companies | AI builds, owner connects Stripe |
-| ☐ | **Built-in PECB exam step**: "Take your PECB exam" at the end of the course, wired to whatever PECB allows (vouchers / dashboard / link) | AI, after the PECB call |
+| ◐ | Stripe checkout for individuals; invoices for companies. **Built and tested 2026-12-04, switched off** (`/<program>/buy`; access only after Stripe's signed webhook; Stripe sends the invoice). Owner: set the online seat price per program, create Stripe after the LLC + bank, add keys on Railway (`PLATFORM/DEPLOY.md` §5) | AI builds, owner connects Stripe |
+| ◐ | **Built-in PECB exam step**: "Take your PECB exam" at the end of the course, wired to whatever PECB allows (vouchers / dashboard / link). **Pre-built and tested 2026-12-04, off** (all three modes; owner console `/owner/exams`; status in the employer report). After the call: set `external_exam` in the AI program's program.json | AI, after the PECB call |
 | ☐ | Certificate fields for BICSI CECs and Event ID; content lock for recognised courses | AI (when BICSI goes ahead) |
 | ◐ | **Contract for companies buying seats** (Training Services Agreement + Order Form). **v2 profit-first, with date-change rights, 2026-12-04**: `PLATFORM/buyer_pack/ENTERPRISE_AGREEMENT_TEMPLATE.md`. Owner + lawyer review, together with the DPA and Terms | AI drafts, owner approves |
 | ◐ | Data processing agreement template and a one-page security summary. **Drafted 2026-12-03** in `PLATFORM/buyer_pack/`. Owner + lawyer approve; [at launch] items must be true before sending | AI drafts, owner approves |
@@ -48,7 +48,7 @@
 | ☑ | IAPP AIGP is **not** accredited (only CIPM, CIPP/E, CIPP/US, CIPT are), checked on iapp.org 2026-12-03 | AI |
 | ☐ | Pitch deck, lightly tailored per industry. **On hold by owner decision: build only after a prospect replies positively** | AI |
 | ☐ | Confirm: should the curriculum also be tailored per sector? | Owner |
-| ☐ | **Demand check:** 10–20 conversations with compliance/privacy leads; first pilot company | Both (owner approves each outreach batch) |
+| ☐ | **Demand check:** 10–20 conversations with compliance/privacy leads; first pilot company. **14 accounts + 2 email drafts ready (not sent): `01_…/PROSPECTS.md`**. Blocked on postal address and own-domain mailbox | Both (owner approves each outreach batch) |
 | ◐ | Re-confirm primary sources (2026-12-04): NYC, Texas, **Colorado (signed act: effective 1 Jan 2027; enforcement on hold by federal court order, X.AI LLC v. Weiser)** and **EU AI Act dates (Commission pages)** are VERIFIED-PRIMARY. ISO/IEC 42005/42006 published 2025 (secondary from iso.org listing). Before launch: check the X.AI v. Weiser case status | AI |
 | ☐ | Expert review before charging corporate customers at scale (currently waived) | Owner decides |
 
@@ -58,7 +58,7 @@
 | ☐ | AMPP reply (check 2026-12-10) and next steps. **Ticket closed 2026-12-04 with no answer; follow-up sent 2026-12-04.** | AI checks, owner decides |
 | ☑ | VERIFY questions: all 7 (not 9) confirmed against secondary sources; one source corrected (2026-12-03) | AI |
 | ☑ | Grow the bank to 20 questions per module: 160 items (2026-12-03) | AI |
-| ☐ | Demand check: 25 waitlist sign-ups or 3 employer "yes" replies | Both |
+| ☐ | Demand check: 25 waitlist sign-ups or 3 employer "yes" replies. **Waitlist form built 2026-12-04, off** (`WAITLIST_ON=1`; consent + leave link; CSV at `/owner/waitlist.csv`) | Both |
 | ☐ | Expert review (senior AMPP inspector) before scaling (waived for pilot) | Owner decides |
 
 ## F. Business 03: BICSI
