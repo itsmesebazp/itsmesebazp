@@ -4,7 +4,7 @@
 {% block main %}
 <div class="topbar">
   <div class="stack" style="--gap:4px"><div class="eyebrow">{{ co.name }} · team dashboard</div><h1 style="font-size:clamp(26px,3vw,34px)">{{ P.title }}</h1></div>
-  <div class="cluster" style="--gap:8px"><a class="btn secondary sm" href="/admin/report.csv?program={{ P.slug }}">{{ icon('download') }} Completion report (CSV)</a></div>
+  <div class="cluster" style="--gap:8px"><a class="btn secondary sm" href="/admin/report?program={{ P.slug }}">{{ icon('award') }} Completion report</a><a class="btn secondary sm" href="/admin/report.csv?program={{ P.slug }}">{{ icon('download') }} CSV</a></div>
 </div>
 {% if not email_on %}<div class="notice" style="margin-bottom:18px">{{ icon('info') }}<span>Automatic emails are not switched on yet. Use <b>Copy link</b> and send each person their link yourself.</span></div>{% endif %}
 {% if flash %}<div class="notice info" style="margin-bottom:18px">{{ icon('check') }}<span>{{ flash }}</span></div>{% endif %}
@@ -12,7 +12,7 @@
   <div class="card stat"><div class="k">Seats used</div><div class="v">{{ used }}<span class="muted" style="font-size:18px">/{{ seats }}</span></div><div class="bar" style="margin-top:10px"><i style="--v:{{ (used / seats * 100) if seats else 0 }}%"></i></div></div>
   <div class="card stat"><div class="k">Signed in</div><div class="v">{{ k.signed_in }}</div><div class="s">of {{ used }} invited</div></div>
   <div class="card stat"><div class="k">In progress</div><div class="v">{{ k.in_progress }}</div><div class="s">At least one module passed</div></div>
-  <div class="card stat"><div class="k">Certified</div><div class="v">{{ k.certified }}</div><div class="s">{{ k.cert_rate }}% of team</div></div>
+  <div class="card stat"><div class="k">Completed</div><div class="v">{{ k.certified }}</div><div class="s">{{ k.cert_rate }}% of team · certificate issued</div></div>
   <div class="card stat"><div class="k">Avg final score</div><div class="v">{{ k.avg_final }}</div><div class="s">Passing attempts</div></div>
 </div>
 
@@ -31,7 +31,7 @@
           <tr class="learner-row">
             <td><div class="person"><span class="avatar">{{ r.name|initials }}</span><div><b>{{ r.name }}</b><span>{{ r.email }}</span></div></div></td>
             <td class="prog-cell"><span class="mono" style="font-size:12.5px">{{ r.passed }}/{{ P.n_modules }} modules{% if r.final %} · final {{ r.final }}%{% endif %}</span><div class="bar"><i style="--v:{{ r.passed / P.n_modules * 100 }}%"></i></div></td>
-            <td>{% if r.cert %}<span class="pill good">Certified {{ r.cert_date }}</span>{% elif r.passed %}<span class="pill accent">In progress</span>{% elif r.signed_in %}<span class="pill">Signed in</span>{% else %}<span class="pill warn">Invited</span>{% endif %}</td>
+            <td>{% if r.cert %}<span class="pill good">Completed {{ r.cert_date }}</span>{% elif r.passed %}<span class="pill accent">In progress</span>{% elif r.signed_in %}<span class="pill">Signed in</span>{% else %}<span class="pill warn">Invited</span>{% endif %}</td>
             <td><div class="cluster" style="--gap:4px;flex-wrap:nowrap">
               <button class="btn ghost sm" type="button" data-copy="{{ r.link }}" data-copied="Sign-in link for {{ r.name }} copied" title="Copy sign-in link">{{ icon('copy') }}<span class="sr-only">Copy link for {{ r.name }}</span></button>
               {% if email_on %}<form method="post" action="/admin/learners/{{ r.id }}/invite"><input type="hidden" name="program" value="{{ P.slug }}"><button class="btn ghost sm" title="{% if r.invite %}Last emailed {{ r.invite.at[:10] }} ({{ r.invite.status }}){% else %}Send invite email{% endif %}">{{ icon('mail') }}<span class="sr-only">Resend invite to {{ r.name }}</span></button></form>{% endif %}

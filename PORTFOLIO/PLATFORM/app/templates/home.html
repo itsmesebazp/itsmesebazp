@@ -28,7 +28,7 @@
         <div class="xv-kv"><span>Course</span><b>{{ hero_P.title }}</b></div>
       </div>
       <div class="xv-card xv-team">
-        <div class="xv-team-head"><b>Your team</b><span class="pill good">3 of 5 certified</span></div>
+        <div class="xv-team-head"><b>Your team</b><span class="pill good">3 of 5 completed</span></div>
         {% for n, v, done in [("Ada L.", 100, True), ("Sam K.", 100, True), ("Priya R.", 100, True), ("Tom W.", 62, False), ("Lea M.", 25, False)] %}
         <div class="xv-member"><span class="avatar">{{ n|initials }}</span><span class="nm">{{ n }}</span><div class="bar"><i style="--v:{{ v }}%"></i></div>{% if done %}<span class="ok">{{ icon('check') }}</span>{% else %}<span class="pct mono">{{ v }}%</span>{% endif %}</div>
         {% endfor %}
@@ -88,7 +88,7 @@
   <div class="container xsplit">
     <div class="stack" style="--gap:14px">
       <div class="eyebrow">How it works for teams</div>
-      <h2>From purchase to certified team, with nobody to schedule.</h2>
+      <h2>From purchase to a trained team, with nobody to schedule.</h2>
       <p class="muted" style="font-size:17px">Everything runs online. Your admin adds people, they learn at their own pace, and you get a record you can hand to an auditor.</p>
       <ol class="xsteps">
         <li><b>Buy seats</b><span>Choose one or more programs and how many seats. You get a team dashboard the same day we set you up.</span></li>
@@ -103,12 +103,12 @@
         <div class="xmock-kpis">
           <div><span>Seats used</span><b>18<small>/20</small></b></div>
           <div><span>Signed in</span><b>17</b></div>
-          <div><span>Certified</span><b>11</b></div>
+          <div><span>Completed</span><b>11</b></div>
           <div><span>Avg final</span><b>86%</b></div>
         </div>
         <div class="xmock-rows">
-          {% for n, mods, st in [("Ada Lovelace", 8, "Certified"), ("Grace Hopper", 8, "Certified"), ("Alan Turing", 6, "In progress"), ("Katherine Johnson", 3, "In progress"), ("Claude Shannon", 0, "Invited")] %}
-          <div class="xmock-row"><span class="avatar">{{ n|initials }}</span><b>{{ n }}</b><div class="bar"><i style="--v:{{ mods / 8 * 100 }}%"></i></div><span class="pill {{ 'good' if st == 'Certified' else 'accent' if st == 'In progress' else 'warn' }}">{{ st }}</span></div>
+          {% for n, mods, st in [("Ada Lovelace", 8, "Completed"), ("Grace Hopper", 8, "Completed"), ("Alan Turing", 6, "In progress"), ("Katherine Johnson", 3, "In progress"), ("Claude Shannon", 0, "Invited")] %}
+          <div class="xmock-row"><span class="avatar">{{ n|initials }}</span><b>{{ n }}</b><div class="bar"><i style="--v:{{ mods / 8 * 100 }}%"></i></div><span class="pill {{ 'good' if st == 'Completed' else 'accent' if st == 'In progress' else 'warn' }}">{{ st }}</span></div>
           {% endfor %}
         </div>
         <div class="xmock-foot"><span class="btn secondary sm">{{ icon('download') }} Completion report (CSV)</span><span class="mono muted" style="font-size:12px">Example data</span></div>

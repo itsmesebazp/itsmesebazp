@@ -27,7 +27,7 @@
     <div class="side-section">
       <div class="side-label">Programs</div>
       {% for cp in progs %}<a class="item" href="/admin?program={{ cp.program }}"{% if cp.program == P.slug %} aria-current="page"{% endif %}><span class="status-dot">{{ icon('users') }}</span><span class="t">{{ cp.P.short }}</span><span class="r mono muted" style="font-size:11.5px">{{ cp.seats }}</span></a>{% endfor %}
-      <a class="item" href="/admin/report.csv"><span class="status-dot">{{ icon('download') }}</span><span class="t">Completion report</span><span class="r"></span></a>
+      <a class="item" href="/admin/report"><span class="status-dot">{{ icon('download') }}</span><span class="t">Completion report</span><span class="r"></span></a>
       <a class="item side-hide-sm" href="/verify"><span class="status-dot">{{ icon('shield') }}</span><span class="t">Verify a certificate</span><span class="r"></span></a>
     </div>
     {% endif %}

@@ -691,6 +691,232 @@ def admin_resend(request: Request, bg: BackgroundTasks, lid: int, program: str =
     return _admin_back(P, resent=1)
 
 
+def report_rows(con, co, P):
+    """One dict per enrolled learner: the data behind the CSV and the printable completion report."""
+    rows = []
+    for r in con.execute("SELECT l.* FROM learners l JOIN enrollments e ON e.learner_id=l.id "
+                         "WHERE l.company_id=? AND e.program=? ORDER BY l.name", (co["id"], P.slug)):
+        passed, fin, cert = learner_status(con, r["id"], P.slug)
+        issued = cert["issued_at"][:10] if cert else ""
+        ex = exam_status(con, r["id"], P.slug)
+        rows.append(dict(name=r["name"], email=r["email"], signed_in=bool(r["first_login_at"]),
+                         modules_passed=len(passed), final_passed=bool(fin),
+                         final_score=round(fin["score"] * 100) if fin else None,
+                         cert_id=cert["cert_id"] if cert else "", issued=issued,
+                         refresh_due=f"{int(issued[:4]) + 1}{issued[4:]}" if issued else "",
+                         exam=EXAM_STATUSES.get(ex["status"], "") if ex else ""))
+    return rows
+
+
+@app.get("/admin/report.csv")
+def admin_report(request: Request, program: str = ""):
+    co = need(request, "admin")
+    con = db()
+    progs, _, _ = admin_program(con, co, program)
+    selected = [cp["P"] for cp in progs if not program or cp["program"] == program]
+    out = io.StringIO()
+    w = csv.writer(out)
+    w.writerow(["program", "name", "email", "modules_passed", "modules_total", "final_passed", "final_score",
+                "certificate_id", "certificate_issued", "course_version", "refresh_due", "external_exam"])
+    for P in selected:
+        for r in report_rows(con, co, P):
+            w.writerow([P.title, r["name"], r["email"], r["modules_passed"], P.n_modules, r["final_passed"],
+                        "" if r["final_score"] is None else r["final_score"], r["cert_id"], r["issued"],
+                        P.version, r["refresh_due"], r["exam"]])
+    return Response(out.getvalue(), media_type="text/csv",
+                    headers={"Content-Disposition": f'attachment; filename="completion-report-{date.today()}.csv"'})
+
+
+def completion_report_ctx(con, co, cp, P) -> dict:
+    """Everything the printable completion report shows for one company and program."""
+    rows = report_rows(con, co, P)
+    done = [r for r in rows if r["cert_id"]]
+    scores = [r["final_score"] for r in rows if r["final_score"] is not None]
+    k = dict(enrolled=len(rows), seats=cp["seats"], signed_in=sum(r["signed_in"] for r in rows), completed=len(done),
+             in_progress=sum(1 for r in rows if r["modules_passed"] and not r["cert_id"]),
+             not_started=sum(1 for r in rows if not r["modules_passed"] and not r["cert_id"]),
+             rate=round(len(done) / len(rows) * 100) if rows else 0,
+             avg_final=round(sum(scores) / len(scores)) if scores else None)
+    return dict(co=co, P=P, rows=rows, k=k, generated=date.today().isoformat(), verify_base=f"{base_url()}/verify",
+                bank_size=len(P.bank))
+
+
+@app.get("/admin/report", response_class=HTMLResponse)
+def admin_report_page(request: Request, program: str = ""):
+    """Printable completion report (save as PDF from the browser) that a company can file as training evidence."""
+    co = need(request, "admin")
+    con = db()
+    _, cp, P = admin_program(con, co, program)
+    return render(request, "report.html", **completion_report_ctx(con, co, cp, P))
+
+
+# ------------------------------------------------------------------ learner status
+def learner_status(con, lid, slug):
+    passed = {r["module"] for r in con.execute(
+        "SELECT module FROM module_results WHERE learner_id=? AND program=? AND passed=1", (lid, slug))}
+    fin = con.execute("SELECT score FROM final_attempts WHERE learner_id=? AND program=? AND passed=1 "
+                      "ORDER BY score DESC LIMIT 1", (lid, slug)).fetchone()
+    cert = con.execute("SELECT cert_id, issued_at FROM certificates WHERE learner_id=? AND program=? "
+                       "AND revoked_at IS NULL", (lid, slug)).fetchone()
+    return passed, fin, cert
+
+
+def enrolled(con, lid):
+    return [PROGRAMS[r["program"]] for r in con.execute(
+        "SELECT program FROM enrollments WHERE learner_id=? ORDER BY created_at", (lid,)) if r["program"] in PROGRAMS]
+
+
+def learner_ctx(con, lr, P: programs.Program, current_key):
+    """Sidebar and progress data shared by every learner page."""
+    best = {r["module"]: r["best"] for r in con.execute(
+        "SELECT module, MAX(score) best FROM module_results WHERE learner_id=? AND program=? GROUP BY module",
+        (lr["id"], P.slug))}
+    passed, fin, cert = learner_status(con, lr["id"], P.slug)
+    nav = [dict(m, passed=m["n"] in passed, best=best.get(m["n"])) for m in P.modules]
+    return dict(role="learner", P=P, current=current_key, nav_modules=nav, final_passed=bool(fin),
+                home_href=P.base, user_name=lr["name"], user_sub="Learner", passed=passed, fin=fin, cert=cert,
+                best=best, other_programs=[q for q in enrolled(con, lr["id"]) if q.slug != P.slug])
+
+
+def need_enrolled(request: Request, slug: str):
+    lr = need(request, "learner")
+    P = prog(slug)
+    if not db().execute("SELECT 1 FROM enrollments WHERE learner_id=? AND program=?", (lr["id"], slug)).fetchone():
+        raise HTTPException(403, "You're not enrolled in this program. Ask your company admin for a seat.")
+    return lr, P
+
+
+# ------------------------------------------------------------------ company admin
+def admin_program(con, co, slug):
+    progs = company_programs(con, co["id"])
+    if not progs:
+        raise HTTPException(403, "Your company has no programs yet. Contact us to buy seats.")
+    cp = next((x for x in progs if x["program"] == slug), progs[0])
+    return progs, cp, cp["P"]
+
+
+@app.get("/admin", response_class=HTMLResponse)
+def admin(request: Request, program: str = "", added: int | None = None, skipped: int | None = None,
+          resent: int | None = None):
+    co = need(request, "admin")
+    con = db()
+    progs, cp, P = admin_program(con, co, program)
+    rows, finals = [], []
+    for r in con.execute("SELECT l.* FROM learners l JOIN enrollments e ON e.learner_id=l.id "
+                         "WHERE l.company_id=? AND e.program=? ORDER BY l.name", (co["id"], P.slug)).fetchall():
+        passed, fin, cert = learner_status(con, r["id"], P.slug)
+        if fin:
+            finals.append(fin["score"])
+        inv = con.execute("SELECT at, status FROM outbox WHERE ref=? AND kind='invite' ORDER BY id DESC LIMIT 1",
+                          (f"learner:{r['id']}:{P.slug}",)).fetchone()
+        rows.append(dict(id=r["id"], invite=dict(inv) if inv else None, name=r["name"], email=r["email"],
+                         passed=len(passed), signed_in=bool(r["first_login_at"]),
+                         final=round(fin["score"] * 100) if fin else None, cert=bool(cert),
+                         cert_date=date.fromisoformat(cert["issued_at"][:10]).strftime("%-d %b %Y") if cert else "",
+                         link=f"{base_url()}/login/{r['token']}"))
+    used = len(rows)
+    certified = sum(r["cert"] for r in rows)
+    k = dict(signed_in=sum(r["signed_in"] for r in rows), in_progress=sum(1 for r in rows if r["passed"] and not r["cert"]),
+             certified=certified, cert_rate=round(certified / used * 100) if used else 0,
+             avg_final=f"{round(sum(finals) / len(finals) * 100)}%" if finals else "–")
+    flash = None
+    if added is not None:
+        flash = f"Added {added} learner{'s' if added != 1 else ''} to {P.title}."
+        if added and mailer.enabled():
+            flash += " Each one has been emailed their sign-in link."
+        if skipped:
+            flash += f" Skipped {skipped} line{'s' if skipped != 1 else ''} (already enrolled, invalid, or no seats left)."
+    if resent:
+        flash = "Invite sent again." if mailer.enabled() else "Email sending is off, so nothing was sent. Copy the link instead."
+    return render(request, "admin.html", role="admin", email_on=mailer.enabled(), co=co, seats=cp["seats"], P=P,
+                  progs=progs, rows=rows, used=used, k=k, flash=flash, user_name=co["name"],
+                  user_sub="Company admin", home_href="/admin")
+
+
+EMAIL_RE = re.compile(r"^[^@\s,<>]+@[^@\s,<>]+\.[^@\s,<>]+$")
+
+
+def _enroll(con, co, name, email, P):
+    """Add a learner to the company if new, then enrol them in P. Returns the learner row, or None if the
+    input is invalid or they are already enrolled."""
+    email = email.strip().lower()
+    name = name.strip()
+    if not name or not EMAIL_RE.match(email):
+        return None
+    row = con.execute("SELECT * FROM learners WHERE company_id=? AND email=?", (co["id"], email)).fetchone()
+    if not row:
+        cur = con.execute("INSERT INTO learners(company_id, email, name, token, created_at) VALUES (?,?,?,?,?)",
+                          (co["id"], email, name, secrets.token_urlsafe(32), now()))
+        row = con.execute("SELECT * FROM learners WHERE id=?", (cur.lastrowid,)).fetchone()
+    try:
+        con.execute("INSERT INTO enrollments VALUES (?,?,?)", (row["id"], P.slug, now()))
+    except sqlite3.IntegrityError:
+        return None
+    audit(con, f"admin:{co['id']}", "enroll", f"{email} {P.slug}")
+    return row
+
+
+def _admin_back(P, **q):
+    return RedirectResponse(f"/admin?{urlencode(dict(program=P.slug, **q))}", status_code=303)
+
+
+@app.post("/admin/learners")
+def admin_add(request: Request, bg: BackgroundTasks, name: str = Form(...), email: str = Form(...),
+              program: str = Form("")):
+    co = need(request, "admin")
+    con = db()
+    _, cp, P = admin_program(con, co, program)
+    if seats_used(con, co["id"], P.slug) >= cp["seats"]:
+        raise HTTPException(400, f"All {P.title} seats are used.")
+    if not EMAIL_RE.match(email.strip()):
+        raise HTTPException(400, "That email address doesn't look right.")
+    row = _enroll(con, co, name, email, P)
+    if not row:
+        raise HTTPException(400, f"That person is already enrolled in {P.title}.")
+    con.commit()
+    invite_learner(bg, row, co["name"], P)
+    return _admin_back(P, added=1)
+
+
+@app.post("/admin/learners/bulk")
+def admin_add_bulk(request: Request, bg: BackgroundTasks, lines: str = Form(...), program: str = Form("")):
+    co = need(request, "admin")
+    con = db()
+    _, cp, P = admin_program(con, co, program)
+    used = seats_used(con, co["id"], P.slug)
+    added = skipped = 0
+    new_rows = []
+    for line in lines.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        m = re.match(r"^(.*?)[\s,;\t]*<?([^\s,;<>]+@[^\s,;<>]+)>?$", line)
+        row = None if not m or used >= cp["seats"] else _enroll(con, co, m.group(1).strip(" ,;\t\"'"), m.group(2), P)
+        if not row:
+            skipped += 1
+            continue
+        new_rows.append(row)
+        added += 1
+        used += 1
+    con.commit()
+    for row in new_rows:
+        invite_learner(bg, row, co["name"], P)
+    return _admin_back(P, added=added, skipped=skipped)
+
+
+@app.post("/admin/learners/{lid}/invite")
+def admin_resend(request: Request, bg: BackgroundTasks, lid: int, program: str = Form("")):
+    co = need(request, "admin")
+    con = db()
+    _, _, P = admin_program(con, co, program)
+    row = con.execute("SELECT l.* FROM learners l JOIN enrollments e ON e.learner_id=l.id "
+                      "WHERE l.id=? AND l.company_id=? AND e.program=?", (lid, co["id"], P.slug)).fetchone()
+    if not row:
+        raise HTTPException(404, "No such learner.")
+    invite_learner(bg, row, co["name"], P)
+    return _admin_back(P, resent=1)
+
+
 @app.get("/admin/report.csv")
 def admin_report(request: Request, program: str = ""):
     co = need(request, "admin")

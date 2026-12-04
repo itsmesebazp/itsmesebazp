@@ -25,10 +25,10 @@
   {% endif %}
   <div class="grid-2" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start">
     <div class="card table-card"><div class="tablewrap"><table class="data">
-      <thead><tr><th>Company</th><th>Programs · seats used · certified</th><th>Admin link</th></tr></thead>
+      <thead><tr><th>Company</th><th>Programs · seats used · completed</th><th>Admin link</th></tr></thead>
       <tbody>{% for c in companies %}<tr>
         <td><b>{{ c.name }}</b><div class="muted" style="font-size:13px">{{ c.admin_email }} · {{ c.created_at[:10] }}</div></td>
-        <td><div class="stack" style="--gap:6px">{% for cp in c.progs %}<div class="mono" style="font-size:12.5px"><b>{{ cp.P.code }}</b> {{ cp.used }}/{{ cp.seats }} · {{ cp.certified }} certified</div>{% endfor %}
+        <td><div class="stack" style="--gap:6px">{% for cp in c.progs %}<div class="mono" style="font-size:12.5px"><b>{{ cp.P.code }}</b> {{ cp.used }}/{{ cp.seats }} · {{ cp.certified }} completed</div>{% endfor %}
           <form method="post" action="/owner/companies/{{ c.id }}/programs" class="cluster" style="--gap:6px;flex-wrap:nowrap">
             <label class="sr-only" for="p{{ c.id }}">Program</label>
             <select class="input" id="p{{ c.id }}" name="program" style="padding:6px 8px;font-size:13px">{% for q in programs %}<option value="{{ q.slug }}">{{ q.code }}</option>{% endfor %}</select>

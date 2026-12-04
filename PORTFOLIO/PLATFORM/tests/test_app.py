@@ -7,6 +7,7 @@ import tempfile
 import unittest
 from dataclasses import replace
 from pathlib import Path
+from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -92,7 +93,12 @@ class Platform(unittest.TestCase):
         self.assertIn("Equality Consultation", v)
         self.assertIn("No certificate found", TestClient(main.app).get("/verify/EC-AIG-2026-NOPE00").text)
         self.assertIn(cert_id, admin.get("/admin/report.csv").text)
-        self.assertIn("Certified", admin.get("/admin").text)
+        self.assertIn("Completed", admin.get("/admin").text)
+        report = admin.get(f"/admin/report?program={AIG.slug}").text
+        self.assertIn(cert_id, report)
+        self.assertIn("Ada Example", report)
+        self.assertNotRegex(report.lower(), r"\bcertified\b")  # claims rule: completion, never "certified"
+        self.assertIn(TestClient(main.app).get("/admin/report").status_code, (401, 403))  # admins only
         self.assertEqual(lr.get(f"{DEMO.base}").status_code, 403)  # not enrolled in the other program
 
     def test_two_programs(self):
@@ -347,3 +353,22 @@ class Checkout(unittest.TestCase):
         self.assertEqual(c.get(leave.replace("s=", "s=0")).status_code, 400)
         self.assertEqual(c.get(leave).status_code, 200)
         self.assertNotIn("wa@list.co", owner.get("/owner/waitlist.csv").text)
+
+
+class ReviewSeat(unittest.TestCase):
+    def test_create_sends_no_email_and_signs_in(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import demo_seat
+        con = main.db()
+        before = con.execute("SELECT COUNT(*) FROM outbox").fetchone()[0]
+        r = demo_seat.create(SimpleNamespace(company="Prospect Co", admin_email="it@prospect.example",
+                                             learner=["Pat Prospect <pat@prospect.example>"],
+                                             program="ai-governance", seats=1))
+        self.assertEqual(r["company"], "Prospect Co (review)")
+        self.assertEqual(main.db().execute("SELECT COUNT(*) FROM outbox").fetchone()[0], before)
+        lr = TestClient(main.app)
+        lr.get(r["learners"][0]["link"].split(main.base_url())[1])
+        self.assertIn(AIG.title, lr.get("/learn", follow_redirects=True).text)
+        with self.assertRaises(SystemExit):  # same company twice
+            demo_seat.create(SimpleNamespace(company="Prospect Co", admin_email="x@prospect.example", learner=None,
+                                             program="ai-governance", seats=1))
