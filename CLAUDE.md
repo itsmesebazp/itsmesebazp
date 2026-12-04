@@ -56,12 +56,13 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 | Thread | Status | Next action |
 |---|---|---|
 | **PECB**: Albert Prelvukaj, noram@pecb.com, Team Leader North America | 10 follow-up questions sent 2026-12-03. Dec 8 (11:30–14:00 ET) proposed 2026-12-04; **no confirmation yet; follow-up sent 2026-12-04 (also offered Dec 9/10)** | Owner joins the call. Call notes ready: `01_…/PECB_CALL_NOTES.md`. **Key question:** can partners use their own course material with the PECB exam, and can we register or deep-link learners from our platform? PECB is closed Dec 25 – Jan 10 |
-| **DPCert**: cert@dpcert.org | Replied 2026-12-03: application must come from an own-domain email; instructors must hold each credential they teach; USD 1,000/yr incl. 20 vouchers. **Unaccredited** | Blocked on domain + mailbox. Signature links pmcert.org: verify before paying |
-| **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03. Ticket closed 2026-12-04 with no answer. **Follow-up sent 2026-12-04** | Scheduled check 2026-12-10. Record answers in `02_…/04_` and `21_` |
+| **DPCert**: cert@dpcert.org | Replied 2026-12-03: application must come from an own-domain email; instructors must hold each credential they teach; USD 1,000/yr incl. 20 vouchers. **Unaccredited** | Blocked on domain + mailbox. Thank-you reply **drafted in Gmail 2026-12-04 (not sent; owner decides)**. Signature links pmcert.org: verify before paying |
+| **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03. Ticket closed 2026-12-04 with no answer. **Follow-up sent 2026-12-04** | Scheduled check 2026-12-10. Record answers in `02_…/04_` and `21_`. Also scheduled: PECB-invite check Dec 8 morning; X.AI v. Weiser docket check Dec 17 |
 | **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions **sent 2026-12-04** (owner lifted hold) | Record the fee schedule and answers in `03_…/04_` and `21_` when they reply |
 | **IAPP AIGP** | Not contacted. **AIGP is not ANAB-accredited** (iapp.org checked 2026-12-03; only CIPM, CIPP/E, CIPP/US, CIPT are) | Never call AIGP "accredited" |
 
 ## Where things are written
 - Each business: 22 files `01_…`–`22_…`. Owner decisions sit in `01_BUSINESS_OVERVIEW.md` §0. Partner and authority facts are in `04_AUTHORIZATION_AND_ACCREDITATION.md` and `21_SOURCE_REGISTER.md`. Gates are in `19_LAUNCH_CHECKLIST.md`.
 - Everything still to do, across all businesses: `PORTFOLIO/CHECKLIST.md`.
+- **What needs the owner, in one page:** `PORTFOLIO/OWNER_DECISIONS.md` (keep it current). Domain/mailbox guide: `PORTFOLIO/DOMAIN_AND_EMAIL_SETUP.md`.
 - Legal page drafts: `PLATFORM/app/templates/legal/` (Draft banner until `LEGAL_FINAL=1`; [bracketed] values await the owner). Buyer pack (contract + order form, DPA, security summary): `PLATFORM/buyer_pack/`. Sales tax: `PORTFOLIO/SALES_TAX_NOTE.md`. Accessibility: `PLATFORM/ACCESSIBILITY.md`. Backups: `PLATFORM/tools/backup_db.py`.
