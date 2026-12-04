@@ -4,6 +4,7 @@
 
 ## 1. Target-account definition (beachhead)
 > **Owner, 2026-12-04:** the goal also includes **large companies buying many seats**. Targets are mid-market (below) **and** large enterprises (2,000+ employees) with the same evidence signals. Enterprise deals are slower (procurement, security review) but larger.
+> **Update (owner, same day): mid-market first; large-company scale later**, after first revenue.
 
 Mid-market (100–1,999 employees) companies with **evidence** of: AI in a consequential decision (hiring, lending, insurance, housing) **or** EU sales **or** an AI-governance or privacy-AI job posting **or** ISO/IEC 42001 pursuit. Scoring: `tools/lead_scoring.py` (HOT ≥ 60 *and* a need signal; WARM ≥ 30; else COLD).
 
