@@ -29,7 +29,7 @@
 | Level | Product | Audience | Why it exists | Hours |
 |---|---|---|---|---|
 | 1 Fundamentals | **P2 AI Literacy for Teams** | All staff using AI; role tracks: General, People Managers, HR/Recruiting, Engineering/Product, Customer-facing | Supports AI Act Art. 4 literacy measures [S11]; safe-use behaviours | 1.5 |
-| 2 Applied | **P1 AI Governance Practitioner** | Privacy, compliance, legal, risk staff running the programme | Builds the programme: inventory → classify → assess → control → monitor | 14 + 3 live |
+| 2 Applied | **P1 AI Governance Practitioner** | Privacy, compliance, legal, risk staff running the programme | Builds the programme: inventory → classify → assess → control → monitor | About 8 (as built, self-paced; no live sessions) |
 | 3 Professional | **P3 AIGP Exam Readiness** | Individuals sitting IAPP AIGP | Exam-domain coverage, practice and diagnostics (independent, not IAPP-affiliated) | 20–30 self-study |
 | 4 Specialist | **P4 ISO/IEC 42001 Lead Implementer (PECB)** | AIMS implementers | Recognised personnel certification via PECB | 5 days (PECB format) |
 

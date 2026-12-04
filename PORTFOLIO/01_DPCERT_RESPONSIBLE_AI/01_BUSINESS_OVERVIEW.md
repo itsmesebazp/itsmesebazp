@@ -40,7 +40,7 @@ The package is therefore built as a **DPCert-independent business** that can add
 
 | Product line | Credential issued | Authority needed | Phase |
 |---|---|---|---|
-| **P1. AI Governance Practitioner** (Level 2, about 14 h self-paced + 2 live clinics) | Company-issued **Certificate of Completion** (not a professional certification) | None. Lawful to issue now. | Launch |
+| **P1. AI Governance Practitioner** (Level 2, built: about 8 h self-paced, no live sessions) | Company-issued **Certificate of Completion** (not a professional certification) | None. Lawful to issue now. | Launch |
 | **P2. AI Literacy for Teams** (Level 1, 90 min, role-based tracks) | Company Certificate of Completion plus an employer-facing **AI literacy records report** that supports EU AI Act Art. 4 measures [S11] | None | Launch |
 | **P3. AIGP Exam Readiness** (Level 3, practice bank + study plan) | Completion only. **IAPP awards AIGP**; we are an independent prep provider and say "not affiliated with IAPP". | None, but trademark care [S53] | Launch +3 mo |
 | **P4. ISO/IEC 42001 Lead Implementer / Lead Auditor** | **PECB awards** the certification; we deliver as a PECB partner | PECB partnership + PECB-certified trainer [S33] | +6–9 mo |
