@@ -53,6 +53,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · Owner: **send BICSI** fee-schedule email (hold lifted; sent). **Follow-up to Albert** (PECB) sent asking him to confirm Dec 8 (or Dec 9/10) and send the Zoom invite.
 
 - 2026-12-04 · Owner: **hold business 03 (BICSI) course building until AI Governance (01) makes its first sale.** C1 + C2 remain the suggested pilot (candidates, not chosen). #04 ASTM also waits.
+- 2026-12-04 · Owner asked for an **example pitch deck** (before any prospect reply). Built as a sample tailored to HR tech (11 slides): artifact https://claude.ai/artifact/8ttvHoTUcfNtQXWBgzngC3, source in `01_…/sales/sample_pitch_deck/`. Not sent to anyone; placeholders for company, course name and contact.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
