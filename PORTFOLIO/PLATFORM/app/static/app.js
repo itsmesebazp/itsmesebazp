@@ -94,6 +94,12 @@
       next.hidden = last; submit.hidden = !last;
       const a = cards.filter(answered).length;
       count.textContent = `${a} of ${cards.length} answered`;
+      // keyboard and screen-reader users: if focus was left inside a question that is now hidden
+      // (or on the Next button that just disappeared), move it into the question now shown
+      const f = document.activeElement;
+      if (f && f !== document.body && form.contains(f) && f.offsetParent === null) {
+        (cards[i].querySelector('input:checked') || cards[i].querySelector('input'))?.focus({ preventScroll: true });
+      }
     };
     form.addEventListener('change', () => { dirty = true; show(i); });
     prev.addEventListener('click', () => show(i - 1));
