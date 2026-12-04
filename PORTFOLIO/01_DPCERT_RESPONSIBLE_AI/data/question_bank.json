@@ -768,7 +768,7 @@
         "source_register": "S19"
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-03",
+      "last_reviewed": "2026-12-04",
       "version": "1.1",
       "sme_approved": false
     },
@@ -3818,7 +3818,7 @@
       "difficulty": 2,
       "objective": "LO3.5",
       "type": "single",
-      "stem": "Colorado's 2024 AI Act was repealed and re-enacted in 2026, and the Attorney General is still writing rules. What is the right approach when triaging a system today?",
+      "stem": "Colorado's 2024 AI Act was repealed and re-enacted in 2026, its implementing rules only arrived late in 2026, and enforcement is on hold pending a court case. What is the right approach when triaging a system today?",
       "options": {
         "A": "Ignore Colorado until the law settles",
         "B": "Ask whether the system makes or substantially influences a consequential decision, then check the current statutory text for the specific duties",
@@ -3840,8 +3840,8 @@
         "source_register": ""
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-03",
-      "version": "1.2",
+      "last_reviewed": "2026-12-04",
+      "version": "1.3",
       "sme_approved": false
     },
     {

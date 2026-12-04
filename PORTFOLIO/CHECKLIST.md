@@ -49,7 +49,7 @@
 | ☐ | Pitch deck, lightly tailored per industry. **On hold by owner decision: build only after a prospect replies positively** | AI |
 | ☐ | Confirm: should the curriculum also be tailored per sector? | Owner |
 | ☐ | **Demand check:** 10–20 conversations with compliance/privacy leads; first pilot company. **11 accounts verified and scored (1 HOT: Greenhouse; 10 WARM), 3 parked, 2 email drafts ready (not sent): `01_…/PROSPECTS.md`**. Blocked on postal address and own-domain mailbox | Both (owner approves each outreach batch) |
-| ◐ | Re-confirm primary sources (2026-12-04): NYC, Texas, **Colorado (signed act: effective 1 Jan 2027; enforcement on hold by federal court order, X.AI LLC v. Weiser)** and **EU AI Act dates (Commission pages)** are VERIFIED-PRIMARY. ISO/IEC 42005/42006 published 2025 (secondary from iso.org listing). Before launch: check the X.AI v. Weiser case status | AI |
+| ◐ | Re-confirm primary sources (2026-12-04): NYC, Texas, **Colorado (signed act: effective 1 Jan 2027; enforcement on hold by stipulated stay in X.AI LLC v. Weiser; AG rules adopted 19 Nov 2026; **course fact-check done 2026-12-04, see `01_…/18_` §5; re-check docket ~17 Dec**)** and **EU AI Act dates (Commission pages)** are VERIFIED-PRIMARY. ISO/IEC 42005/42006 published 2025 (secondary from iso.org listing). Before launch: check the X.AI v. Weiser case status | AI |
 | ☐ | Expert review before charging corporate customers at scale (currently waived) | Owner decides |
 
 ## E. Business 02: AMPP Coatings
