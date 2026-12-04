@@ -44,6 +44,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · BICSI fee-schedule email: **hold** (stays a Gmail draft).
 - 2026-12-04 · PECB call: owner chose **Monday Dec 8** (11:30–14:00 ET); acceptance sent to Albert. AMPP follow-up: owner said send (sent).
 - 2026-12-04 · Company contract: **profit-first** (pay in advance, minimum order, unused seats expire, pass-through price increases, Additional Work billed, auto-renewal, remedies = access extensions) and **Provider may change dates** with notice. Keeps 12-month access and 14-day cancellation of unused seats.
+- 2026-12-04 · Owner: "do all you can until completion" on the waiting-period list: PECB domain mapping, PECB exam step (pre-built), prospect list + email drafts (not sent), Stripe checkout (not connected), LLC guide, trademark check, manual accessibility checks, coatings waitlist (not live).
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |

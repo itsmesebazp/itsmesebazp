@@ -78,6 +78,10 @@ CREATE TABLE IF NOT EXISTS certificates(cert_id TEXT PRIMARY KEY, learner_id INT
   payload TEXT NOT NULL, signature TEXT NOT NULL, issued_at TEXT NOT NULL, revoked_at TEXT,
   UNIQUE(learner_id, program));
 CREATE TABLE IF NOT EXISTS audit_log(id INTEGER PRIMARY KEY, at TEXT, actor TEXT, action TEXT, detail TEXT);
+CREATE TABLE IF NOT EXISTS exam_vouchers(id INTEGER PRIMARY KEY, program TEXT NOT NULL, code TEXT NOT NULL UNIQUE,
+  added_at TEXT NOT NULL, learner_id INTEGER, assigned_at TEXT);
+CREATE TABLE IF NOT EXISTS exam_status(learner_id INTEGER NOT NULL, program TEXT NOT NULL, status TEXT NOT NULL,
+  updated_at TEXT NOT NULL, note TEXT, PRIMARY KEY(learner_id, program));
 CREATE TABLE IF NOT EXISTS login_links(token TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_id INTEGER NOT NULL,
   email TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used_at TEXT);
 """ + mailer.OUTBOX_SCHEMA

@@ -86,6 +86,7 @@ class Program:
     cert_line: str = ""
     cert_statement: str = ""
     access_period: str = "12 months"
+    external_exam: dict = field(default_factory=dict)
     color: str = "#0b8a71"
     icon: str = "book"
     modules: list = field(default_factory=list)
@@ -95,6 +96,11 @@ class Program:
     @property
     def base(self) -> str:
         return f"/learn/{self.slug}"
+
+    @property
+    def exam_on(self) -> bool:
+        """True when the program's built-in third-party exam step is switched on (program.json external_exam)."""
+        return bool(self.external_exam.get("enabled")) and self.external_exam.get("mode") in ("voucher", "dashboard", "link")
 
     @property
     def n_modules(self) -> int:
@@ -161,6 +167,7 @@ def load_program(content_dir: Path) -> Program:
         "tagline", "summary", "audience", "frameworks", "price_from")}, cert_line=meta.get("cert_line", ""),
                 cert_statement=meta.get("cert_statement", ""),
                 access_period=meta.get("access_period", "12 months"),
+                external_exam=meta.get("external_exam", {}),
                 color=meta.get("color", "#0b8a71"), icon=meta.get("icon", "book"))
     for m in meta["modules"]:
         f = content_dir / "site" / "lessons" / f"m{m['n']:02d}.html"

@@ -26,6 +26,8 @@ From PECB's public exam pages (not from Albert):
 - PECB describes a separate edition of the app for partners who run invigilated exams at their own test centres.
 - Nothing public about vouchers or about what the Partner Dashboard shows. **Ask.**
 
+**New since the email (PECB handbook, 2026-12-04; see `PECB_42001_LI_MAPPING.md`):** anyone can take the Lead exam without a PECB course for USD 1,000 + USD 500 certification fee. Partner-trained candidates get attempt, retake, certification fee and first-year AMF included, within 12 months. The credential level (Provisional / Implementer / Lead) depends on experience. **Our current course covers only part of the six exam domains:** decide on the bridge track after hearing K1.
+
 ## 2. Agenda (30 min)
 1. **2 min.** Who we are: an online training company building a self-paced ISO/IEC 42001 program for companies that buy seats for their staff.
 2. **5 min.** Our model in one sentence: *"Our own course on our own platform; when learners finish, the PECB exam is the next step inside the same flow; PECB certifies."* Ask if that works.
@@ -47,6 +49,7 @@ Ask the top three even if time runs out.
 | K7 | **Wording**: exactly what may we say on our site and certificate before and after signing? (e.g. "Prepares you for the PECB Certified ISO/IEC 42001 Lead Implementer exam") | Our claims rules | |
 | K8 | Scheduling and results: how soon can a candidate sit the exam after finishing, and how long until results and the certificate? | Learner experience | |
 | K9 | Retakes after the free one; **annual maintenance fees** for certificate holders (the AMF) | Total cost to the learner | |
+| K11 | If our own material covers all **six competency domains**, does it qualify for the partner route? What is the **partner per-candidate price for exam + certification only**, vs the public USD 1,500? | Decides option A in the mapping and our margin | |
 | K10 | Can we have a **copy of the Reseller Agreement** to read before committing? | Lawyer review before signing | |
 
 ## 4. Numbers to write down
