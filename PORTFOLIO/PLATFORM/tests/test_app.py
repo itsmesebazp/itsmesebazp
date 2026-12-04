@@ -192,7 +192,7 @@ class Platform(unittest.TestCase):
 
 
 GATES = dict(final_score=0.8, modules_passed=8, identity_confirmed=True, seat_active=True)
-SPEC = dict(code="AIG", title="AI Governance Practitioner", version="1.0", issued_on="2027-03-01", min_score=0.75,
+SPEC = dict(code="AIG", title="Running AI Governance", version="1.0", issued_on="2027-03-01", min_score=0.75,
             modules_required=8)
 
 

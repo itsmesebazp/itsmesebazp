@@ -1,4 +1,4 @@
-<title>Governed AI Academy</title>
+<title>Equality Consultation</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
@@ -99,7 +99,7 @@ th{font:600 12px/1.4 var(--body);color:var(--muted);text-transform:uppercase;let
 
 <div class="wrap">
   <header class="top">
-    <div class="brand">Governed AI Academy<small>AI Governance Practitioner · course version 1.0-draft</small></div>
+    <div class="brand">Equality Consultation<small>Running AI Governance · course version 1.0-draft</small></div>
     <div class="progress"><span id="progtext">0 of 8 modules passed</span><div class="bar"><i id="progbar"></i></div></div>
     <div class="demo">Working prototype. Progress is kept in this browser only. Lessons have not yet had an independent expert check, and items marked <span class="verify">verify</span> rest on secondary sources.</div>
   </header>
@@ -153,7 +153,7 @@ function go(where){
 function home(){
   $("#view").innerHTML = `
   <div class="eyebrow">Self-paced · fully online · about 8 hours</div>
-  <h1>AI Governance Practitioner</h1>
+  <h1>Running AI Governance</h1>
   <div class="lesson">
   <p>Learn to run an AI governance programme across the EU AI Act, GDPR, the NIST AI Risk Management Framework, ISO/IEC 42001 and US state and city law. Each module ends with an automatically graded quiz. Pass all eight modules and the final assessment, and you receive your certificate straight away.</p>
   </div>
@@ -279,13 +279,13 @@ function certHTML(c, sample){
     <div class="kind">${sample?"Sample · ":""}Certificate of Completion</div>
     <div class="name">${esc(c.name)}</div>
     <div>has completed the course and passed its assessments in</div>
-    <div class="course">AI Governance Practitioner</div>
+    <div class="course">Running AI Governance</div>
     <div class="grid">
       <div><span>Certificate ID</span><b>${esc(c.id)}</b></div>
       <div><span>Issued</span><b>${esc(c.date)}</b></div>
       <div><span>Final score</span><b>${Math.round(c.score*100)}%</b></div>
       ${c.company?`<div><span>Organisation</span><b>${esc(c.company)}</b></div>`:""}
-      <div><span>Issued by</span><b>Governed AI Academy</b></div>
+      <div><span>Issued by</span><b>Equality Consultation</b></div>
     </div>
     <p class="stmt">This certificate confirms completion of the course and its assessments. It is not a professional certification or licence, it is not accredited, and it is not issued or endorsed by any regulator, standards body or certification body.</p>
   </div>`;

@@ -56,6 +56,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · Owner asked for an **example pitch deck** (before any prospect reply). Built as a sample tailored to HR tech (11 slides): artifact https://claude.ai/artifact/8ttvHoTUcfNtQXWBgzngC3, source in `01_…/sales/sample_pitch_deck/`. Not sent to anyone; placeholders for company, course name and contact.
 - 2026-12-04 · Owner: **ask ANAB for a price; aim to accredit all our own tiers** (ASTM E2659: Level 1 literacy, Level 2 governance, Level 3 exam readiness; Level 4 is PECB's and can't be ours). No ANAB email is published where we can read it, so the inquiry is a **Gmail draft for the owner to paste into ANAB's web form or use on a call** (not sent). Tier names requested: family-name candidates in `TRADEMARK_CHECK.md` §6 (**to confirm**).
 - 2026-12-04 · Owner: **family name = "Equality Consultation"** (not Clauseline). Course names: three candidate sets given (`TRADEMARK_CHECK.md` §6); **to confirm**. "AI Governance in Practice" dropped: The Corporate Governance Institute sells "Certificate in Implementing AI Governance in Practice" at 495.
+- 2026-12-04 · Owner: **course names chosen (set 1):** Level 1 **AI Literacy for Teams**, Level 2 **Running AI Governance** (renamed from "AI Governance Practitioner" on site, sales sheet, quote, sample report, deck, ANAB draft), Level 3 **AI Governance Exam Readiness**. Levels 1 and 3 are still unbuilt candidates. USPTO check still to do.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |

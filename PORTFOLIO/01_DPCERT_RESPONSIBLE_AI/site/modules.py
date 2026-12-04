@@ -1,4 +1,4 @@
-"""Lesson content for P1 AI Governance Practitioner (v1.0-draft).
+"""Lesson content for P1 Running AI Governance (v1.0-draft).
 
 Original text. Each rule carries its article or clause. `<span class="verify">` marks
 statements resting on secondary sources (see 21_SOURCE_REGISTER.md).
