@@ -23,7 +23,7 @@
     <div class="link-box"><code>{{ created.link }}</code><button class="btn sm" type="button" data-copy="{{ created.link }}">{{ icon('copy') }} Copy</button></div>
   </div>
   {% endif %}
-  <div class="grid-2" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start">
+  <div class="grid-2 wide-left">
     <div class="card table-card"><div class="tablewrap"><table class="data">
       <thead><tr><th>Company</th><th>Programs · seats used · completed</th><th>Admin link</th></tr></thead>
       <tbody>{% for c in companies %}<tr>
