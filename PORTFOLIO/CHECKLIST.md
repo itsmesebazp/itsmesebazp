@@ -6,7 +6,7 @@
 ## A. Business foundation (these unblock almost everything)
 | ☐ | Item | Who | Unblocks |
 |---|---|---|---|
-| ☐ | Form the company (LLC or similar) and get the registration certificate. **Step-by-step guide ready: `LLC_FORMATION_GUIDE.md`** (home state recommended; EIN free at irs.gov; BOI report no longer needed for US companies) | Owner | PECB reseller agreement, Stripe, contracts |
+| ☐ | Form the company (LLC or similar) and get the registration certificate. **Step-by-step guide ready: `LLC_FORMATION_GUIDE.md`; operating agreement draft and accountant brief in `company/`** (home state recommended; EIN free at irs.gov; BOI report no longer needed for US companies) | Owner | PECB reseller agreement, Stripe, contracts |
 | ☐ | Get an EIN (US tax ID) and open a business bank account | Owner | Stripe payouts, invoicing |
 | ☐ | Buy **equalityconsultation.com** (check the trademark first, item B1) | Owner | DPCert application, professional email, site launch |
 | ☐ | Set up a mailbox on the domain (e.g. Google Workspace) | Owner (AI can guide) | DPCert; email deliverability |
@@ -48,7 +48,7 @@
 | ☑ | IAPP AIGP is **not** accredited (only CIPM, CIPP/E, CIPP/US, CIPT are), checked on iapp.org 2026-12-03 | AI |
 | ☐ | Pitch deck, lightly tailored per industry. **On hold by owner decision: build only after a prospect replies positively** | AI |
 | ☐ | Confirm: should the curriculum also be tailored per sector? | Owner |
-| ☐ | **Demand check:** 10–20 conversations with compliance/privacy leads; first pilot company. **14 accounts + 2 email drafts ready (not sent): `01_…/PROSPECTS.md`**. Blocked on postal address and own-domain mailbox | Both (owner approves each outreach batch) |
+| ☐ | **Demand check:** 10–20 conversations with compliance/privacy leads; first pilot company. **11 accounts verified and scored (1 HOT: Greenhouse; 10 WARM), 3 parked, 2 email drafts ready (not sent): `01_…/PROSPECTS.md`**. Blocked on postal address and own-domain mailbox | Both (owner approves each outreach batch) |
 | ◐ | Re-confirm primary sources (2026-12-04): NYC, Texas, **Colorado (signed act: effective 1 Jan 2027; enforcement on hold by federal court order, X.AI LLC v. Weiser)** and **EU AI Act dates (Commission pages)** are VERIFIED-PRIMARY. ISO/IEC 42005/42006 published 2025 (secondary from iso.org listing). Before launch: check the X.AI v. Weiser case status | AI |
 | ☐ | Expert review before charging corporate customers at scale (currently waived) | Owner decides |
 

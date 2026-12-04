@@ -23,7 +23,7 @@ Sources: Wyoming Secretary of State fee schedule (sos.wyo.gov/Business/docs/Busi
 | 3 | Registered agent: yourself at a physical address in the state, or a paid service (keeps your home address off public records) | Same form | USD 0–150/yr | — |
 | 4 | Save the **stamped Articles / certificate**. This is the "business registration certificate" PECB asks for | — | — | — |
 | 5 | Get an **EIN** from the IRS (free, online, instant). Only use irs.gov; sites that charge for an EIN are middlemen | irs.gov → "Apply for an EIN online" | **Free** | 15 min |
-| 6 | Write a one-page **operating agreement** (single-member). Banks often ask for it | Template, or lawyer | USD 0–300 | 30 min |
+| 6 | Sign the **operating agreement** (single-member). Banks often ask for it. **Draft ready: `company/OPERATING_AGREEMENT_TEMPLATE.md`** | Template, or lawyer | USD 0–300 | 30 min |
 | 7 | Open a **business bank account** (Articles + EIN + ID) | Bank | Usually free | 1 day |
 | 8 | Local or state business licence, if your city or county requires one for home-based online services | City/county site | Varies | — |
 | 9 | Sales tax registration, **only if** your state taxes online courses (see `SALES_TAX_NOTE.md`) | State revenue department | Usually free | — |
@@ -40,6 +40,7 @@ Sources: Wyoming Secretary of State fee schedule (sos.wyo.gov/Business/docs/Busi
 | Business postal address (registered agent or virtual mailbox; not your home) | CAN-SPAM footer for outreach, `POSTAL_ADDRESS` on the platform |
 
 ## 4. Things to ask the accountant (15-minute call)
+Full one-page brief with 13 questions and an answers column: **`company/ACCOUNTANT_QUESTIONS.md`**. The short version:
 1. Home state LLC vs other: any reason not to form at home?
 2. Single-member LLC taxed as a sole proprietorship (default) for now, or S-corp election later (usually only worth it at higher profit)?
 3. Does my state tax online training sold to businesses? (feeds `SALES_TAX_NOTE.md`)
