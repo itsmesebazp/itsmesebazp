@@ -50,6 +50,7 @@ Ask the top three even if time runs out.
 | K8 | Scheduling and results: how soon can a candidate sit the exam after finishing, and how long until results and the certificate? | Learner experience | |
 | K9 | Retakes after the free one; **annual maintenance fees** for certificate holders (the AMF) | Total cost to the learner | |
 | K11 | If our own material covers all **six competency domains**, does it qualify for the partner route? What is the **partner per-candidate price for exam + certification only**, vs the public USD 1,500? | Decides option A in the mapping and our margin | |
+| K12 | Can partners also offer the **ISO/IEC 42001 Foundation** exam (no experience needed; 40 questions, 1 hour per a third-party guide, UNVERIFIED) the same way, as an entry-level option bundled with a short awareness course? Partner price? | A cheaper, all-staff route; owner hasn't decided to offer it | |
 | K10 | Can we have a **copy of the Reseller Agreement** to read before committing? | Lawyer review before signing | |
 
 ## 4. Numbers to write down
