@@ -54,6 +54,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 
 - 2026-12-04 · Owner: **hold business 03 (BICSI) course building until AI Governance (01) makes its first sale.** C1 + C2 remain the suggested pilot (candidates, not chosen). #04 ASTM also waits.
 - 2026-12-04 · Owner asked for an **example pitch deck** (before any prospect reply). Built as a sample tailored to HR tech (11 slides): artifact https://claude.ai/artifact/8ttvHoTUcfNtQXWBgzngC3, source in `01_…/sales/sample_pitch_deck/`. Not sent to anyone; placeholders for company, course name and contact.
+- 2026-12-04 · Owner: **ask ANAB for a price; aim to accredit all our own tiers** (ASTM E2659: Level 1 literacy, Level 2 governance, Level 3 exam readiness; Level 4 is PECB's and can't be ours). No ANAB email is published where we can read it, so the inquiry is a **Gmail draft for the owner to paste into ANAB's web form or use on a call** (not sent). Tier names requested: family-name candidates in `TRADEMARK_CHECK.md` §6 (**to confirm**).
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
@@ -62,6 +63,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 | **DPCert**: cert@dpcert.org | Replied 2026-12-03: application must come from an own-domain email; instructors must hold each credential they teach; USD 1,000/yr incl. 20 vouchers. **Unaccredited** | Blocked on domain + mailbox. Thank-you reply **drafted in Gmail 2026-12-04 (not sent; owner decides)**. Signature links pmcert.org: verify before paying |
 | **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03. Ticket closed 2026-12-04 with no answer. **Follow-up sent 2026-12-04** | Scheduled check 2026-12-10. Record answers in `02_…/04_` and `21_`. Also scheduled: PECB-invite check Dec 8 morning; X.AI v. Weiser docket check Dec 17 |
 | **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions **sent 2026-12-04** (owner lifted hold). Auto-reply only so far (portal needs a BICSI account; up to 45 business days; recorded A02a) | Record the fee schedule and answers in `03_…/04_` and `21_` when they reply |
+| **ANAB** (certificate accreditation, ASTM E2659): Caitlin O'Connell, Senior Accreditation Manager, 202-384-0184; Turan Ayvaz, Senior Director, 202-331-3635 (from ANAB's How-to-Apply page via search, 2026-12-04) | Quote request **drafted in Gmail 2026-12-04**; owner submits via the form at anab.ansi.org/credentialing/certificate-issuers/how-to-apply or by phone | Record the estimate in `01_…/04_` and `21_` (S60) |
 | **IAPP AIGP** | Not contacted. **AIGP is not ANAB-accredited** (iapp.org checked 2026-12-03; only CIPM, CIPP/E, CIPP/US, CIPT are) | Never call AIGP "accredited" |
 
 ## Where things are written

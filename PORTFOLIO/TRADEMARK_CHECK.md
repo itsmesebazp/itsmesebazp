@@ -57,3 +57,10 @@ Web search found the same or near-identical name used by at least five others (n
 4. **Applied AI Governance** (common phrase; check for conflicts)
 
 Sources (search 2026-12-04): udemy.com/course/ai-governance-practitioner-certification-practitionerlevel/ · udemy.com/course/ai-governance-practitioner-certification-lead-level/ · maven.com/cyberedx/aigp · cyera.com/certification/ai-governance-practitioner · localgovernmentlawyer.co.uk/events/information-law/ai-governance-practitioner-certificate-act-now-3 · isc2.org/professional-development/certificates/ai-sec-pract-gov-compliance
+
+## 6. Tier names (candidates, 2026-12-04; owner decides)
+Search findings: "Practitioner", "Essentials", "Fundamentals", "AI Governance", "AI Literacy in the Workplace" and "Workforce Readiness" are all used by others (Udemy, QA, Coursera/BSI, Training Industry, York U., Governance Institute of Australia). Descriptive names are hard to register as trademarks anyway. Suggestion: one **distinctive family name** (the part we can own) plus plain descriptors.
+- Family candidate **Clauseline** (our differentiator: every rule tied to its clause). No web match found. Nearby legal-tech names exist (Clause, ClauseBase, Clausematch; ClauseWise is contract software), so check USPTO classes 41 and 9/42.
+- Level 1: Clauseline AI Literacy for Teams · Level 2: Clauseline AI Governance in Practice · Level 3: Clauseline Exam Readiness (AIGP named only in the description, with "not affiliated with IAPP").
+- "Governed AI Academy" (working name in the DPCert email): no exact match found, but generic.
+Sources: udemy.com/course/ai-governance-essentials-from-risk-to-compliance/ · qa.com (Enterprise AI Governance Essentials for Everyone) · coursera.org/learn/ai-literacy-in-the-workplace · trainingindustry.com/ai-adoption · continue.yorku.ca/programs/certificate-in-ai-governance/ · saasbrowser.com/uk/saas/1015911/clausewise

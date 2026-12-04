@@ -22,6 +22,8 @@ Everything Claude could do without you is done. This is the full list of what's 
 7. **Insurance quotes** (E&O and cyber).
 8. **Screen-reader check** (about 30 minutes; `PLATFORM/ACCESSIBILITY.md`) and a look on your own phone.
 
+**Added 2026-12-04:** send the **ANAB quote request** (Gmail draft): paste it into the inquiry form on ANAB's "How to Prepare for Certificate Issuer Accreditation" page, or call Caitlin O'Connell (202-384-0184). Then pick tier names (`TRADEMARK_CHECK.md` §6).
+
 ## 3. Waiting on others (Claude watches Gmail)
 | Who | Status | Claude's next check |
 |---|---|---|
