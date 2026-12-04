@@ -8,7 +8,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D1 | **Course name.** "AI Governance Practitioner" is used by at least 5 others, one with a pending trademark | Rename before launch. Candidates: *AI Governance in Practice*, *Running AI Governance*, *AI Governance Operations*, *Applied AI Governance* | `TRADEMARK_CHECK.md` §5 |
 | D2 | **Single-seat price** (site shows $695 for one person) | Keep $695, match the team list ($495), or don't sell single seats yet (team minimum is 5) | `01_…/reports/AI governance training seat pricing.md` |
 | D3 | **DPCert thank-you email**: draft is in Gmail (not sent) | Send it, edit it, or delete it | Gmail drafts |
-| D4 | **Brand name** "Equality Consultation" may read as DEI consulting | Keep it as the company name and sell under the course name, or choose a new brand before buying the domain | `TRADEMARK_CHECK.md` §2 |
+| D4 | **Brand name** (2026-12-04: owner chose Equality Consultation as the family name for all courses; USPTO check still needed) "Equality Consultation" may read as DEI consulting | Keep it as the company name and sell under the course name, or choose a new brand before buying the domain | `TRADEMARK_CHECK.md` §2 |
 | D5 | **Outreach**: approve the first batch (Greenhouse, Harver, Gem, then Coveo, Bandwidth, Seeq, Eleos) | Possible only once the mailbox and postal address exist | `01_…/PROSPECTS.md` |
 | D6 | **AI tutor on or off.** Built and tested; answers only from the course, labelled official / course / recommendation / interpretation | Leave off for the pilot (no API cost), or add an Anthropic API key and turn it on | `PLATFORM/DEPLOY.md` §8 |
 

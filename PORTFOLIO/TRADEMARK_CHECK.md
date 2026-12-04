@@ -64,3 +64,10 @@ Search findings: "Practitioner", "Essentials", "Fundamentals", "AI Governance", 
 - Level 1: Clauseline AI Literacy for Teams · Level 2: Clauseline AI Governance in Practice · Level 3: Clauseline Exam Readiness (AIGP named only in the description, with "not affiliated with IAPP").
 - "Governed AI Academy" (working name in the DPCert email): no exact match found, but generic.
 Sources: udemy.com/course/ai-governance-essentials-from-risk-to-compliance/ · qa.com (Enterprise AI Governance Essentials for Everyone) · coursera.org/learn/ai-literacy-in-the-workplace · trainingindustry.com/ai-adoption · continue.yorku.ca/programs/certificate-in-ai-governance/ · saasbrowser.com/uk/saas/1015911/clausewise
+
+**Update 2026-12-04 (owner): family name is "Equality Consultation".** Clauseline dropped. Course-name candidate sets (owner picks one):
+1. AI Literacy for Teams · Running AI Governance · AI Governance Exam Readiness (no exact matches found)
+2. Everyday AI, Done Right · AI Governance, Clause by Clause · AI Governance Exam Readiness (not yet searched)
+3. AI Governance Level 1: Literacy · Level 2: Operations · Level 3: Exam Readiness (no exact match found for "AI Governance Operations")
+Dropped: "AI Governance in Practice" (The Corporate Governance Institute: "Certificate in Implementing AI Governance in Practice", 495, thecorporategovernanceinstitute.com).
+
