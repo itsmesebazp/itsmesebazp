@@ -35,5 +35,10 @@
    "Create an account",
    "Enter your voucher"
   ]
+ },
+ "checkout": {
+  "seat_price_usd": 100,
+  "min_seats": 2,
+  "min_order_usd": 250
  }
 }

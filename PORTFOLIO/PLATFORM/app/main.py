@@ -19,6 +19,10 @@ Env vars:
     POSTAL_ADDRESS     shown in email footers (required by CAN-SPAM before any marketing email)
     BRAND_NAME         default "Equality Consultation"
     PROGRAMS_FILE      program registry (default programs.json)
+    STRIPE_SECRET_KEY      Stripe secret key; online checkout stays off until this and the next are set
+    STRIPE_WEBHOOK_SECRET  signing secret of the Stripe webhook endpoint /stripe/webhook
+    STRIPE_AUTOMATIC_TAX   "1" to let Stripe Tax add sales tax (needs Stripe Tax set up; see SALES_TAX_NOTE.md)
+    WAITLIST_ON            "1" to show the waitlist form on programs that are not live yet
 """
 from __future__ import annotations
 
@@ -33,8 +37,12 @@ import os
 import re
 import secrets
 import sqlite3
+import time
 from datetime import date, datetime, timezone
 from pathlib import Path
+import base64
+import urllib.error
+import urllib.request
 from urllib.parse import urlencode
 
 from fastapi import BackgroundTasks, FastAPI, Form, HTTPException, Request
@@ -82,6 +90,11 @@ CREATE TABLE IF NOT EXISTS exam_vouchers(id INTEGER PRIMARY KEY, program TEXT NO
   added_at TEXT NOT NULL, learner_id INTEGER, assigned_at TEXT);
 CREATE TABLE IF NOT EXISTS exam_status(learner_id INTEGER NOT NULL, program TEXT NOT NULL, status TEXT NOT NULL,
   updated_at TEXT NOT NULL, note TEXT, PRIMARY KEY(learner_id, program));
+CREATE TABLE IF NOT EXISTS orders(id INTEGER PRIMARY KEY, program TEXT NOT NULL, seats INTEGER NOT NULL,
+  amount_cents INTEGER NOT NULL, company TEXT NOT NULL, admin_email TEXT NOT NULL, status TEXT NOT NULL,
+  stripe_session TEXT UNIQUE, company_id INTEGER, created_at TEXT NOT NULL, paid_at TEXT);
+CREATE TABLE IF NOT EXISTS waitlist(id INTEGER PRIMARY KEY, program TEXT NOT NULL, email TEXT NOT NULL,
+  company TEXT, seats INTEGER, consent_at TEXT NOT NULL, removed_at TEXT, UNIQUE(program, email));
 CREATE TABLE IF NOT EXISTS login_links(token TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_id INTEGER NOT NULL,
   email TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used_at TEXT);
 """ + mailer.OUTBOX_SCHEMA
@@ -466,6 +479,18 @@ def owner_logout():
     return resp
 
 
+def create_company(con, bg: BackgroundTasks, name: str, admin_email: str, P: programs.Program, seats: int, actor: str):
+    """Create a customer company with seats in one program, commit, and email its admin a dashboard link."""
+    cur = con.execute("INSERT INTO companies(name, admin_email, admin_token, created_at) VALUES (?,?,?,?)",
+                      (name.strip(), admin_email.strip().lower(), secrets.token_urlsafe(32), now()))
+    con.execute("INSERT INTO company_programs VALUES (?,?,?,?)", (cur.lastrowid, P.slug, seats, now()))
+    audit(con, actor, "create_company", f"{name} {P.slug} seats={seats}")
+    con.commit()
+    company = con.execute("SELECT * FROM companies WHERE id=?", (cur.lastrowid,)).fetchone()
+    invite_admin(bg, company, [dict(title=P.title, seats=seats)])
+    return company
+
+
 @app.post("/owner/companies", response_class=HTMLResponse)
 def owner_create(request: Request, bg: BackgroundTasks, name: str = Form(...), admin_email: str = Form(...),
                  seats: int = Form(...), program: str = Form(""), key: str = Form("")):
@@ -475,14 +500,8 @@ def owner_create(request: Request, bg: BackgroundTasks, name: str = Form(...), a
     if seats < 1:
         raise HTTPException(400, "Seats must be at least 1.")
     con = db()
-    tok = secrets.token_urlsafe(32)
-    cur = con.execute("INSERT INTO companies(name, admin_email, admin_token, created_at) VALUES (?,?,?,?)",
-                      (name.strip(), admin_email.strip().lower(), tok, now()))
-    con.execute("INSERT INTO company_programs VALUES (?,?,?,?)", (cur.lastrowid, P.slug, seats, now()))
-    audit(con, "owner", "create_company", f"{name} {P.slug} seats={seats}")
-    con.commit()
-    company = con.execute("SELECT * FROM companies WHERE id=?", (cur.lastrowid,)).fetchone()
-    invite_admin(bg, company, [dict(title=P.title, seats=seats)])
+    company = create_company(con, bg, name, admin_email, P, seats, "owner")
+    tok = company["admin_token"]
     created = dict(name=name.strip(), seats=seats, program=P.title, admin_email=admin_email.strip().lower(),
                    link=f"{base_url()}/login/{tok}", emailed=mailer.enabled())
     return _with_owner_cookie(owner_page(request, created))
@@ -1041,6 +1060,225 @@ def owner_exam_status(request: Request, learner_id: int = Form(...), program: st
     audit(con, "owner", "exam_status", f"learner={learner_id} {P.slug} {status}")
     con.commit()
     return RedirectResponse("/owner/exams", status_code=303)
+
+
+# ------------------------------------------------------------------ online checkout (Stripe) and waitlist
+# Checkout is off until STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET are set AND a program sets
+# checkout.seat_price_usd in its program.json. The company is created only when Stripe's signed webhook
+# says the payment succeeded (never from the browser redirect), so access always follows payment.
+EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+
+
+def checkout_on(P: programs.Program | None = None) -> bool:
+    keys = bool(os.environ.get("STRIPE_SECRET_KEY")) and bool(os.environ.get("STRIPE_WEBHOOK_SECRET"))
+    return keys and (P is None or (P.seat_price > 0 and P.status != "coming-soon"))
+
+
+def waitlist_on(P: programs.Program) -> bool:
+    return os.environ.get("WAITLIST_ON") == "1" and P.status != "live"
+
+
+def stripe_api(path: str, data: dict) -> dict:
+    """POST to the Stripe API (form-encoded). Tests replace this function."""
+    auth = base64.b64encode(f"{os.environ['STRIPE_SECRET_KEY']}:".encode()).decode()
+    req = urllib.request.Request(f"https://api.stripe.com/v1/{path}", data=urlencode(data).encode(), method="POST",
+                                 headers={"Authorization": f"Basic {auth}",
+                                          "Content-Type": "application/x-www-form-urlencoded"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.loads(r.read())
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        raise HTTPException(502, "The payment page could not be opened. Please try again or email us.")
+
+
+def stripe_signature_ok(payload: bytes, header: str, secret: str, tolerance: int = 300) -> bool:
+    """Check a Stripe-Signature header (t=<unix time>,v1=<hex HMAC-SHA256 of "t.payload">)."""
+    parts = [p.split("=", 1) for p in header.split(",") if "=" in p]
+    ts = next((v for k, v in parts if k == "t"), "")
+    sigs = [v for k, v in parts if k == "v1"]
+    if not ts.isdigit() or not sigs or abs(time.time() - int(ts)) > tolerance:
+        return False
+    want = hmac.new(secret.encode(), ts.encode() + b"." + payload, hashlib.sha256).hexdigest()
+    return any(hmac.compare_digest(want, s) for s in sigs)
+
+
+def buy_ctx(P, **kw):
+    return dict(P=P, min_seats=P.min_seats, price=P.seat_price, **kw)
+
+
+@app.get("/{slug}/buy", response_class=HTMLResponse)
+def buy_page(request: Request, slug: str):
+    P = prog(slug)
+    if not checkout_on(P):
+        raise HTTPException(404, "Online ordering isn't open for this program yet. Email us for team seats.")
+    return render(request, "buy.html", **buy_ctx(P, form={}, error=""))
+
+
+@app.post("/{slug}/buy", response_class=HTMLResponse)
+def buy_start(request: Request, slug: str, company: str = Form(""), admin_email: str = Form(""),
+              seats: int = Form(0), terms: str = Form("")):
+    P = prog(slug)
+    if not checkout_on(P):
+        raise HTTPException(404, "Online ordering isn't open for this program yet. Email us for team seats.")
+    form = dict(company=company.strip(), admin_email=admin_email.strip().lower(), seats=seats)
+    error = ("Enter your company name." if not form["company"] else
+             "Enter a valid email address for the person who will manage seats." if not EMAIL_RE.match(form["admin_email"]) else
+             f"The minimum online order is {P.min_seats} seats." if seats < P.min_seats else
+             "Online orders are limited to 500 seats. Email us for larger orders." if seats > 500 else
+             "Please accept the Terms of Service and Refund terms." if terms != "yes" else "")
+    if error:
+        return render(request, "buy.html", status_code=400, **buy_ctx(P, form=form, error=error))
+    amount = seats * P.seat_price * 100
+    con = db()
+    oid = con.execute("INSERT INTO orders(program, seats, amount_cents, company, admin_email, status, created_at) "
+                      "VALUES (?,?,?,?,?,?,?)", (P.slug, seats, amount, form["company"], form["admin_email"],
+                                                 "pending", now())).lastrowid
+    con.commit()
+    data = {"mode": "payment", "client_reference_id": str(oid), "customer_email": form["admin_email"],
+            "success_url": f"{base_url()}/buy/done?order={oid}", "cancel_url": f"{base_url()}/{P.slug}/buy",
+            "line_items[0][quantity]": str(seats), "line_items[0][price_data][currency]": "usd",
+            "line_items[0][price_data][unit_amount]": str(P.seat_price * 100),
+            "line_items[0][price_data][product_data][name]": f"{P.title}: one learner seat ({P.access_period} access)",
+            "metadata[order_id]": str(oid), "metadata[program]": P.slug,
+            "invoice_creation[enabled]": "true", "billing_address_collection": "required",
+            "custom_fields[0][key]": "company", "custom_fields[0][type]": "text",
+            "custom_fields[0][label][type]": "custom", "custom_fields[0][label][custom]": "Company name (for the invoice)",
+            "custom_fields[0][optional]": "true"}
+    if os.environ.get("STRIPE_AUTOMATIC_TAX") == "1":
+        data["automatic_tax[enabled]"] = "true"
+    s = stripe_api("checkout/sessions", data)
+    con.execute("UPDATE orders SET stripe_session=? WHERE id=?", (s["id"], oid))
+    audit(con, "buyer", "order_started", f"order={oid} {P.slug} seats={seats}")
+    con.commit()
+    return RedirectResponse(s["url"], status_code=303)
+
+
+@app.get("/buy/done", response_class=HTMLResponse)
+def buy_done(request: Request, order: int = 0):
+    o = db().execute("SELECT status FROM orders WHERE id=?", (order,)).fetchone()
+    paid = bool(o) and o["status"] == "paid"
+    return render(request, "message.html", badge="check" if paid else "clock", eyebrow="Order received",
+                  heading="Thank you for your order" if paid else "We're confirming your payment",
+                  body=("Your payment is confirmed. We've emailed a dashboard link to the person who will manage seats. "
+                        "Enrol your learners from there." if paid else
+                        "This usually takes under a minute. As soon as Stripe confirms the payment, we email a dashboard "
+                        f"link to the person who will manage seats. Nothing arrived within an hour? Email {CONTACT}."),
+                  cta_href="/", cta_label="Back to the home page")
+
+
+@app.post("/stripe/webhook")
+async def stripe_webhook(request: Request, bg: BackgroundTasks):
+    secret = os.environ.get("STRIPE_WEBHOOK_SECRET", "")
+    payload = await request.body()
+    if not secret or not stripe_signature_ok(payload, request.headers.get("stripe-signature", ""), secret):
+        raise HTTPException(400, "Bad signature.")
+    ev = json.loads(payload)
+    obj = ev.get("data", {}).get("object", {})
+    con = db()
+    try:
+        return _handle_stripe_event(con, bg, ev, obj)
+    finally:  # a no-op UPDATE (a retried delivery) still opens a transaction: always end it
+        con.commit()
+        con.close()
+
+
+def _handle_stripe_event(con, bg: BackgroundTasks, ev: dict, obj: dict):
+    if ev.get("type") in ("checkout.session.completed", "checkout.session.async_payment_succeeded") \
+            and obj.get("payment_status") == "paid":
+        o = con.execute("SELECT * FROM orders WHERE stripe_session=?", (obj.get("id"),)).fetchone()
+        if not o:
+            return {"ok": True, "note": "unknown session"}
+        # amount_subtotal is before tax; it must match what we priced.
+        if int(obj.get("amount_subtotal", -1)) != o["amount_cents"]:
+            audit(con, "stripe", "order_amount_mismatch", f"order={o['id']} got={obj.get('amount_subtotal')}")
+            con.commit()
+            return {"ok": True, "note": "amount mismatch, held for the owner"}
+        # Only one webhook delivery may move the order from pending to paid (Stripe retries deliveries).
+        if con.execute("UPDATE orders SET status='paid', paid_at=? WHERE id=? AND status='pending'",
+                       (now(), o["id"])).rowcount:
+            P = prog(o["program"])
+            company = create_company(con, bg, o["company"], o["admin_email"], P, o["seats"], f"order:{o['id']}")
+            con.execute("UPDATE orders SET company_id=? WHERE id=?", (company["id"], o["id"]))
+            con.commit()
+            bg.add_task(mailer.send, db, CONTACT, "order_paid", f"New order: {o['company']} · {o['seats']} × {P.code}",
+                        f"<p>{html.escape(o['company'])} paid for {o['seats']} seats in {html.escape(P.title)} "
+                        f"(${o['amount_cents'] / 100:,.2f} before tax).</p>",
+                        f"{o['company']} paid for {o['seats']} seats in {P.title} (${o['amount_cents'] / 100:,.2f} before tax).",
+                        f"order:{o['id']}")
+    elif ev.get("type") == "checkout.session.expired":
+        con.execute("UPDATE orders SET status='expired' WHERE stripe_session=? AND status='pending'", (obj.get("id"),))
+        con.commit()
+    return {"ok": True}
+
+
+def waitlist_sig(email: str, slug: str) -> str:
+    key = hmac.new(os.environ.get("CERT_SIGNING_KEY", "dev").encode(), b"ec-waitlist", hashlib.sha256).digest()
+    return hmac.new(key, f"{slug}:{email}".encode(), hashlib.sha256).hexdigest()[:32]
+
+
+def waitlist_leave_link(email: str, slug: str) -> str:
+    return f"{base_url()}/waitlist/leave?" + urlencode(dict(p=slug, e=email, s=waitlist_sig(email, slug)))
+
+
+@app.post("/{slug}/waitlist", response_class=HTMLResponse)
+def waitlist_join(request: Request, slug: str, email: str = Form(""), company: str = Form(""),
+                  seats: str = Form(""), consent: str = Form(""), website: str = Form("")):
+    P = prog(slug)
+    if not waitlist_on(P):
+        raise HTTPException(404, "There is no waitlist for this program.")
+    email = email.strip().lower()
+    if website:  # honeypot: people never see this field, bots fill it in
+        return render(request, "message.html", badge="check", heading="You're on the list", body="Thank you.")
+    if not EMAIL_RE.match(email) or consent != "yes":
+        raise HTTPException(400, "Enter a valid email address and tick the box so we may email you when it opens.")
+    con = db()
+    con.execute("INSERT INTO waitlist(program, email, company, seats, consent_at) VALUES (?,?,?,?,?) "
+                "ON CONFLICT(program, email) DO UPDATE SET removed_at=NULL, consent_at=excluded.consent_at, "
+                "company=excluded.company, seats=excluded.seats",
+                (P.slug, email, company.strip()[:120], int(seats) if seats.strip().isdigit() else None, now()))
+    con.commit()
+    return render(request, "message.html", badge="check", eyebrow=P.title, heading="You're on the list",
+                  body=f"We'll email {email} when {P.title} opens for enrolment, and only about that. "
+                       "Every email has a one-click way to leave the list.",
+                  cta_href=f"/{P.slug}", cta_label="Back to the program")
+
+
+@app.get("/waitlist/leave", response_class=HTMLResponse)
+def waitlist_leave(request: Request, p: str = "", e: str = "", s: str = ""):
+    if not hmac.compare_digest(waitlist_sig(e, p), s):
+        raise HTTPException(400, "This link isn't valid. Email us and we'll remove you by hand.")
+    con = db()
+    con.execute("UPDATE waitlist SET removed_at=? WHERE program=? AND email=? AND removed_at IS NULL", (now(), p, e))
+    con.commit()
+    return render(request, "message.html", badge="check", heading="You've left the list",
+                  body="We won't email you about this program again.", cta_href="/", cta_label="Home")
+
+
+@app.get("/owner/orders", response_class=HTMLResponse)
+def owner_orders(request: Request):
+    need_owner(request)
+    con = db()
+    orders = con.execute("SELECT * FROM orders ORDER BY id DESC LIMIT 200").fetchall()
+    wl = con.execute("SELECT program, COUNT(*) n, COALESCE(SUM(seats), 0) seats FROM waitlist "
+                     "WHERE removed_at IS NULL GROUP BY program").fetchall()
+    return render(request, "owner_orders.html", orders=orders, wl=wl, checkout=checkout_on(),
+                  progs=list(PROGRAMS.values()))
+
+
+templates.env.globals.update(checkout_on=checkout_on, waitlist_on=waitlist_on)
+
+
+@app.get("/owner/waitlist.csv")
+def owner_waitlist_csv(request: Request):
+    need_owner(request)
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["program", "email", "company", "seats", "joined", "leave_link"])
+    for r in db().execute("SELECT * FROM waitlist WHERE removed_at IS NULL ORDER BY program, id"):
+        w.writerow([r["program"], r["email"], r["company"] or "", r["seats"] or "", r["consent_at"],
+                    waitlist_leave_link(r["email"], r["program"])])
+    return Response(buf.getvalue(), media_type="text/csv",
+                    headers={"Content-Disposition": "attachment; filename=waitlist.csv"})
 
 
 @app.get("/legal/{name}", response_class=HTMLResponse)

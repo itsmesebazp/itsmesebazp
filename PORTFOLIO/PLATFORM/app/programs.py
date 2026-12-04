@@ -87,6 +87,7 @@ class Program:
     cert_statement: str = ""
     access_period: str = "12 months"
     external_exam: dict = field(default_factory=dict)
+    checkout: dict = field(default_factory=dict)  # {"seat_price_usd": 575, "min_seats": 5, "min_order_usd": 2500}
     color: str = "#0b8a71"
     icon: str = "book"
     modules: list = field(default_factory=list)
@@ -101,6 +102,19 @@ class Program:
     def exam_on(self) -> bool:
         """True when the program's built-in third-party exam step is switched on (program.json external_exam)."""
         return bool(self.external_exam.get("enabled")) and self.external_exam.get("mode") in ("voucher", "dashboard", "link")
+
+    @property
+    def seat_price(self) -> int:
+        """Self-serve price per seat in whole USD (0 = no online checkout for this program)."""
+        return int(self.checkout.get("seat_price_usd") or 0)
+
+    @property
+    def min_seats(self) -> int:
+        """Fewest seats an online order may have: the larger of min_seats and what min_order_usd implies."""
+        n = int(self.checkout.get("min_seats") or 1)
+        if self.seat_price and self.checkout.get("min_order_usd"):
+            n = max(n, -(-int(self.checkout["min_order_usd"]) // self.seat_price))
+        return n
 
     @property
     def n_modules(self) -> int:
@@ -167,7 +181,7 @@ def load_program(content_dir: Path) -> Program:
         "tagline", "summary", "audience", "frameworks", "price_from")}, cert_line=meta.get("cert_line", ""),
                 cert_statement=meta.get("cert_statement", ""),
                 access_period=meta.get("access_period", "12 months"),
-                external_exam=meta.get("external_exam", {}),
+                external_exam=meta.get("external_exam", {}), checkout=meta.get("checkout", {}),
                 color=meta.get("color", "#0b8a71"), icon=meta.get("icon", "book"))
     for m in meta["modules"]:
         f = content_dir / "site" / "lessons" / f"m{m['n']:02d}.html"

@@ -267,3 +267,83 @@ class ExamStep(unittest.TestCase):
         self.assertEqual(lr.get(f"{AIG.base}/exam").status_code, 404)
         anon = TestClient(main.app)
         self.assertNotIn("External exams", anon.get("/owner/exams").text)  # owner only
+
+
+class Checkout(unittest.TestCase):
+    def setUp(self):
+        os.environ.update(STRIPE_SECRET_KEY="sk_test_x", STRIPE_WEBHOOK_SECRET="whsec_test", WAITLIST_ON="1")
+        self.calls = []
+
+        def fake_stripe(path, data):
+            self.calls.append((path, data))
+            return {"id": f"cs_test_{data['client_reference_id']}", "url": "https://checkout.stripe.com/pay/x"}
+        self._orig, main.stripe_api = main.stripe_api, fake_stripe
+        self._status, DEMO.status = DEMO.status, "draft"  # coming-soon programs can't be bought
+
+    def tearDown(self):
+        main.stripe_api = self._orig
+        DEMO.status = self._status
+        for k in ("STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "WAITLIST_ON"):
+            os.environ.pop(k, None)
+
+    def hook(self, c, event, secret="whsec_test", ts=None):
+        import hashlib, hmac, json, time
+        body = json.dumps(event).encode()
+        ts = str(ts or int(time.time()))
+        sig = hmac.new(secret.encode(), ts.encode() + b"." + body, hashlib.sha256).hexdigest()
+        return c.post("/stripe/webhook", content=body, headers={"stripe-signature": f"t={ts},v1={sig}"})
+
+    def test_min_order_and_paid_webhook_creates_company(self):
+        self.assertEqual(DEMO.min_seats, 3)  # $250 minimum at $100 a seat
+        c = TestClient(main.app)
+        self.assertIn('/demo/buy"', c.get("/demo").text)
+        self.assertEqual(c.get("/ai-governance/buy").status_code, 404)  # no online price set
+        form = {"company": "Paycorp", "admin_email": "boss@paycorp.com", "seats": 2, "terms": "yes"}
+        self.assertEqual(c.post("/demo/buy", data=form).status_code, 400)
+        self.assertEqual(c.post("/demo/buy", data=dict(form, seats=3, terms="")).status_code, 400)
+        r = c.post("/demo/buy", data=dict(form, seats=3), follow_redirects=False)
+        self.assertEqual(r.headers["location"], "https://checkout.stripe.com/pay/x")
+        self.assertEqual(self.calls[0][1]["line_items[0][quantity]"], "3")
+        oid = main.db().execute("SELECT id FROM orders WHERE company='Paycorp'").fetchone()[0]
+        sid = f"cs_test_{oid}"
+        self.assertIn("confirming", c.get(f"/buy/done?order={oid}").text)
+        ev = {"type": "checkout.session.completed",
+              "data": {"object": {"id": sid, "payment_status": "paid", "amount_subtotal": 30000}}}
+        self.assertEqual(self.hook(c, ev, secret="wrong").status_code, 400)
+        self.assertEqual(self.hook(c, ev, ts=1).status_code, 400)  # too old
+        self.assertEqual(self.hook(c, ev).status_code, 200)
+        self.assertEqual(self.hook(c, ev).status_code, 200)  # Stripe retries: still one company
+        con = main.db()
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM companies WHERE admin_email='boss@paycorp.com'").fetchone()[0], 1)
+        self.assertEqual(con.execute("SELECT seats FROM company_programs cp JOIN companies c ON c.id=cp.company_id "
+                                     "WHERE c.admin_email='boss@paycorp.com'").fetchone()[0], 3)
+        self.assertIn("Thank you", c.get(f"/buy/done?order={oid}").text)
+
+    def test_wrong_amount_is_held(self):
+        c = TestClient(main.app)
+        c.post("/demo/buy", data={"company": "Cheat", "admin_email": "c@cheat.com", "seats": 3, "terms": "yes"})
+        oid = main.db().execute("SELECT id FROM orders WHERE company='Cheat'").fetchone()[0]
+        ev = {"type": "checkout.session.completed",
+              "data": {"object": {"id": f"cs_test_{oid}", "payment_status": "paid", "amount_subtotal": 100}}}
+        self.hook(c, ev)
+        self.assertIsNone(main.db().execute("SELECT 1 FROM companies WHERE admin_email='c@cheat.com'").fetchone())
+
+    def test_waitlist(self):
+        c = TestClient(main.app)
+        self.assertIn('id="waitlist"', c.get("/demo").text)  # demo is not live yet
+        os.environ["WAITLIST_ON"] = "0"
+        self.assertEqual(c.post("/demo/waitlist", data={"email": "a@b.co", "consent": "yes"}).status_code, 404)
+        os.environ["WAITLIST_ON"] = "1"
+        self.assertEqual(c.post("/demo/waitlist", data={"email": "a@b.co"}).status_code, 400)  # no consent
+        c.post("/demo/waitlist", data={"email": "Wa@List.co", "consent": "yes", "seats": "12"})
+        c.post("/demo/waitlist", data={"email": "bot@x.co", "consent": "yes", "website": "spam"})
+        owner = TestClient(main.app)
+        owner.post("/owner/login", data={"key": "owner-test"})
+        csv_text = owner.get("/owner/waitlist.csv").text
+        self.assertIn("wa@list.co", csv_text)
+        self.assertNotIn("bot@x.co", csv_text)
+        self.assertIn("12 seats", owner.get("/owner/orders").text)
+        leave = re.search(r"https?://\S+/waitlist/leave\?\S+", csv_text).group(0).replace("http://localhost:8000", "")
+        self.assertEqual(c.get(leave.replace("s=", "s=0")).status_code, 400)
+        self.assertEqual(c.get(leave).status_code, 200)
+        self.assertNotIn("wa@list.co", owner.get("/owner/waitlist.csv").text)
