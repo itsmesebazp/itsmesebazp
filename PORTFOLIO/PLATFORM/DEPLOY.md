@@ -66,6 +66,12 @@ How it works: `/<program>/buy` takes company, admin email, seats and acceptance 
 ## 6. Waitlist for programs that aren't live (optional; off by default)
 Set `WAITLIST_ON=1` to show a "Join the waitlist" form on every program whose status is not `live` (today that means the coatings program, which is `draft`. The AI program has its own landing page, which has no form). It stores email, optional company and seats, and the time of consent. Download at `/owner/waitlist.csv`; each row has a personal leave link. **Before emailing the list:** set `POSTAL_ADDRESS`, put the leave link in the email, and email only about the program they asked for (CAN-SPAM).
 
+## 7. Daily reminders (after email works)
+Add a Railway cron service (same image, schedule `0 14 * * *`) running `python3 tools/reminders.py --send` with the same `DB_PATH` volume. It sends at most 3 nudges per learner and one monthly summary per company admin; with no email provider it only logs to the outbox. Dry run any time without `--send`.
+
+## 8. Course tutor (optional; off by default; owner decision)
+Needs an Anthropic API key (usage is billed per question; about 30 questions per learner per day maximum). Add it on Railway as `ANTHROPIC_API_KEY` (never in the repo or chat), then set `TUTOR_ON=1`. Optional: `TUTOR_MODEL`, `TUTOR_DAILY_LIMIT`. The privacy page then lists the tutor and the AI provider automatically. Review 20 random answers a week (`22_` runbook).
+
 ## Adding a program
 1. In the program's business folder create `course/program.json` (copy the AI governance one), `site/lessons/m01.html…`, `data/question_bank.json`, and optionally `course/landing.html` and `site/worksheets/`.
 2. Add `{"content": "../<folder>"}` to `PLATFORM/programs.json`.

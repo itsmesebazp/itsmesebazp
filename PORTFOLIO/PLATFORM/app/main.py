@@ -59,6 +59,7 @@ import qrcode.image.svg
 from . import certificates as certs
 from . import mailer
 from . import programs
+from . import tutor
 
 APP_DIR = Path(__file__).resolve().parent
 BRAND = os.environ.get("BRAND_NAME", "Equality Consultation")
@@ -101,6 +102,8 @@ CREATE TABLE IF NOT EXISTS practice_attempts(id INTEGER PRIMARY KEY, learner_id 
 CREATE TABLE IF NOT EXISTS item_responses(learner_id INTEGER NOT NULL, program TEXT NOT NULL, kind TEXT NOT NULL,
   attempt_id INTEGER, item_id TEXT NOT NULL, correct INTEGER NOT NULL, at TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS item_responses_learner ON item_responses(learner_id, program);
+CREATE TABLE IF NOT EXISTS tutor_log(id INTEGER PRIMARY KEY, learner_id INTEGER NOT NULL, program TEXT NOT NULL,
+  at TEXT NOT NULL, question TEXT NOT NULL, status TEXT NOT NULL, excerpts TEXT, answer TEXT);
 CREATE TABLE IF NOT EXISTS login_links(token TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_id INTEGER NOT NULL,
   email TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used_at TEXT);
 """ + mailer.OUTBOX_SCHEMA
@@ -558,11 +561,23 @@ def learner_ctx(con, lr, P: programs.Program, current_key):
                 best=best, other_programs=[q for q in enrolled(con, lr["id"]) if q.slug != P.slug])
 
 
-def need_enrolled(request: Request, slug: str):
+def access_ends(enrolled_at: str, P: programs.Program) -> date:
+    return (datetime.fromisoformat(enrolled_at) + timedelta(days=P.access_days)).date()
+
+
+def need_enrolled(request: Request, slug: str, allow_expired: bool = False):
+    """The signed-in learner and the program, if they hold a seat. After the access period (from enrolment) only
+    the certificate and exam-step pages stay open; certificates stay valid and verifiable."""
     lr = need(request, "learner")
     P = prog(slug)
-    if not db().execute("SELECT 1 FROM enrollments WHERE learner_id=? AND program=?", (lr["id"], slug)).fetchone():
+    row = db().execute("SELECT created_at FROM enrollments WHERE learner_id=? AND program=?", (lr["id"], slug)).fetchone()
+    if not row:
         raise HTTPException(403, "You're not enrolled in this program. Ask your company admin for a seat.")
+    ends = access_ends(row["created_at"], P)
+    if not allow_expired and date.today() >= ends:
+        raise HTTPException(403, f"Your {P.access_period} of access to {P.title} ended on {ends:%d %B %Y}. Any "
+                                 "certificate you earned stays valid and verifiable. To study again, ask your company "
+                                 "admin for a new seat.")
     return lr, P
 
 
@@ -1082,7 +1097,7 @@ def linkedin_url(p: dict) -> str:
 
 @app.get("/learn/{slug}/certificate", response_class=HTMLResponse)
 def my_certificate(slug: str, request: Request):
-    lr, P = need_enrolled(request, slug)
+    lr, P = need_enrolled(request, slug, allow_expired=True)
     con = db()
     ctx = learner_ctx(con, lr, P, "cert")
     row = con.execute("SELECT payload FROM certificates WHERE learner_id=? AND program=?", (lr["id"], P.slug)).fetchone()
@@ -1162,7 +1177,7 @@ def set_exam_status(con, lid, slug, status, note=""):
 
 
 def need_exam(request: Request, slug: str):
-    lr, P = need_enrolled(request, slug)
+    lr, P = need_enrolled(request, slug, allow_expired=True)  # learners who finished keep their exam step
     if not P.exam_on:
         raise HTTPException(404, "This program has no exam step.")
     return lr, P
@@ -1464,7 +1479,7 @@ def owner_orders(request: Request):
                   progs=list(PROGRAMS.values()))
 
 
-templates.env.globals.update(checkout_on=checkout_on, waitlist_on=waitlist_on)
+templates.env.globals.update(checkout_on=checkout_on, waitlist_on=waitlist_on, tutor_on=tutor.enabled)
 
 
 @app.get("/owner/waitlist.csv")
@@ -1480,11 +1495,51 @@ def owner_waitlist_csv(request: Request):
                     headers={"Content-Disposition": "attachment; filename=waitlist.csv"})
 
 
+@app.get("/help", response_class=HTMLResponse)
+def help_page(request: Request):
+    return render(request, "help.html")
+
+
 @app.get("/legal/{name}", response_class=HTMLResponse)
 def legal_page(request: Request, name: str):
     if name not in LEGAL_PAGES:
         raise HTTPException(404)
     return render(request, f"legal/{name}.html")
+
+
+# ------------------------------------------------------------------ course tutor (off unless TUTOR_ON=1)
+# Questions and answers are kept in tutor_log so a person can review a sample every week (15_ §4).
+TUTOR_CLIENT = None  # tests inject a fake client here
+
+
+@app.get("/learn/{slug}/ask", response_class=HTMLResponse)
+def tutor_page(request: Request, slug: str):
+    lr, P = need_enrolled(request, slug)
+    if not tutor.enabled():
+        raise HTTPException(404, "The course tutor isn't switched on yet.")
+    return render(request, "tutor.html", q="", A=None, **learner_ctx(db(), lr, P, "ask"))
+
+
+@app.post("/learn/{slug}/ask", response_class=HTMLResponse)
+def tutor_ask(request: Request, slug: str, question: str = Form("")):
+    lr, P = need_enrolled(request, slug)
+    if not tutor.enabled():
+        raise HTTPException(404, "The course tutor isn't switched on yet.")
+    con = db()
+    ctx = learner_ctx(con, lr, P, "ask")
+    used = con.execute("SELECT COUNT(*) FROM tutor_log WHERE learner_id=? AND at>=?",
+                       (lr["id"], (datetime.now(timezone.utc) - timedelta(days=1)).isoformat(timespec="seconds"))).fetchone()[0]
+    question = question.strip()[:tutor.MAX_QUESTION]
+    if not question:
+        return render(request, "tutor.html", q="", A=None, **ctx)
+    if used >= tutor.DAILY_LIMIT:
+        A = dict(status="limit", parts=[], covered=False, modules=[], excerpts=[])
+    else:
+        A = tutor.ask(P, question, client=TUTOR_CLIENT)
+    con.execute("INSERT INTO tutor_log(learner_id, program, at, question, status, excerpts, answer) VALUES (?,?,?,?,?,?,?)",
+                (lr["id"], P.slug, now(), question, A["status"], json.dumps(A["excerpts"]), json.dumps(A["parts"])))
+    con.commit()
+    return render(request, "tutor.html", q=question, A=A, **ctx)
 
 
 # ------------------------------------------------------------------ free diagnostic (public, nothing stored)

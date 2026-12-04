@@ -125,6 +125,15 @@ class Program:
         return price
 
     @property
+    def access_days(self) -> int:
+        """Length of a seat's access from enrolment, from access_period such as "12 months" or "90 days"."""
+        m = re.match(r"\s*(\d+)\s*(day|week|month|year)", self.access_period.lower())
+        if not m:
+            return 365
+        n, unit = int(m.group(1)), m.group(2)
+        return round(n * {"day": 1, "week": 7, "month": 365 / 12, "year": 365}[unit])
+
+    @property
     def sim_minutes(self) -> int:
         """Time limit for the timed practice simulation of the final (the real final is untimed)."""
         return math.ceil(self.final_items * 1.5)

@@ -37,6 +37,8 @@ Accessibility: WCAG 2.2 AA [S54]; captions and transcripts for all video; alt te
 Domain overview → key terms → "exam traps" (original) → 20-item drill → links to free primary sources (EUR-Lex, NIST). No reproduction of IAPP materials.
 
 ## 4. Glossary (seed, original definitions; cite on publication)
+**As built (2026-12-04):** 43 terms in `data/glossary.json` (our wording, each with source and pinpoint, reviewed against the lessons; AI literacy reflects the amended Art. 4). Published at `/ai-governance/glossary` (public, for search) and inside the course. Update it with each content release (`20_`).
+
 | Term | Definition (our words) | Source |
 |---|---|---|
 | Provider | Develops an AI system or GPAI model (or has it developed) and places it on the market or puts it into service under its own name or trademark | R-EU-AIA Art. 3(3) |

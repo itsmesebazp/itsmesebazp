@@ -9,7 +9,8 @@
 <tbody>
 <tr><td>Your name and email address</td><td>To create your seat, send sign-in links, and print your name on your certificate</td></tr>
 <tr><td>Your organisation's name and administrator's email (for team seats)</td><td>To manage seats and send progress reports to the administrator</td></tr>
-<tr><td>Course progress: modules opened, quiz and final-assessment answers, scores, dates</td><td>To run the course, decide whether you've passed, and issue the certificate</td></tr>
+<tr><td>Course progress: modules opened, quiz, practice and final-assessment answers, scores, dates</td><td>To run the course, decide whether you've passed, issue the certificate, and show you your weak areas and study plan</td></tr>
+{% if tutor_on() %}<tr><td>Questions you ask the course tutor, and its answers</td><td>To answer you, and so a person can check a sample of answers for accuracy. Don't include personal or confidential information in questions</td></tr>{% endif %}
 <tr><td>Certificate records: ID, name, course, score, date</td><td>So that anyone you share your certificate ID with can verify it</td></tr>
 <tr><td>A sign-in cookie</td><td>To keep you signed in. We don't use advertising or tracking cookies</td></tr>
 <tr><td>Basic server logs (IP address, browser, time)</td><td>Security and troubleshooting</td></tr>
@@ -21,7 +22,7 @@
 <ul>
 <li><b>Your organisation's administrator</b>, if your organisation bought your seat: your progress, scores and certificate.</li>
 <li><b>Anyone with your certificate ID</b>: your name, the course, the date and whether the certificate is valid. Nothing else.</li>
-<li><b>Our service providers</b>, only to run the service: hosting ({{ LEGAL_HOSTS }}), email delivery and payments. They process data on our instructions.</li>
+<li><b>Our service providers</b>, only to run the service: hosting ({{ LEGAL_HOSTS }}), email delivery and payments{% if tutor_on() %}, and our AI provider (Anthropic), which receives your tutor question and course excerpts to write the answer{% endif %}. They process data on our instructions.</li>
 </ul>
 <p>We don't sell personal data or share it for advertising.</p>
 

@@ -10,6 +10,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D3 | **DPCert thank-you email**: draft is in Gmail (not sent) | Send it, edit it, or delete it | Gmail drafts |
 | D4 | **Brand name** "Equality Consultation" may read as DEI consulting | Keep it as the company name and sell under the course name, or choose a new brand before buying the domain | `TRADEMARK_CHECK.md` §2 |
 | D5 | **Outreach**: approve the first batch (Greenhouse, Harver, Gem, then Coveo, Bandwidth, Seeq, Eleos) | Possible only once the mailbox and postal address exist | `01_…/PROSPECTS.md` |
+| D6 | **AI tutor on or off.** Built and tested; answers only from the course, labelled official / course / recommendation / interpretation | Leave off for the pilot (no API cost), or add an Anthropic API key and turn it on | `PLATFORM/DEPLOY.md` §8 |
 
 ## 2. Things only you can do (in this order)
 1. **PECB call** (Mon Dec 8, if Albert confirms; follow-up sent). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.

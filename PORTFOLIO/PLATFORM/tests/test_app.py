@@ -518,3 +518,67 @@ class SalesTools(unittest.TestCase):
             self.assertIsNone(k["Response rate"])
         self.assertEqual(m["funnel"][0][1], len(m["accounts"]))
         self.assertIn("Customer acquisition dashboard", ad.render(m))
+
+
+class HelpCentre(unittest.TestCase):
+    def test_help_page(self):
+        r = TestClient(main.app).get("/help")
+        self.assertEqual(r.status_code, 200)
+        self.assertIn("14 days", r.text)
+        self.assertIn("never decided automatically", r.text)
+        self.assertNotIn("accredited certification", r.text.lower().replace("not a professional certification or accreditation", ""))
+
+
+class Tutor(unittest.TestCase):
+    def test_off_by_default_and_grounded_when_on(self):
+        from app import tutor
+        _, admin = new_company("Tutor Co", "it@tutor.example", 2)
+        admin.post("/admin/learners", data={"program": "ai-governance", "name": "Tia Tutor", "email": "tia@tutor.example"})
+        lr = learner_client(admin, "Tia Tutor")
+        self.assertEqual(lr.get(f"{AIG.base}/ask").status_code, 404)  # off by default
+        hits = tutor.retrieve(AIG, "When does a deployer become a provider?")
+        self.assertTrue(hits and any("Module 2" in h["title"] or "Glossary" in h["title"] for h in hits))
+        seen = {}
+
+        class Fake:
+            class beta:
+                class messages:
+                    @staticmethod
+                    def create(**kw):
+                        seen.update(kw)
+                        body = '{"covered": true, "parts": [{"kind": "official", "text": "A deployer that puts its name on a high-risk system becomes a provider.", "source": "Art. 25(1)(a)"}, {"kind": "made_up", "text": "x", "source": ""}], "modules": [2, 99]}'
+                        return SimpleNamespace(stop_reason="end_turn", content=[SimpleNamespace(type="text", text=body)])
+
+        os.environ["TUTOR_ON"] = "1"
+        main.TUTOR_CLIENT = Fake()
+        try:
+            page = lr.post(f"{AIG.base}/ask", data={"question": "When does a deployer become a provider?"}).text
+        finally:
+            os.environ.pop("TUTOR_ON")
+            main.TUTOR_CLIENT = None
+        self.assertIn("Official requirement", page)
+        self.assertIn("Art. 25(1)(a)", page)
+        self.assertNotIn("made_up", page)  # unknown labels dropped
+        self.assertIn("Module 2:", page)
+        self.assertIn("<excerpt", seen["messages"][0]["content"])  # answers are grounded in course excerpts
+        self.assertEqual(seen["output_config"]["format"]["type"], "json_schema")
+        logged = main.db().execute("SELECT status FROM tutor_log ORDER BY id DESC LIMIT 1").fetchone()[0]
+        self.assertEqual(logged, "ok")
+
+
+class AccessPeriod(unittest.TestCase):
+    def test_access_ends_but_certificate_stays(self):
+        self.assertEqual(AIG.access_days, 365)
+        _, admin = new_company("Expiry Co", "it@expiry.example", 2)
+        admin.post("/admin/learners", data={"program": "ai-governance", "name": "Eve Expiry", "email": "eve@expiry.example"})
+        lr = learner_client(admin, "Eve Expiry")
+        complete(lr, AIG)
+        self.assertEqual(lr.get(f"{AIG.base}/certificate").status_code, 200)
+        con = main.db()
+        lid = con.execute("SELECT id FROM learners WHERE email='eve@expiry.example'").fetchone()[0]
+        con.execute("UPDATE enrollments SET created_at='2025-01-01T00:00:00+00:00' WHERE learner_id=?", (lid,))
+        con.commit()
+        r = lr.get(f"{AIG.base}/module/1")
+        self.assertEqual(r.status_code, 403)
+        self.assertIn("stays valid", r.text)
+        self.assertEqual(lr.get(f"{AIG.base}/certificate").status_code, 200)

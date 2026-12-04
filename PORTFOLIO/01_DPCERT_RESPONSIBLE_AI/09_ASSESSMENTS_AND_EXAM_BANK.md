@@ -28,7 +28,10 @@ Rerun `python3 tools/qbank.py coverage` for the live figure.
 **Artefact rubric (A1 Inventory + triage):** completeness (all systems listed with owner and purpose) · correct role determination · Art. 5 screen recorded · Annex III/Art. 50 classification with rationale · source citations · next review date. Each criterion is scored 0–2; pass ≥ 9/12 with no zero on classification.
 
 ## 4. Analytics
+**As built on the platform (2026-12-04):** module quizzes (10 items, 75%) and a 20-item final (75%), unlimited retakes with fresh draws; **practice sets** (10 or 20 items, by module, whole course or weak areas) and a **timed simulation** of the final (20 items, 30 minutes, auto-submits), both labelled "does not count" and "not a prediction of your final result"; a **free public diagnostic** (16 items, 2 per module, no sign-up, nothing stored). The 16 diagnostic items are listed in `course/program.json` → `diagnostic_items` and are **excluded** from quizzes, practice and the final, so public exposure never touches graded items. The P1 artefact rubric and the 24-hour final cool-down above are design targets, not built.
 `qbank.score()` returns per-LO accuracy, weak objectives (< 75%), an ordered study plan and a retake recommendation. Production adds per-item p-value and point-biserial (flag p < 0.3 or > 0.95, rpb < 0.15) after 100 responses per item, for SME review (`18_` QA-06).
+
+**As built:** every graded or practice answer is stored per item (`item_responses`). The learner's *My progress* page shows accuracy per topic (module × question category; rated after 3 answers), weak topics (< pass mark), an ordered study plan (re-read lessons, practise weak areas, then two timed simulations at the pass mark before the final) and retake advice after a failed final. Item statistics (p-value, point-biserial) for SME review can be computed from the same table once there are 100 responses per item.
 
 ## 5. Security & integrity
 * No live exam content from IAPP, PECB, ISACA or DPCert. Writers sign a declaration. Items found to resemble live content are retired.

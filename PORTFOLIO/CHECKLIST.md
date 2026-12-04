@@ -54,6 +54,11 @@
 | ✓ | **Seat prices confirmed (2026-12-04):** $495 (5–9 seats), $445 (10–24), $395 (25–49), quote 50+; minimum 5 seats. Done: `program.json` checkout tiers, landing page, sales sheet, `13_` price list, contract minimum USD 2,475. ☐ Still open: individual price (site shows $695), course name (a Maven course is called "AI Governance Practitioner Certification"), sheet placeholders (email, website, postal address) |
 | ☐ | Expert review before charging corporate customers at scale (currently waived) | Owner decides |
 
+| ✓ | **Handoff gap pass (2026-12-04):** practice sets, timed simulation, weak-area study plan, free diagnostic (reserved items), sourced glossary (43 terms), help centre, quote generator with owner-approval gate, reminders + monthly admin digest, acquisition dashboard, AI tutor (off). Map of all 29 handoff deliverables: `01_…/HANDOFF_DELIVERABLES.md` | AI |
+| ☐ | Owner: switch on the AI tutor? Needs an Anthropic API key (billed per question) and `TUTOR_ON=1` (`PLATFORM/DEPLOY.md` §8) | Owner |
+| ☐ | Schedule `tools/reminders.py --send` daily at deploy (`DEPLOY.md` §7) | AI, after deploy |
+| ✓ | 12-month access enforced (2026-12-04): after it ends, lessons and quizzes close; the certificate page and verification stay open; no reminders are sent | AI |
+
 ## E. Business 02: AMPP Coatings
 | ☐ | Item | Who |
 |---|---|---|

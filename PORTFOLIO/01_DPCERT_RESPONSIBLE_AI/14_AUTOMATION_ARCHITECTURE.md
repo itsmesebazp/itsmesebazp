@@ -41,6 +41,8 @@
 | J-10 Renewals | Daily | Day-300/330 reminders | Accounts > USD 10k reviewed |
 | J-11 Backups / audit export | Nightly | CRM + certificate registry export | — |
 
+**As built (2026-12-04):** J-10 is `PLATFORM/tools/reminders.py` (run daily; learner nudges and a monthly admin digest; idempotent through the outbox). J-05 scoring is `tools/lead_scoring.py`; the J-01–J-04 discovery feeds are not automated yet (prospects were found and verified by hand from public sources, `PROSPECTS.md`). Dashboard: `PLATFORM/tools/acquisition_dashboard.py`.
+
 ## 3. Enrollment workflow (E)
 1. Checkout or signed order → Stripe `payment_succeeded` / invoice `paid`.
 2. Identity: email verification; corporate seats need the employer admin's allocation. P1 final adds a name attestation.
@@ -53,6 +55,8 @@
 * Every answer is labelled with one of: **Official requirement** (quotes or cites law or standard clause) · **Course explanation** · **Recommended practice** · **Unverified interpretation; ask your counsel**.
 * Must refuse: legal advice on a learner's specific situation (redirect to counsel); revealing assessment answers; inventing certification requirements (for AIGP/PECB/DPCert it links the owner's official page).
 * Logged, sampled weekly (20 conversations) by the SME for accuracy.
+
+**As built (2026-12-04):** `PLATFORM/app/tutor.py`, route `/learn/<program>/ask`. Retrieval is BM25 over this course's lesson sections and glossary (no external sources); the model must answer only from those excerpts, in labelled parts (official / course / recommendation / interpretation), via a JSON schema; unknown labels are dropped. It refuses certification-body requirements and legal advice by instruction. Off unless `TUTOR_ON=1` plus an Anthropic API key on the server (owner decision: cost and vendor). Every question and answer goes to `tutor_log` for the weekly sample review; 30 questions per learner per day. The privacy page gains the tutor lines automatically when it is on.
 
 ## 5. Certificate issuance (G): implemented in `tools/certificate_service.py`
 Gates: final score ≥ threshold · artefacts passed · live attendance (P1) · identity confirmed · payment cleared · artefact sign-off. Then: unique ID (`GAA-P1-2027-XXXXXX`), HMAC signature, registry row, verification URL + QR, PDF email, audit log. **Only `COMPLETION` type exists in the schema** (DB check constraint). P4 certificates come from PECB; DPCert from DPCert.

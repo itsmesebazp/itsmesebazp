@@ -45,6 +45,7 @@ def build(learn: str, out: Path) -> list[Path]:
         page(out / P.slug / "index.html", main.program_template(P), **main.program_page_ctx(P))
         if P.glossary:
             page(out / P.slug / "glossary" / "index.html", "glossary.html", layout="site_base.html", **main.glossary_ctx(P))
+    page(out / "help" / "index.html", "help.html")
     for name in main.LEGAL_PAGES:
         page(out / "legal" / name / "index.html", f"legal/{name}.html")
     page(out / "404.html", "message.html", heading="Page not found", badge="search", tone="bad", eyebrow="Error 404",

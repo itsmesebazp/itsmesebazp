@@ -15,6 +15,11 @@
 | Certificate issue/verify | import `tools/certificate_service.py`; needs `CERT_SIGNING_KEY` env var |
 | Create CRM DB | `sqlite3 crm.db < data/crm_schema.sql` |
 
+| Learner and admin reminders | `cd PLATFORM && python3 tools/reminders.py` (dry run) · `--send` daily on the server |
+| Corporate quote | `cd PLATFORM && python3 tools/quote.py --program ai-governance --company "…" --seats 12` |
+| Acquisition dashboard | `cd PLATFORM && python3 tools/acquisition_dashboard.py --business ../01_DPCERT_RESPONSIBLE_AI --out ../01_DPCERT_RESPONSIBLE_AI/reports/ACQUISITION_DASHBOARD.html` |
+| Tutor answer review (weekly) | `sqlite3 platform.db "SELECT at, question, status, answer FROM tutor_log ORDER BY random() LIMIT 20"` |
+
 ## Procedures
 **RB-01: Verify DPCert (human-approved).** Run the procedure in `04_` §1. Record each reply in `21_` (S01/S02 rows). Decision: verified → open DPCert partner evaluation; not verified within 30 days → keep REJECT for P5.
 

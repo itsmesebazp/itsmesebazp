@@ -33,5 +33,8 @@
 **Follow-ups:** day 3, 7, 14 after proposal; stop on reply or opt-out.
 **Renewal reminder:** day 300 and day 330 of the P2 term, with a completion report attached.
 
+**As built (2026-12-04):** quotes/proposals: `PLATFORM/tools/quote.py` (prices from `program.json` tiers, enrolment steps, key terms; any discount, custom price or 50+ seats is stamped **OWNER APPROVAL NEEDED** until re-generated with `--owner-approved`). Sample: `sales/SAMPLE_QUOTE.html`. Invoices: Stripe (once connected). Pipeline state: `data/pipeline.json` (stage per account, outreach, replies, spend), read by the dashboard below.
+
 ## 4. Dashboard metrics (definitions)
 Leads = new accounts discovered · Qualified = tier HOT/WARM · Reply rate = replies / delivered · Meetings · Proposals · Win rate = accepted / proposals · CPL = channel spend / leads · CAC = (sales + marketing spend) / new paying customers · Revenue per customer · Repeat rate = customers with a second purchase within 12 months · LTV = avg gross-margin revenue × expected lifetime (`16_`).
+**As built:** `python3 PLATFORM/tools/acquisition_dashboard.py --business 01_DPCERT_RESPONSIBLE_AI --out 01_DPCERT_RESPONSIBLE_AI/reports/ACQUISITION_DASHBOARD.html [--db platform.db]` computes all of the above from `data/prospects.json`, `data/pipeline.json` and paid platform orders. Metrics with no data show "n/a"; LTV stays n/a until a renewal cycle of real data exists.

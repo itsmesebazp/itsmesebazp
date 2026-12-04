@@ -60,7 +60,7 @@ def plan(main, today: datetime) -> list[dict]:
         if not P:
             continue
         passed, fin, cert = main.learner_status(con, e["id"], P.slug)
-        if fin or cert:
+        if fin or cert or today.date() >= main.access_ends(e["enrolled_at"], P):
             continue
         nudges = con.execute("SELECT COUNT(*) FROM outbox WHERE kind LIKE 'nudge_%' AND ref LIKE ?",
                              (f"{e['id']}:{P.slug}%",)).fetchone()[0]

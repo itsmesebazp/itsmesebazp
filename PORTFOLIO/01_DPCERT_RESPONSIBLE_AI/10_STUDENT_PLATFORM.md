@@ -29,6 +29,8 @@ Landing → free diagnostic (10 items, email-gated, consent captured) → result
 
 **Employer dashboard (P1/P2):** seat allocation, completion by role/team, overdue list, CSV/PDF evidence-pack export (name, role, module, date, score, version, refresh due).
 
+**As built (2026-12-04):** landing → free diagnostic (16 items, **not** email-gated: chosen to avoid collecting data before consent; change only with the owner) → course page → team order (email/quote) or online checkout (off until Stripe) → admin adds learners → learner dashboard, lessons, quizzes, practice and timed simulation, *My progress* (weak areas + study plan), glossary, *Ask the tutor* (off until an API key exists) → final → certificate with QR verification. Employer side: dashboard, printable completion report + CSV, monthly digest email. Reminders: `PLATFORM/tools/reminders.py` (start nudge at 7 days, continue nudge after 21 idle days, max 3; monthly admin digest). Clinics and the 11-month refresh reminder are not built.
+
 ## 4. Security & data
 SSO/MFA for admins; least-privilege roles (learner, manager, instructor, SME, admin); encryption in transit and at rest (platform-provided); daily backups (platform + nightly CRM export); audit log table (`data/crm_schema.sql`); retention: learner records 7 years (**assumption**, confirm with counsel; E2659/IACET may set their own), marketing leads 24 months inactive then deleted.
 
