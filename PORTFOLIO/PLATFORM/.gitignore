@@ -1,0 +1,3 @@
+site/dist/
+app/*.db
+__pycache__/

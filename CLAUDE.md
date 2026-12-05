@@ -1,0 +1,77 @@
+# CLAUDE.md: read this first, every session
+
+This repository is the owner's portfolio of online certification and training businesses, run under the umbrella brand **Equality Consultation**. Work lives in `PORTFOLIO/`. The root `README.md` is the owner's GitHub profile: **never edit it.**
+
+**Memory protocol.** This file is the shared memory between sessions.
+1. At the start of a session, read this file and `PORTFOLIO/CHECKLIST.md`.
+2. Before acting on anything here, check Gmail (equalityconsultation@gmail.com) for replies on the open threads below.
+3. Whenever the owner makes a decision, add a dated line to the **Decision log** in the same turn, and update **Open threads** and the checklist.
+4. If the owner says something that conflicts with this file, the owner wins: update the file.
+
+## Standing rules (owner, all still in force)
+- **Claims:** we issue a **Certificate of Completion** only. Never say "certified", "accredited", "certification" or "approved by X" about our own courses. No partner or affiliation claims until a signed agreement exists.
+- **No fabrication:** anything not confirmed is marked UNVERIFIED, with a way to verify it. Primary sources come first. Every business has a `21_SOURCE_REGISTER.md`.
+- **Owner-only actions:** no payments, no signing, no applications submitted, no claiming approval, no deploying or going live, no buying the domain.
+- **Email:** don't send outreach or partner emails without the owner's go-ahead for that specific email. Drafts are fine. CAN-SPAM and TCPA apply: no cold texts or calls.
+- **Credentials:** keys go through `request_credential`, never chat. Treat the owner's personal details as private.
+- **Git:** develop on branch `claude/cool-archimedes-ef3kow`; no pull requests unless asked; no model names in commits or code.
+- **One business at a time:** finish one through to first revenue before going deep on the next (handoff rule; see checklist).
+- **Don't decide for the owner** things they haven't decided. Mark them "candidate" or "to confirm" instead (e.g. course topics).
+
+## Portfolio at a glance
+| # | Business | Folder | Status |
+|---|---|---|---|
+| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Course built (8 modules, 252 items). Partner talks: PECB (accredited) and DPCert (unaccredited) |
+| 02 | AMPP Corrosion & Coatings (merged #14) | `PORTFOLIO/02_AMPP_CORROSION` | Course built (8 modules, 160 items = 20/module, Pilot). AMPP partner inquiry sent |
+| 03 | BICSI ICT Infrastructure | `PORTFOLIO/03_BICSI_ICT` | Research done; GO via BICSI CEC Provider Program. **No courses chosen yet** |
+| 04+ | ASTM, AEE, NEHA, … (handoff §3 numbering, 26 total) | — | Not started |
+
+Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. A program is added with one line in `PLATFORM/programs.json`. Tests: `cd PORTFOLIO/PLATFORM && python3 -m pytest -q`. Deploy guide: `PLATFORM/DEPLOY.md` (owner approval needed).
+
+## Decision log (newest last)
+- 2026-12-03 · #01: fully online, self-paced, auto-graded; no human grader; companies buy seats; certificate per learner; lean (no paid reviewers).
+- 2026-12-03 · Merge #1, #6 and #18 into business 01.
+- 2026-12-03 · Umbrella brand **Equality Consultation**, domain equalityconsultation.com (not bought). One shared platform for all programs. Cloudflare for domain/DNS/static site; Railway for the app.
+- 2026-12-03 · Main-site UI redesigned (owner asked for better UI).
+- 2026-12-03 · #02: merge #14 into it. Go ahead without expert review for now. Demand check approved. Build the course. Reach out to AMPP (sent).
+- 2026-12-03 · Pitch decks: approved, **lightly tailored per industry**, at least for the AI program. Build only after a prospect replies positively. (Tailoring the curriculum per sector was proposed; **to confirm**.)
+- 2026-12-03 · #03: **no courses decided.** The topic list in `03_BICSI_ICT/07_CURRICULUM.md` is candidates only.
+- 2026-12-03 · AI certification model: **our own course, on our platform; the PECB exam is the built-in final step**; PECB issues the accredited ISO/IEC 42001 certification. Our own exam can never carry the PECB name (ISO/IEC 17024).
+- 2026-12-03 · Trainer route (hire from PECB's network vs certify our own): **undecided.**
+- 2026-12-03 · CPD and IACET **rejected** (not specific or professional enough). Long-term own credential: **ANAB** (ASTM E2659 certificate program, later ISO/IEC 17024).
+- 2026-12-03 · Shared-memory setup: this file plus `PORTFOLIO/CHECKLIST.md`.
+- 2026-12-04 · Course access period **12 months**. Refunds: **full refund within 14 days** if no more than **2 modules** done and no final attempt. Data retention: **2 years** after access ends (certificate records kept so they stay verifiable). Legal pages still need a lawyer before `LEGAL_FINAL=1`.
+- 2026-12-04 · BICSI fee-schedule email: **hold** (stays a Gmail draft).
+- 2026-12-04 · PECB call: owner chose **Monday Dec 8** (11:30–14:00 ET); acceptance sent to Albert. AMPP follow-up: owner said send (sent).
+- 2026-12-04 · Company contract: **profit-first** (pay in advance, minimum order, unused seats expire, pass-through price increases, Additional Work billed, auto-renewal, remedies = access extensions) and **Provider may change dates** with notice. Keeps 12-month access and 14-day cancellation of unused seats.
+- 2026-12-04 · Owner: "do all you can until completion" on the waiting-period list: PECB domain mapping, PECB exam step (pre-built), prospect list + email drafts (not sent), Stripe checkout (not connected), LLC guide, trademark check, manual accessibility checks, coatings waitlist (not live).
+
+- 2026-12-04 · Waiting-period list done by AI (nothing live, nothing sent): PECB mapping (`01_…/PECB_42001_LI_MAPPING.md`; bridge-track options A/B/C **not decided**), exam step pre-built (off), Stripe checkout built (off; **online seat prices not set: owner decides**), coatings waitlist built (off), accessibility keyboard/reflow pass (3 fixes), prospects + drafts (`01_…/PROSPECTS.md`), `LLC_FORMATION_GUIDE.md`, `TRADEMARK_CHECK.md`.
+- 2026-12-04 · Owner: the goal is **also to sell to large companies for multiple seats** (not only mid-market). Target = mid-market **and** large enterprises (2,000+). Enterprise needs (LMS/SCORM export, SSO, procurement terms, all-staff literacy course) listed as candidates; **which to build: to confirm**.
+- 2026-12-04 · Owner (update): **mid-market first for now; large-company scale later.** Enterprise items (literacy course, SCORM export, SSO, PO terms, volume tiers) deferred until after first revenue.
+- 2026-12-04 · Owner: **seat prices confirmed** from market research: **$495/seat (5–9), $445 (10–24), $395 (25–49), quote 50+; minimum 5 seats** (`01_…/reports/AI governance training seat pricing.md`). Sales sheet `01_…/sales/SALES_SHEET.html`. Individual price and course name still **to confirm**.
+- 2026-12-04 · Owner: **send BICSI** fee-schedule email (hold lifted; sent). **Follow-up to Albert** (PECB) sent asking him to confirm Dec 8 (or Dec 9/10) and send the Zoom invite.
+
+- 2026-12-04 · Owner: **hold business 03 (BICSI) course building until AI Governance (01) makes its first sale.** C1 + C2 remain the suggested pilot (candidates, not chosen). #04 ASTM also waits.
+- 2026-12-04 · Owner asked for an **example pitch deck** (before any prospect reply). Built as a sample tailored to HR tech (11 slides): artifact https://claude.ai/artifact/8ttvHoTUcfNtQXWBgzngC3, source in `01_…/sales/sample_pitch_deck/`. Not sent to anyone; placeholders for company, course name and contact.
+- 2026-12-04 · Owner: **ask ANAB for a price; aim to accredit all our own tiers** (ASTM E2659: Level 1 literacy, Level 2 governance, Level 3 exam readiness; Level 4 is PECB's and can't be ours). No ANAB email is published where we can read it, so the inquiry is a **Gmail draft for the owner to paste into ANAB's web form or use on a call** (not sent). Tier names requested: family-name candidates in `TRADEMARK_CHECK.md` §6 (**to confirm**).
+- 2026-12-04 · Owner: **family name = "Equality Consultation"** (not Clauseline). Course names: three candidate sets given (`TRADEMARK_CHECK.md` §6); **to confirm**. "AI Governance in Practice" dropped: The Corporate Governance Institute sells "Certificate in Implementing AI Governance in Practice" at 495.
+- 2026-12-04 · Owner: **course names chosen (set 1):** Level 1 **AI Literacy for Teams**, Level 2 **Running AI Governance** (renamed from "AI Governance Practitioner" on site, sales sheet, quote, sample report, deck, ANAB draft), Level 3 **AI Governance Exam Readiness**. Levels 1 and 3 are still unbuilt candidates. USPTO check still to do.
+- 2026-12-04 · Owner: **add tagline "Compliance and technical training"** under the Equality Consultation name (site header, footer and page titles; sales sheet; quotes). Set by `BRAND_TAGLINE`; hidden in the phone header only.
+- 2026-12-04 · Owner: UI stays; **website wording rewritten** (home + AI course page): buyer-focused copy, rule deadlines, records for auditors. Removed unsupported claims ("Most popular", unset $36 literacy price, "seats move with your team", "same day"). Added access/refund FAQ.
+
+## Open threads (who we're waiting on)
+| Thread | Status | Next action |
+|---|---|---|
+| **PECB**: Albert Prelvukaj, noram@pecb.com, Team Leader North America | 10 follow-up questions sent 2026-12-03. **Call confirmed by Albert 2026-12-04: Tue Dec 8, 1:00 PM ET, Zoom** (invite to follow by separate email). Reseller Agreement comes *after* this first meeting. Note: Dec 8 is a Tuesday; our emails said Monday, and our Dec 9/10 offer was Wed/Thu. Albert resolved it; no correction needed. PECB does not work on Fridays | Owner joins the call. Call notes ready: `01_…/PECB_CALL_NOTES.md`. **Key question:** can partners use their own course material with the PECB exam, and can we register or deep-link learners from our platform? PECB is closed Dec 25 – Jan 10 |
+| **DPCert**: cert@dpcert.org | Replied 2026-12-03: application must come from an own-domain email; instructors must hold each credential they teach; USD 1,000/yr incl. 20 vouchers. **Unaccredited** | Blocked on domain + mailbox. Thank-you reply **drafted in Gmail 2026-12-04 (not sent; owner decides)**. Signature links pmcert.org: verify before paying |
+| **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03. Ticket closed 2026-12-04 with no answer. **Follow-up sent 2026-12-04** | Scheduled check 2026-12-10. Record answers in `02_…/04_` and `21_`. Also scheduled: Zoom-invite check Dec 8 morning; X.AI v. Weiser docket check Dec 17 |
+| **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions **sent 2026-12-04** (owner lifted hold). **Replied 2026-12-04** (Christopher Hobbs, Director, Training Delivery): timed agenda sets seat time; Course ID + CECs must be on the certificate; verification link/QR allowed. **Fee schedule not sent** (recorded A02a, A02b) | On hold until 01 sells (owner). When courses are chosen, ask again for the fee schedule |
+| **ANAB** (certificate accreditation, ASTM E2659): Caitlin O'Connell, Senior Accreditation Manager, 202-384-0184; Turan Ayvaz, Senior Director, 202-331-3635 (from ANAB's How-to-Apply page via search, 2026-12-04) | Quote request **drafted in Gmail 2026-12-04**; owner submits via the form at anab.ansi.org/credentialing/certificate-issuers/how-to-apply or by phone | Record the estimate in `01_…/04_` and `21_` (S60) |
+| **IAPP AIGP** | Not contacted. **AIGP is not ANAB-accredited** (iapp.org checked 2026-12-03; only CIPM, CIPP/E, CIPP/US, CIPT are) | Never call AIGP "accredited" |
+
+## Where things are written
+- Each business: 22 files `01_…`–`22_…`. Owner decisions sit in `01_BUSINESS_OVERVIEW.md` §0. Partner and authority facts are in `04_AUTHORIZATION_AND_ACCREDITATION.md` and `21_SOURCE_REGISTER.md`. Gates are in `19_LAUNCH_CHECKLIST.md`.
+- Everything still to do, across all businesses: `PORTFOLIO/CHECKLIST.md`.
+- **What needs the owner, in one page:** `PORTFOLIO/OWNER_DECISIONS.md` (keep it current). Domain/mailbox guide: `PORTFOLIO/DOMAIN_AND_EMAIL_SETUP.md`.
+- Legal page drafts: `PLATFORM/app/templates/legal/` (Draft banner until `LEGAL_FINAL=1`; [bracketed] values await the owner). Buyer pack (contract + order form, DPA, security summary): `PLATFORM/buyer_pack/`. Sales tax: `PORTFOLIO/SALES_TAX_NOTE.md`. Accessibility: `PLATFORM/ACCESSIBILITY.md`. Backups: `PLATFORM/tools/backup_db.py`.

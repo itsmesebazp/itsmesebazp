@@ -1,0 +1,123 @@
+<div class="box objectives"><h3>By the end of this module you can</h3>
+<ul>
+<li>Run post-market monitoring and recognise when an AI incident is a "serious incident" that must be reported, and how fast.</li>
+<li>Plan and run an internal audit of your AI governance programme using ISO/IEC 42001.</li>
+<li>Keep your programme current as the law changes, with a simple regulatory change-control process.</li>
+<li>Describe who enforces AI rules and what penalties look like across the EU and the US.</li>
+<li>Build a governance calendar that keeps everything in this course running.</li>
+</ul></div>
+
+<p>A governance programme is not a project with an end date. Systems change, vendors update models, laws are amended and new uses appear. This final module turns everything you have built into a cycle that keeps running. The NIST AI RMF calls the foundation of that cycle <b>Govern</b>: policies, accountability, culture and processes that apply across the whole lifecycle [[NIST AI 100-1, Part 2]].</p>
+
+<h2>Post-market monitoring</h2>
+
+<p>Providers of high-risk systems must set up a <b>post-market monitoring system</b>, proportionate to the risks, that actively and systematically collects, documents and analyses data on the system's performance throughout its lifetime, so they can evaluate continuing compliance [[Art. 72(1)-(2)]]. It is based on a post-market monitoring plan that forms part of the technical documentation [[Art. 72(3)]].</p>
+<p>Deployers feed this system. They must monitor operation according to the instructions for use and inform the provider when they see risks or serious incidents [[Art. 26(5)]]. In practice, the deployer's own monitoring (the KPIs, override rates and fairness checks from Modules 4 to 6) is what detects most problems.</p>
+
+<h2>Incidents and serious incidents</h2>
+
+<p>Not every AI failure is a reportable incident, but every one should be logged and reviewed. The AI Act defines a <b>serious incident</b> as an incident or malfunction of an AI system that directly or indirectly leads to any of the following [[Art. 3(49)]]:</p>
+<ul>
+<li>(a) the death of a person, or serious harm to a person's health;</li>
+<li>(b) a serious and irreversible disruption of the management or operation of critical infrastructure;</li>
+<li>(c) the infringement of obligations under EU law intended to protect fundamental rights;</li>
+<li>(d) serious harm to property or the environment.</li>
+</ul>
+<p>Point (c) matters for ordinary businesses: a hiring or credit system that discriminates unlawfully may be a serious incident.</p>
+
+<h3>Reporting deadlines</h3>
+<p>Providers of high-risk systems must report serious incidents to the market surveillance authority of the Member State where the incident occurred [[Art. 73(1)]]. The report must be made immediately after the provider establishes a causal link (or the reasonable likelihood of one), and in any event within these maximum periods after becoming aware [[Art. 73(2)-(4)]]:</p>
+<div class="tablewrap"><table>
+<tr><th>Situation</th><th>Maximum time to report</th></tr>
+<tr><td>Serious incident (general rule)</td><td><b>15 days</b></td></tr>
+<tr><td>Widespread infringement, or serious and irreversible disruption of critical infrastructure</td><td><b>2 days</b></td></tr>
+<tr><td>Death of a person</td><td><b>10 days</b></td></tr>
+</table></div>
+<p>An initial, incomplete report may be followed by a complete one [[Art. 73(5)]]. A deployer that identifies a serious incident must immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities [[Art. 26(5)]].</p>
+
+<div class="box warn"><h3>Don't forget the other clocks</h3><p>One event can trigger several reporting duties with different deadlines. If an AI incident involves a personal data breach, the GDPR requires notification to the supervisory authority within <b>72 hours</b> of becoming aware, where feasible [[GDPR Art. 33(1)]]. Sector regulators (financial services, health) and contracts may add their own. Your incident procedure should list every clock in one place.</p></div>
+
+<h3>An AI incident procedure</h3>
+<ol>
+<li><b>Detect:</b> monitoring alerts, override spikes, complaints, staff reports, vendor notices.</li>
+<li><b>Contain:</b> suspend or restrict the system if needed; preserve logs.</li>
+<li><b>Assess:</b> is it a serious incident under Article 3(49)? Is personal data involved? Which other clocks apply?</li>
+<li><b>Notify:</b> provider (if you are the deployer), authorities, affected people, as required.</li>
+<li><b>Investigate:</b> root cause, including data, model, human oversight and process failures.</li>
+<li><b>Correct:</b> fix, re-test, update the assessment and controls.</li>
+<li><b>Learn:</b> record lessons; update training and the inventory.</li>
+</ol>
+
+<h2>Internal audit and management review</h2>
+
+<p>ISO/IEC 42001 closes the loop with three clauses. In plain terms:</p>
+<ul>
+<li><b>Monitoring and measurement</b> [[ISO/IEC 42001 cl. 9.1]]: decide what to monitor and measure, how and when, and evaluate the results.</li>
+<li><b>Internal audit</b> [[ISO/IEC 42001 cl. 9.2]]: audit the AI management system at planned intervals to check it conforms to your own requirements and the standard, and is effectively implemented. Plan an audit programme, define criteria and scope, choose auditors who are objective and impartial, report results to management and keep evidence.</li>
+<li><b>Management review</b> [[ISO/IEC 42001 cl. 9.3]]: top management reviews the system at planned intervals, considering audit results, performance, risks, changes and opportunities to improve.</li>
+</ul>
+<p>Problems found are handled as <b>nonconformities</b>: react, find the root cause, take corrective action, check it worked and record it [[ISO/IEC 42001 cl. 10.2]]. The organisation must continually improve the system [[ISO/IEC 42001 cl. 10.1]].</p>
+
+<div class="tablewrap"><table>
+<tr><th>Audit area</th><th>Sample test</th></tr>
+<tr><td>Inventory</td><td>Pick 10 tools from procurement records; are they all in the inventory with a triage record?</td></tr>
+<tr><td>Assessments</td><td>For each high-risk system, is there a current integrated assessment, reviewed after the last material change?</td></tr>
+<tr><td>Oversight</td><td>Are override rates and seeded-case results reviewed monthly? Are overseers' training records current?</td></tr>
+<tr><td>Notices</td><td>Do live job posts and product pages carry the required notices?</td></tr>
+<tr><td>Vendors</td><td>Do high-risk vendor contracts contain the AI schedule? Are update notices logged and re-tested?</td></tr>
+<tr><td>Incidents</td><td>Were all logged incidents assessed against Article 3(49) and closed with corrective action?</td></tr>
+</table></div>
+
+<h2>Keeping up with change</h2>
+
+<p>AI law is moving faster than any other area of compliance. Treat regulatory change like any other change: with a process.</p>
+<ol>
+<li><b>Scan:</b> assign an owner to monitor named sources weekly: EUR-Lex and the AI Office for the EU; your national authorities; state legislatures and attorneys general in the US states where you operate; NIST and ISO for frameworks and standards.</li>
+<li><b>Triage:</b> for each change, ask: does it affect a system, role or market on our regulatory map?</li>
+<li><b>Assess:</b> what must change (assessments, controls, notices, contracts, training), by when, and who owns it?</li>
+<li><b>Implement and record:</b> update the regulatory map with the source and the date checked (Module 1).</li>
+</ol>
+
+<div class="box key"><h3>Key idea</h3><p>The "date checked" column you started in Module 1 is the heart of change control. An entry that hasn't been checked since before a known amendment is a finding waiting to happen.</p></div>
+
+<h2>Who enforces, and what's at stake</h2>
+
+<div class="tablewrap"><table>
+<tr><th>Regime</th><th>Who enforces</th><th>Penalties (headline)</th></tr>
+<tr><td>EU AI Act</td><td>National market surveillance authorities; the AI Office for general-purpose AI models; coordination through the European AI Board</td><td>Up to EUR 35m or 7% (prohibited practices); EUR 15m or 3% (most other duties); EUR 7.5m or 1% (incorrect information); lower cap for SMEs [[Art. 99]]</td></tr>
+<tr><td>GDPR</td><td>National data protection authorities</td><td>Up to EUR 20m or 4% for the most serious breaches [[GDPR Art. 83(5)]]</td></tr>
+<tr><td>NYC Local Law 144</td><td>NYC Department of Consumer and Worker Protection</td><td>Up to $500 for a first violation (and each further violation that day), then $500 to $1,500 for each later violation. Each day a tool is used in violation, and each failure to give notice, is a separate violation [[NYC Admin. Code 20-873]]</td></tr>
+<tr><td>Colorado ADMT law (from 1 January 2027; applies to decisions made on or after that date)</td><td>The Colorado Attorney General only; no private right of action</td><td>A violation is a deceptive trade practice under the Colorado Consumer Protection Act. Until 1 January 2030 the Attorney General must give 60 days' notice and a chance to cure before acting [[SB 26-189]]. <b>Enforcement is on hold:</b> in <i>X.AI LLC v. Weiser</i> (D. Colo.), the parties agreed, and the court on 27 April 2026 approved, a stay: the Attorney General will not start enforcement or investigations under the 2024 law, or a law replacing or amending it, for conduct up to 14 days after the court rules on a preliminary-injunction motion that xAI files once the AI rules are finally adopted. The Attorney General adopted the rules on 19 November 2026; as at early December 2026 no motion or ruling had been reported. Check the court docket before relying on enforcement dates [[SB 26-189 fiscal note, Sep 2026]] [[X.AI LLC v. Weiser, No. 1:26-cv-01515, ECF 24]]. (The repealed 2024 law had offered an affirmative defence for following a recognised framework such as the NIST AI RMF or ISO/IEC 42001.)</td></tr>
+<tr><td>US federal law</td><td>FTC, EEOC, CFPB and other agencies under existing laws</td><td>Varies by statute; includes orders to delete models built on unlawfully obtained data</td></tr>
+</table></div>
+<p>The pattern across regimes is consistent: organisations that can show a working governance programme, with an inventory, assessments, controls, training and records, are in a far stronger position when something goes wrong.</p>
+
+<h2>Your governance calendar</h2>
+
+<p>The final artefact pulls every activity in this course into one calendar, so nothing depends on memory.</p>
+<div class="tablewrap"><table>
+<tr><th>Frequency</th><th>Activity</th><th>Owner</th><th>Module</th></tr>
+<tr><td>Weekly</td><td>Regulatory scan</td><td>AI Governance Lead</td><td>1, 8</td></tr>
+<tr><td>Monthly</td><td>High-risk KPIs, override rates, seeded cases; incident log review</td><td>System owners</td><td>5, 8</td></tr>
+<tr><td>Quarterly</td><td>Fairness re-tests; vendor reviews; inventory reconciliation with procurement; use-creep check</td><td>System owners; Procurement</td><td>3, 4, 6</td></tr>
+<tr><td>On change</td><td>Re-triage, role memo and assessment review; training refresh</td><td>Change owner</td><td>2, 3, 4, 7</td></tr>
+<tr><td>Annually</td><td>Internal audit; management review; full regulatory map review; LL 144 bias audit (NYC hiring tools); training refresh; board briefing</td><td>Internal Audit; Leadership</td><td>1, 4, 7, 8</td></tr>
+</table></div>
+
+<div class="box exercise" data-minutes="30"><h3>Exercise · 30 minutes</h3>
+<p>Build your governance calendar for the next 12 months, with real dates and named owners. Then write a one-page incident procedure listing every reporting clock that could apply to your organisation (AI Act, GDPR, sector and contractual).</p>
+<p>Finally, draft an internal audit plan: scope, criteria, auditor (and why they are impartial), and three sample tests.</p>
+<p><a href="/templates/governance-calendar.csv" download>Download the governance calendar template (CSV)</a></p></div>
+
+<div class="box scenario"><h3>Workplace scenario</h3>
+<p>On a Monday, a journalist contacts your company: your AI credit-scoring system, deployed in Ireland and supplied by a vendor, appears to reject applicants from one region at three times the rate of others with similar finances. Your own monthly fairness check, due last Friday, was skipped because the analyst was on leave.</p>
+<p><b>What do you do?</b> Treat it as a potential serious incident: unlawful discrimination may infringe EU fundamental-rights obligations [[Art. 3(49)(c)]]. Contain it (consider suspending automated rejections and routing applications to human review), preserve logs, and run the fairness analysis now. As deployer, inform the provider immediately, then the relevant authority if a serious incident is confirmed [[Art. 26(5)]]; the provider's 15-day clock runs from awareness [[Art. 73(2)]]. Check whether any personal data breach is involved (72-hour GDPR clock). Then fix the process gap: a monthly control that depends on one person is a nonconformity; assign a backup and record the corrective action [[ISO/IEC 42001 cl. 10.2]].</p></div>
+
+<div class="box key"><h3>Key takeaways</h3>
+<ul>
+<li>Monitor in use. Deployers detect most problems and must tell providers.</li>
+<li>Serious incidents include fundamental-rights infringements. Reporting deadlines are 15 days, 10 days for a death, and 2 days for widespread or critical-infrastructure cases.</li>
+<li>Audit at planned intervals with impartial auditors; treat findings as nonconformities with corrective action.</li>
+<li>Regulatory change needs an owner, sources and a "date checked" discipline.</li>
+<li>A governance calendar turns the whole programme into routine work.</li>
+</ul></div>

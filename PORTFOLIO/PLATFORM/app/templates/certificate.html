@@ -1,0 +1,32 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon, certificate with context %}
+{% block title %}Your certificate{% endblock %}
+{% block main %}
+<div class="topbar"><div class="crumbs"><a href="{{ P.base }}">{{ P.short }}</a> / Certificate</div></div>
+<div class="page-title no-print"><div class="eyebrow">Congratulations</div><h1 style="font-size:clamp(28px,3.4vw,40px)">You've earned your certificate.</h1><p>It's signed, has its own ID, and anyone can check it on our verification page.</p></div>
+<div class="cert-wrap">
+  {{ certificate(p, qr, verify_url, sub=P.cert_line) }}
+  <aside class="cert-side">
+    <div class="card stack" style="--gap:10px">
+      <h3>Share and save</h3>
+      <button class="btn" type="button" data-print>{{ icon('printer') }} Print or save as PDF</button>
+      <button class="btn secondary" type="button" data-copy="{{ verify_url }}" data-copied="Verification link copied">{{ icon('copy') }} Copy verification link</button>
+      <a class="btn secondary" href="{{ linkedin_url }}" target="_blank" rel="noopener">{{ icon('linkedin') }} Add to LinkedIn</a>
+    </div>
+    {% if P.exam_on %}<div class="card stack raised" style="--gap:8px;border-color:var(--accent)">
+      <h3>Next step: your {{ P.external_exam.provider }} exam</h3>
+      <p class="muted" style="font-size:14px">{{ P.external_exam.name }}, set and graded by {{ P.external_exam.provider }}.</p>
+      <a class="btn" href="{{ P.base }}/exam">Go to the exam step <span class="arrow">{{ icon('arrow') }}</span></a>
+    </div>{% endif %}
+    <div class="card stack" style="--gap:8px;font-size:14px">
+      <h3>Details</h3>
+      <div class="kv" style="grid-template-columns:1fr">
+        <div><span>Certificate ID</span><b class="mono">{{ p.cert_id }}</b></div>
+        <div><span>Issued</span><b>{{ p.issued_on|longdate }}</b></div>
+        <div><span>Final score</span><b>{{ final_pct }}%</b></div>
+      </div>
+      <a href="{{ verify_url }}" style="font-size:13.5px">Open verification page</a>
+    </div>
+  </aside>
+</div>
+{% endblock %}

@@ -1,0 +1,39 @@
+# What needs you (as of 2026-12-04)
+
+Everything Claude could do without you is done. This is the full list of what's left, in the order that unblocks the most. Details live in `CHECKLIST.md`.
+
+## 1. Quick decisions (minutes each; just tell Claude)
+| # | Decision | Options / Claude's suggestion | Where it's explained |
+|---|---|---|---|
+| D1 | **Course name: DONE 2026-12-04, "Running AI Governance"** (USPTO check still to do). "AI Governance Practitioner" is used by at least 5 others, one with a pending trademark | Rename before launch. Candidates: *AI Governance in Practice*, *Running AI Governance*, *AI Governance Operations*, *Applied AI Governance* | `TRADEMARK_CHECK.md` §5 |
+| D2 | **Single-seat price** (site shows $695 for one person) | Keep $695, match the team list ($495), or don't sell single seats yet (team minimum is 5) | `01_…/reports/AI governance training seat pricing.md` |
+| D3 | **DPCert thank-you email**: draft is in Gmail (not sent) | Send it, edit it, or delete it | Gmail drafts |
+| D4 | **Brand name** (2026-12-04: owner chose Equality Consultation as the family name for all courses; USPTO check still needed) "Equality Consultation" may read as DEI consulting | Keep it as the company name and sell under the course name, or choose a new brand before buying the domain | `TRADEMARK_CHECK.md` §2 |
+| D5 | **Outreach**: approve the first batch (Greenhouse, Harver, Gem, then Coveo, Bandwidth, Seeq, Eleos) | Possible only once the mailbox and postal address exist | `01_…/PROSPECTS.md` |
+| D6 | **AI tutor on or off.** Built and tested; answers only from the course, labelled official / course / recommendation / interpretation | Leave off for the pilot (no API cost), or add an Anthropic API key and turn it on | `PLATFORM/DEPLOY.md` §8 |
+
+## 2. Things only you can do (in this order)
+1. **PECB call** (**Tue Dec 8, 1:00 PM ET, confirmed**; Zoom invite to come by email). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
+2. **15-minute USPTO search** (`TRADEMARK_CHECK.md` §3), then settle D1 and D4.
+3. **Accountant call** (`company/ACCOUNTANT_QUESTIONS.md`), then **form the LLC + get an EIN + open a bank account** (`LLC_FORMATION_GUIDE.md`; operating agreement draft in `company/`).
+4. **Domain, mailbox, postal address** (`DOMAIN_AND_EMAIL_SETUP.md`). Then tell Claude the addresses: Claude fills the sales sheet, legal pages and drafts.
+5. **Lawyer**: one review covering the PECB Reseller Agreement, the company contract, DPA and the Terms/Privacy/Refund pages.
+6. **Stripe account** (after the bank account), then **approve deploy** (Cloudflare + Railway, `PLATFORM/DEPLOY.md`). Keys go through the secure form, never chat.
+7. **Insurance quotes** (E&O and cyber).
+8. **Screen-reader check** (about 30 minutes; `PLATFORM/ACCESSIBILITY.md`) and a look on your own phone.
+
+**Added 2026-12-04:** send the **ANAB quote request** (Gmail draft): paste it into the inquiry form on ANAB's "How to Prepare for Certificate Issuer Accreditation" page, or call Caitlin O'Connell (202-384-0184). Then pick tier names (`TRADEMARK_CHECK.md` §6).
+
+## 3. Waiting on others (Claude watches Gmail)
+| Who | Status | Claude's next check |
+|---|---|---|
+| PECB (Albert) | Call confirmed Dec 4 for Tue Dec 8, 1:00 PM ET | Morning of Dec 8 (scheduled) |
+| AMPP | Call confirmed Dec 4 for Tue Dec 8, 1:00 PM ET | Dec 10 (scheduled) |
+| BICSI | Sent Dec 4; auto-reply received | When they reply |
+| DPCert | Answered; we apply once the own-domain mailbox exists | — |
+| Colorado court case (X.AI v. Weiser) | Course updated Dec 4 | Dec 17 (scheduled) |
+
+## 4. Deliberately not started (your earlier decisions)
+- Pitch deck: only after a prospect replies positively.
+- Enterprise items (literacy course, SCORM, SSO, volume terms): after first revenue.
+- Business 03 courses and anything for #04+: after business 01's first sale (one business at a time; confirmed again 2026-12-04). BICSI pilot suggestion C1 + C2 is a candidate only.

@@ -1,0 +1,23 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Orders · Owner console{% endblock %}
+{% block main %}
+<div class="container" style="padding-block:40px 20px">
+  <div class="topbar"><div class="stack" style="--gap:4px"><div class="eyebrow">Owner console</div><h1 style="font-size:32px">Orders and waitlist</h1></div><a class="btn ghost sm" href="/owner">Customers</a></div>
+  <section class="card stack" style="--gap:12px;margin-bottom:20px">
+    <h2 style="font-size:20px">Online checkout</h2>
+    {% if not checkout %}<p class="muted">Off. It turns on when <code>STRIPE_SECRET_KEY</code> and <code>STRIPE_WEBHOOK_SECRET</code> are set and a program has <code>checkout.seat_price_usd</code> in its program.json. See DEPLOY.md, "Online checkout".</p>{% endif %}
+    <ul style="margin:0">{% for P in progs %}<li>{{ P.title }}: {% if P.seat_price %}${{ P.seat_price }} per seat, minimum {{ P.min_seats }}{% else %}no online price set{% endif %}</li>{% endfor %}</ul>
+    <div class="tablewrap"><table class="data">
+      <thead><tr><th>#</th><th>Company</th><th>Program</th><th>Seats</th><th>Amount</th><th>Status</th><th>Created</th></tr></thead>
+      <tbody>{% for o in orders %}<tr><td>{{ o.id }}</td><td><b>{{ o.company }}</b><div class="muted" style="font-size:13px">{{ o.admin_email }}</div></td>
+        <td>{{ o.program }}</td><td>{{ o.seats }}</td><td>${{ '{:,.2f}'.format(o.amount_cents / 100) }}</td><td>{{ o.status }}</td><td>{{ o.created_at[:10] }}</td></tr>{% endfor %}</tbody>
+    </table>{% if not orders %}<div class="empty"><p>No orders yet.</p></div>{% endif %}</div>
+  </section>
+  <section class="card stack" style="--gap:12px">
+    <div class="cluster" style="justify-content:space-between"><h2 style="font-size:20px">Waitlist</h2><a class="btn ghost sm" href="/owner/waitlist.csv">{{ icon('download') }} Download CSV</a></div>
+    <p class="muted" style="font-size:14px">People who asked to hear when a program opens. Email them once, about that program only, with your postal address and the leave link from the CSV (CAN-SPAM).</p>
+    <ul style="margin:0">{% for r in wl %}<li>{{ r.program }}: {{ r.n }} people{% if r.seats %}, {{ r.seats }} seats mentioned{% endif %}</li>{% else %}<li>Nobody yet.</li>{% endfor %}</ul>
+  </section>
+</div>
+{% endblock %}

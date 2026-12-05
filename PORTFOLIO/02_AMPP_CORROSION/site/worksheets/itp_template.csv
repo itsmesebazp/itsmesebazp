@@ -1,0 +1,13 @@
+step,check,method_or_standard,frequency,acceptance_criterion,hold_or_witness,record
+1,Pre-cleaning: oil/grease removed; welds/edges dressed,SSPC-SP 1; ISO 8501-3,each area,per spec,witness,daily report
+2,Ambient conditions,psychrometer + surface thermometer,before work and each coat; every 4 h,surface >= dew point + 3 C; product limits,hold,ambient log
+3,Surface cleanliness,SSPC/NACE grade or ISO 8501-1,each area,per spec,HOLD,daily report
+4,Surface profile,ASTM D4417 method __,per spec,per spec,hold,profile log
+5,Soluble salts,ISO 8502-6 / 8502-9,per spec,per spec,HOLD,salt log
+6,Dust,ISO 8502-3,per spec,per spec,hold,daily report
+7,Mixing/thinning,PDS,each kit,PDS ratio; induction; pot life; max thinner,witness,daily report
+8,WFT,ASTM D4414,during application,target WFT,witness,daily report
+9,DFT each coat,SSPC-PA 2 / ASTM D7091,per PA 2,per spec,hold,DFT log
+10,Recoat window,PDS,each coat,within min/max,witness,daily report
+11,Holiday test,NACE SP0188 / ASTM D5162,100% of area if specified,no holidays,HOLD,holiday log
+12,Final visual,ASTM D714 / D610 as needed,final,no defects per spec,HOLD,final report

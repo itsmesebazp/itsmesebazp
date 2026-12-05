@@ -1,0 +1,118 @@
+# First prospect list and email drafts (AI Governance program)
+
+**Prepared:** 2026-12-04. **Status: research only. Nothing has been sent.** Each email needs the owner's go-ahead for that specific email (standing rule), and none can go out before we have:
+1. a **postal address** in the footer (CAN-SPAM; `POSTAL_ADDRESS`),
+2. the **own-domain mailbox** (sending from Gmail to companies looks weak and isn't set up for opt-outs),
+3. a way to honour opt-outs within 10 business days (suppression list in `13_`).
+
+Rules used (from `11_CUSTOMER_ACQUISITION.md` §2 and §5): public business signals only; **no guessed personal emails, no scraped profiles, no purchased lists**; contact through a role mailbox, the company's contact form, or a named person's *published* business address. No texts or calls (TCPA).
+
+## 1. Why these accounts
+Two signals that are public and checkable:
+
+**Signal A: the company announced ISO/IEC 42001 certification.** A certified AI management system needs (clause 7.2–7.3) competent staff and AI awareness across the organisation, plus internal auditors (clause 9.2). That is a direct need for our Practitioner seats and, later, the 42001 implementation track. They already spend on AI governance.
+
+**Signal B: the company publishes an NYC Local Law 144 bias-audit summary.** That means it uses an automated employment decision tool and has a compliance owner for it. Our course covers LL144, Colorado and the EU AI Act.
+
+**Fit warning.** Our beachhead in `11_` is mid-market (100–1,999 employees). Several companies below are larger. Headcounts are **UNVERIFIED**: check on the company's site or LinkedIn company page before outreach and drop any that are far outside the range, or keep them only for the partnership route.
+
+## 2. Accounts (checked 2026-12-04)
+**Signal:** every press release and both audit PDFs were opened and confirmed on 2026-12-04, except Coveo, Pega and HeyMarvin, whose pages block automated reading (confirmed in search results only). **Headcount:** third-party estimates (Revelio Labs, Built In, PitchBook, LinkedIn bands); none is an official company figure. **Contact route:** taken from links on the company's own homepage. "Find by hand" means the site blocks automated reading. Open it in a browser. No personal emails were looked up or guessed.
+
+### First batch (fits our 100–1,999 target)
+| # | Company | Signal (confirmed) | Headcount (est.) | Contact route (company's own site) | Angle |
+|---|---|---|---|---|---|
+| 1 | **Seeq** (industrial AI, remote-first) | 42001 certified, effective 9 Nov 2026; CB A-LIGN (ANAB-accredited). Scope includes **governance of AI tools used by Seeq employees** | ~250–330 | info@seeq.com (on Seeq's AWS Marketplace listing; confirm on seeq.com) | Staff-awareness evidence; their scope explicitly covers employees' AI use |
+| 2 | **Coveo** (AI search, Montréal; sells into EU) | 42001 certified, CB Schellman, 10 Nov 2026 (search result; page blocked) | ~750–800 | coveo.com/en/contact · info@coveo.com (published on homepage) | Awareness + EU AI Act Art. 4 literacy |
+| 3 | **Bandwidth** (cloud comms, NYSE: BAND) | 42001 certified, products and operations worldwide, 20 Aug 2026 | ~1,100 | bandwidth.com/contact · /talk-to-an-expert | Awareness and internal-audit skills |
+| 4 | **Greenhouse** (hiring software) | 42001 certified, 25 Feb 2026. Hiring AI: NYC LL144 / Colorado relevant | ~650–860 | greenhouse.com/contact · partner resource centre (/greenhouse-partner-resource-center) | **Two angles:** seats for own staff; referral partnership for their customers |
+| 5 | **SOCi** (marketing platform, San Diego, remote) | 42001 certified, 23 Jan 2025. First recertification due by early 2028 | ~500–560 | Find by hand (soci.ai) | Awareness evidence before recertification |
+| 6 | **Eleos Health** (behavioural-health AI) | 42001 certified, 12 Nov 2025; CB Mastermind | ~200–250 | eleos.health/contact-us | Healthcare: HIPAA plus AI governance |
+| 8 | **HeyMarvin** (research software, Oakland) | 42001 certified, Oct 2025 (search result; page blocked) | ~51–200 | heymarvin.com/contact | Small: 5–10 seats; founder-level contact |
+
+### Partnership route (they reach many employers)
+| # | Company | Signal (confirmed) | Headcount (est.) | Contact route | Angle |
+|---|---|---|---|---|---|
+| 9 | **Harver** (assessments; owns pymetrics) | pymetrics LL144 bias-audit summary by BABL AI (annual, independent) | ~180–350 | Find by hand (harver.com) | Referral: their 1,300+ customers use hiring AI |
+| 10 | **Gem** (recruiting software) | LL144 audit of "AI Ranking" by BABL AI, 12 Nov 2024 | 51–200 (LinkedIn band) | gem.com/contact · trust.gem.com | Referral, as #9 |
+| 11 | **Cornerstone OnDemand** (learning platform) | 42001 certified, 6 Jan 2025 | Large | cornerstoneondemand.com/partners/ | Content partnership (list our course in their marketplace; research their content-partner terms first) |
+
+### Enterprise (2,000+): later (owner 2026-12-04: mid-market first, scale to large companies after first revenue)
+| Company | Note |
+|---|---|
+| Orion Innovation | Company says 6,200+ associates; 42001 certified (Oct 2026). Seats for consultants, or reseller |
+| TeamViewer | 42001 certified (Nov 2026). German HQ: EU outreach needs a legitimate-interest note (`11_` §5); headcount not checked |
+| Pega | 42001 certified (Feb 2026). Headcount not checked |
+| Seismic | 42001 certified (Jul 2025). **Moved here 2026-12-04:** merger with Highspot closed 18 Aug 2026; Highspot alone ~1,024 staff, so the combined company is likely >2,000 (UNVERIFIED). Contact: seismic.com/contact |
+
+### Scores (`python3 tools/lead_scoring.py score data/prospects.json`, 2026-12-04)
+| Tier | Score | Account | Route |
+|---|---|---|---|
+| **HOT** | 64 | Greenhouse | seats + partnership |
+| WARM | 57 | Harver (pymetrics) | partnership |
+| WARM | 49 | Gem | partnership |
+| WARM | 40 | Coveo, Bandwidth, SOCi | seats |
+| WARM | 38 | Seeq, Eleos Health | seats |
+| WARM | 38 | Cornerstone OnDemand | partnership (later) |
+| WARM | 34 | Seismic (enterprise, later) | seats |
+| WARM | 30 | HeyMarvin | seats |
+
+Weights are the documented assumptions in `lead_scoring.py` (recalibrate after real wins and losses). Only Greenhouse reaches HOT, because it has two need signals (42001 + hiring AI). **Suggested first batch for your approval:** Greenhouse, Harver, Gem (Draft B), then Coveo, Bandwidth, Seeq, Eleos (Draft A). Attach `sales/SALES_SHEET.html` (as PDF) only when a prospect asks for details, and offer a review seat (`sales/README.md`).
+
+**Still to do per account before sending:** log in the CRM sheet; for "find by hand", open the site and note the contact URL; Seismic re-checked 2026-12-04 (moved to enterprise/later).
+
+## 3. Email drafts (not sent; owner approves each one)
+Claims check: Certificate of Completion only; no "certified", "accredited" or partner wording about our course; no PECB mention until an agreement is signed.
+
+### Draft A: companies with a new 42001 certificate (first batch, #1–8)
+**Subject:** AI awareness evidence for your 42001 surveillance audit
+
+Hi {first name or "there"},
+
+Congratulations on {Company}'s ISO/IEC 42001 certificate ({month year}).
+
+At the first surveillance audit, auditors usually ask how you show that people working on or with AI are competent and aware (clauses 7.2 and 7.3). We run a self-paced online course, *Running AI Governance*, that takes about 8 hours. It covers the EU AI Act, US state rules (NYC, Colorado, Texas), ISO/IEC 42001 and NIST AI RMF. Each learner gets a Certificate of Completion with a public verification link, and you get a printable completion report you can file as a record of the training. Team seats start at USD 495.
+
+Would a free seat for you to review the course be useful? If it's not relevant, just say so and I won't follow up.
+
+{Name}
+Equality Consultation · {postal address}
+Reply "no thanks" or use this link to stop emails: {opt-out link}
+
+### Draft B: hiring-AI vendors, partnership (#4, #9, #10)
+**Subject:** Training for your customers on AI-in-hiring rules
+
+Hi {first name or "there"},
+
+I saw {Company}'s published bias-audit summary under NYC Local Law 144 (for Greenhouse: your ISO/IEC 42001 certificate). Your customers face the same rules, plus Colorado's AI Act and the EU AI Act for high-risk hiring tools.
+
+We run a self-paced course for HR and compliance teams on these rules, with a Certificate of Completion per learner. Would you be open to a 20-minute call about a referral arrangement, so your customers have somewhere to send their teams? No cost to you.
+
+If it's not a fit, just say so and I won't follow up.
+
+{Name}
+Equality Consultation · {postal address}
+Reply "no thanks" or use this link to stop emails: {opt-out link}
+
+### Follow-up (once, 7 days later, only if no reply)
+**Subject:** Re: {original subject}
+
+Hi {first name}, a quick nudge in case this got buried. Happy to send a free review seat. If now isn't the time, no reply needed and I won't write again.
+
+## 4. Sources (search 2026-12-04; verify before use)
+- Seeq: https://www.prnewswire.com/news-releases/seeq-achieves-isoiec-42001-certification-for-ai-management-system-302956903.html
+- TeamViewer: https://www.prnewswire.com/news-releases/teamviewer-achieves-isoiec-42001-certification-reinforcing-its-commitment-to-responsible-ai-governance-302951136.html
+- Coveo: https://stockhouse.com/news/press-releases/2026/11/10/coveo-achieves-iso-iec-42001-certification-reinforcing-its-commitment-to
+- Orion Innovation: https://www.prnewswire.com/news-releases/orion-innovation-achieves-isoiec-42001-certification-302902037.html
+- Bandwidth: https://www.prnewswire.com/news-releases/bandwidth-achieves-isoiec-42001-certification-for-ai-management-system-reinforcing-leadership-in-trusted-ai-infrastructure-302855868.html
+- Greenhouse: https://www.prnewswire.com/news-releases/greenhouse-achieves-isoiec-42001-certification-for-responsible-ai-governance-302696433.html
+- Pega: https://www.businesswire.com/news/home/20260203185475/en/
+- Eleos: https://eleos.health/press-releases/eleos-earns-iso-42001-certification/
+- HeyMarvin: https://www.businesswire.com/news/home/20251027283599/en/
+- SOCi: https://www.prnewswire.com/news-releases/soci-achieves-prestigious-iso-42001-certification-for-ethical-ai-practices-302358742.html
+- Seismic: https://www.seismic.com/newsroom/press-releases/seismic-earns-iso-42001-certification-leading-the-way-in-trusted-enterprise-ai/
+- Cornerstone: https://www.cornerstoneondemand.com/company/news-room/press-releases/cornerstone-announces-iso42001-certification-the-global-standard-for-responsible-ai/
+- Harver/pymetrics LL144 summary: https://www.sc.com/en/uploads/sites/66/content/docs/Harver_SSP_Public-Summary-2.pdf
+- Gem LL144 audit: https://talent.okta.com/rs/987-NDK-658/images/gem-independent-bias-audit.pdf
+- LL144 rule that the summary must be published: https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf
+- Headcount estimates (2026-12-04): reveliolabs.com, builtin.com, pitchbook.com, LinkedIn company pages, himalayas.app (HeyMarvin), simplify.jobs (SOCi), orioninc.com (Orion's own figure)

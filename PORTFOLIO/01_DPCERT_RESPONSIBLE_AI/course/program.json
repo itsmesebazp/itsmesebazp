@@ -1,0 +1,94 @@
+{
+  "slug": "ai-governance",
+  "code": "AIG",
+  "title": "Running AI Governance",
+  "short": "AI Governance",
+  "color": "#0b8a71",
+  "icon": "scale",
+  "version": "1.1-draft",
+  "status": "draft",
+  "pass_mark": 0.75,
+  "module_quiz_items": 10,
+  "final_items": 20,
+  "tagline": "Run AI governance across the EU AI Act, GDPR, the NIST AI RMF, ISO/IEC 42001 and US state law.",
+  "summary": "For privacy, compliance, legal and risk teams that have to build and run an AI governance programme. Every rule is tied to its article or clause.",
+  "audience": "Privacy, compliance, legal and risk teams",
+  "frameworks": [
+    "EU AI Act",
+    "GDPR",
+    "NIST AI RMF",
+    "ISO/IEC 42001",
+    "Colorado ADMT law",
+    "NYC Local Law 144"
+  ],
+  "price_from": "$495 / seat",
+  "checkout": {
+    "seat_price_usd": 495,
+    "min_seats": 5,
+    "tiers": [
+      [
+        10,
+        445
+      ],
+      [
+        25,
+        395
+      ]
+    ],
+    "max_online_seats": 49
+  },
+  "access_period": "12 months",
+  "cert_line": "Eight modules covering the EU AI Act, GDPR, NIST AI RMF, ISO/IEC 42001 and US state AI law, with a final assessment.",
+  "modules": [
+    {
+      "n": 1,
+      "title": "The AI governance landscape"
+    },
+    {
+      "n": 2,
+      "title": "Roles and scope"
+    },
+    {
+      "n": 3,
+      "title": "Inventory and risk classification"
+    },
+    {
+      "n": 4,
+      "title": "Impact and risk assessment"
+    },
+    {
+      "n": 5,
+      "title": "Controls: oversight, transparency and logging"
+    },
+    {
+      "n": 6,
+      "title": "Vendors and contracts"
+    },
+    {
+      "n": 7,
+      "title": "People: AI literacy and competence"
+    },
+    {
+      "n": 8,
+      "title": "Run, monitor and improve"
+    }
+  ],
+  "diagnostic_items": [
+    "GAA-P1-009",
+    "GAA-P1-031",
+    "GAA-P1-001",
+    "GAA-P1-029",
+    "GAA-P1-003",
+    "GAA-P1-004",
+    "GAA-P1-011",
+    "GAA-P1-013",
+    "GAA-P1-015",
+    "GAA-P1-017",
+    "GAA-P1-028",
+    "GAA-P1-034",
+    "GAA-P1-020",
+    "GAA-P1-021",
+    "GAA-P1-022",
+    "GAA-P1-024"
+  ]
+}

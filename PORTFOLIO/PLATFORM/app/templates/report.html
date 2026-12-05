@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% block title %}Completion report · {{ co.name }}{% endblock %}
+{% block body_class %}report-page{% endblock %}
+{% block body %}
+<style>
+  .report-page{background:var(--bg)}
+  .rpt{max-width:980px;margin:0 auto;padding:32px 16px 64px}
+  .rpt header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+  .rpt h1{font-size:clamp(24px,3vw,32px);margin:4px 0 6px}
+  .rpt h2{font-size:17px;margin:28px 0 10px}
+  .rpt .meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+  .rpt .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+  .rpt .kpi{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface)}
+  .rpt .kpi .k{font-size:12.5px;color:var(--muted)}
+  .rpt .kpi .v{font-size:24px;font-weight:700;margin-top:2px}
+  .rpt table{width:100%;border-collapse:collapse;font-size:13.5px}
+  .rpt th,.rpt td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  .rpt th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+  .rpt .tablewrap{overflow-x:auto}
+  .rpt .note{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface);font-size:14px;line-height:1.6}
+  .rpt .note p{margin:0 0 8px}.rpt .note p:last-child{margin:0}
+  .rpt ol{margin:0;padding-left:20px;font-size:14px;line-height:1.7}
+  .rpt .sample{border:2px dashed var(--warn,#b7791f);border-radius:12px;padding:10px 14px;margin-bottom:18px;font-weight:600}
+  .rpt .mono{font-family:"IBM Plex Mono",monospace;font-size:12.5px}
+  @media print{
+    .no-print,.skip-link,.toast{display:none!important}
+    .report-page{background:#fff}
+    .rpt{padding:0;max-width:none}
+    .rpt .kpi,.rpt .note{background:#fff}
+    .rpt tr{break-inside:avoid}
+    a{color:inherit;text-decoration:none}
+  }
+</style>
+<main id="content" class="rpt">
+  {% if sample %}<div class="sample">SAMPLE REPORT. The company, people and certificate IDs are fictional. It shows the layout a customer's admin gets.</div>{% endif %}
+  <header>
+    <div>
+      <div class="eyebrow">{{ BRAND }} · Completion report</div>
+      <h1>{{ P.title }}</h1>
+      <div class="meta"><b>{{ co.name }}</b><br>Course version {{ P.version }} · Generated {{ generated|longdate }}</div>
+    </div>
+    <div class="no-print cluster" style="--gap:8px">
+      <button class="btn sm" type="button" onclick="window.print()">Print or save as PDF</button>
+      {% if not sample %}<a class="btn secondary sm" href="/admin/report.csv?program={{ P.slug }}">Download CSV</a>
+      <a class="btn secondary sm" href="/admin?program={{ P.slug }}">Back to dashboard</a>{% endif %}
+    </div>
+  </header>
+
+  <section aria-label="Summary">
+    <div class="kpis">
+      <div class="kpi"><div class="k">Seats used</div><div class="v">{{ k.enrolled }}/{{ k.seats }}</div></div>
+      <div class="kpi"><div class="k">Signed in</div><div class="v">{{ k.signed_in }}</div></div>
+      <div class="kpi"><div class="k">Completed</div><div class="v">{{ k.completed }}</div><div class="k">{{ k.rate }}% of enrolled</div></div>
+      <div class="kpi"><div class="k">In progress</div><div class="v">{{ k.in_progress }}</div></div>
+      <div class="kpi"><div class="k">Not started</div><div class="v">{{ k.not_started }}</div></div>
+      <div class="kpi"><div class="k">Average final score</div><div class="v">{{ k.avg_final ~ '%' if k.avg_final is not none else '–' }}</div><div class="k">Passing attempts</div></div>
+    </div>
+  </section>
+
+  <h2>Learners</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Learner</th><th>Modules passed</th><th>Final score</th><th>Certificate of Completion</th><th>Issued</th><th>Refresh due</th>{% if P.exam_on %}<th>Exam step</th>{% endif %}</tr></thead>
+      <tbody>
+      {% for r in rows %}
+        <tr>
+          <td><b>{{ r.name }}</b><br><span class="muted" style="font-size:12.5px">{{ r.email }}</span></td>
+          <td>{{ r.modules_passed }} of {{ P.n_modules }}</td>
+          <td>{{ (r.final_score ~ '%') if r.final_score is not none else '–' }}</td>
+          <td>{% if r.cert_id and sample %}<span class="mono">{{ r.cert_id }}</span>{% elif r.cert_id %}<a class="mono" href="{{ verify_base }}/{{ r.cert_id }}">{{ r.cert_id }}</a>{% elif r.modules_passed %}In progress{% elif r.signed_in %}Signed in, not started{% else %}Not signed in yet{% endif %}</td>
+          <td>{{ r.issued|longdate if r.issued else '–' }}</td>
+          <td>{{ r.refresh_due|longdate if r.refresh_due else '–' }}</td>
+          {% if P.exam_on %}<td>{{ r.exam or '–' }}</td>{% endif %}
+        </tr>
+      {% else %}
+        <tr><td colspan="7" class="muted">No learners enrolled yet.</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What the course covers</h2>
+  <ol>{% for m in P.modules %}<li>{{ m.title }}</li>{% endfor %}</ol>
+
+  <h2>How completion is decided</h2>
+  <div class="note">
+    <p>Each learner passes a quiz for every module and then a final assessment, both marked automatically. The pass mark is <b>{{ P.pass_pct }}%</b>. Questions are drawn at random from a bank of {{ bank_size }} items, so each attempt is different.</p>
+    <p>A Certificate of Completion is issued only after all {{ P.n_modules }} modules and the final assessment are passed. Each certificate is digitally signed, and anyone can check it by opening the link on its ID above or entering the ID at <span class="mono">{{ verify_base }}</span>.</p>
+  </div>
+
+  <h2>Using this report as evidence</h2>
+  <div class="note">
+    <p>You can file this report as a record of the training measures your organisation took, for example when you show how people are made competent and aware under ISO/IEC 42001 (clauses 7.2 and 7.3), or the measures you took to support AI literacy under Article 4 of the EU AI Act.</p>
+    <p>The report shows completion of a training course. It is not a professional certification or accreditation, and it does not by itself show that your organisation complies with any law or standard. Your auditor or regulator decides what evidence is enough.</p>
+  </div>
+</main>
+{% endblock %}

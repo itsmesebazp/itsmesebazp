@@ -1,0 +1,28 @@
+{% extends "legal/_layout.html" %}
+{% block heading %}Refund &amp; Cancellation Policy{% endblock %}
+{% block legal %}
+<p>This policy applies to every course bought from Equality Consultation.</p>
+
+<h2>1. Individual learners</h2>
+<ul>
+<li><b>Full refund within {{ REFUND_DAYS }} days</b> of purchase if you haven't completed more than {{ REFUND_MODULES }} of the course's modules and haven't attempted the final assessment.</li>
+<li>After that, or once a certificate has been issued, the purchase can't be refunded.</li>
+<li>To ask for a refund, email <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a> from the address you signed up with. We refund to the original payment method within 10 business days of approving it.</li>
+</ul>
+
+<h2>2. Organisations (team seats)</h2>
+<ul>
+<li>Unused seats can be cancelled for a full refund or credit within {{ REFUND_DAYS }} days of the invoice date.</li>
+<li>A seat counts as used once the learner has signed in and opened a module.</li>
+<li>Unused seats can be moved to another employee at any time during the access period, free of charge.</li>
+</ul>
+
+<h2>3. Third-party exam fees</h2>
+<p>If a course includes a third-party exam voucher, the voucher follows that body's own refund rules once it has been issued to you. We'll tell you those rules before the voucher is issued.</p>
+
+<h2>4. If we cancel</h2>
+<p>If we withdraw a course before you finish it, you'll get a pro-rata refund for the unused part of your access period, or a move to an equivalent course if you prefer.</p>
+
+<h2>5. Your legal rights</h2>
+<p>This policy doesn't take away any right you have under consumer law where you live.</p>
+{% endblock %}
