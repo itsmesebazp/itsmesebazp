@@ -13,7 +13,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D6 | **AI tutor on or off.** Built and tested; answers only from the course, labelled official / course / recommendation / interpretation | Leave off for the pilot (no API cost), or add an Anthropic API key and turn it on | `PLATFORM/DEPLOY.md` §8 |
 
 ## 2. Things only you can do (in this order)
-1. **PECB call** (Mon Dec 8, if Albert confirms; follow-up sent). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
+1. **PECB call** (**Tue Dec 8, 1:00 PM ET, confirmed**; Zoom invite to come by email). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
 2. **15-minute USPTO search** (`TRADEMARK_CHECK.md` §3), then settle D1 and D4.
 3. **Accountant call** (`company/ACCOUNTANT_QUESTIONS.md`), then **form the LLC + get an EIN + open a bank account** (`LLC_FORMATION_GUIDE.md`; operating agreement draft in `company/`).
 4. **Domain, mailbox, postal address** (`DOMAIN_AND_EMAIL_SETUP.md`). Then tell Claude the addresses: Claude fills the sales sheet, legal pages and drafts.
@@ -27,8 +27,8 @@ Everything Claude could do without you is done. This is the full list of what's 
 ## 3. Waiting on others (Claude watches Gmail)
 | Who | Status | Claude's next check |
 |---|---|---|
-| PECB (Albert) | Follow-up sent Dec 4 | Morning of Dec 8 (scheduled) |
-| AMPP | Follow-up sent Dec 4 | Dec 10 (scheduled) |
+| PECB (Albert) | Call confirmed Dec 4 for Tue Dec 8, 1:00 PM ET | Morning of Dec 8 (scheduled) |
+| AMPP | Call confirmed Dec 4 for Tue Dec 8, 1:00 PM ET | Dec 10 (scheduled) |
 | BICSI | Sent Dec 4; auto-reply received | When they reply |
 | DPCert | Answered; we apply once the own-domain mailbox exists | — |
 | Colorado court case (X.AI v. Weiser) | Course updated Dec 4 | Dec 17 (scheduled) |

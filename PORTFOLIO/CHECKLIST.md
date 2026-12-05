@@ -6,7 +6,7 @@
 
 ## Next up
 **Owner, in this order**
-1. PECB call **Mon Dec 8** (if Albert confirms). Notes and questions: `01_…/PECB_CALL_NOTES.md`. Paste your notes to Claude afterwards.
+1. PECB call **Tue Dec 8, 1:00 PM ET, Zoom (confirmed)**. Accept the Zoom invite when it arrives. Notes and questions: `01_…/PECB_CALL_NOTES.md`. Paste your notes to Claude afterwards.
 2. 15-minute USPTO search for **"Equality Consultation"** and **"Running AI Governance"** (`TRADEMARK_CHECK.md` §3).
 3. Send the **ANAB quote request** (Gmail draft) through ANAB's inquiry form, or call Caitlin O'Connell, 202-384-0184.
 4. Decide the **individual price** (site shows $695).
@@ -56,7 +56,7 @@
 ## D. Business 01: AI Governance (priority)
 | ☐ | Item | Who |
 |---|---|---|
-| ◐ | PECB call Mon Dec 8 (follow-up sent; not confirmed). Questions include K12: PECB Foundation exam with AI Literacy for Teams | Owner |
+| ◐ | PECB call **Tue Dec 8, 1:00 PM ET (confirmed)**; Reseller Agreement comes after the call. Questions include K12: PECB Foundation exam with AI Literacy for Teams | Owner |
 | ☐ | Decide: trainer from PECB's network or certify our own; consider the 42001 Lead Implementer yourself | Owner |
 | ☐ | Decide on DPCert (unaccredited, USD 1,000/yr; thank-you draft in Gmail) | Owner |
 | ☐ | **Individual price** ($695 on the site: keep, change or drop) | Owner |
