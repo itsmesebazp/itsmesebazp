@@ -74,6 +74,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-06 · Owner: **broaden targeting**: no company-size limit for Level 1 or Level 2 and no per-state cap (the 10–15 per state was only a first batch). Level 1: any employer that hires (IL/CA/CO focus stands). Level 2: any company with 42001 or EU exposure, nationwide. Scale plan (volume lists from public sources, domain warm-up, partner channels) in `01_…/PROSPECTS.md`.
 
+- 2026-12-06 · Owner: "go" on volume lists. Built `01_…/data/leads/`: **2,064 IL/CA/CO employers** (Level 1), **333 ISO/IEC 42001 companies** (147 likely US; Level 2), **71 hiring-AI vendors/employers** from NYC bias audits (partners). Signals to confirm and contact routes to fill before sending; a paid contact-data tool (Apollo/ZoomInfo) is **owner to decide**. Colorado SB 26-189 verified from the session law: no size exemption, from 1 Jan 2027 (S74); Illinois threshold still UNVERIFIED (ilga.gov down).
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|

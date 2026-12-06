@@ -18,6 +18,12 @@
 - Find the official ISO pages for ISO/IEC 42005 and 42006 and record them.
 - Bring the coatings program page wording in line with the new site copy.
 
+## Outreach lists
+| ☐ | Item | Who |
+|---|---|---|
+| ◐ | Volume lead lists built 2026-12-06 (`01_…/data/leads/`: 2,064 + 333 + 71). Next: confirm signals and fill contact routes per batch | AI |
+| ☐ | Contact-data tool for named contacts (Apollo, ZoomInfo or similar; paid) or company contact pages only | Owner |
+
 ## A. Business foundation (unblocks almost everything)
 | ☐ | Item | Who | Unblocks |
 |---|---|---|---|
