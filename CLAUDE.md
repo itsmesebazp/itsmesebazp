@@ -78,6 +78,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-06 · Owner: "do all you can" (timed run). Done: pilot end-to-end check on all 3 real programs (`PLATFORM/tools/pilot_e2e.py`, 30/30) and a fix so the verify page hides details of an altered certificate (test added); ANAB readiness pack (`01_…/ANAB_READINESS_PACK.md`); Level 2 leads enriched with websites/headcounts; Gmail checked (no new replies). Illinois threshold still UNVERIFIED (ilga.gov 503).
 
+- 2026-12-06 · Owner: **"make sure we have a model similar to Google's Harness2"**, applied to the **course AI tutor**. Built `PLATFORM/tutor_harness/` + `tools/tutor_harness.py`: the model stays fixed; prompt and retrieval settings are tested on a fixed 50-question set (train/test), a change is kept only if train improves, test doesn't fall and nothing that passed breaks; every attempt logged in `LESSONS.md`. Free retrieval round run (no change beat the defaults). **Paid rounds need the API key (secure form) and the owner's OK to spend**; not run.
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|
