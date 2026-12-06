@@ -1,4 +1,4 @@
-# What needs you (as of 2026-12-04)
+# What needs you (as of 2026-12-06)
 
 Everything Claude could do without you is done. This is the full list of what's left, in the order that unblocks the most. Details live in `CHECKLIST.md`.
 
@@ -29,12 +29,13 @@ Everything Claude could do without you is done. This is the full list of what's 
 | Who | Status | Claude's next check |
 |---|---|---|
 | PECB (Albert) | Call confirmed Dec 4 for Tue Dec 8, 1:00 PM ET | Morning of Dec 8 (scheduled) |
-| AMPP | Call confirmed Dec 4 for Tue Dec 8, 1:00 PM ET | Dec 10 (scheduled) |
-| BICSI | Sent Dec 4; auto-reply received | When they reply |
+| AMPP | Follow-up sent Dec 4 (first ticket closed with no answer) | Dec 10 (scheduled) |
+| BICSI | Replied Dec 4 (no fee schedule); on hold until business 01 sells | When courses are chosen |
+| IAPP | AIGP voucher/integration questions sent Dec 6 (you approved) | When they reply |
 | DPCert | Answered; we apply once the own-domain mailbox exists | — |
 | Colorado court case (X.AI v. Weiser) | Course updated Dec 4 | Dec 17 (scheduled) |
 
 ## 4. Deliberately not started (your earlier decisions)
 - Pitch deck: only after a prospect replies positively.
-- Enterprise items (literacy course, SCORM, SSO, volume terms): after first revenue.
+- Enterprise items (SCORM, SSO, volume terms): after first revenue. (Level 1 literacy was moved forward on 2026-12-06: built, price approved $129 / $99 / $79.)
 - Business 03 courses and anything for #04+: after business 01's first sale (one business at a time; confirmed again 2026-12-04). BICSI pilot suggestion C1 + C2 is a candidate only.

@@ -1,0 +1,5 @@
+Tool,Feature,What it does to people (ranks / scores / filters / recommends / writes),Predictive or generative,Decision affected (hiring / promotion / discipline / termination / none),Where applicants or employees are (NYC / IL / CA / CO / EU / other),Who reviews the output before it affects a person,Adverse-impact test results seen? (date),Notice given to people? (how),Owner / who to ask,Notes
+Example: applicant tracking system,"""Top match"" badge",Ranks applicants,Predictive,Hiring,NYC; IL,Recruiter (only opens badged applications),No,No,HR technology lead,Ask vendor what the match score uses; stop relying on badge until reviewed
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,

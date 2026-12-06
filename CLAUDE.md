@@ -21,7 +21,7 @@ This repository is the owner's portfolio of online certification and training bu
 ## Portfolio at a glance
 | # | Business | Folder | Status |
 |---|---|---|---|
-| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Level 2 Running AI Governance built (8 modules, 252 items). Level 1 AI Literacy for Teams built as a draft (`level1/`, 4 modules, 58 items). Partner talks: PECB (accredited) and DPCert (unaccredited) |
+| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Level 2 Running AI Governance built (8 modules, 252 items). Level 1 AI Literacy for Teams built (`level1/`, 4 modules, 64 items, $129; Pilot). Partner talks: PECB (accredited) and DPCert (unaccredited) |
 | 02 | AMPP Corrosion & Coatings (merged #14) | `PORTFOLIO/02_AMPP_CORROSION` | Course built (8 modules, 160 items = 20/module, Pilot). AMPP partner inquiry sent |
 | 03 | BICSI ICT Infrastructure | `PORTFOLIO/03_BICSI_ICT` | Research done; GO via BICSI CEC Provider Program. **No courses chosen yet** |
 | 04+ | ASTM, AEE, NEHA, … (handoff §3 numbering, 26 total) | — | Not started |
@@ -63,6 +63,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-06 · Owner: **send the ANAB price request** (approved; no ANAB email exists, so the owner pastes the Gmail draft into ANAB's web form or phones). **Ask Albert (Dec 8)** whether our Level 1 can lead straight into the PECB 42001 Foundation exam, with registration from our platform (K12). **IAPP:** not contacted before; AIGP voucher/integration questions drafted to fulfillment@iapp.org (draft, owner to approve sending). **Level 1 (AI Literacy for Teams): build it now and sell it to HR teams**, reversing the earlier "after first revenue" deferral; pursue **HRCI** pre-approval for it (needs the LLC and $525; owner pays). SHRM waits until the company is 1 year old. Level 1 content outline: **candidate, owner to confirm**.
 - 2026-12-06 · Owner: "keep moving forward". **Level 1 built as a draft** (`01_…/level1/`, program `ai-literacy`, code AIL; 4 lessons, 58 items, about 2 h; status coming-soon, no checkout). ANAB draft updated (Level 1 now about 2 h, built). Level 1 price: **to confirm** (candidate $129 list; S72). IAPP email: still a draft (no send approval yet).
 
+- 2026-12-06 · Owner: **Level 1 price approved**: $129 list, $99/seat (5–24), $79 (25+); site status set to Pilot (checkout off until go-live). **IAPP email sent** (owner OK). "Make the four modules the best": quality pass done (six vendor questions, before/after prompt, four-fifths rule, *Mobley v. Workday*, Illinois rules corrected to proposed, reply template, two CSV worksheets; bank 64 items with "why not" explanations, balanced letters, no longest-answer cue).
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|
@@ -71,7 +73,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 | **AMPP**: customersupport / inhousecourses @ampp.org | Partner inquiry sent 2026-12-03. Ticket closed 2026-12-04 with no answer. **Follow-up sent 2026-12-04** | Scheduled check 2026-12-10. Record answers in `02_…/04_` and `21_`. Also scheduled: Zoom-invite check Dec 8 morning; X.AI v. Weiser docket check Dec 17 |
 | **BICSI**: CECProviderApp@bicsi.org | Fee-schedule questions **sent 2026-12-04** (owner lifted hold). **Replied 2026-12-04** (Christopher Hobbs, Director, Training Delivery): timed agenda sets seat time; Course ID + CECs must be on the certificate; verification link/QR allowed. **Fee schedule not sent** (recorded A02a, A02b) | On hold until 01 sells (owner). When courses are chosen, ask again for the fee schedule |
 | **ANAB** (certificate accreditation, ASTM E2659): Caitlin O'Connell, Senior Accreditation Manager, 202-384-0184; Turan Ayvaz, Senior Director, 202-331-3635 (from ANAB's How-to-Apply page via search, 2026-12-04) | Quote request **drafted in Gmail 2026-12-04**; owner submits via the form at anab.ansi.org/credentialing/certificate-issuers/how-to-apply or by phone | Record the estimate in `01_…/04_` and `21_` (S60) |
-| **IAPP AIGP** | Voucher/integration questions **drafted 2026-12-06** to fulfillment@iapp.org (address from IAPP's OneTrust certification page via search; not sent). Otherwise not contacted. **AIGP is not ANAB-accredited** (iapp.org checked 2026-12-03; only CIPM, CIPP/E, CIPP/US, CIPT are) | Never call AIGP "accredited" |
+| **IAPP AIGP** | Voucher/integration questions **sent 2026-12-06** to fulfillment@iapp.org (owner approved; address from IAPP's OneTrust certification page via search). Awaiting reply. **AIGP is not ANAB-accredited** (iapp.org checked 2026-12-03; only CIPM, CIPP/E, CIPP/US, CIPT are) | Never call AIGP "accredited" |
 
 ## Where things are written
 - Each business: 22 files `01_…`–`22_…`. Owner decisions sit in `01_BUSINESS_OVERVIEW.md` §0. Partner and authority facts are in `04_AUTHORIZATION_AND_ACCREDITATION.md` and `21_SOURCE_REGISTER.md`. Gates are in `19_LAUNCH_CHECKLIST.md`.

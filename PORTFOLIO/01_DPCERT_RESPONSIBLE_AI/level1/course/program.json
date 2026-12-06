@@ -6,7 +6,7 @@
   "color": "#2f6fb0",
   "icon": "book",
   "version": "1.0-draft",
-  "status": "coming-soon",
+  "status": "draft",
   "pass_mark": 0.75,
   "module_quiz_items": 8,
   "final_items": 20,
@@ -21,13 +21,40 @@
     "Colorado ADMT law",
     "EU AI Act Art. 4"
   ],
-  "price_from": "Price to be set",
+  "price_from": "$129 / learner",
+  "checkout": {
+    "seat_price_usd": 129,
+    "min_seats": 1,
+    "tiers": [
+      [
+        5,
+        99
+      ],
+      [
+        25,
+        79
+      ]
+    ],
+    "max_online_seats": 49
+  },
   "access_period": "12 months",
   "cert_line": "Four modules on AI in HR tools, safe use, AI-in-hiring rules and escalation, with a final assessment.",
   "modules": [
-    {"n": 1, "title": "What AI is, and where it sits in HR tools"},
-    {"n": 2, "title": "Using AI tools safely at work"},
-    {"n": 3, "title": "AI in hiring and people decisions: the rules"},
-    {"n": 4, "title": "When to raise a flag"}
+    {
+      "n": 1,
+      "title": "What AI is, and where it sits in HR tools"
+    },
+    {
+      "n": 2,
+      "title": "Using AI tools safely at work"
+    },
+    {
+      "n": 3,
+      "title": "AI in hiring and people decisions: the rules"
+    },
+    {
+      "n": 4,
+      "title": "When to raise a flag"
+    }
   ]
 }
