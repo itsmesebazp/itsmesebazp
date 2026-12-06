@@ -59,6 +59,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · Owner: **course names chosen (set 1):** Level 1 **AI Literacy for Teams**, Level 2 **Running AI Governance** (renamed from "AI Governance Practitioner" on site, sales sheet, quote, sample report, deck, ANAB draft), Level 3 **AI Governance Exam Readiness**. Levels 1 and 3 are still unbuilt candidates. USPTO check still to do.
 - 2026-12-04 · Owner: **add tagline "Compliance and technical training"** under the Equality Consultation name (site header, footer and page titles; sales sheet; quotes). Set by `BRAND_TAGLINE`; hidden in the phone header only.
 - 2026-12-04 · Owner: UI stays; **website wording rewritten** (home + AI course page): buyer-focused copy, rule deadlines, records for auditors. Removed unsupported claims ("Most popular", unset $36 literacy price, "seats move with your team", "same day"). Added access/refund FAQ.
+- 2026-12-06 · Owner: **go with IAPP/ISACA continuing-education self-reporting** ("low-hanging fruit; begin selling toward their clients"). Done: certificate and verify page show "Course length: about N hours"; FAQ on the AI page + sales-sheet line (no affiliation claimed); prospect Draft A line + new Draft C for risk/audit leads (not sent). HRCI ($525/yr after LLC) and SHRM ($500/2 yr, company must be 1 year old): **to confirm**. Research: `01_…/reports/CE_CREDIT_OPTIONS.md` (S61–S67).
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |

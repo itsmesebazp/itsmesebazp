@@ -31,7 +31,7 @@
 </svg>
 {%- endmacro %}
 
-{% macro certificate(p, qr="", verify_url="", uid="c", sub="") -%}
+{% macro certificate(p, qr="", verify_url="", uid="c", sub="", hours="") -%}
 <article class="certificate" aria-label="Certificate of Completion for {{ p.learner_name }}">
   <div class="guilloche"></div><div class="frame"></div>
   <div class="inner">
@@ -43,6 +43,7 @@
     <div class="c-pre" style="margin-top:0">has completed the course and passed its graded assessments in</div>
     <div class="c-course" style="margin-top:1cqw">{{ p.course_title }}</div>
     {% if sub %}<div class="c-sub">{{ sub }}</div>{% endif %}
+    {% if hours %}<div class="c-sub c-hours">Course length: about {{ hours }} hours</div>{% endif %}
     <div class="c-foot">
       <div class="c-field"><b>{{ p.cert_id }}</b>Certificate ID<br><b style="margin-top:.8cqw">{{ p.issued_on|longdate }}</b>Date issued</div>
       {{ seal(uid) }}

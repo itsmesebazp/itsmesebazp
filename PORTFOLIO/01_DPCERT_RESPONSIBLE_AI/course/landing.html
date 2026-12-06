@@ -37,7 +37,7 @@
         </div>
         <div class="preview-foot"><span class="mono" style="font-size:12px;color:var(--muted)">Progress</span><div class="bar"><i style="--v:62%"></i></div><span class="pill accent">Quiz next</span></div>
       </div>
-      <div class="hero-cert" aria-hidden="true">{{ certificate(sample_cert, uid="hero", sub=P.cert_line) }}</div>
+      <div class="hero-cert" aria-hidden="true">{{ certificate(sample_cert, uid="hero", sub=P.cert_line, hours=P.total_hours) }}</div>
     </div>
   </div>
 </section>
@@ -110,7 +110,7 @@
       <p class="honest">Plain wording, on purpose: this is a <b>Certificate of Completion</b>. It confirms course completion and assessment performance. It is not a professional certification and is not accredited.</p>
       <div><a class="btn secondary" href="{{ LEARN }}/verify">Verify a certificate</a></div>
     </div>
-    <div class="cert-preview">{{ certificate(sample_cert, uid="sec", sub=P.cert_line) }}</div>
+    <div class="cert-preview">{{ certificate(sample_cert, uid="sec", sub=P.cert_line, hours=P.total_hours) }}</div>
   </div>
 </section>
 
@@ -152,6 +152,7 @@
     <div class="section-head"><div class="eyebrow">FAQ</div><h2>Questions buyers ask</h2></div>
     <div class="faq">
       <details><summary>Is this an accredited certification?</summary><p>No. You receive a Certificate of Completion from {{ BRAND }}. It confirms that you completed the course and passed its graded assessments. It is not a professional certification and is not accredited, and we say so on the certificate.</p></details>
+      <details><summary>Does it count toward IAPP or ISACA continuing education?</summary><p>Many IAPP holders (AIGP, CIPP, CIPM, CIPT) and ISACA holders (CISA, CISM, CRISC, CGEIT) can self-report training like this toward their continuing-education requirements. The certificate shows the course length (about 8 hours) and an ID that can be verified online, which is the record those rules ask for. Each body applies its own rules and decides what it accepts; we are not affiliated with either.</p></details>
       <details><summary>Does this make my company compliant with the EU AI Act?</summary><p>No course can do that on its own. The course trains people to run an AI governance programme. The AI Act addresses AI literacy of staff in Article 4. Check the current consolidated text, because the 2026 amendments changed parts of the Act. Training records like our completion report can support an AI literacy programme.</p></details>
       <details><summary>How is the assessment graded?</summary><p>Automatically, on our server. Each module has a quiz with a 75% pass mark and unlimited retakes. The final assessment draws a fresh set of questions on each attempt and also needs 75%.</p></details>
       <details><summary>How do people sign in?</summary><p>When your administrator adds someone, we email them a personal sign-in link. There are no passwords to manage.</p></details>

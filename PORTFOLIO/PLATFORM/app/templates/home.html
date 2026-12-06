@@ -20,7 +20,7 @@
       </ul>
     </div>
     <div class="xhero-visual" aria-hidden="true">
-      <div class="xv-cert">{{ certificate(hero_cert, uid="home", sub=hero_P.cert_line) }}</div>
+      <div class="xv-cert">{{ certificate(hero_cert, uid="home", sub=hero_P.cert_line, hours=hero_P.total_hours) }}</div>
       <div class="xv-card xv-verify">
         <div class="xv-row"><span class="xv-badge">{{ icon('shield') }}</span><div><b>Valid certificate</b><span>Signature matches · not revoked</span></div></div>
         <div class="xv-kv"><span>ID</span><code>{{ hero_cert.cert_id|replace('SAMPLE', '7KQ2MX') }}</code></div>

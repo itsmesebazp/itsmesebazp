@@ -21,7 +21,7 @@
         <span>{{ icon('check') }} Enrol any time · {{ P.access_period }} access</span>
       </div>
     </div>
-    <div class="cert-preview">{{ certificate(sample_cert, uid="hero", sub=P.cert_line) }}</div>
+    <div class="cert-preview">{{ certificate(sample_cert, uid="hero", sub=P.cert_line, hours=P.total_hours) }}</div>
   </div>
 </section>
 <section class="section" id="curriculum">

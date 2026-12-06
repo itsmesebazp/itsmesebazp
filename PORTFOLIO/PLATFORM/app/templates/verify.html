@@ -30,7 +30,7 @@
         <div><span>Course version</span><b>{{ p.course_version }}</b></div>
         <div><span>Certificate ID</span><b class="mono">{{ p.cert_id }}</b></div>
       </div>
-      {{ certificate(p, qr, verify_url, sub=P.cert_line if P else "") }}
+      {{ certificate(p, qr, verify_url, sub=P.cert_line if P else "", hours=P.total_hours if P else "") }}
     {% endif %}
   </section>
   {% endif %}

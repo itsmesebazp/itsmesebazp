@@ -10,7 +10,7 @@ Rules used (from `11_CUSTOMER_ACQUISITION.md` §2 and §5): public business sign
 ## 1. Why these accounts
 Two signals that are public and checkable:
 
-**Signal A: the company announced ISO/IEC 42001 certification.** A certified AI management system needs (clause 7.2–7.3) competent staff and AI awareness across the organisation, plus internal auditors (clause 9.2). That is a direct need for our Practitioner seats and, later, the 42001 implementation track. They already spend on AI governance.
+**Signal A: the company announced ISO/IEC 42001 certification.** A certified AI management system needs (clause 7.2–7.3) competent staff and AI awareness across the organisation, plus internal auditors (clause 9.2). That is a direct need for our Running AI Governance seats and, later, the 42001 implementation track. They already spend on AI governance.
 
 **Signal B: the company publishes an NYC Local Law 144 bias-audit summary.** That means it uses an automated employment decision tool and has a compliance owner for it. Our course covers LL144, Colorado and the EU AI Act.
 
@@ -71,13 +71,27 @@ Hi {first name or "there"},
 
 Congratulations on {Company}'s ISO/IEC 42001 certificate ({month year}).
 
-At the first surveillance audit, auditors usually ask how you show that people working on or with AI are competent and aware (clauses 7.2 and 7.3). We run a self-paced online course, *Running AI Governance*, that takes about 8 hours. It covers the EU AI Act, US state rules (NYC, Colorado, Texas), ISO/IEC 42001 and NIST AI RMF. Each learner gets a Certificate of Completion with a public verification link, and you get a printable completion report you can file as a record of the training. Team seats start at USD 495.
+At the first surveillance audit, auditors usually ask how you show that people working on or with AI are competent and aware (clauses 7.2 and 7.3). We run a self-paced online course, *Running AI Governance*, that takes about 8 hours. It covers the EU AI Act, US state rules (NYC, Colorado, Texas), ISO/IEC 42001 and NIST AI RMF. Each learner gets a Certificate of Completion with a public verification link, and you get a printable completion report you can file as a record of the training. Team seats start at USD 495. If your privacy, risk or audit staff hold IAPP or ISACA credentials, they can self-report the hours toward the continuing education they already have to earn.
 
 Would a free seat for you to review the course be useful? If it's not relevant, just say so and I won't follow up.
 
 {Name}
 Equality Consultation · {postal address}
 Reply "no thanks" or use this link to stop emails: {opt-out link}
+
+### Draft C: risk, audit and security leads (ISACA angle; same accounts, second contact)
+**Subject:** AI governance training that counts toward CISA/CRISC hours
+
+Hi {first name},
+
+Your internal audit and risk team will be asked to review how {company} governs AI: under ISO/IEC 42001 clause 9.2, under the EU AI Act, or because the board asks. *Running AI Governance* is a self-paced, about 8-hour online course on exactly that: the EU AI Act, US state rules, ISO/IEC 42001 and NIST AI RMF, with graded assessments.
+
+Each learner gets a Certificate of Completion that shows the hours and can be verified online. ISACA accepts self-study courses toward CISA, CISM, CRISC and CGEIT continuing education when the certificate shows the hours and the subject fits the credential, so the time can count twice. ISACA decides what it accepts, and we are not affiliated with ISACA.
+
+Team seats start at USD 495 (minimum 5). Would a 15-minute look at the course be useful?
+
+{name} · Equality Consultation · {postal address}
+To opt out of further emails, reply "no thanks".
 
 ### Draft B: hiring-AI vendors, partnership (#4, #9, #10)
 **Subject:** Training for your customers on AI-in-hiring rules
