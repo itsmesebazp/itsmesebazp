@@ -76,6 +76,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-06 · Owner: "go" on volume lists. Built `01_…/data/leads/`: **2,064 IL/CA/CO employers** (Level 1), **333 ISO/IEC 42001 companies** (147 likely US; Level 2), **71 hiring-AI vendors/employers** from NYC bias audits (partners). Signals to confirm and contact routes to fill before sending; a paid contact-data tool (Apollo/ZoomInfo) is **owner to decide**. Colorado SB 26-189 verified from the session law: no size exemption, from 1 Jan 2027 (S74); Illinois threshold still UNVERIFIED (ilga.gov down).
 
+- 2026-12-06 · Owner: "do all you can" (timed run). Done: pilot end-to-end check on all 3 real programs (`PLATFORM/tools/pilot_e2e.py`, 30/30) and a fix so the verify page hides details of an altered certificate (test added); ANAB readiness pack (`01_…/ANAB_READINESS_PACK.md`); Level 2 leads enriched with websites/headcounts; Gmail checked (no new replies). Illinois threshold still UNVERIFIED (ilga.gov 503).
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|

@@ -14,7 +14,7 @@
 6. Domain, mailbox, postal address. These unblock outreach (D5), DPCert and the site launch.
 
 **AI can do next (say go)**
-- Prepare the ANAB (ASTM E2659) readiness pack: needs analysis, outcomes-to-assessment map, pass-standard rationale, records policy. Ready before the quote comes back.
+- ☑ ANAB (ASTM E2659) readiness pack done 2026-12-06: `01_…/ANAB_READINESS_PACK.md` (evidence map + 7 gaps; biggest: expert sign-off and a pass-standard study).
 - Find the official ISO pages for ISO/IEC 42005 and 42006 and record them.
 - Bring the coatings program page wording in line with the new site copy.
 
