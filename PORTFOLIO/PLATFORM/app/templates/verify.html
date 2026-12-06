@@ -23,6 +23,7 @@
       {% else %}
       <div class="status-banner bad">{{ icon('x') }}<div>Not valid: {{ why }}</div></div>
       {% endif %}
+      {% if ok %}
       <div class="card kv">
         <div><span>Holder</span><b>{{ p.learner_name }}</b></div>
         <div><span>Course</span><b>{{ p.course_title }}</b></div>
@@ -31,6 +32,9 @@
         <div><span>Certificate ID</span><b class="mono">{{ p.cert_id }}</b></div>
       </div>
       {{ certificate(p, qr, verify_url, sub=P.cert_line if P else "", hours=P.total_hours if P else "") }}
+      {% else %}
+      <p class="muted">Because this record failed the check, its details are not shown. If you were given this certificate, ask the holder for the original, or write to <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a>.</p>
+      {% endif %}
     {% endif %}
   </section>
   {% endif %}

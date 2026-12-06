@@ -131,6 +131,20 @@ class Platform(unittest.TestCase):
         self.assertEqual(owner.post(f"/owner/companies/{cid}/programs",
                                     data={"program": "demo", "seats": 0}).status_code, 400)
 
+    def test_tampered_certificate_hides_details(self):
+        _, admin = new_company("Tamper Co", "t@tamper.co", 1, program="demo")
+        admin.post("/admin/learners", data={"name": "Tia Tamper", "email": "tia@tamper.co", "program": DEMO.slug})
+        lr = learner_client(admin, "Tia Tamper", "demo")
+        complete(lr, DEMO)
+        cid = re.search(r"EC-DEM-\d{4}-[A-Z0-9]{6}", lr.get(f"{DEMO.base}/certificate").text).group(0)
+        con = main.db()
+        payload = con.execute("SELECT payload FROM certificates WHERE cert_id=?", (cid,)).fetchone()[0]
+        con.execute("UPDATE certificates SET payload=? WHERE cert_id=?", (payload.replace("Tia Tamper", "Forged Name"), cid))
+        con.commit()
+        page = TestClient(main.app).get(f"/verify/{cid}").text
+        self.assertIn("Not valid", page)
+        self.assertNotIn("Forged Name", page)  # an altered record must not render as a certificate
+
     def test_public_pages(self):
         c = TestClient(main.app)
         for path in ("/", "/ai-governance", "/demo", "/verify", "/signin", "/owner", "/static/app.css",

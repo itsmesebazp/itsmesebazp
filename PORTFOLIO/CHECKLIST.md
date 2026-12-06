@@ -18,6 +18,12 @@
 - Find the official ISO pages for ISO/IEC 42005 and 42006 and record them.
 - Bring the coatings program page wording in line with the new site copy.
 
+## Launch tests
+| ☐ | Item | Who |
+|---|---|---|
+| ☑ | Pilot end-to-end run on all 3 real programs (`PLATFORM/tools/pilot_e2e.py`, 30/30 on 2026-12-06): pass flow, certificate + verify, course length, report wording, failed-gate block, tampered-record check. Fix: verify page no longer shows details of an altered record | AI |
+| ☐ | Refund flow and unsubscribe timing: test after Stripe and email are connected | AI, after go-live setup |
+
 ## Outreach lists
 | ☐ | Item | Who |
 |---|---|---|
