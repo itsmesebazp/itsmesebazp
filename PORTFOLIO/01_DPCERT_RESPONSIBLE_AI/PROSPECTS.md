@@ -62,7 +62,49 @@ Weights are the documented assumptions in `lead_scoring.py` (recalibrate after r
 **Still to do per account before sending:** log in the CRM sheet; for "find by hand", open the site and note the contact URL; Seismic re-checked 2026-12-04 (moved to enterprise/later).
 
 ## 3. Email drafts (not sent; owner approves each one)
+
+### House voice (owner, 2026-12-06)
+Friendly, upbeat and straight to the point; present the offer as something new; lead with the **equality** angle: Equality Consultation helps level the playing field.
+- **Structure (every email):** 1) a short, warm hook about something genuinely new (a rule that just started, a new course); 2) one line on why it matters to *them*; 3) what we offer in two sentences, with the price; 4) the equality line; 5) one easy ask (a free review seat); 6) the opt-out and postal address (CAN-SPAM).
+- **Under 120 words.** One exclamation mark at most. No fake urgency or invented deadlines; "new" must be true (new rules, new course).
+- **Two equality angles, both true:** fairer hiring for candidates (the course teaches teams to catch biased AI tools), and a level field for mid-size employers, who get the same compliance training big companies build in-house, at a team price.
+- **Words we never use about our own courses:** certified, accredited, certification, credential(ing), approved by. We say "Certificate of Completion".
+
 Claims check: Certificate of Completion only; no "certified", "accredited" or partner wording about our course; no PECB mention until an agreement is signed.
+
+### Draft D: HR teams, Level 1 (new house voice)
+**Subject:** New for HR teams: 2 hours to fairer AI hiring
+
+Hi {first name},
+
+Something new for your HR team! AI hiring rules just landed in Illinois (2026) and California (2025), Colorado's start in 2027, and most AI screening features switch on quietly inside the tools you already use.
+
+*AI Literacy for Teams* is a 2-hour online course that shows recruiters and HR partners how to spot an unfair AI tool, use AI safely with candidate data, and raise a flag the right way. Each person gets a Certificate of Completion; you get a record for your files. $129 a person, $99 each for 5 or more.
+
+At Equality Consultation our aim is simple: level the playing field, so every candidate gets a fair look and every team, not just the giants, has the know-how.
+
+Want a free seat to try it first?
+
+{Name}
+Equality Consultation · {postal address}
+Not for you? Reply "no thanks" and I won't write again.
+
+### Draft A2: 42001 companies, Level 2 (house voice; replaces Draft A once approved)
+**Subject:** Fresh 42001 certificate? Here's the easy bit for your audit
+
+Hi {first name},
+
+Congratulations on {Company}'s ISO/IEC 42001 certificate! Next up is the surveillance audit, where auditors ask how your people show AI competence and awareness (clauses 7.2 and 7.3).
+
+*Running AI Governance* is a new, self-paced 8-hour course on the EU AI Act, US state rules, ISO/IEC 42001 and NIST AI RMF. Every learner gets a verifiable Certificate of Completion, and you get a completion report ready to file. Team seats from $395 to $495.
+
+We built it so mid-size teams get the same depth big companies build in-house: a level field.
+
+Shall I send you a free seat to look around?
+
+{Name}
+Equality Consultation · {postal address}
+Reply "no thanks" or use {opt-out link} to stop emails.
 
 ### Draft A: companies with a new 42001 certificate (first batch, #1–8)
 **Subject:** AI awareness evidence for your 42001 surveillance audit
@@ -98,7 +140,7 @@ To opt out of further emails, reply "no thanks".
 
 Hi {first name or "there"},
 
-I saw {Company}'s published bias-audit summary under NYC Local Law 144 (for Greenhouse: your ISO/IEC 42001 certificate). Your customers face the same rules, plus Colorado's AI Act and the EU AI Act for high-risk hiring tools.
+I saw {Company}'s published bias-audit summary under NYC Local Law 144 (for Greenhouse: your ISO/IEC 42001 certificate). Your customers face the same rules, plus Colorado's new automated-decision law (from 2027) and the EU AI Act for high-risk hiring tools.
 
 We run a self-paced course for HR and compliance teams on these rules, with a Certificate of Completion per learner. Would you be open to a 20-minute call about a referral arrangement, so your customers have somewhere to send their teams? No cost to you.
 

@@ -65,6 +65,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 
 - 2026-12-06 · Owner: **Level 1 price approved**: $129 list, $99/seat (5–24), $79 (25+); site status set to Pilot (checkout off until go-live). **IAPP email sent** (owner OK). "Make the four modules the best": quality pass done (six vendor questions, before/after prompt, four-fifths rule, *Mobley v. Workday*, Illinois rules corrected to proposed, reply template, two CSV worksheets; bank 64 items with "why not" explanations, balanced letters, no longest-answer cue).
 
+- 2026-12-06 · Owner: **outreach voice**: friendly, upbeat, straight to the point, presented as new, with the **equality / level-the-playing-field** message. House-voice rules and new Drafts D (Level 1, HR teams) and A2 (Level 2) in `01_…/PROSPECTS.md` §3 (not sent). "Credentialing" wording not used: claims rule stands (Certificate of Completion only). Single-seat $695 on the course page: still **to confirm** (D2).
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|
