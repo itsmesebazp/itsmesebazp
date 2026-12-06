@@ -11,6 +11,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D4 | **Brand name** (2026-12-04: owner chose Equality Consultation as the family name for all courses; USPTO check still needed) "Equality Consultation" may read as DEI consulting | Keep it as the company name and sell under the course name, or choose a new brand before buying the domain | `TRADEMARK_CHECK.md` §2 |
 | D5 | **Outreach**: approve the first batch (Greenhouse, Harver, Gem, then Coveo, Bandwidth, Seeq, Eleos) | Possible only once the mailbox and postal address exist | `01_…/PROSPECTS.md` |
 | D6 | **AI tutor on or off.** Built and tested; answers only from the course, labelled official / course / recommendation / interpretation | Leave off for the pilot (no API cost), or add an Anthropic API key and turn it on | `PLATFORM/DEPLOY.md` §8 |
+| D7 | **Continuing-education credit** (researched 2026-12-06). IAPP and ISACA holders can self-report our course for free; ISACA needs the hours printed on the certificate | (a) OK to print "about 8 hours" on the certificate and add the self-report wording to the site? (b) Pursue HRCI ($525/yr) after the LLC, and SHRM ($500/2 yr) once the company is 1 year old? | `01_…/reports/CE_CREDIT_OPTIONS.md` |
 
 ## 2. Things only you can do (in this order)
 1. **PECB call** (**Tue Dec 8, 1:00 PM ET, confirmed**; Zoom invite to come by email). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.

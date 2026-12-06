@@ -14,7 +14,6 @@
 6. Domain, mailbox, postal address. These unblock outreach (D5), DPCert and the site launch.
 
 **AI can do next (say go)**
-- Research continuing-education credit for Running AI Governance (IAPP CPE, SHRM, HRCI, NASBA, state CLE, ISACA): rules and fees, into `04_` and `21_`.
 - Prepare the ANAB (ASTM E2659) readiness pack: needs analysis, outcomes-to-assessment map, pass-standard rationale, records policy. Ready before the quote comes back.
 - Find the official ISO pages for ISO/IEC 42005 and 42006 and record them.
 - Bring the coatings program page wording in line with the new site copy.
@@ -63,6 +62,7 @@
 | ◐ | **ANAB quote** for all our own levels (ASTM E2659): request drafted in Gmail; contacts in `CLAUDE.md`. Owner sends via form or phone | Owner |
 | ☐ | **Demand check / first sale:** 11 accounts scored, drafts ready (`01_…/PROSPECTS.md`). Blocked on postal address and own-domain mailbox; owner approves each batch | Both |
 | ◐ | Pitch deck: sample built at owner request (HR tech, 11 slides). Prospect-specific versions after a positive reply | AI |
+| ◐ | **Continuing-education credit** researched (`01_…/reports/CE_CREDIT_OPTIONS.md`): IAPP + ISACA self-report free now (certificate must show hours); HRCI $525 after the LLC; SHRM $500 once the company is 1 year old. Owner: approve the certificate hours line and site wording; pick which providers to pursue | Both |
 | ☐ | Confirm: sector add-on modules (lending, insurance, health law)? Candidate only | Owner |
 | ☐ | Level 1 (AI Literacy for Teams) and Level 3 (Exam Readiness): named, **not built**; after first revenue | Owner decides when |
 | ◐ | Sources: Colorado docket re-check ~Dec 17 (scheduled); EU and ISO pages checked by hand monthly (`22_` RB-04a); ISO/IEC 42005/42006 official URLs still missing | AI |

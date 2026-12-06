@@ -78,7 +78,7 @@ Our course maps closely: P1 Practitioner → **RAIP**; P2 Literacy → **RAIF**.
 | A. Authorised training provider (DPCert) | DPCert Global Institute | **Verified 2026-12-03:** ATO programme, USD 1,000/yr incl. 20 vouchers; not accredited [S05–S09d] | DPCert | **Yes: recommended bundle. Needs owner approval to pay.** |
 | A. Authorised training provider (AIGP) | IAPP Official Training Partner | OTP exists [S32]; AIGP coverage **UNVERIFIED** | IAPP | Apply in Year 1 after traction (IAPP weighs reputation and marketing plan) |
 | A. Authorised training provider (ISO/IEC 42001) | PECB Partner | Verified programme [S33] | PECB | **Yes, Phase P4** |
-| B. Approved CE provider | IAPP CPE: IAPP-certified holders claim CPE for qualifying education | **UNVERIFIED** whether pre-approval is needed | n/a (CPE hours) | Investigate |
+| B. Approved CE provider | IAPP CPE: holders self-report non-IAPP training at 1 CPE/hour, max 12 per term; **no provider pre-approval exists** (S61). ISACA accepts self-study if the certificate states CPE hours (S62). HRCI $525/yr and SHRM $500/2 yr provider routes (S63, S64; SHRM needs the company to be 1 year old) | VERIFIED 2026-12-06 | IAPP/ISACA $0; HRCI $525; SHRM $500 | See `reports/CE_CREDIT_OPTIONS.md`; owner decides which to pursue |
 | B. Approved CE provider | IACET Accredited Provider | Separate Opportunity #26 | n/a (CEUs) | Year 2 |
 | C. Accredited certificate issuer | ANAB ASTM E2659 | Separate Opportunity #23 | Our company | Year 2+ |
 | D. Accredited personnel certification body | ISO/IEC 17024 (ANAB / IAS / UKAS) | Separate Opportunities #24/#25; needs scheme, job-task analysis, psychometrics, impartiality committee | Our company | Not Year 1 |
