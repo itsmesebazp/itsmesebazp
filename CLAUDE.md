@@ -67,6 +67,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 
 - 2026-12-06 · Owner: **outreach voice**: friendly, upbeat, straight to the point, presented as new, with the **equality / level-the-playing-field** message. House-voice rules and new Drafts D (Level 1, HR teams) and A2 (Level 2) in `01_…/PROSPECTS.md` §3 (not sent). "Credentialing" wording not used: claims rule stands (Certificate of Completion only). Single-seat $695 on the course page: still **to confirm** (D2).
 
+- 2026-12-06 · Owner: **Level 1 outreach mostly in Illinois, California and Colorado.** State drafts D-CA, D-IL, D-CO in `01_…/PROSPECTS.md` (not sent). New York City suggested as a fourth market: **candidate, to confirm**. Level 2 outreach stays nationwide (42001/EU buyers).
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|

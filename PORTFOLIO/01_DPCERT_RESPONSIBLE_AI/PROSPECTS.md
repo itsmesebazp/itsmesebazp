@@ -89,6 +89,69 @@ Want a free seat to try it first?
 Equality Consultation · {postal address}
 Not for you? Reply "no thanks" and I won't write again.
 
+### Where Level 1 outreach goes (owner, 2026-12-06: mostly Illinois, California, Colorado)
+| Market | Why now (true, sourced) | Angle for the email | Status |
+|---|---|---|---|
+| **California** | Regulations in force since 1 Oct 2025: automated-decision systems are covered by FEHA; 4-year record keeping (S69) | "Already in force": records and fair-outcome checks | Owner focus |
+| **Illinois** | Human Rights Act amendment in force since 1 Jan 2026: no AI with discriminatory effect, no ZIP-code proxies, notice duty (S68). Notice rules only **proposed** (May 2026) | "In force this year": notice and fair outcomes | Owner focus |
+| **Colorado** | Automated-decision law applies from 1 Jan 2027; enforcement currently stayed by a court (S71, X.AI v. Weiser). AG-only enforcement | "Get ready before 2027": notice, explanation, human review. Never say "required now" | Owner focus |
+| **New York City** | Local Law 144 in force since July 2023: bias audit, published results, 10 business days' notice | Teams already living with the law; employers' audit summaries are public, which makes prospects easy to find | **Candidate (owner to confirm)** |
+| Everywhere else (US) | Federal anti-discrimination law applies to AI tools in every state (Title VII, ADA, ADEA) | Fair hiring; no state hook | Later |
+
+Level 2 (Running AI Governance) is **not** state-based: its buyers are companies with ISO/IEC 42001 certificates or EU exposure, anywhere in the US (Drafts A2, C).
+
+**Who to contact in these states:** mid-size employers (100–1,999 staff) with their own recruiting team, high hiring volume, and an applicant tracking system with AI features (vendor customer pages and job posts that name the tool). Titles: Head of Talent Acquisition, HR Director, HR Operations / HRIS lead. Contact routes from published business addresses only; no cold texts or calls (TCPA).
+
+### Draft D-CA: California HR teams
+**Subject:** New for California HR teams: AI hiring tools and your 4-year records
+
+Hi {first name},
+
+Quick one for your HR team! Since October 2025, California's civil-rights rules cover AI tools used in hiring, and the related records have to be kept for four years.
+
+*AI Literacy for Teams* is a new 2-hour online course that shows recruiters and HR partners how to spot an unfair AI tool, use AI safely with candidate data, and raise a flag the right way. Each person gets a Certificate of Completion; you get a training record for your files. $129 a person, $99 each for 5 or more.
+
+At Equality Consultation we're here to level the playing field: a fair look for every candidate, and the same know-how for your team as the giants have.
+
+Want a free seat to try it first?
+
+{Name} · Equality Consultation · {postal address}
+Not for you? Reply "no thanks" and I won't write again.
+
+### Draft D-IL: Illinois HR teams
+**Subject:** Illinois' AI hiring rule is live: a 2-hour course for your HR team
+
+Hi {first name},
+
+Something new for your HR team! Since January, Illinois law says AI used in hiring, promotion or discipline must not have a discriminatory effect, ZIP codes can't stand in for protected traits, and people must be told when AI is used.
+
+*AI Literacy for Teams* is a new 2-hour online course that helps recruiters and HR partners spot an unfair AI tool, handle candidate data safely, and answer "was AI used?" with confidence. Certificate of Completion for each person, a training record for you. $129 a person, $99 each for 5 or more.
+
+Equality Consultation exists to level the playing field, for candidates and for teams like yours.
+
+Shall I send a free seat so you can try it?
+
+{Name} · Equality Consultation · {postal address}
+Not for you? Reply "no thanks" and I won't write again.
+
+### Draft D-CO: Colorado HR teams
+**Subject:** Colorado's AI decision rules arrive in 2027: get your HR team ready
+
+Hi {first name},
+
+A heads-up for your HR team! From January 2027, Colorado's new law gives people notice, an explanation and a human review when automated tools are used in decisions like hiring.
+
+*AI Literacy for Teams* is a new 2-hour online course that gets recruiters and HR partners ready: spotting unfair AI tools, using AI safely with candidate data, and handling requests for explanation or review. Certificate of Completion for each person. $129 a person, $99 each for 5 or more.
+
+At Equality Consultation our aim is a level playing field: fair decisions for people, and a fair start for your team.
+
+Want a free seat to look around?
+
+{Name} · Equality Consultation · {postal address}
+Not for you? Reply "no thanks" and I won't write again.
+
+Before sending D-CO: recheck the X.AI v. Weiser stay (scheduled Dec 17) and the start date.
+
 ### Draft A2: 42001 companies, Level 2 (house voice; replaces Draft A once approved)
 **Subject:** Fresh 42001 certificate? Here's the easy bit for your audit
 
