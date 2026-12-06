@@ -15,7 +15,8 @@ Env vars:
     DB_PATH            SQLite file (default app/platform.db)
     BASE_URL           public URL of this app, used in links and QR codes (e.g. https://learn.equalityconsultation.com)
     SITE_URL           public URL of the main website (e.g. https://equalityconsultation.com); optional
-    CONTACT_EMAIL      sales contact shown on the site
+    CONTACT_EMAIL      sales contact shown on the site (training@ in production)
+    PRIVACY_EMAIL      address for privacy requests (privacy@); defaults to CONTACT_EMAIL
     POSTAL_ADDRESS     shown in email footers (required by CAN-SPAM before any marketing email)
     BRAND_NAME         default "Equality Consultation"
     PROGRAMS_FILE      program registry (default programs.json)
@@ -65,6 +66,7 @@ APP_DIR = Path(__file__).resolve().parent
 BRAND = os.environ.get("BRAND_NAME", "Equality Consultation")
 BRAND_TAGLINE = os.environ.get("BRAND_TAGLINE", "Compliance and technical training")
 CONTACT = os.environ.get("CONTACT_EMAIL", "equalityconsultation@gmail.com")
+PRIVACY_CONTACT = os.environ.get("PRIVACY_EMAIL", "") or CONTACT
 POSTAL_ADDRESS = os.environ.get("POSTAL_ADDRESS", "")
 SIGNIN_MINUTES = 30
 PROGRAMS = programs.load_all()
@@ -218,7 +220,7 @@ LEGAL = dict(
 )
 LEGAL_PAGES = ("terms", "privacy", "refunds")
 templates.env.globals.update(**LEGAL)
-templates.env.globals.update(ICONS=ICONS, SEAL_POINTS=_seal_points(), ASSET_V=_asset_version(), CONTACT=CONTACT,
+templates.env.globals.update(ICONS=ICONS, SEAL_POINTS=_seal_points(), ASSET_V=_asset_version(), CONTACT=CONTACT, PRIVACY_CONTACT=PRIVACY_CONTACT,
                              POSTAL_ADDRESS=POSTAL_ADDRESS, BRAND=BRAND, BRAND_TAGLINE=BRAND_TAGLINE, LEARN="", STATIC="/static",
                              PROGRAM_LIST=list(PROGRAMS.values()))
 templates.env.filters.update(initials=_initials, longdate=_longdate)

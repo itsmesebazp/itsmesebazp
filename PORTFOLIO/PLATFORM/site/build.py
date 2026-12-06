@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the main website (equalityconsultation.com) as static files for Cloudflare Pages.
+"""Build the OLD static marketing pages as a local preview only. NOT deployed: the main site (equalityconsultation.com) is a separate project (owner, 2026-12-06; see DEPLOY.md §3).
 
     python3 site/build.py --learn https://learn.equalityconsultation.com     (from PORTFOLIO/PLATFORM)
 

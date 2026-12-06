@@ -8,7 +8,7 @@
 | Piece | Address (example) | Used for | Provider | Cost (check on the day) |
 |---|---|---|---|---|
 | Domain | equalityconsultation.com | Website, email | Cloudflare Registrar | about USD 10.46–11.17/yr for .com (third-party figures; at-cost pricing) |
-| Mailbox | you@equalityconsultation.com, plus free aliases hello@, privacy@ | Partner and customer email, outreach | Google Workspace Business Starter | USD 7/user/month on the annual plan or 8.40 month-to-month (Google support page, 2026) |
+| Mailbox | addresses (owner, 2026-12-06): **training@** (courses, seats, learners; platform `CONTACT_EMAIL`), **hello@** (general), **privacy@** (privacy requests; platform `PRIVACY_EMAIL`), **websites@** (AI & automation business), **admin@** (owner only, never shown publicly) | Partner and customer email, outreach | Google Workspace Business Starter | USD 7/user/month on the annual plan or 8.40 month-to-month (Google support page, 2026) |
 | Platform email | learn@send.equalityconsultation.com | Sign-in links and invites from the app | Resend (already supported by the app) | Free tier about 3,000 emails/month, 100/day (third-party figures; confirm at resend.com/pricing) |
 
 ## Steps

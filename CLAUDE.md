@@ -15,6 +15,7 @@ This repository is the owner's portfolio of online certification and training bu
 - **Email:** don't send outreach or partner emails without the owner's go-ahead for that specific email. Drafts are fine. CAN-SPAM and TCPA apply: no cold texts or calls.
 - **Credentials:** keys go through `request_credential`, never chat. Treat the owner's personal details as private.
 - **Git:** develop on branch `claude/cool-archimedes-ef3kow`; no pull requests unless asked; no model names in commits or code.
+- **Main website contract:** the main site's `tools/sync.py` reads `PLATFORM/programs.json` and each `course/program.json` (`slug`, `title`, `summary` shown word for word, `audience`, `frameworks`, `modules[].title`, `checkout` keys, `access_period`, `pass_mark`, count of `site/worksheets` files). Never rename these keys; no "certified/accredited/certification" in them. Never put `equalityconsultation.com` or `www` on anything from this repo (details: `PLATFORM/DEPLOY.md` §3).
 - **One business at a time:** finish one through to first revenue before going deep on the next (handoff rule; see checklist).
 - **Don't decide for the owner** things they haven't decided. Mark them "candidate" or "to confirm" instead (e.g. course topics).
 
@@ -26,7 +27,7 @@ This repository is the owner's portfolio of online certification and training bu
 | 03 | BICSI ICT Infrastructure | `PORTFOLIO/03_BICSI_ICT` | Research done; GO via BICSI CEC Provider Program. **No courses chosen yet** |
 | 04+ | ASTM, AEE, NEHA, … (handoff §3 numbering, 26 total) | — | Not started |
 
-Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. A program is added with one line in `PLATFORM/programs.json`. Tests: `cd PORTFOLIO/PLATFORM && python3 -m pytest -q`. Deploy guide: `PLATFORM/DEPLOY.md` (owner approval needed).
+Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsultation.com` (the main site is a separate project; `PLATFORM/site` is a local preview only). A program is added with one line in `PLATFORM/programs.json`. Tests: `cd PORTFOLIO/PLATFORM && python3 -m pytest -q`. Deploy guide: `PLATFORM/DEPLOY.md` (owner approval needed).
 
 ## Decision log (newest last)
 - 2026-12-03 · #01: fully online, self-paced, auto-graded; no human grader; companies buy seats; certificate per learner; lean (no paid reviewers).
@@ -68,6 +69,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-06 · Owner: **outreach voice**: friendly, upbeat, straight to the point, presented as new, with the **equality / level-the-playing-field** message. House-voice rules and new Drafts D (Level 1, HR teams) and A2 (Level 2) in `01_…/PROSPECTS.md` §3 (not sent). "Credentialing" wording not used: claims rule stands (Certificate of Completion only). Single-seat $695 on the course page: still **to confirm** (D2).
 
 - 2026-12-06 · Owner: **Level 1 outreach mostly in Illinois, California and Colorado.** State drafts D-CA, D-IL, D-CO in `01_…/PROSPECTS.md` (not sent). New York City suggested as a fourth market: **candidate, to confirm**. Level 2 outreach stays nationwide (42001/EU buyers).
+
+- 2026-12-06 · Owner: **one website for everything.** The main site `equalityconsultation.com` (and `www`) is a separate project (owner's `Website` folder, `deploy.bat`, Pages project `equality-consultation`); **this repo never deploys to it**. Platform only on `learn.equalityconsultation.com`. Addresses: training@ (courses; `CONTACT_EMAIL`), hello@, privacy@ (`PRIVACY_EMAIL`), websites@ (AI & automation business), admin@ (never public). Outreach links: `/training`, `/contact?type=training&topic=…`. DEPLOY.md §3 rewritten. Old `PLATFORM/site` marketing pages: new address or drop, **owner to decide**.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |

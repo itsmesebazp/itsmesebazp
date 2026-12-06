@@ -68,6 +68,7 @@ Friendly, upbeat and straight to the point; present the offer as something new; 
 - **Structure (every email):** 1) a short, warm hook about something genuinely new (a rule that just started, a new course); 2) one line on why it matters to *them*; 3) what we offer in two sentences, with the price; 4) the equality line; 5) one easy ask (a free review seat); 6) the opt-out and postal address (CAN-SPAM).
 - **Under 120 words.** One exclamation mark at most. No fake urgency or invented deadlines; "new" must be true (new rules, new course).
 - **Two equality angles, both true:** fairer hiring for candidates (the course teaches teams to catch biased AI tools), and a level field for mid-size employers, who get the same compliance training big companies build in-house, at a team price.
+- **Links and addresses (owner, 2026-12-06):** send from and reply to **training@equalityconsultation.com**; course link https://equalityconsultation.com/training; enquiry link https://equalityconsultation.com/contact?type=training&topic={course slug}; free review seat via the same enquiry link. Never link a platform marketing page or the old `/ai-governance` path directly.
 - **Words we never use about our own courses:** certified, accredited, certification, credential(ing), approved by. We say "Certificate of Completion".
 
 Claims check: Certificate of Completion only; no "certified", "accredited" or partner wording about our course; no PECB mention until an agreement is signed.

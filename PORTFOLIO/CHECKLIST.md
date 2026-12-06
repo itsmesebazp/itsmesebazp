@@ -44,7 +44,8 @@
 | ☐ | Item | Who |
 |---|---|---|
 | ☐ | Approve hosting (Cloudflare + Railway); keys through the secure form | Owner |
-| ☐ | Deploy app and site (`PLATFORM/DEPLOY.md`), smoke-test; schedule backups and daily reminders | AI, after approval |
+| ☐ | Deploy the **platform only, on `learn.equalityconsultation.com`** (`PLATFORM/DEPLOY.md`), smoke-test; schedule backups and daily reminders. The main site is a separate project (owner, 2026-12-06) | AI, after approval |
+| ☐ | Old platform marketing pages (`PLATFORM/site`): give them another address or drop them | Owner |
 | ◐ | Email sending (Resend/Postmark) supported; setup in `DOMAIN_AND_EMAIL_SETUP.md` §4 | Both |
 | ◐ | Stripe checkout built and off. Owner: Stripe account after the bank, keys on Railway | Both |
 | ◐ | PECB exam step pre-built and off; set after the call | AI, after the call |

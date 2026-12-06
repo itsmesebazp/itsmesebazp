@@ -8,10 +8,10 @@
 |---|---|---|---|
 | Domain | `equalityconsultation.com` | Cloudflare Registrar | About $10–15/yr (.com, at cost) |
 | DNS, SSL, attack protection | | Cloudflare | Free |
-| Main website (all programs) | `equalityconsultation.com`, `/ai-governance`, … | Cloudflare Pages (static, built by `PLATFORM/site/build.py`) | Free |
-| Learning platform: sign-in, courses, admin, certificates | `learn.equalityconsultation.com` | Railway (this repo, root `PORTFOLIO`) | About $5–20/mo |
+| Main website (both businesses) | `equalityconsultation.com` and `www` | **Not deployed from this repo.** Built in the owner's `Website` folder and published with `deploy.bat` to the Cloudflare Pages project `equality-consultation` (owner, 2026-12-06). Its `tools/sync.py` reads our `programs.json` and each `course/program.json` | Free |
+| Learning platform: sign-in, courses, admin, certificates, legal pages | `learn.equalityconsultation.com` **only** | Railway (this repo, root `PORTFOLIO`) | About $5–20/mo |
 | Certificate QR codes and verify links | `learn.equalityconsultation.com/verify/<id>` (also `equalityconsultation.com/verify/<id>` via redirect) | Railway | |
-| Email received at the domain | `hello@equalityconsultation.com` → Gmail | Cloudflare Email Routing | Free |
+| Email addresses | `training@` (courses, seats, learners; the platform's `CONTACT_EMAIL`), `hello@` (general), `privacy@` (privacy requests; `PRIVACY_EMAIL`), `websites@` (AI & automation business, not this platform), `admin@` (owner only, never shown) | Set up per `DOMAIN_AND_EMAIL_SETUP.md` | |
 | Email sent from the domain | invites and sign-in links | Resend or Postmark (`EMAIL_PROVIDER`) | Free tier at the start |
 
 **Why the domain must be ours before any certificate is issued:** every QR code points at `BASE_URL`. If that is a `railway.app` address, moving hosts later breaks every certificate already printed.
@@ -33,7 +33,8 @@
 | `CERT_SIGNING_KEY` | long random secret. **Never change it**: every issued certificate would fail verification. Keep an offline copy. |
 | `BASE_URL` | `https://learn.equalityconsultation.com` |
 | `SITE_URL` | `https://equalityconsultation.com` |
-| `CONTACT_EMAIL` | `equalityconsultation@gmail.com` until the domain mailbox exists |
+| `CONTACT_EMAIL` | `training@equalityconsultation.com` (until that mailbox exists, `equalityconsultation@gmail.com`) |
+| `PRIVACY_EMAIL` | `privacy@equalityconsultation.com` (defaults to `CONTACT_EMAIL`) |
 | `POSTAL_ADDRESS` | required before any marketing email (CAN-SPAM) |
 | `EMAIL_PROVIDER`, `EMAIL_API_KEY`, `EMAIL_FROM` | after the sending domain is verified; leave unset to keep email in log-only mode |
 
@@ -41,11 +42,14 @@ Generate secrets with `python3 -c "import secrets; print(secrets.token_urlsafe(4
 
 5. Settings → Networking → Custom Domain → `learn.equalityconsultation.com`. Railway shows a CNAME target; add it in Cloudflare DNS (proxied).
 
-## 3. Main website on Cloudflare Pages (owner)
-1. Workers & Pages → Create → Pages → Connect to Git → `itsmesebazp/itsmesebazp`.
-2. Root directory `PORTFOLIO`; build command `pip install -r requirements.txt && python3 PLATFORM/site/build.py --learn https://learn.equalityconsultation.com`; output directory `PLATFORM/site/dist`.
-3. Custom domains → add `equalityconsultation.com` and `www.equalityconsultation.com`.
-4. The build writes `_redirects`, so `/signin`, `/learn/*` and `/verify/*` on the main domain forward to the platform.
+## 3. Main website: not from this repo (owner decision 2026-12-06)
+**Do not** connect this repo to Cloudflare Pages, and **never** put `equalityconsultation.com` or `www` on anything built here. The main site is a separate project (the owner's `Website` folder, `deploy.bat`, Pages project `equality-consultation`). It links into the platform and forwards `/signin`, `/verify`, `/verify/*`, `/learn`, `/learn/*` and `/ai-governance/diagnostic` to `learn.`; its `/ai-governance` and `/coatings` redirect to `/training`.
+
+What this repo must keep stable for the main site's `tools/sync.py` (renaming any of these stops the owner's deploy):
+- `PLATFORM/programs.json` and each `course/program.json` keys: `slug`, `title`, `summary` (shown **word for word**), `audience`, `frameworks`, `modules[].title`, `checkout` (`seat_price_usd`, `min_seats`, `tiers`, `max_online_seats`), `access_period`, `pass_mark`; plus the number of files in `site/worksheets`.
+- No "certified", "accredited" or "certification" about our courses in any of those fields.
+
+`PLATFORM/site/build.py` (the old marketing pages) stays only as a local preview. Whether those pages get another address or are dropped: **owner to decide**.
 
 ## 4. Email (owner, after the domain)
 - **Receiving:** Cloudflare → Email → Email Routing → `hello@` forwards to Gmail.
