@@ -63,7 +63,7 @@
 | ◐ | Pitch deck: sample built at owner request (HR tech, 11 slides). Prospect-specific versions after a positive reply | AI |
 | ◐ | **Continuing-education credit** researched (`01_…/reports/CE_CREDIT_OPTIONS.md`): IAPP + ISACA self-report free now (certificate must show hours); HRCI $525 after the LLC; SHRM $500 once the company is 1 year old. Certificate hours line, FAQ, sales-sheet line and ISACA email Draft C **done 2026-12-06** (owner go). Owner: decide on HRCI and SHRM later | Both |
 | ☐ | Confirm: sector add-on modules (lending, insurance, health law)? Candidate only | Owner |
-| ◐ | **Level 1 (AI Literacy for Teams): build now, sell to HR teams** (owner 2026-12-06). Outline `01_…/LEVEL1_AI_LITERACY_OUTLINE.md` is a candidate. Owner: confirm the outline and set the price. Then AI builds it. HRCI pre-approval after the LLC ($525, owner pays) | Both |
+| ◐ | **Level 1 (AI Literacy for Teams): built as a draft 2026-12-06** (`01_…/level1/`: 4 modules, 58 questions, about 2 hours; on the site as Coming soon, no checkout). Owner: review the outline and set the price (candidate $129 list, about $99 for teams; `LEVEL1_AI_LITERACY_OUTLINE.md`). Illinois IDHR notice rules to verify before launch. HRCI pre-approval after the LLC ($525, owner pays) | Both |
 | ☐ | Level 3 (Exam Readiness): named, not built; after first revenue | Owner decides when |
 | ◐ | **ANAB price request:** owner approved sending. No email address exists, so paste the Gmail draft into ANAB's web form or phone 202-384-0184 | Owner |
 | ◐ | **IAPP:** AIGP voucher and integration questions drafted to fulfillment@iapp.org (Gmail draft). Owner: OK to send? | Owner |

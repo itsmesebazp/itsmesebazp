@@ -1,0 +1,33 @@
+{
+  "slug": "ai-literacy",
+  "code": "AIL",
+  "title": "AI Literacy for Teams",
+  "short": "AI Literacy",
+  "color": "#2f6fb0",
+  "icon": "book",
+  "version": "1.0-draft",
+  "status": "coming-soon",
+  "pass_mark": 0.75,
+  "module_quiz_items": 8,
+  "final_items": 20,
+  "tagline": "A short course for HR teams on using AI tools safely and on the rules for AI in hiring and people decisions.",
+  "summary": "For recruiters, HR business partners and people managers. What AI does inside HR tools, how to use it without leaking personal data, what NYC, Illinois, California, Colorado and EU rules require, and when to raise a flag.",
+  "audience": "HR teams, recruiters and people managers",
+  "frameworks": [
+    "Title VII and the ADA",
+    "NYC Local Law 144",
+    "Illinois HB 3773",
+    "California ADS regulations",
+    "Colorado ADMT law",
+    "EU AI Act Art. 4"
+  ],
+  "price_from": "Price to be set",
+  "access_period": "12 months",
+  "cert_line": "Four modules on AI in HR tools, safe use, AI-in-hiring rules and escalation, with a final assessment.",
+  "modules": [
+    {"n": 1, "title": "What AI is, and where it sits in HR tools"},
+    {"n": 2, "title": "Using AI tools safely at work"},
+    {"n": 3, "title": "AI in hiring and people decisions: the rules"},
+    {"n": 4, "title": "When to raise a flag"}
+  ]
+}

@@ -1,0 +1,1631 @@
+{
+ "bank": "AI Literacy for Teams",
+ "version": "1.0-draft",
+ "generated": "2026-12-06",
+ "items": [
+  {
+   "id": "AIL-P1-001",
+   "category": "Module 1",
+   "difficulty": 2,
+   "objective": "LO1.1",
+   "type": "single",
+   "stem": "A tool gives each applicant a 'match score' by comparing their resume with past hires. What kind of AI is this?",
+   "options": {
+    "A": "Predictive AI",
+    "B": "A simple keyword rule",
+    "C": "Generative AI",
+    "D": "Robotic process automation"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "It scores something new by learning patterns from past data, which is predictive AI.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Two kinds of AI",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-002",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.1",
+   "type": "single",
+   "stem": "Which of these is an example of generative AI in HR?",
+   "options": {
+    "A": "An attrition-risk score for each employee",
+    "B": "A tool that drafts a job description from a few bullet points",
+    "C": "A knockout question about work authorisation",
+    "D": "A ranked shortlist of applicants"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "Generative AI produces new content such as text. Scores, rankings and knockout rules are not generative.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Two kinds of AI",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-003",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.1",
+   "type": "single",
+   "stem": "What is the typical failure to watch for with generative AI?",
+   "options": {
+    "A": "It refuses to produce any output",
+    "B": "It only works in English",
+    "C": "It states false things confidently",
+    "D": "It always copies the previous answer"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Language models predict plausible text and can invent facts, policies or quotes in a confident tone (hallucination).",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Why outputs go wrong",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-004",
+   "category": "Module 1",
+   "difficulty": 2,
+   "objective": "LO1.1",
+   "type": "single",
+   "stem": "A sourcing tool writes outreach messages and also decides which profiles receive them. Which statement is correct?",
+   "options": {
+    "A": "It is not AI because a recruiter clicks send",
+    "B": "It is only generative AI",
+    "C": "It is only predictive AI",
+    "D": "It combines generative and predictive AI"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Writing the message is generative; choosing who receives it is predictive. Many HR products combine both.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Two kinds of AI",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-005",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.2",
+   "type": "single",
+   "stem": "Which vendor wording most strongly suggests an AI feature that may need review?",
+   "options": {
+    "A": "'Recommended candidates' ranked by best match",
+    "B": "'Add interview room'",
+    "C": "'Change password'",
+    "D": "'Export to spreadsheet'"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Words like recommended, best match, smart, auto- or insights usually mean a model is ranking or scoring people.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Where AI hides in HR tools",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-006",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.2",
+   "type": "single",
+   "stem": "Under the approach in this course, when should a feature be treated as AI for governance purposes?",
+   "options": {
+    "A": "Only when the vendor calls it AI",
+    "B": "When it ranks, scores, filters or recommends people for an employment decision",
+    "C": "Only when it uses video",
+    "D": "Only when it costs extra"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "The laws care about what a tool does in a decision about a person, not its label.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Key idea",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-007",
+   "category": "Module 1",
+   "difficulty": 2,
+   "objective": "LO1.2",
+   "type": "single",
+   "stem": "Which of these is most likely to be a simple rule rather than an AI model?",
+   "options": {
+    "A": "A promotion-readiness score",
+    "B": "An inferred-skills profile built from a resume",
+    "C": "A knockout question: 'Are you authorised to work in the US?'",
+    "D": "Automatic scoring of recorded interview answers"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "A fixed knockout question is a simple rule. Scoring answers, inferring skills and readiness scores are usually models.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Where AI hides in HR tools",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-008",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.3",
+   "type": "single",
+   "stem": "A screening model never sees applicants' ages. Why might it still disadvantage older applicants?",
+   "options": {
+    "A": "It cannot; without age data there is no risk",
+    "B": "Age is always visible in the email address",
+    "C": "Older applicants write longer resumes, which the model can't read",
+    "D": "Proxies such as graduation year or years of experience can stand in for age"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Proxies let a model pick up protected characteristics indirectly.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Why outputs go wrong",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-009",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.3",
+   "type": "single",
+   "stem": "Which statement about bias in AI hiring tools is correct?",
+   "options": {
+    "A": "A model can repeat bias found in the historical decisions it learned from",
+    "B": "Removing names and photos removes all bias",
+    "C": "Bias requires someone to intend discrimination",
+    "D": "Vendor claims of 'bias-free' are a guarantee"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Models learn historical patterns as 'success'; no one has to intend discrimination.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Why outputs go wrong",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-010",
+   "category": "Module 1",
+   "difficulty": 2,
+   "objective": "LO1.3",
+   "type": "single",
+   "stem": "Which proxy for protected characteristics is named explicitly in Illinois' AI-in-employment law?",
+   "options": {
+    "A": "Shoe size",
+    "B": "ZIP code",
+    "C": "Email provider",
+    "D": "Typing speed"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "The Illinois amendment bars using ZIP codes as a proxy for protected classes.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "IL HB 3773 (S68)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-011",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.3",
+   "type": "single",
+   "stem": "An AI tool summarises an interview and includes a point the candidate never made. What is the best practice?",
+   "options": {
+    "A": "Use the summary as the official record because it is neutral",
+    "B": "Delete the interview notes to avoid inconsistency",
+    "C": "Keep the interviewer's own notes as the record and correct the summary",
+    "D": "Ask the candidate to confirm the AI summary"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Generated summaries can invent content; the interviewer's own notes stay the record.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, Common mistakes",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-012",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.4",
+   "type": "single",
+   "stem": "Recruiters review only the top 20 of 500 ranked applicants. What does this mean for 'human in the loop'?",
+   "options": {
+    "A": "It only matters for senior roles",
+    "B": "Human review is fully in place",
+    "C": "It is fine as long as the top 20 are interviewed",
+    "D": "The tool is in practice deciding who is rejected among the other 480"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "A reviewer who never sees the other 480 isn't reviewing them.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, What a human in the loop has to do",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-013",
+   "category": "Module 1",
+   "difficulty": 2,
+   "objective": "LO1.4",
+   "type": "single",
+   "stem": "Which of these is NOT one of the four things meaningful human review needs?",
+   "options": {
+    "A": "Agreement with the tool's recommendation in most cases",
+    "B": "Information beyond the score",
+    "C": "Time to look properly",
+    "D": "Authority to overrule the tool"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Meaningful review needs authority, information, time and competence. Routine agreement is the problem, not a requirement.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, What a human in the loop has to do",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-014",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.4",
+   "type": "single",
+   "stem": "Colorado's new law gives people a right to ask for what after an adverse decision made with automated decision-making technology?",
+   "options": {
+    "A": "A copy of the vendor's source code",
+    "B": "Meaningful human review and reconsideration, to the extent commercially reasonable",
+    "C": "Automatic reversal of the decision",
+    "D": "A cash payment"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "SB 26-189 provides for meaningful human review and reconsideration, to the extent commercially reasonable.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "SB 26-189 (S19, S71)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-015",
+   "category": "Module 1",
+   "difficulty": 1,
+   "objective": "LO1.4",
+   "type": "single",
+   "stem": "A manager has 30 seconds per file and is shown 'System recommends rejection'. What is the main risk?",
+   "options": {
+    "A": "There is no risk if the manager clicks confirm",
+    "B": "The tool will stop working",
+    "C": "The 'review' becomes a rubber stamp of the tool",
+    "D": "The manager will spend too long on each file"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Without time and information, human review rarely departs from the tool's recommendation.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 1, What a human in the loop has to do",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-016",
+   "category": "Module 2",
+   "difficulty": 2,
+   "objective": "LO2.1",
+   "type": "single",
+   "stem": "A recruiter wants a summary of a candidate's resume for a hiring manager. Which tool use is appropriate?",
+   "options": {
+    "A": "Paste the resume into a free personal chat assistant",
+    "B": "Use any tool if the candidate's name is removed",
+    "C": "Post it in a public forum and ask for a summary",
+    "D": "Use a company-approved tool that is approved for that purpose"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Personal data belongs only in approved tools, for the purpose they're approved for.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, What goes into the tool",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-017",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.1",
+   "type": "single",
+   "stem": "Which information should never go into a public or personal AI tool?",
+   "options": {
+    "A": "An employee's leave reason and accommodation details",
+    "B": "A list of common interview question types",
+    "C": "A generic job-ad structure with no names",
+    "D": "The text of a public law"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Health, leave and accommodation details are highly sensitive and never belong in unapproved tools.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, What goes into the tool",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-018",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.1",
+   "type": "single",
+   "stem": "Why is removing the name not always enough to protect an employee's privacy?",
+   "options": {
+    "A": "It is always enough",
+    "B": "Other details can still identify the person",
+    "C": "AI tools can read names from metadata only",
+    "D": "Names are never personal data"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "A description like 'the only woman on the night shift who went on leave in March' identifies a person as clearly as a name.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, What goes into the tool",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-019",
+   "category": "Module 2",
+   "difficulty": 2,
+   "objective": "LO2.1",
+   "type": "single",
+   "stem": "What is the first question to ask before pasting text into an AI tool?",
+   "options": {
+    "A": "Is the interface easy to use?",
+    "B": "How fast will it answer?",
+    "C": "Where does this text go when I press Enter?",
+    "D": "Will the output be long enough?"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Every prompt is a disclosure; the contract and tool determine where it goes.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, What goes into the tool",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-020",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.2",
+   "type": "single",
+   "stem": "An AI-drafted job ad asks for a 'digital native' and 'recent graduate'. What should you do?",
+   "options": {
+    "A": "Publish it and fix it later if there are complaints",
+    "B": "Add 'young and energetic' for clarity",
+    "C": "Keep it; the AI chose the words",
+    "D": "Remove requirements the role doesn't need, because they can discourage older applicants"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "These phrases add requirements the job doesn't need and can create age-discrimination risk.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, Checking what comes out",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-021",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.2",
+   "type": "single",
+   "stem": "Which is one of the four checks before using an AI draft?",
+   "options": {
+    "A": "Facts: names, dates, figures and policy references",
+    "B": "Font choice",
+    "C": "Word count",
+    "D": "Whether it uses bullet points"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "The four checks are facts, fairness, confidentiality, and tone and promises.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, Checking what comes out",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-022",
+   "category": "Module 2",
+   "difficulty": 2,
+   "objective": "LO2.2",
+   "type": "single",
+   "stem": "An assistant tells you a policy allows unpaid leave 'under clause 7.3'. What should you do before quoting it?",
+   "options": {
+    "A": "Quote it with 'according to AI'",
+    "B": "Open the actual policy and check the clause",
+    "C": "Quote it; assistants know company policy",
+    "D": "Ask the assistant if it is sure"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "Generative AI can invent clauses. Check the source document.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, Checking what comes out",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-023",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.2",
+   "type": "single",
+   "stem": "An AI-drafted rejection email says, 'You were the strongest candidate, but…'. What is the problem?",
+   "options": {
+    "A": "There is no problem",
+    "B": "It uses the candidate's name",
+    "C": "It makes a statement or promise the company can't stand behind",
+    "D": "It is too short"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Check tone and promises; drafts can claim things that are untrue or create expectations.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, Checking what comes out",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-024",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.3",
+   "type": "single",
+   "stem": "Your organisation has no AI policy. What is the safe default?",
+   "options": {
+    "A": "Stop using all software",
+    "B": "Wait for a policy and use personal tools meanwhile",
+    "C": "Use any tool you like",
+    "D": "Use only approved tools, keep personal data out, check outputs, and ask before using AI to evaluate people"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "These defaults avoid the main privacy and decision risks until a policy exists.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, Your organisation's AI policy",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-025",
+   "category": "Module 2",
+   "difficulty": 2,
+   "objective": "LO2.3",
+   "type": "single",
+   "stem": "Which question should an AI acceptable-use policy answer?",
+   "options": {
+    "A": "Which tools are approved, and for which tasks",
+    "B": "Which vendors sponsor events",
+    "C": "Which team has the best laptops",
+    "D": "Which fonts to use in prompts"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Policies set approved tools, prohibited data, uses needing approval and who to ask.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, Your organisation's AI policy",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-026",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.3",
+   "type": "single",
+   "stem": "A recruiter pasted 40 resumes into a free chat assistant. What should happen first?",
+   "options": {
+    "A": "Ask the assistant to forget the data",
+    "B": "Report it to the privacy team as a possible incident, keeping the evidence",
+    "C": "Delete the chat history and say nothing",
+    "D": "Send the rejection emails it drafted"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "Personal data went to an unapproved tool; report it and preserve evidence.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, Workplace scenario",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-027",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.4",
+   "type": "single",
+   "stem": "Which use of AI needs approval before it starts?",
+   "options": {
+    "A": "Fixing grammar in a generic newsletter",
+    "B": "Translating a public holiday notice",
+    "C": "Turning on an 'auto-reject' feature in the applicant tracking system",
+    "D": "Brainstorming team-event ideas"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Using AI to screen, score or reject people is a decision use and needs approval first.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, When a task needs approval first",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-028",
+   "category": "Module 2",
+   "difficulty": 2,
+   "objective": "LO2.4",
+   "type": "single",
+   "stem": "Why must decision uses of AI be approved before they go live?",
+   "options": {
+    "A": "So the vendor can invoice",
+    "B": "It doesn't matter when approval happens",
+    "C": "Because approval makes the tool faster",
+    "D": "So notices, testing and records required by hiring laws are in place before people are affected"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Laws such as NYC LL 144 require audits and notice before use.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, When a task needs approval first",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-029",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.4",
+   "type": "single",
+   "stem": "Which of these uses is the most sensitive and should always go through approval?",
+   "options": {
+    "A": "Analysing applicants' facial expressions in video interviews",
+    "B": "Suggesting a subject line",
+    "C": "Drafting a meeting agenda",
+    "D": "Summarising a public article"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Analysing video, voice or facial expressions to evaluate people is a high-risk decision use.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, When a task needs approval first",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-030",
+   "category": "Module 2",
+   "difficulty": 1,
+   "objective": "LO2.4",
+   "type": "single",
+   "stem": "A free assistant ranked 40 applicants and drafted 30 rejections. Besides privacy, what is the problem?",
+   "options": {
+    "A": "The ranking was in alphabetical order",
+    "B": "An unvalidated tool effectively made rejection decisions with no testing, notice or meaningful human review",
+    "C": "Nothing else; only privacy matters",
+    "D": "The emails were too polite"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "It became an untested decision tool with no safeguards.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 2, Workplace scenario",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-031",
+   "category": "Module 3",
+   "difficulty": 2,
+   "objective": "LO3.1",
+   "type": "single",
+   "stem": "What is disparate impact?",
+   "options": {
+    "A": "Any decision a candidate disagrees with",
+    "B": "Paying different salaries in different cities",
+    "C": "A neutral-looking practice that disproportionately excludes a protected group and is not job-related and consistent with business necessity",
+    "D": "Treating someone worse because of their race"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Disparate impact concerns effects, not intent.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "42 U.S.C. 2000e-2(k) (S70)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-032",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.1",
+   "type": "single",
+   "stem": "Why do AI hiring tools mainly create disparate-impact risk?",
+   "options": {
+    "A": "Because only humans can discriminate",
+    "B": "Because federal law doesn't apply to software",
+    "C": "Because they are usually programmed to consider race",
+    "D": "Because they can exclude protected groups through patterns and proxies without anyone intending it"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Models can produce discriminatory effects without discriminatory intent.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 3, The foundation",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-033",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.1",
+   "type": "single",
+   "stem": "What happened to federal AI-in-employment guidance in 2025?",
+   "options": {
+    "A": "The EEOC removed its AI technical guidance, and a 2025 executive order deprioritised disparate-impact enforcement; the statutes did not change",
+    "B": "Title VII was repealed",
+    "C": "All state AI laws were pre-empted",
+    "D": "The EEOC made it binding law"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Guidance was withdrawn and enforcement priorities changed, but Title VII, the ADEA and the ADA still apply.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "EEOC removal Jan 2025; EO 14281 (S70)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-034",
+   "category": "Module 3",
+   "difficulty": 2,
+   "objective": "LO3.1",
+   "type": "single",
+   "stem": "A timed online game can't be completed by an applicant with a motor impairment. Which law is most directly engaged?",
+   "options": {
+    "A": "New York City Local Law 144 only",
+    "B": "The Americans with Disabilities Act",
+    "C": "No law applies to online games",
+    "D": "The EU AI Act only"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "The ADA bars screening out people with disabilities and requires reasonable accommodation, including in assessments.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 3, The foundation",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-035",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.2",
+   "type": "single",
+   "stem": "Under NYC Local Law 144, how recent must the bias audit be when an automated employment decision tool is used?",
+   "options": {
+    "A": "No audit is required",
+    "B": "No more than five years before use",
+    "C": "No more than one year before use",
+    "D": "Any time after use"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "The rules prohibit use if more than one year has passed since the most recent bias audit.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "6 RCNY 5-301 (S20)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-PRIMARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-036",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.2",
+   "type": "single",
+   "stem": "How much advance notice does NYC Local Law 144 require for candidates who live in the city?",
+   "options": {
+    "A": "None",
+    "B": "24 hours",
+    "C": "30 calendar days",
+    "D": "At least 10 business days"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Notice must be given at least 10 business days before use.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "6 RCNY 5-304 (S20)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-PRIMARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-037",
+   "category": "Module 3",
+   "difficulty": 2,
+   "objective": "LO3.2",
+   "type": "single",
+   "stem": "What must an employer publish before using a tool covered by NYC Local Law 144?",
+   "options": {
+    "A": "The date and a summary of the results of the most recent bias audit",
+    "B": "Every applicant's score",
+    "C": "The tool's source code",
+    "D": "The vendor's price list"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "The audit date and a summary of results must be on the employer's website before use.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "6 RCNY 5-303 (S20)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-PRIMARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-038",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.3",
+   "type": "single",
+   "stem": "From when does Illinois' AI-in-employment amendment to the Human Rights Act apply?",
+   "options": {
+    "A": "1 January 2028",
+    "B": "1 January 2026",
+    "C": "It is not yet law",
+    "D": "1 January 2024"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "HB 3773 took effect on 1 January 2026.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "IL HB 3773 (S68)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-039",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.3",
+   "type": "single",
+   "stem": "What does Illinois require when AI is used for covered employment decisions?",
+   "options": {
+    "A": "Registration of each tool with the state",
+    "B": "Nothing; it only applies to public employers",
+    "C": "Notice to employees and applicants, and no use of AI with a discriminatory effect",
+    "D": "An annual independent bias audit published online"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Illinois requires notice and bans AI with a discriminatory effect; it does not impose a bias-audit duty.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "IL HB 3773 (S68)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-040",
+   "category": "Module 3",
+   "difficulty": 2,
+   "objective": "LO3.3",
+   "type": "single",
+   "stem": "For how long do California's automated-decision system regulations require related employment records to be kept?",
+   "options": {
+    "A": "10 years",
+    "B": "1 year",
+    "C": "6 months",
+    "D": "4 years"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "The regulations extended the retention period for these records to four years.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "CA CRD ADS regulations (S69)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-041",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.3",
+   "type": "single",
+   "stem": "When did California's automated-decision system employment regulations take effect?",
+   "options": {
+    "A": "1 October 2025",
+    "B": "They are still a draft",
+    "C": "1 January 2023",
+    "D": "2 December 2027"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "The Civil Rights Council's regulations took effect on 1 October 2025.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "CA CRD release 30 Jun 2025 (S69)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-PRIMARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-042",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.3",
+   "type": "single",
+   "stem": "Colorado's law on automated decision-making technology applies to consequential decisions made on or after which date?",
+   "options": {
+    "A": "1 January 2030",
+    "B": "1 January 2027",
+    "C": "30 June 2026",
+    "D": "1 February 2026"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "SB 26-189 applies to consequential decisions made on or after 1 January 2027.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "SB 26-189 §5 (S19)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-PRIMARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-043",
+   "category": "Module 3",
+   "difficulty": 2,
+   "objective": "LO3.3",
+   "type": "single",
+   "stem": "Who enforces Colorado's automated decision-making technology law?",
+   "options": {
+    "A": "The vendor",
+    "B": "The EEOC",
+    "C": "The Colorado Attorney General only",
+    "D": "Any affected applicant, through a private lawsuit"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "There is no private right of action; the Attorney General enforces it.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "SB 26-189 (S19)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-PRIMARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-044",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.4",
+   "type": "single",
+   "stem": "Under the EU AI Act, how is AI used for recruitment and for decisions about promotion or termination classified?",
+   "options": {
+    "A": "Minimal risk",
+    "B": "Prohibited",
+    "C": "Not covered",
+    "D": "High-risk"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Annex III point 4 lists employment and worker-management uses as high-risk.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "EU AI Act Annex III(4) (S13)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-045",
+   "category": "Module 3",
+   "difficulty": 1,
+   "objective": "LO3.4",
+   "type": "single",
+   "stem": "After the 2026 amendments, from when do the EU AI Act's Annex III high-risk rules apply?",
+   "options": {
+    "A": "2 December 2027",
+    "B": "2 August 2030",
+    "C": "2 February 2025",
+    "D": "2 August 2026"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "The Digital Omnibus on AI moved Annex III high-risk application to 2 December 2027.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Digital Omnibus on AI (S12)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-046",
+   "category": "Module 4",
+   "difficulty": 2,
+   "objective": "LO4.1",
+   "type": "single",
+   "stem": "Which observation is a red flag for possible disparate impact?",
+   "options": {
+    "A": "Applicants prefer mobile devices",
+    "B": "Pass rates differ sharply between groups at a screening step",
+    "C": "The vendor changed its logo",
+    "D": "The tool loads slowly"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "Sharp differences in outcomes between groups are the main signal of disparate impact.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, Red flags",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-047",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.1",
+   "type": "single",
+   "stem": "A vendor's release note mentions a new 'smart auto-advance' feature. Why does this matter?",
+   "options": {
+    "A": "It removes all legal duties",
+    "B": "It means the tool is now free",
+    "C": "A new AI use may need approval, testing and notices before it affects people",
+    "D": "It doesn't; release notes are marketing"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "New features that rank or move people are new decision uses.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, Red flags",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-048",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.1",
+   "type": "single",
+   "stem": "Your company starts hiring in New York City with an existing AI screening tool. Why is this a red flag?",
+   "options": {
+    "A": "The tool must be translated",
+    "B": "New York City bans all AI",
+    "C": "It is not a red flag",
+    "D": "New legal duties such as a bias audit and advance notice may apply"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Moving into a new location can trigger new duties.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, Red flags",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-049",
+   "category": "Module 4",
+   "difficulty": 2,
+   "objective": "LO4.1",
+   "type": "single",
+   "stem": "No one can explain why the tool rejected a particular applicant. Why is that a problem?",
+   "options": {
+    "A": "You can't give an explanation or defend the decision if challenged",
+    "B": "Explanations slow down hiring",
+    "C": "Only the vendor can be challenged",
+    "D": "It isn't; tools don't need to be explained"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Some rules require explanations, and any challenged decision needs a defensible basis.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, Red flags",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-050",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.2",
+   "type": "single",
+   "stem": "Which escalation note is most likely to get action?",
+   "options": {
+    "A": "'The ranking seems biased.'",
+    "B": "'Of 212 applicants, 3 of 41 over 50 were shortlisted versus 38 of 171 under 50, for the analyst role in March.'",
+    "C": "'Someone said there might be an issue.'",
+    "D": "'I don't like the new tool.'"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "Specific, recorded observations with numbers and dates get reviewed.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, Key idea",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-051",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.2",
+   "type": "single",
+   "stem": "Which item belongs in an escalation note?",
+   "options": {
+    "A": "Your opinion of the vendor's sales team",
+    "B": "A request to delete the evidence",
+    "C": "Who may be affected: roles, locations and how many people",
+    "D": "Your guess about the tool's source code"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Give what, what you saw, who may be affected and what you've done.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, How to escalate",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-052",
+   "category": "Module 4",
+   "difficulty": 2,
+   "objective": "LO4.2",
+   "type": "single",
+   "stem": "After noticing a problem, what should you do with the records you have?",
+   "options": {
+    "A": "Delete them to avoid liability",
+    "B": "Send them to the vendor only",
+    "C": "Post them on social media",
+    "D": "Keep copies and don't delete anything"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "Preserve the evidence so it can be reviewed.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, How to escalate",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-053",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.3",
+   "type": "single",
+   "stem": "A rejected applicant asks whether a computer rejected them and wants a person to review it. What is the best first step?",
+   "options": {
+    "A": "Acknowledge it, record the date, check whether AI was used, and route the review request",
+    "B": "Say no AI was involved without checking",
+    "C": "Ignore it",
+    "D": "Send the standard 'many strong applicants' reply"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Answer honestly, record the request and route it; some rules give review rights with deadlines.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, When candidates or employees ask",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-054",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.3",
+   "type": "single",
+   "stem": "A candidate says they can't complete an online assessment because of a disability. What should you do?",
+   "options": {
+    "A": "Reject the application",
+    "B": "Treat it as an accommodation request and offer an alternative where needed",
+    "C": "Ask them to try again later",
+    "D": "Tell them the assessment is mandatory for everyone"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "Accommodation requests must be taken seriously, including for AI-based assessments.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, When candidates or employees ask",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-055",
+   "category": "Module 4",
+   "difficulty": 2,
+   "objective": "LO4.3",
+   "type": "single",
+   "stem": "Which reply to a question about AI use is acceptable?",
+   "options": {
+    "A": "Arguing that the tool is always right",
+    "B": "'No AI was involved,' without checking",
+    "C": "An honest answer about whether and how AI was used, once you've checked",
+    "D": "Speculating about how the model works"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Be honest, check first, and don't argue or speculate.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "Module 4, When candidates or employees ask",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-056",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.4",
+   "type": "single",
+   "stem": "After the 2026 amendments, what does Article 4 of the EU AI Act require of providers and deployers?",
+   "options": {
+    "A": "Nothing; Article 4 was deleted",
+    "B": "To guarantee every employee passes an AI exam",
+    "C": "To ban staff from using AI",
+    "D": "To take measures to support the development of a sufficient level of AI literacy among their staff"
+   },
+   "correct": [
+    "D"
+   ],
+   "explanation": "The Digital Omnibus kept Article 4 but changed 'ensure' to 'take measures to support'.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "EU AI Act Art. 4; Digital Omnibus (S10, S11)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-057",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.4",
+   "type": "single",
+   "stem": "Since when has Article 4 (AI literacy) of the EU AI Act applied?",
+   "options": {
+    "A": "2 February 2025",
+    "B": "It has not applied yet",
+    "C": "2 December 2027",
+    "D": "1 January 2027"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "Articles 4 and 5 applied from 2 February 2025.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "EU AI Act, Art. 113 (S10)",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "VERIFIED-SECONDARY",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-058",
+   "category": "Module 4",
+   "difficulty": 2,
+   "objective": "LO4.4",
+   "type": "single",
+   "stem": "Why is a record of who completed AI training, and when, useful?",
+   "options": {
+    "A": "It is required to use any software",
+    "B": "It is evidence of AI literacy measures and competence, for example under Article 4 and ISO/IEC 42001",
+    "C": "It proves the company complies with every AI law",
+    "D": "It replaces the need for an AI policy"
+   },
+   "correct": [
+    "B"
+   ],
+   "explanation": "Training records are evidence of literacy and competence measures; they don't prove compliance by themselves.",
+   "distractor_explanations": {},
+   "source": {
+    "ref_id": "ISO/IEC 42001 7.2–7.3; EU AI Act Art. 4",
+    "pinpoint": "",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-06",
+   "version": "1.0",
+   "sme_approved": false
+  }
+ ]
+}

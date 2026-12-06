@@ -21,7 +21,7 @@ This repository is the owner's portfolio of online certification and training bu
 ## Portfolio at a glance
 | # | Business | Folder | Status |
 |---|---|---|---|
-| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Course built (8 modules, 252 items). Partner talks: PECB (accredited) and DPCert (unaccredited) |
+| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Level 2 Running AI Governance built (8 modules, 252 items). Level 1 AI Literacy for Teams built as a draft (`level1/`, 4 modules, 58 items). Partner talks: PECB (accredited) and DPCert (unaccredited) |
 | 02 | AMPP Corrosion & Coatings (merged #14) | `PORTFOLIO/02_AMPP_CORROSION` | Course built (8 modules, 160 items = 20/module, Pilot). AMPP partner inquiry sent |
 | 03 | BICSI ICT Infrastructure | `PORTFOLIO/03_BICSI_ICT` | Research done; GO via BICSI CEC Provider Program. **No courses chosen yet** |
 | 04+ | ASTM, AEE, NEHA, … (handoff §3 numbering, 26 total) | — | Not started |
@@ -61,6 +61,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app plus a static main site. 
 - 2026-12-04 · Owner: UI stays; **website wording rewritten** (home + AI course page): buyer-focused copy, rule deadlines, records for auditors. Removed unsupported claims ("Most popular", unset $36 literacy price, "seats move with your team", "same day"). Added access/refund FAQ.
 - 2026-12-06 · Owner: **go with IAPP/ISACA continuing-education self-reporting** ("low-hanging fruit; begin selling toward their clients"). Done: certificate and verify page show "Course length: about N hours"; FAQ on the AI page + sales-sheet line (no affiliation claimed); prospect Draft A line + new Draft C for risk/audit leads (not sent). HRCI ($525/yr after LLC) and SHRM ($500/2 yr, company must be 1 year old): **to confirm**. Research: `01_…/reports/CE_CREDIT_OPTIONS.md` (S61–S67).
 - 2026-12-06 · Owner: **send the ANAB price request** (approved; no ANAB email exists, so the owner pastes the Gmail draft into ANAB's web form or phones). **Ask Albert (Dec 8)** whether our Level 1 can lead straight into the PECB 42001 Foundation exam, with registration from our platform (K12). **IAPP:** not contacted before; AIGP voucher/integration questions drafted to fulfillment@iapp.org (draft, owner to approve sending). **Level 1 (AI Literacy for Teams): build it now and sell it to HR teams**, reversing the earlier "after first revenue" deferral; pursue **HRCI** pre-approval for it (needs the LLC and $525; owner pays). SHRM waits until the company is 1 year old. Level 1 content outline: **candidate, owner to confirm**.
+- 2026-12-06 · Owner: "keep moving forward". **Level 1 built as a draft** (`01_…/level1/`, program `ai-literacy`, code AIL; 4 lessons, 58 items, about 2 h; status coming-soon, no checkout). ANAB draft updated (Level 1 now about 2 h, built). Level 1 price: **to confirm** (candidate $129 list; S72). IAPP email: still a draft (no send approval yet).
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |

@@ -1,0 +1,84 @@
+<div class="box objectives"><h3>By the end of this module you can</h3>
+<ul>
+<li>Tell predictive AI and generative AI apart, and give an HR example of each.</li>
+<li>Recognise where AI already sits inside common HR tools: sourcing, screening, scheduling, chatbots, performance and pay.</li>
+<li>Explain three reasons an AI output can be wrong or unfair even when the tool works as designed.</li>
+<li>Describe what "a human in the loop" has to mean for that human to make a difference.</li>
+</ul></div>
+
+<p>Most HR teams already use AI, whether or not anyone decided to. It arrives as a feature inside the applicant tracking system, a "smart" ranking in the sourcing tool, a chatbot on the careers page, or a writing assistant in the browser. This module gives you a plain-language picture of what these tools do, so you can ask the right questions about them.</p>
+
+<h2>Two kinds of AI you will meet</h2>
+
+<p><b>Predictive AI</b> learns patterns from past data and uses them to score, rank or classify something new. A resume-screening model that gives each applicant a "match score" is predictive: it compares a new resume with the resumes of people who were hired, or rated highly, in the past. So are attrition-risk scores, "flight risk" flags and some performance-rating tools.</p>
+
+<p><b>Generative AI</b> produces new content (text, images, summaries) from a prompt. A tool that drafts a job description, summarises an interview transcript or writes a rejection email is generative. Large language models (the technology behind general chat assistants) are the most common type.</p>
+
+<div class="tablewrap"><table>
+<tr><th></th><th>Predictive AI</th><th>Generative AI</th></tr>
+<tr><td>What it does</td><td>Scores, ranks, classifies or predicts</td><td>Writes, summarises, translates, creates</td></tr>
+<tr><td>HR examples</td><td>Resume match scores, candidate ranking, attrition risk, scheduling optimisation</td><td>Job-ad drafts, interview summaries, policy Q&amp;A chatbots, email drafts</td></tr>
+<tr><td>Typical failure</td><td>Repeats bias in the historical data; scores people on proxies</td><td>States false things confidently; leaks what you paste in</td></tr>
+<tr><td>Question to ask</td><td>"What data was it trained on, and was it tested for adverse impact?"</td><td>"Where does my input go, and who checks the output?"</td></tr>
+</table></div>
+
+<p>Many products now combine both. A sourcing tool might use generative AI to write outreach messages and predictive AI to decide who receives them.</p>
+
+<h2>Where AI hides in HR tools</h2>
+
+<p>Vendors rarely label a feature "AI". Look for words like <i>smart</i>, <i>recommended</i>, <i>best match</i>, <i>auto-</i>, <i>insights</i>, <i>copilot</i> or <i>assistant</i>. Common places:</p>
+<ul>
+<li><b>Sourcing and outreach:</b> tools that suggest which profiles to contact, or write the message.</li>
+<li><b>Screening:</b> knockout questions are simple rules, but "match scores", ranked shortlists and resume parsing that infers skills are usually models.</li>
+<li><b>Assessments and interviews:</b> game-based tests, video interviews that analyse answers, and automatic interview scoring.</li>
+<li><b>Scheduling and chat:</b> chatbots that answer candidate questions or decide who moves to the next step.</li>
+<li><b>Employee lifecycle:</b> performance-review writing assistants, promotion-readiness scores, pay-equity "recommendations", and attrition-risk dashboards.</li>
+</ul>
+
+<div class="box key"><h3>Key idea</h3>
+<p>The laws covered in Module 3 care about what a tool <i>does</i> in a decision about a person, not what the vendor calls it. If a feature ranks, scores, filters or recommends people for an employment decision, treat it as AI until someone shows you otherwise.</p></div>
+
+<h2>Why outputs go wrong</h2>
+
+<p>An AI tool can work exactly as designed and still give you a wrong or unfair result. Three reasons come up again and again.</p>
+
+<p><b>1. The past is built in.</b> A predictive model learns from historical decisions. If a company mostly hired people from a few schools, or promoted people who never took career breaks, the model learns those patterns as "success". Nobody has to intend discrimination for this to happen.</p>
+
+<p><b>2. Proxies stand in for protected characteristics.</b> A model may never see age, race or disability, yet still pick them up through stand-ins: graduation year, ZIP code, gaps in employment, the clubs someone belonged to, or speech patterns in a video. Illinois' AI-in-employment law names ZIP code as a proxy explicitly [[IL HB 3773]].</p>
+
+<p><b>3. Generative AI makes things up.</b> Language models predict plausible text. They can invent a policy clause, misstate a law or "summarise" an interview with a point the candidate never made, all in a confident tone. This is often called <i>hallucination</i>.</p>
+
+<div class="box warn"><h3>Common mistakes</h3>
+<ul>
+<li>Assuming a tool is fair because the vendor says it is "bias-free". Ask for the test results and what population they cover.</li>
+<li>Assuming that removing names and photos removes bias. Proxies remain.</li>
+<li>Treating a generated summary as a record of what was said. Keep the source notes.</li>
+</ul></div>
+
+<h2>What a human in the loop has to do</h2>
+
+<p>Many tools promise "a human always makes the final decision". That only protects people if the human can actually disagree with the tool. A reviewer who sees only the top 20 of 500 ranked applicants is not reviewing the other 480. A manager who is told "the system recommends rejection" and has 30 seconds per file will usually agree.</p>
+
+<p>Meaningful human review needs four things:</p>
+<ol>
+<li><b>Authority</b> to overrule the tool, without having to justify it more than a normal decision.</li>
+<li><b>Information</b>: the reviewer sees the underlying material, not just the score.</li>
+<li><b>Time</b> to look properly.</li>
+<li><b>Competence</b>: the reviewer knows what the tool measures and where it tends to go wrong.</li>
+</ol>
+<p>Colorado's new law, for example, gives people a right to ask for meaningful human review of an adverse decision made with this kind of technology, to the extent commercially reasonable [[SB 26-189]]. "Human review" that rubber-stamps the tool will not meet that standard.</p>
+
+<div class="box exercise" data-minutes="6"><h3>Exercise · 6 minutes</h3>
+<p>List three tools your HR team uses (for example, the applicant tracking system, a sourcing tool and a writing assistant). For each, write down: (a) any feature that ranks, scores, filters or recommends people; (b) whether it is predictive, generative or both; and (c) who reviews its output before it affects a person. If you can't answer (c), that is your first question for the tool's owner.</p></div>
+
+<div class="box scenario"><h3>Workplace scenario</h3>
+<p>Your new applicant tracking system shows a "Top match" badge on 15% of applicants. Recruiters have started opening only badged applications because volumes are high. A hiring manager asks why no applicants over about 50 reached the interview stage for a senior role.</p>
+<p><b>What should happen?</b> The badge is a predictive ranking that is now, in practice, deciding who gets reviewed. Stop relying on it for that role, and review a sample of un-badged applications. Ask the vendor what the match score uses (graduation dates and years of experience can act as proxies for age) and for its adverse-impact testing. Then tell whoever owns AI governance at your company: this is exactly the kind of use that hiring laws cover.</p></div>
+
+<div class="box key"><h3>Key takeaways</h3>
+<ul>
+<li>Predictive AI scores and ranks; generative AI writes. HR tools often use both.</li>
+<li>Any feature that ranks, scores, filters or recommends people for an employment decision should be treated as AI.</li>
+<li>Bias can come from historical data and proxies, with no one intending it.</li>
+<li>A human in the loop only helps if that person has the authority, information, time and competence to disagree.</li>
+</ul></div>

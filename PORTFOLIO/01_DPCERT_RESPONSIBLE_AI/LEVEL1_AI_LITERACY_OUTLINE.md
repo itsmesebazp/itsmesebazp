@@ -1,9 +1,18 @@
 # Level 1: AI Literacy for Teams (outline, CANDIDATE: owner to confirm)
 
-**Status:** 2026-12-06. Owner: build Level 1 now and sell it to HR teams. This outline is a proposal; nothing is built yet.
+**Status:** 2026-12-06. Owner: build Level 1 now and sell it to HR teams ("keep moving forward"). **Built as a draft on 2026-12-06** in `level1/`: 4 lessons, a 58-question bank (15/15/15/13), 8-question module quizzes, a 20-question final and a 75% pass mark. Computed length **2 hours**. Shown on the site as **Coming soon**, with no checkout. The outline below is still a **candidate**; the owner can change any module.
 **Who it's for:** HR teams first (recruiters, HR business partners, people managers), and later all staff who use AI tools at work.
 **Format:** self-paced, about **2 hours**. That length gives a learner 2 HRCI credits once we are an approved provider (1 credit per instructional hour; S63). Four short modules, each with a quiz, then a final assessment with a 75% pass mark. Certificate of Completion with the course length on it.
-**Price:** not set (owner decides). It sits below Running AI Governance at $395–495 a seat.
+**Price:** not set (owner decides). Market check, 2026-12-06 (S72; vendor pages via search, so VERIFIED-SECONDARY):
+| Course | Length / credits | Price |
+|---|---|---|
+| HRCI shop, "Responsible Implementation and Compliance" (AI in HR) | eligible for HRCI and SHRM credit | $149 |
+| Loyola, "Artificial Intelligence for HR Professionals", self-paced | 3 HRCI / 3 SHRM | $105 |
+| HRCI Pro "AI for HR" bundle (3 courses, 180 days' access) | — | $399 |
+| Career Learning, "AI Tools for HR Professionals" (live, 60 min) | 1 HRCI | $400 |
+| Oregon State, "Responsible Implementation and Compliance" | 4 PDUs | $300 |
+
+**Candidate:** $129 per learner list price, with team prices of about $99 (5–24 seats) and $79 (25+). That sits under HRCI's own $149 course, matches our 2-hour length and leaves room for an upsell to Running AI Governance. The owner decides.
 
 ## Modules (candidate)
 | # | Module | HR-themed learning objectives (HRCI requires these) |
