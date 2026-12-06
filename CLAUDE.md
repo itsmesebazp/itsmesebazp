@@ -72,6 +72,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-06 · Owner: **one website for everything.** The main site `equalityconsultation.com` (and `www`) is a separate project (owner's `Website` folder, `deploy.bat`, Pages project `equality-consultation`); **this repo never deploys to it**. Platform only on `learn.equalityconsultation.com`. Addresses: training@ (courses; `CONTACT_EMAIL`), hello@, privacy@ (`PRIVACY_EMAIL`), websites@ (AI & automation business), admin@ (never public). Outreach links: `/training`, `/contact?type=training&topic=…`. DEPLOY.md §3 rewritten. Old `PLATFORM/site` marketing pages: new address or drop, **owner to decide**.
 
+- 2026-12-06 · Owner: **broaden targeting**: no company-size limit for Level 1 or Level 2 and no per-state cap (the 10–15 per state was only a first batch). Level 1: any employer that hires (IL/CA/CO focus stands). Level 2: any company with 42001 or EU exposure, nationwide. Scale plan (volume lists from public sources, domain warm-up, partner channels) in `01_…/PROSPECTS.md`.
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|
