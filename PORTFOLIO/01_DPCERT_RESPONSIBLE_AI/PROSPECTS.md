@@ -77,7 +77,7 @@ Claims check: Certificate of Completion only; no "certified", "accredited" or pa
 
 Hi {first name},
 
-Something new for your HR team! AI hiring rules just landed in Illinois (2026) and California (2025), Colorado's start in 2027, and most AI screening features switch on quietly inside the tools you already use.
+Something new for your HR team! AI hiring rules just landed in Illinois (2026) and California (2025), Colorado's arrive in 2027, and many AI screening features switch on quietly inside the tools you already use.
 
 *AI Literacy for Teams* is a 2-hour online course that shows recruiters and HR partners how to spot an unfair AI tool, use AI safely with candidate data, and raise a flag the right way. Each person gets a Certificate of Completion; you get a record for your files. $129 a person, $99 each for 5 or more.
 
