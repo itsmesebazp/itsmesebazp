@@ -12,3 +12,6 @@
 3. Start with the warm-up limits in `PROSPECTS.md` (about 20–50 a day) and mark `status`.
 
 Named contacts at this volume need a contact-data tool (for example Apollo or ZoomInfo; paid; **owner decides**). Without one, use company contact pages.
+
+## Level 2 enrichment (2026-12-06)
+`website` and `employees_wikidata` in `level2_iso42001_companies.csv` come from automatic Wikidata name matches for the 147 "likely US" rows: 61 have a website, 18 a headcount. **UNVERIFIED**: matching by name can pick the wrong organisation, and some sites are former names (Dayforce shows ceridian.com, Vercel shows zeit.co). Three obvious mismatches were cleared (3E, SOCi, Tekion). Open the site and confirm it is the same company before using it.
