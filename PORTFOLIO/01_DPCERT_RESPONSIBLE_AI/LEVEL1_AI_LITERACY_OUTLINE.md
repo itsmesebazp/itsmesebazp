@@ -19,9 +19,9 @@
 |---|---|---|
 | 1 | **What AI is, and where it already sits in HR tools** | Recognise generative and predictive AI in screening, scheduling, chatbots and performance tools; explain why AI outputs can be wrong or biased |
 | 2 | **Using AI tools safely at work** | Keep candidate and employee personal data out of public AI tools; check outputs before use; know what your company's AI policy allows |
-| 3 | **AI in hiring and people decisions: the rules** | Explain disparate impact (Title VII) and the regulator's guidance; describe NYC Local Law 144 (bias audit and notice), Illinois' AI-in-employment amendment and Colorado's AI Act duties for high-risk hiring decisions; know when a human must review |
+| 3 | **AI in hiring and people decisions: the rules** | Explain disparate impact (Title VII, ADA, ADEA) and the 2025 change in federal enforcement; describe NYC Local Law 144 (bias audit and notice), Illinois (2026), California (2025) and Colorado (2027) duties; recognise the EU high-risk rules for employment AI |
 | 4 | **When to raise a flag** | Spot red flags such as unexplained rejections, missing notices or new vendor features; escalate to the AI governance owner; describe what Article 4 of the EU AI Act (AI literacy) asks of employers with EU staff |
-| — | **Final assessment** | 20 items from a bank of about 80, 75% to pass |
+| — | **Final assessment** | 20 items from the 58-item bank (spread across modules), 75% to pass |
 
 ## What HRCI needs before we submit (S63)
 - A registered company (LLC) and the $525 fee, paid by the owner.
