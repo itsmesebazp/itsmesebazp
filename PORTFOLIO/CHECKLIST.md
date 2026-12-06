@@ -15,7 +15,7 @@
 
 **AI can do next (say go)**
 - ☑ ANAB (ASTM E2659) readiness pack done 2026-12-06: `01_…/ANAB_READINESS_PACK.md` (evidence map + 7 gaps; biggest: expert sign-off and a pass-standard study).
-- Find the official ISO pages for ISO/IEC 42005 and 42006 and record them.
+- ☑ Official ISO pages for ISO/IEC 42005 and 42006 recorded (S18, 2026-12-06).
 - Bring the coatings program page wording in line with the new site copy.
 
 ## Launch tests

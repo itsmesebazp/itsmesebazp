@@ -12,6 +12,11 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D5 | **Outreach**: approve the first batch (Greenhouse, Harver, Gem, then Coveo, Bandwidth, Seeq, Eleos) | Possible only once the mailbox and postal address exist | `01_…/PROSPECTS.md` |
 | D6 | **AI tutor on or off.** Built and tested; answers only from the course, labelled official / course / recommendation / interpretation | Leave off for the pilot (no API cost), or add an Anthropic API key and turn it on | `PLATFORM/DEPLOY.md` §8 |
 | D7 | **Continuing-education credit** (researched 2026-12-06; **(a) approved and done 2026-12-06**: hours on the certificate, FAQ, sales sheet, Draft C). IAPP and ISACA holders can self-report our course for free; ISACA needs the hours printed on the certificate | (a) OK to print "about 8 hours" on the certificate and add the self-report wording to the site? (b) Pursue HRCI ($525/yr) after the LLC, and SHRM ($500/2 yr) once the company is 1 year old? | `01_…/reports/CE_CREDIT_OPTIONS.md` |
+| D8 | **Contact-data tool** for named contacts on the 2,468 leads (`01_…/data/leads/`) | Buy one (Apollo, ZoomInfo or similar; paid) or use company contact pages only | `01_…/data/leads/README.md` |
+| D9 | **New York City** as a fourth Level 1 market | Yes (strong: law in force since 2023, public audit pages) or no | `01_…/PROSPECTS.md` §3 |
+| D10 | **Old platform marketing pages** (`PLATFORM/site`) | Drop them (Claude's suggestion; the main site replaces them) or give them another address | `PLATFORM/DEPLOY.md` §3 |
+| D11 | **Level 1 on the main site:** set its status in `Website/tools/site.config.json` (otherwise it shows "Coming soon") | Set to Pilot or leave | main-site project |
+| D12 | **Expert review** before ANAB: the biggest accreditation gap is subject-matter-expert sign-off of the courses | Who and when (paid or not) | `01_…/ANAB_READINESS_PACK.md` §2 |
 
 ## 2. Things only you can do (in this order)
 1. **PECB call** (**Tue Dec 8, 1:00 PM ET, confirmed**; Zoom invite to come by email). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
