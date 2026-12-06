@@ -80,6 +80,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-06 · Owner: **"make sure we have a model similar to Google's Harness2"**, applied to the **course AI tutor**. Built `PLATFORM/tutor_harness/` + `tools/tutor_harness.py`: the model stays fixed; prompt and retrieval settings are tested on a fixed 50-question set (train/test), a change is kept only if train improves, test doesn't fall and nothing that passed breaks; every attempt logged in `LESSONS.md`. Free retrieval round run (no change beat the defaults). **Paid rounds need the API key (secure form) and the owner's OK to spend**; not run.
 
+- 2026-12-06 · Owner: **"do everything that's recommended, don't ask"**: paid tutor rounds approved (about USD 1.50–3 per round). Blocked: a Claude API key can't be saved through the secure form (Anthropic hosts excluded); the owner must add `ANTHROPIC_API_KEY` as an environment variable in the cloud environment settings (readable by every session and command in that environment), then start a new session and run `python3 tools/tutor_harness.py loop --rounds 3 --spend`. Gmail checked (no new replies). AMPP and PECB scheduled checks updated (no duplicate AMPP follow-up; PECB call confirmed Tue Dec 8, 1:00 PM ET). Illinois threshold still UNVERIFIED (ilga.gov unreachable).
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|

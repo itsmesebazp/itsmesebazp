@@ -64,7 +64,7 @@
 | ◐ | Company contract, DPA, security summary drafted (`PLATFORM/buyer_pack/`); lawyer review | Both |
 | ☐ | AI tutor: on or off? Needs an Anthropic API key (`DEPLOY.md` §8) | Owner |
 | ☑ | Tutor improvement loop (Harness²-style): fixed 50-question set, keep-only-winners rule, lesson log, free retrieval search run (`PLATFORM/tutor_harness/`) | AI |
-| ☐ | Paid tutor rounds (`tools/tutor_harness.py loop --spend`, about USD 1.50–3 per round, UNVERIFIED): needs the API key via the secure form and the owner's OK to spend | Owner |
+| ☐ | Paid tutor rounds (`tools/tutor_harness.py loop --spend`, about USD 1.50–3 per round, UNVERIFIED): spending approved 2026-12-06; owner adds `ANTHROPIC_API_KEY` as an environment variable in the cloud environment settings (the secure form can't store Claude API keys), then a new session runs `tools/tutor_harness.py loop --rounds 3 --spend` | Owner |
 | ☐ | Keep `CERT_SIGNING_KEY` in a password manager at deploy | Owner |
 
 ## D. Business 01: AI Governance (priority)

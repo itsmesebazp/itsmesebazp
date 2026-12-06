@@ -20,7 +20,7 @@ A candidate replaces `current.json` only if it scores **strictly higher on train
 
 ## Commands (from `PORTFOLIO/PLATFORM`)
 - Free: `python3 tools/tutor_harness.py score`, `... search`, `... try candidate.json`
-- Paid (needs `ANTHROPIC_API_KEY` via the secure form, and `--spend`): `... score --mode full --spend`, `... propose --spend`, `... loop --rounds 3 --spend`
+- Paid (needs `ANTHROPIC_API_KEY` set as an environment variable in the cloud environment settings; the secure credential form cannot store Claude API keys; and `--spend`): `... score --mode full --spend`, `... propose --spend`, `... loop --rounds 3 --spend`
 - Rough cost of a paid round: one tutor answer per question for the current and the candidate settings (about 100 calls at low effort, about 3,000 input tokens each) plus one proposer call. **Estimate: about USD 1.50–3 per round** (UNVERIFIED until the first run; the script prints the call count first).
 
 ## First free run (2026-12-06)
