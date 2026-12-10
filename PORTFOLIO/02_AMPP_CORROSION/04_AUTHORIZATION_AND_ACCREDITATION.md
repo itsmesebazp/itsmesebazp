@@ -6,9 +6,9 @@
 
 | Path | Description | Status | Evidence | Cost | Next step |
 |---|---|---|---|---|---|
-| **A. AMPP licensed / partner provider** | Deliver AMPP courses leading to AMPP certifications | **HOLD.** No published application, criteria or fees; "coming soon" | A01, A02 | UNVERIFIED | Send inquiry (§5); re-check quarterly |
+| **A. AMPP licensed / partner provider** | Deliver AMPP courses leading to AMPP certifications | **CLOSED for now.** AMPP replied 2026-12-07: "not actively pursuing new training partner or licensee relationships within the United States" (A20) | A01, A02, A20 | n/a | Re-ask in 12 months; do not reapply sooner |
 | **B. AMPP instructor (owner personally)** | Contract instructor for AMPP | **Not feasible:** CIP 1/2 instructors need CIP 3 + 10 yrs inspection | A03 | n/a | None |
-| **C. AMPP in-house course host / referral** | Employer clients buy AMPP in-house courses; we refer | Possible for clients; a referral fee is UNVERIFIED | A02 | none to us | Ask in the same inquiry (§5) |
+| **C. AMPP in-house course host / referral** | Employer clients buy AMPP in-house courses; we refer | Clients can still buy AMPP in-house courses directly; AMPP did not answer the referral question (A20) | A02, A20 | none to us | Point clients to AMPP; no fee |
 | **D. Own Certificate of Completion** | Our course, our certificate, hours stated | **Available now; no authority needed** | D02 | none | Build after validation |
 | **E. PDH-eligible content** | Learners log our hours as AMPP PDH | **Self-reported by the learner;** AMPP's guide accepts non-AMPP courses and company training hour for hour | A06 | none | Confirm A13; never promise acceptance |
 | **F. IACET Accredited Provider (own)** | Issue IACET CEUs | Possible later; AMPP itself holds this | A08 | UNVERIFIED (IACET application fees) | Year 2; requires ANSI/IACET-compliant processes |
@@ -29,6 +29,8 @@ Likely needs (inferred from A01 and A03, all UNVERIFIED): CIP 3 instructors, AMP
 
 ## 5. Inquiry: SENT 2026-12-03 (owner approved)
 Sent from equalityconsultation@gmail.com to Customersupport@ampp.org, cc inhousecourses@ampp.org, subject "Becoming an AMPP training partner / licensee (online provider) and PDH questions". The final text adds questions on online delivery by partners, contracting AMPP-qualified instructors, an interim reseller/referral arrangement, and permitted wording. Reply check: 2026-12-10.
+
+**Reply 2026-12-07** (Amelia Trial, Manager, Educational Ecosystems and Partnership Enablement, AMPP): AMPP "is not actively pursuing new training partner or licensee relationships within the United States, so we would not be moving forward with new applications in this area." The other questions (online delivery, instructors, referral, PDH counts, wording) were not answered. Effect: Paths A and C are closed for now; Path D (own Certificate of Completion) and E (learner self-reports PDH) remain. Wording rules in §2 stand.
 
 Original draft:
 > **To:** Customersupport@ampp.org (cc inhousecourses@ampp.org)

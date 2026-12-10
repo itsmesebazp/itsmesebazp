@@ -90,7 +90,8 @@
 ## E. Business 02: AMPP Coatings (pilot built; waits)
 | ☐ | Item | Who |
 |---|---|---|
-| ☐ | AMPP reply (check Dec 10; follow-up sent) | AI checks, owner decides |
+| ☑ | AMPP reply: **declined 2026-12-07** (no new US partners/licensees) | Recorded (A20) |
+| ☐ | Does the coatings course still go ahead as an independent course (no AMPP link)? | Owner (D13) |
 | ☐ | Demand check: waitlist built and off (`WAITLIST_ON=1`) | Both |
 | ☐ | Expert review before scaling (waived for pilot) | Owner decides |
 

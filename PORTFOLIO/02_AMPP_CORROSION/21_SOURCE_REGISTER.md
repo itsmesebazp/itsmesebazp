@@ -35,6 +35,7 @@ Every factual claim in this package cites an ID from this register. The status v
 | A16 | AMPP was formed in 2021 by the merger of NACE International and SSPC. CIP Level 2/3 are equivalent to former NACE CIP and SSPC PCI levels. | AMPP CIP pages (search extract) | BACKGROUND / VERIFIED-SECONDARY |
 | A17 | AMPP says its certifications are specified by the IMO, "over 80% of US DOTs", the US Department of War and municipal governments. | ampp.org/education/why-ampp-certification (search extract) | VERIFIED-SECONDARY (self-reported by AMPP) |
 | A18 | AMPP QP contractor accreditation: QP 1 (field application), QP 2 (hazardous coating removal), QP 3 (shop), QP 5 (inspection firms); the U.S. Navy, U.S. Coast Guard and many owners require it. Coating Application Specialist (CAS) is the applicator credential. | ampp.org QP pages; sspc.org QP brochure (search extract) | VERIFIED-SECONDARY |
+| A20 | AMPP is not taking new US training partner or licensee applications. | Email from Amelia Trial, AMPP, 2026-12-07, thread "Becoming an AMPP training partner / licensee" (equalityconsultation@gmail.com) | VERIFIED (primary, written) |
 | A19 | AMPP's own eCourses include a CIP Bridge eCourse (8 PDH) and a Pipeline Coating Inspector eCourse (16 h); virtual CIP 1 / CIP 2 sessions exist. | ampp.org online learning (search extract) | VERIFIED-SECONDARY |
 
 ## B. Market and demand
