@@ -86,6 +86,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-11 · Owner: **domain already owned** (equalityconsultation.com) and **Stripe account is up**. Set up a personal cloud environment `itsmesebazp` (limited network) so the Stripe key is not on Default. The key saved there is **live-mode** (checked read-only: $0 balance, no products); **no Stripe writes until a test-mode key replaces it** (owner swaps it in the environment's network secrets). Owner asked for: HRCI pre-approval needs, DPCert needs, step-by-step domain email forwarding to Gmail, options for quick decisions D2/D8/D9/D10/D13, and a view on the PECB agreement (not yet received; comes after the meeting).
 
+- 2026-12-11 · Owner: **use the live Stripe key, no test mode** ("go with perfection"). Read-only check: account not yet activated (`details_submitted: false`; charges and payouts off); no webhook; tax pending. The platform prices each order inline, so no Stripe products are needed. Activation answers written in `PLATFORM/STRIPE_ACTIVATION.md` (owner submits; LLC recommended first). `learn.` has no DNS record yet (platform not deployed; main domain resolves on Cloudflare). First real order = owner buys 1 Level 1 seat and refunds it.
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|

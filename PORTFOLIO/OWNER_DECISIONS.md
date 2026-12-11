@@ -20,6 +20,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D13 | **Coatings course (business 02)** after AMPP declined US partners (Dec 7) | Keep it as an independent course with our own Certificate of Completion (learners self-report hours as PDH), or pause it | `02_…/04_AUTHORIZATION_AND_ACCREDITATION.md` §1, §5 |
 
 ## 2. Things only you can do (in this order)
+0. **Stripe activation** (account exists, payments off): paste the answers in `PLATFORM/STRIPE_ACTIVATION.md`. **Email forwarding** for training@ etc. (`DOMAIN_AND_EMAIL_SETUP.md`, Cloudflare Email Routing).
 1. **PECB call: reschedule sent Dec 11**; join when Albert picks a time (Dec 14, 15, 18 or 19). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
 2. **15-minute USPTO search** (`TRADEMARK_CHECK.md` §3), then settle D1 and D4.
 3. **Accountant call** (`company/ACCOUNTANT_QUESTIONS.md`), then **form the LLC + get an EIN + open a bank account** (`LLC_FORMATION_GUIDE.md`; operating agreement draft in `company/`).
