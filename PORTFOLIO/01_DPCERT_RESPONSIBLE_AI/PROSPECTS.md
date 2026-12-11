@@ -65,6 +65,25 @@ Weights are the documented assumptions in `lead_scoring.py` (recalibrate after r
 
 ## 3. Email drafts (not sent; owner approves each one)
 
+### Short format (owner approved 2026-12-11; use these from Dec 12)
+About 50 words, one question, one clickable link. Send as HTML (`See the course` linked to https://equalityconsultation.com/training) with a plain-text copy that spells out the full https:// address.
+Signature: `The training team · Equality Consultation · {owner phone}` then small print `{postal address} · Reply "no thanks" to stop emails` (phone and address are not stored in this repo).
+
+**S1: companies with an ISO/IEC 42001 certificate.** Subject: *Your next 42001 audit*
+> Hi {Company} team, Congrats on your ISO/IEC 42001 certificate. When the auditor asks how your staff show AI awareness, what will you show them? Our short online course gives each person a Certificate of Completion and gives you a report ready to file. [See the course] Want a free seat to look around?
+
+**S2: HR teams.** Subject: *AI in your hiring tools*
+> Hi {Company} team, {state line} Does your recruiting team know what to look for? Our 2-hour course shows them. [See the course] Want a free seat to try it?
+- CA: "California now treats AI hiring tools like any other hiring decision, and the records have to be kept for four years."
+- IL: "Illinois now bars AI in hiring that has a discriminatory effect, and candidates must be told when AI is used."
+- CO: "From January 2027, Colorado gives candidates notice, an explanation and a human review when automated tools help decide."
+
+**S3: AI hiring-tool vendors.** Subject: *Your customers and AI hiring rules*
+> Hi {Company} team, Your customers are dealing with new AI hiring rules in NYC, California and Colorado. We run a short course that gets their HR teams up to speed. [See the course] Open to a quick chat about pointing them our way?
+
+The longer drafts below are kept for reference only.
+
+
 ### House voice (owner, 2026-12-06)
 Friendly, upbeat and straight to the point; present the offer as something new; lead with the **equality** angle: Equality Consultation helps level the playing field.
 - **Structure (every email):** 1) a short, warm hook about something genuinely new (a rule that just started, a new course); 2) one line on why it matters to *them*; 3) what we offer in two sentences, with the price; 4) the equality line; 5) one easy ask (a free review seat); 6) the opt-out and postal address (CAN-SPAM).

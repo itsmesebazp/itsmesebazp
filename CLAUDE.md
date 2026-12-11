@@ -107,6 +107,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 - 2026-12-11 · Owner: **no web contact forms day to day**; outreach goes only to companies with a published email. Form-only companies: gather them and the owner does **one forms batch about once a month**.
 - 2026-12-11 · Owner: **outreach signature** = "The training team / Equality Consultation · Compliance and technical training / equalityconsultation.com/training · training@ · owner's phone / postal address / opt-out line". Owner chose to use their **personal phone** (number kept out of this repo). Sends 1–19 went out before the signature (no link/phone). Queue + log: `01_…/data/leads/outreach_log.csv`. Wrong-match addresses (e.g. a parent company's domain) are skipped.
 - 2026-12-11 · Owner feedback after 40 sends: **emails too long, website link not clickable, too much at once.** Outreach **paused** until the owner approves a new short format (about 50 words, one question, one clickable link via HTML, short signature). House-voice word limit to be cut from 120.
+- 2026-12-11 · Owner **approved the short format** (Drafts S1 42001, S2 HR teams with CA/IL/CO line, S3 hiring-tool vendors; `01_…/PROSPECTS.md` §3 top) and said **send tomorrow** (Dec 12): next 40–50 from the queue, HTML body with a clickable "See the course" link, plain-text copy alongside. Owner declined preview emails to their own inbox.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
