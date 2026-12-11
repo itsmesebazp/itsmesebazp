@@ -27,112 +27,229 @@ date,company,email,source,list,draft,status
 2026-12-11,Reejig,info@reejig.com,https://resources.reejig.com/article/contact,hiring_ai_ll144,B (referral),sent
 2026-12-11,RippleMatch,info@ripplematch.com,https://ripplematch.com/,hiring_ai_ll144,B (referral),sent
 2026-12-11,VONQ,hello@vonq.com,https://www.vonq.com/,hiring_ai_ll144,B (referral),sent
-,Abra (company),hello@abra.com,https://www.abra.com/company/contact,level1_CA,D-CA,queued
+,Abra (company),hello@abra.com,https://www.abra.com/company/contact,level1_CA,S2-CA,queued
 ,Acuant,contact@gbg.com,https://www.gbg.com/en/contact/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,AdmitSee,info@admitsee.com,https://www.admitsee.com/contactus,level1_CA,D-CA,queued
-,Alpha Motor Corporation,contact@alphamotorinc.com,https://www.alphamotorinc.com/,level1_CA,D-CA,queued
-,"Amplitude, Inc.",sales@amplitude.com,https://amplitude.com/,level1_CA,D-CA,queued
-,Audiomachine,info@audiomachine.com,https://audiomachine.com/contact/,level1_CA,D-CA,queued
+,AdmitSee,info@admitsee.com,https://www.admitsee.com/contactus,level1_CA,S2-CA,queued
+,Alpha Motor Corporation,contact@alphamotorinc.com,https://www.alphamotorinc.com/,level1_CA,S2-CA,queued
+,"Amplitude, Inc.",sales@amplitude.com,https://amplitude.com/,level1_CA,S2-CA,queued
+,Audiomachine,info@audiomachine.com,https://audiomachine.com/contact/,level1_CA,D-CA,skip (poor fit)
 2026-12-11,BBAM,humanresources@bbam.com,https://www.bbam.com/contact/,level1_CA,D-CA,sent
 2026-12-11,Benchling,inquiries@benchling.com,https://www.benchling.com/contact-us,level1_CA,D-CA,sent
-,BetterHelp,contact@betterhelp.com,https://www.betterhelp.com/,level1_CA,D-CA,queued
-,BioDuro,hello@bioduro.com,https://www.bioduro.com/,level1_CA,D-CA,queued
+,BetterHelp,contact@betterhelp.com,https://www.betterhelp.com/,level1_CA,S2-CA,queued
+,BioDuro,hello@bioduro.com,https://www.bioduro.com/,level1_CA,S2-CA,queued
 ,BlackLine Systems,sales@blackline.com,https://www.blackline.com/contact/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 2026-12-11,Blumhouse Games,hr@blumhouse.com,https://www.blumhouse.com/games,level1_CA,D-CA,sent
-,Bugcrowd,sales@bugcrowd.com,https://www.bugcrowd.com/about/contact/,level1_CA,D-CA,queued
-,Capella Space,info@capellaspace.com,https://www.capellaspace.com/contact,level1_CA,D-CA,queued
-,Cerebras Systems,info@cerebras.ai,https://www.cerebras.ai/,level1_CA,D-CA,queued
-,Cirrus Gallery,info@cirrusgallery.com,https://www.cirrusgallery.com/,level1_CA,D-CA,queued
-,ClutchPoints,info@clutchpoints.com,https://clutchpoints.com/contact-us,level1_CA,D-CA,queued
-,Corgi (insurance company),hello@corgi.insure,https://www.corgi.insure/,level1_CA,D-CA,queued
-,CreaTV San Jose,hello@creatvsj.org,https://www.creatvsj.org/,level1_CA,D-CA,queued
-,Dacast,sales@dacast.com,https://www.dacast.com/contact/,level1_CA,D-CA,queued
-,DAG Ventures,info@dagventures.com,https://www.dagventures.com/contact,level1_CA,D-CA,queued
-,Darktrace,sales@darktrace.com,https://www.darktrace.com/contact,level1_CA,D-CA,queued
+,Bugcrowd,sales@bugcrowd.com,https://www.bugcrowd.com/about/contact/,level1_CA,S2-CA,queued
+,Capella Space,info@capellaspace.com,https://www.capellaspace.com/contact,level1_CA,S2-CA,queued
+,Cerebras Systems,info@cerebras.ai,https://www.cerebras.ai/,level1_CA,S2-CA,queued
+,Cirrus Gallery,info@cirrusgallery.com,https://www.cirrusgallery.com/,level1_CA,D-CA,skip (poor fit)
+,ClutchPoints,info@clutchpoints.com,https://clutchpoints.com/contact-us,level1_CA,S2-CA,queued
+,Corgi (insurance company),hello@corgi.insure,https://www.corgi.insure/,level1_CA,S2-CA,queued
+,CreaTV San Jose,hello@creatvsj.org,https://www.creatvsj.org/,level1_CA,D-CA,skip (poor fit)
+,Dacast,sales@dacast.com,https://www.dacast.com/contact/,level1_CA,S2-CA,queued
+,DAG Ventures,info@dagventures.com,https://www.dagventures.com/contact,level1_CA,D-CA,skip (poor fit)
+,Darktrace,sales@darktrace.com,https://www.darktrace.com/contact,level1_CA,S2-CA,queued
 ,DataStax,info@si.ibm.com,https://www.ibm.com/contact/global,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,De Passe Jones Entertainment,info@depassejones.com,https://www.depassejones.com/,level1_CA,D-CA,queued
-,DNAnexus,marketing@dnanexus.com,https://www.dnanexus.com/contact-us,level1_CA,D-CA,queued
-,Doximity,bd@doximity.com,https://www.doximity.com/about/contact,level1_CA,D-CA,queued
-,Enfants Riches Déprimés,sales@enfantsrichesdeprimes.com,https://www.enfantsrichesdeprimes.com/contact,level1_CA,D-CA,queued
+,De Passe Jones Entertainment,info@depassejones.com,https://www.depassejones.com/,level1_CA,D-CA,skip (poor fit)
+,DNAnexus,marketing@dnanexus.com,https://www.dnanexus.com/contact-us,level1_CA,S2-CA,queued
+,Doximity,bd@doximity.com,https://www.doximity.com/about/contact,level1_CA,S2-CA,queued
+,Enfants Riches Déprimés,sales@enfantsrichesdeprimes.com,https://www.enfantsrichesdeprimes.com/contact,level1_CA,D-CA,skip (poor fit)
 ,Enplug,sales@spectrio.com,https://www.spectrio.com/company/contact-us/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,Everpure,info@everpuredata.com,https://www.everpuredata.com/contact.html,level1_CA,D-CA,queued
+,Everpure,info@everpuredata.com,https://www.everpuredata.com/contact.html,level1_CA,S2-CA,queued
 2026-12-11,Flexport,hello@flexport.com,https://www.flexport.com/company/contact/,level1_CA,D-CA,sent
 ,Friend Finder Networks,hr@ffn.com,https://www.ffn.com/contact,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,GI Partners,info@gipartners.com,https://www.gipartners.com/,level1_CA,D-CA,queued
-,Healthline,partnerships@healthline.com,https://www.healthline.com/about/about-us,level1_CA,D-CA,queued
-,IdenTrust,sales@identrust.com,https://www.identrust.com/,level1_CA,D-CA,queued
-,Infoblox,info@infoblox.com,https://www.infoblox.com/,level1_CA,D-CA,queued
-,Inversion Space,info@inversionspace.com,https://www.inversionspace.com/,level1_CA,D-CA,queued
-,Jerry (company),hi@jerry.ai,https://jerry.ai/,level1_CA,D-CA,queued
-,Joseff of Hollywood,info@joseff-hollywood.com,https://www.joseff-hollywood.com/,level1_CA,D-CA,queued
-,Joyent,info@joyent.com,https://www.joyent.com/contact/,level1_CA,D-CA,queued
-,Landor Associates,hello@landor.com,https://landor.com/contact-us/,level1_CA,D-CA,queued
-,Legacy Entertainment,info@legacyentertainment.com,https://www.legacyentertainment.com/contact/,level1_CA,D-CA,queued
-,Lightbox (production company),info@lightboxent.com,https://www.lightboxent.com/contact/,level1_CA,D-CA,queued
-,Linden Lab,business@lindenlab.com,https://lindenlab.com/contact,level1_CA,D-CA,queued
-,Liquid 2 Ventures,info@liquid2.vc,https://www.liquid2.vc/,level1_CA,D-CA,queued
-,Litwin Books,inquiries@litwinbooks.com,https://litwinbooks.com/,level1_CA,D-CA,queued
+,GI Partners,info@gipartners.com,https://www.gipartners.com/,level1_CA,D-CA,skip (poor fit)
+,Healthline,partnerships@healthline.com,https://www.healthline.com/about/about-us,level1_CA,S2-CA,queued
+,IdenTrust,sales@identrust.com,https://www.identrust.com/,level1_CA,S2-CA,queued
+,Infoblox,info@infoblox.com,https://www.infoblox.com/,level1_CA,S2-CA,queued
+,Inversion Space,info@inversionspace.com,https://www.inversionspace.com/,level1_CA,S2-CA,queued
+,Jerry (company),hi@jerry.ai,https://jerry.ai/,level1_CA,S2-CA,queued
+,Joseff of Hollywood,info@joseff-hollywood.com,https://www.joseff-hollywood.com/,level1_CA,D-CA,skip (poor fit)
+,Joyent,info@joyent.com,https://www.joyent.com/contact/,level1_CA,S2-CA,queued
+,Landor Associates,hello@landor.com,https://landor.com/contact-us/,level1_CA,S2-CA,queued
+,Legacy Entertainment,info@legacyentertainment.com,https://www.legacyentertainment.com/contact/,level1_CA,D-CA,skip (poor fit)
+,Lightbox (production company),info@lightboxent.com,https://www.lightboxent.com/contact/,level1_CA,D-CA,skip (poor fit)
+,Linden Lab,business@lindenlab.com,https://lindenlab.com/contact,level1_CA,S2-CA,queued
+,Liquid 2 Ventures,info@liquid2.vc,https://www.liquid2.vc/,level1_CA,D-CA,skip (poor fit)
+,Litwin Books,inquiries@litwinbooks.com,https://litwinbooks.com/,level1_CA,D-CA,skip (poor fit)
 2026-12-11,Mercury Technologies,hello@mercury.com,https://mercury.com/about,level1_CA,D-CA,sent
-,Mixbook,partners@mixbook.com,https://www.mixbook.com/contact,level1_CA,D-CA,queued
+,Mixbook,partners@mixbook.com,https://www.mixbook.com/contact,level1_CA,S2-CA,queued
 2026-12-11,ModSquad,hi@modsquad.com,https://modsquad.com/contact/,level1_CA,D-CA,sent
-,MontaVista,sales@mvista.com,https://www.mvista.com/,level1_CA,D-CA,queued
-,Motive (company),sales@gomotive.com,https://gomotive.com/,level1_CA,D-CA,queued
+,MontaVista,sales@mvista.com,https://www.mvista.com/,level1_CA,S2-CA,queued
+,Motive (company),sales@gomotive.com,https://gomotive.com/,level1_CA,S2-CA,queued
 ,Nvidia,info@nvidia.com,https://www.nvidia.com/en-us/contact/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,"Okta, Inc.",info@okta.com,https://www.okta.com/,level1_CA,D-CA,queued
+,"Okta, Inc.",info@okta.com,https://www.okta.com/,level1_CA,S2-CA,queued
 2026-12-11,Padlet,hello@padlet.com,https://padlet.com/contact-us,level1_CA,D-CA,sent
-,Paradigm (venture capital firm),info@paradigm.xyz,https://www.paradigm.xyz/contact,level1_CA,D-CA,queued
+,Paradigm (venture capital firm),info@paradigm.xyz,https://www.paradigm.xyz/contact,level1_CA,D-CA,skip (poor fit)
 ,Parkwood Entertainment,info@beyonce.com,https://beyonce.com/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,Penske Media Corporation,info@pmc.com,https://www.pmc.com/contact,level1_CA,D-CA,queued
+,Penske Media Corporation,info@pmc.com,https://www.pmc.com/contact,level1_CA,S2-CA,queued
 ,Portfolium,info@instructure.com,https://www.instructure.com,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,Quid Inc.,info@quid.com,https://www.quid.com/contact-us,level1_CA,D-CA,queued
-,RenderX,partners@renderx.com,https://www.renderx.com/company/contact,level1_CA,D-CA,queued
+,Quid Inc.,info@quid.com,https://www.quid.com/contact-us,level1_CA,S2-CA,queued
+,RenderX,partners@renderx.com,https://www.renderx.com/company/contact,level1_CA,S2-CA,queued
 ,Samsara (company),partners@samsara.com,https://www.samsara.com/company/contact,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,Shift Technologies (online marketplace),partnerships@shift.com,https://shift.com/contact/,level1_CA,D-CA,queued
-,Soothe,marketing@soothe.com,https://www.soothe.com/contact-us/,level1_CA,D-CA,queued
-,Stamen Design,info@stamen.com,https://stamen.com/contact/,level1_CA,D-CA,queued
-,Stitch Fix,hello@stitchfix.com,https://support.stitchfix.com/support/home,level1_CA,D-CA,queued
-,Studio Ramsay Global,info@studioramsay.com,https://www.studioramsay.com/,level1_CA,D-CA,queued
-,Surge AI,team@surgehq.ai,https://surgehq.ai/contact,level1_CA,D-CA,queued
-,Sycamore Studios,info@sycamorestudios.com,https://sycamorestudios.com/,level1_CA,D-CA,queued
-,Team San Jose,sales@sanjose.org,https://www.sanjose.org/contact,level1_CA,D-CA,queued
-,The Iliad Bookshop,info@iliadbooks.com,https://iliadbooks.com/,level1_CA,D-CA,queued
+,Shift Technologies (online marketplace),partnerships@shift.com,https://shift.com/contact/,level1_CA,S2-CA,queued
+,Soothe,marketing@soothe.com,https://www.soothe.com/contact-us/,level1_CA,S2-CA,queued
+,Stamen Design,info@stamen.com,https://stamen.com/contact/,level1_CA,S2-CA,queued
+,Stitch Fix,hello@stitchfix.com,https://support.stitchfix.com/support/home,level1_CA,S2-CA,queued
+,Studio Ramsay Global,info@studioramsay.com,https://www.studioramsay.com/,level1_CA,S2-CA,queued
+,Surge AI,team@surgehq.ai,https://surgehq.ai/contact,level1_CA,S2-CA,queued
+,Sycamore Studios,info@sycamorestudios.com,https://sycamorestudios.com/,level1_CA,D-CA,skip (poor fit)
+,Team San Jose,sales@sanjose.org,https://www.sanjose.org/contact,level1_CA,S2-CA,queued
+,The Iliad Bookshop,info@iliadbooks.com,https://iliadbooks.com/,level1_CA,D-CA,skip (poor fit)
 ,Thinkwell Group,contactus@taittowers.com,https://www.taittowers.com/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-,Trilogy Media,info@trilogymedia.com,https://www.trilogymedia.com/,level1_CA,D-CA,queued
-,Two Lines Press,info@twolinespress.com,https://www.twolinespress.com/about,level1_CA,D-CA,queued
-,Unnamed Press,info@unnamedpress.com,https://www.unnamedpress.com/,level1_CA,D-CA,queued
-,ValueAct Capital,info@valueact.com,https://valueact.com/contact/,level1_CA,D-CA,queued
-,Via-LA,info@via-la.com,https://www.via-la.com/,level1_CA,D-CA,queued
-,VRSpy,contact@vrspy.com,https://www.vrspy.com/,level1_CA,D-CA,queued
-,Waze,bizdev@waze.com,https://www.waze.com/contact,level1_CA,D-CA,queued
-,X1 Discovery,info@x1.com,https://www.x1.com/,level1_CA,D-CA,queued
+,Trilogy Media,info@trilogymedia.com,https://www.trilogymedia.com/,level1_CA,D-CA,skip (poor fit)
+,Two Lines Press,info@twolinespress.com,https://www.twolinespress.com/about,level1_CA,D-CA,skip (poor fit)
+,Unnamed Press,info@unnamedpress.com,https://www.unnamedpress.com/,level1_CA,D-CA,skip (poor fit)
+,ValueAct Capital,info@valueact.com,https://valueact.com/contact/,level1_CA,D-CA,skip (poor fit)
+,Via-LA,info@via-la.com,https://www.via-la.com/,level1_CA,D-CA,skip (poor fit)
+,VRSpy,contact@vrspy.com,https://www.vrspy.com/,level1_CA,S2-CA,queued
+,Waze,bizdev@waze.com,https://www.waze.com/contact,level1_CA,S2-CA,queued
+,X1 Discovery,info@x1.com,https://www.x1.com/,level1_CA,S2-CA,queued
 2026-12-11,Xactly Corporation,hr@xactlycorp.com,https://www.xactlycorp.com/company/contact-us,level1_CA,D-CA,sent
-,XBIZ,info@xbiz.com,https://www.xbiz.com/contact,level1_CA,D-CA,queued
-,Xendo,contact@xendo.co,https://xendo.co/,level1_CA,D-CA,queued
-,Xumo,sales@xumo.com,https://www.xumo.com/,level1_CA,D-CA,queued
-,Yellowbrick Data,sales@yellowbrick.com,https://www.yellowbrick.com/,level1_CA,D-CA,queued
-,YourMechanic,hi@yourmechanic.com,https://www.yourmechanic.com/,level1_CA,D-CA,queued
-,Zerogram Press,info@zerogrampress.com,https://zerogrampress.com/contact/,level1_CA,D-CA,queued
-,Zimperium,sales@zimperium.com,https://zimperium.com/,level1_CA,D-CA,queued
-,Brewers Association,info@brewersassociation.org,https://www.brewersassociation.org/,level1_CO,D-CO,queued
-,CoreSite,sales@coresite.com,https://www.coresite.com/contact-us,level1_CO,D-CO,queued
+,XBIZ,info@xbiz.com,https://www.xbiz.com/contact,level1_CA,D-CA,skip (poor fit)
+,Xendo,contact@xendo.co,https://xendo.co/,level1_CA,S2-CA,queued
+,Xumo,sales@xumo.com,https://www.xumo.com/,level1_CA,S2-CA,queued
+,Yellowbrick Data,sales@yellowbrick.com,https://www.yellowbrick.com/,level1_CA,S2-CA,queued
+,YourMechanic,hi@yourmechanic.com,https://www.yourmechanic.com/,level1_CA,S2-CA,queued
+,Zerogram Press,info@zerogrampress.com,https://zerogrampress.com/contact/,level1_CA,D-CA,skip (poor fit)
+,Zimperium,sales@zimperium.com,https://zimperium.com/,level1_CA,S2-CA,queued
+,Brewers Association,info@brewersassociation.org,https://www.brewersassociation.org/,level1_CO,D-CO,skip (poor fit)
+,CoreSite,sales@coresite.com,https://www.coresite.com/contact-us,level1_CO,S2-CO,queued
 2026-12-11,MYR Group Inc.,info@myrgroup.com,https://myrgroup.com/contact/,level1_CO,D-CO,sent
-,Ping Identity,sales@pingidentity.com,https://www.pingidentity.com/en.html,level1_CO,D-CO,queued
-,PteroDynamics,info@pterodynamics.com,https://pterodynamics.com/,level1_CO,D-CO,queued
-,SparkFun Electronics,sales@sparkfun.com,https://www.sparkfun.com/volume-sales,level1_CO,D-CO,queued
+,Ping Identity,sales@pingidentity.com,https://www.pingidentity.com/en.html,level1_CO,S2-CO,queued
+,PteroDynamics,info@pterodynamics.com,https://pterodynamics.com/,level1_CO,S2-CO,queued
+,SparkFun Electronics,sales@sparkfun.com,https://www.sparkfun.com/volume-sales,level1_CO,S2-CO,queued
 2026-12-11,Adeptia,info@adeptia.com,https://www.adeptia.com/about/contact-us,level1_IL,D-IL,sent
-,BDT & MSD Partners,contact@bdtmsd.com,https://bdtmsd.com/,level1_IL,D-IL,queued
-,Clark Brands,sales@clarkbrands.com,https://www.clarkbrands.com/contact-us/,level1_IL,D-IL,queued
-,"Daily Herald (Arlington Heights, Illinois)",sales@dailyherald.com,https://www.dailyherald.com/contact-account-rep/,level1_IL,D-IL,queued
-,Doumak,sales@doumak.com,https://www.doumak.com/,level1_IL,D-IL,queued
+,BDT & MSD Partners,contact@bdtmsd.com,https://bdtmsd.com/,level1_IL,D-IL,skip (poor fit)
+,Clark Brands,sales@clarkbrands.com,https://www.clarkbrands.com/contact-us/,level1_IL,S2-IL,queued
+,"Daily Herald (Arlington Heights, Illinois)",sales@dailyherald.com,https://www.dailyherald.com/contact-account-rep/,level1_IL,D-IL,skip (poor fit)
+,Doumak,sales@doumak.com,https://www.doumak.com/,level1_IL,D-IL,skip (poor fit)
 2026-12-11,Envestnet,hr@envestnet.com,https://www.envestnet.com/contact-sales,level1_IL,D-IL,sent
-,Guidehouse,inquiries@guidehouse.com,https://guidehouse.com/,level1_IL,D-IL,queued
+,Guidehouse,inquiries@guidehouse.com,https://guidehouse.com/,level1_IL,S2-IL,queued
 2026-12-11,Insureon,info@insureon.com,https://www.insureon.com/contact-us,level1_IL,D-IL,sent
-,Jadu (company),info@jadu.net,https://www.jadu.net/contact,level1_IL,D-IL,queued
-,Jump Trading,info@jumptrading.com,https://www.jumptrading.com/,level1_IL,D-IL,queued
-,Kinzie Hotel,info@kinziehotel.com,https://www.kinziehotel.com/,level1_IL,D-IL,queued
-,Open Communities,info@open-communities.org,https://www.open-communities.org/,level1_IL,D-IL,queued
-,RemObjects Software,sales@remobjects.com,https://www.remobjects.com/contact,level1_IL,D-IL,queued
-,Rheaply,info@rheaply.com,https://rheaply.com/,level1_IL,D-IL,queued
-,WeatherTech,sales@weathertech.com,https://www.weathertech.com/,level1_IL,D-IL,queued
-,Young Horses,business@younghorsesgames.com,https://younghorsesgames.com/contact/,level1_IL,D-IL,queued
-,Zenith Electronics,info@zenith.com,https://zenith.com/,level1_IL,D-IL,queued
+,Jadu (company),info@jadu.net,https://www.jadu.net/contact,level1_IL,S2-IL,queued
+,Jump Trading,info@jumptrading.com,https://www.jumptrading.com/,level1_IL,D-IL,skip (poor fit)
+,Kinzie Hotel,info@kinziehotel.com,https://www.kinziehotel.com/,level1_IL,D-IL,skip (poor fit)
+,Open Communities,info@open-communities.org,https://www.open-communities.org/,level1_IL,S2-IL,queued
+,RemObjects Software,sales@remobjects.com,https://www.remobjects.com/contact,level1_IL,S2-IL,queued
+,Rheaply,info@rheaply.com,https://rheaply.com/,level1_IL,S2-IL,queued
+,WeatherTech,sales@weathertech.com,https://www.weathertech.com/,level1_IL,S2-IL,queued
+,Young Horses,business@younghorsesgames.com,https://younghorsesgames.com/contact/,level1_IL,D-IL,skip (poor fit)
+,Zenith Electronics,info@zenith.com,https://zenith.com/,level1_IL,D-IL,skip (poor fit)
+,5W Public Relations,info@5wpr.com,https://www.5wpr.com/,nyc_employers,S2-NY (line to approve),queued
+,AlixPartners,info@alixpartners.com,https://www.alixpartners.com/,nyc_employers,S2-NY (line to approve),queued
+,Bernstein Litowitz Berger & Grossmann,humanresources@blbglaw.com,https://www.blbglaw.com/contact,nyc_employers,S2-NY (line to approve),queued
+,Better.com,hello@better.com,https://better.com/,nyc_employers,S2-NY (line to approve),queued
+,BetterCloud,info@bettercloud.com,https://www.bettercloud.com/contact/,nyc_employers,S2-NY (line to approve),queued
+,Bisnow Media,marketing@bisnow.com,https://www.bisnow.com/about,nyc_employers,S2-NY (line to approve),queued
+,Brooklyn Brewery,info@brooklynbrewery.com,https://www.brooklynbrewery.com/contact,nyc_employers,S2-NY (line to approve),queued
+,Bulova,info@bulova.com,https://www.bulova.com,nyc_employers,S2-NY (line to approve),queued
+,Burson (company),contact@bursonglobal.com,https://www.bursonglobal.com/contact,nyc_employers,S2-NY (line to approve),queued
+,Casebook PBC,sales@casebook.net,https://www.casebook.net/contact-us/,nyc_employers,S2-NY (line to approve),queued
+,Catchafire,hello@catchafire.org,http://catchafire.org/about,nyc_employers,S2-NY (line to approve),queued
+,Centrical,sales@centrical.com,https://centrical.com/company/lets-connect/,nyc_employers,S2-NY (line to approve),queued
+,Chartbeat,hello@chartbeat.com,https://chartbeat.com/,nyc_employers,S2-NY (line to approve),queued
+,Christie's,info@christies.com,https://www.christies.com/,nyc_employers,S2-NY (line to approve),queued
+,Corcoran Group,info@corcoran.com,https://www.corcoran.com/,nyc_employers,S2-NY (line to approve),queued
+,Dandelion Energy,sales@dandelionenergy.com,https://dandelionenergy.com/contact,nyc_employers,S2-NY (line to approve),queued
+,DataArt,sales@dataart.com,https://www.dataart.com/,nyc_employers,S2-NY (line to approve),queued
+,Enigma Technologies,contact@enigma.com,https://www.enigma.com/contact-us,nyc_employers,S2-NY (line to approve),queued
+,Eurasia Group,info@eurasiagroup.net,https://www.eurasiagroup.net/contact-us,nyc_employers,S2-NY (line to approve),queued
+,Fenton Communications,contact@fenton.com,https://fenton.com/contact/,nyc_employers,S2-NY (line to approve),queued
+,Fetch Pet Insurance,info@fetchpet.com,https://www.fetchpet.com/contact-us,nyc_employers,S2-NY (line to approve),queued
+,Focus Financial Partners,info@focuspartners.com,https://corporate.focuspartners.com/contact-us,nyc_employers,S2-NY (line to approve),queued
+,Gotham Greens,sales@gothamgreens.com,https://www.gothamgreens.com/contact/,nyc_employers,S2-NY (line to approve),queued
+,Huge (digital agency),business@hugeinc.com,https://www.hugeinc.com/,nyc_employers,S2-NY (line to approve),queued
+,Innovid,info@innovid.com,https://www.innovid.com/about-us,nyc_employers,S2-NY (line to approve),queued
+,Insider Inc.,bizdev@businessinsider.com,https://www.businessinsider.com/contact,nyc_employers,S2-NY (line to approve),queued
+,Kohn Pedersen Fox,info@kpf.com,https://www.kpf.com/contact,nyc_employers,S2-NY (line to approve),queued
+,LendKey,sales@lendkey.com,https://www.lendkey.com/contact-us/,nyc_employers,S2-NY (line to approve),queued
+,Liquidnet,info@liquidnet.com,https://www.liquidnet.com/,nyc_employers,S2-NY (line to approve),queued
+,"Mimeo, Inc",connect@mimeo.com,https://www.mimeo.com/,nyc_employers,S2-NY (line to approve),queued
+,NeueHouse,hello@neuehouse.com,https://www.neuehouse.com/contact-us/,nyc_employers,S2-NY (line to approve),queued
+,Severud Associates,info@severud.com,https://www.severud.com/,nyc_employers,S2-NY (line to approve),queued
+,Shore Fire Media,info@shorefire.com,https://shorefire.com/,nyc_employers,S2-NY (line to approve),queued
+,Smartling,hi@smartling.com,https://www.smartling.com/contact-us,nyc_employers,S2-NY (line to approve),queued
+,Super Soccer Stars,info@soccerstars.com,https://www.soccerstars.com/contact-us/,nyc_employers,S2-NY (line to approve),queued
+,Telehouse America,sales@telehouse.com,https://www.telehouse.com/contact-us/,nyc_employers,S2-NY (line to approve),queued
+,Teneo,info@teneo.com,https://www.teneo.com/,nyc_employers,S2-NY (line to approve),queued
+,The Durst Organization,info@durst.org,https://www.durst.org/,nyc_employers,S2-NY (line to approve),queued
+,Thor Equities,hr@thorequities.com,https://thorequities.com/contact/,nyc_employers,S2-NY (line to approve),queued
+,Tilting Point,hello@tiltingpoint.com,https://www.tiltingpoint.com/contact,nyc_employers,S2-NY (line to approve),queued
+,Tishman (company),contactus@tishman.com,https://www.tishman.com/contact-us,nyc_employers,S2-NY (line to approve),queued
+,Triumph Hotels,info@triumphhotels.com,https://www.triumphhotels.com/,nyc_employers,S2-NY (line to approve),queued
+,Uovo,info@uovo.com,https://uovo.com/,nyc_employers,S2-NY (line to approve),queued
+,VAST Data,hello@vastdata.com,https://www.vastdata.com/,nyc_employers,S2-NY (line to approve),queued
+,VanEck,info@vaneck.com,https://www.vaneck.com/us/en/,nyc_employers,S2-NY (line to approve),queued
+,Virtu Financial,hr@virtu.com,https://www.virtu.com/contact/,nyc_employers,S2-NY (line to approve),queued
+,Zeta Global,info@zetaglobal.com,https://www.zetaglobal.com/about/contact-us/,nyc_employers,S2-NY (line to approve),queued
+,Zola (company),marketing@zola.com,https://www.zola.com/contact-us,nyc_employers,S2-NY (line to approve),queued
+,Wave2Wave,sales@wave2wave.io,https://www.wave2wave.io/,wikidata_CA,S2-CA,queued
+,Altos Labs,info@altoslabs.com,https://www.altoslabs.com/contact,wikidata_CA,S2-CA,queued
+,JFrog Ltd,inquiries@jfrog.com,https://jfrog.com/,wikidata_CA,S2-CA,queued
+,Harvey Mudd College,hr@hmc.edu,https://www.hmc.edu/resources/directory/,wikidata_CA,S2-CA,queued
+,Telenav,business@telenav.com,https://www.telenav.com/company/contact,wikidata_CA,S2-CA,queued
+,Colorado State University Pueblo,info@csupueblo.edu,https://www.csupueblo.edu/,wikidata_CO,S2-CO,queued
+,Kiteworks,sales@kiteworks.com,https://www.kiteworks.com/,wikidata_CA,S2-CA,queued
+,"California State University, Chico",info@csuchico.edu,https://www.csuchico.edu/about/,wikidata_CA,S2-CA,queued
+,Pepperdine University,humanresources@pepperdine.edu,https://www.pepperdine.edu/contact/,wikidata_CA,S2-CA,queued
+,3D Robotics,info@3dr.com,https://www.3dr.com/,wikidata_CA,S2-CA,queued
+,Wind River Systems,inquiries@windriver.com,https://www.windriver.com/,wikidata_CA,S2-CA,queued
+,California College of the Arts,info@cca.edu,https://www.cca.edu/,wikidata_CA,S2-CA,queued
+,"Tech.us, Inc",info@tech.us,https://tech.us/,wikidata_CA,S2-CA,queued
+,Workiz,info@workiz.com,https://www.workiz.com/,wikidata_CA,S2-CA,queued
+,SpinLaunch,info@spinlaunch.com,https://www.spinlaunch.com/,wikidata_CA,S2-CA,queued
+,Sprout Social,info@sproutsocial.com,https://sproutsocial.com/,wikidata_IL,S2-IL,queued
+,Neuralink,info@neuralink.com,https://neuralink.com/,wikidata_CA,S2-CA,queued
+,Denver Seminary,info@denverseminary.edu,https://denverseminary.edu/about/contact-us/,wikidata_CO,S2-CO,queued
+,Binghamton University,info@binghamton.edu,https://www.binghamton.edu/index.php,wikidata_NY,S2-NY (line to approve),queued
+,"Noodle Partners, Inc.",info@noodle.com,https://about.noodle.com/contact-us/,wikidata_NY,S2-NY (line to approve),queued
+,Alpha Teknova,info@teknova.com,https://www.teknova.com/en/company/support.html,wikidata_CA,S2-CA,queued
+,"Responsive Media Tech Services, LLC",info@responsivemts.com,https://responsivemts.com/,wikidata_NY,S2-NY (line to approve),queued
+,"Vi Senior Living, Classic Residence",info@viliving.com,https://www.viliving.com/,wikidata_IL,S2-IL,queued
+,DePaul University,business@depaul.edu,https://www.depaul.edu/contact-us,wikidata_IL,S2-IL,queued
+,Faraday Future,sales@ff.com,https://www.ff.com/,wikidata_CA,S2-CA,queued
+,Baruch College,human.resources@baruch.cuny.edu,https://www.baruch.cuny.edu//contact/,wikidata_NY,S2-NY (line to approve),queued
+,Domaine,hello@domaineworldwide.com,https://domaineworldwide.com/,wikidata_NY,S2-NY (line to approve),queued
+,School of Visual Arts,hr@sva.edu,https://sva.edu/contact-and-maps,wikidata_NY,S2-NY (line to approve),queued
+,Harmony,info@harmony.io,https://harmony.io/,wikidata_NY,S2-NY (line to approve),queued
+,OVA Solutions,info@ovasolutions.com,https://ovasolutions.com/,wikidata_NY,S2-NY (line to approve),queued
+,Charity: Water,info@charitywater.org,https://www.charitywater.org/,wikidata_NY,S2-NY (line to approve),queued
+,The Lightstone Group,info@lightstonegroup.com,https://www.lightstonegroup.com/,wikidata_NY,S2-NY (line to approve),queued
+,CB Insights,info@cbinsights.com,https://www.cbinsights.com/contact-us/,wikidata_NY,S2-NY (line to approve),queued
+,MINDBODY,sales@mindbodyonline.com,https://www.mindbodyonline.com/,wikidata_CA,S2-CA,queued
+,Santa Monica College,humanresources@smc.edu,https://www.smc.edu/about/contact/,wikidata_CA,S2-CA,queued
+,JDS Development Group,info@jdsdevelopment.com,https://jdsdevelopment.com/,wikidata_NY,S2-NY (line to approve),queued
+,Buffalo State University,hr@buffalostate.edu,https://suny.buffalostate.edu/contact,wikidata_NY,S2-NY (line to approve),queued
+,Softjourn,info@softjourn.com,https://softjourn.com/,wikidata_CA,S2-CA,queued
+,NextGen Healthcare Information Systems,info@nextgen.com,https://www.nextgen.com/contact-us,wikidata_CA,S2-CA,queued
+,TechCloudPro,contact@techcloudpro.com,https://techcloudpro.com/,wikidata_CA,S2-CA,queued
+,Electronic Frontier Foundation,hr@eff.org,https://www.eff.org/about/contact,wikidata_CA,S2-CA,queued
+,San Francisco AIDS Foundation,info@sfaf.org,https://www.sfaf.org/about/contact-us/,wikidata_CA,S2-CA,queued
+,Ledger Labs,info@theledgerlabs.com,https://theledgerlabs.com/,wikidata_CA,S2-CA,queued
+,Warp,sales@wearewarp.com,https://www.wearewarp.com/contact,wikidata_CA,S2-CA,queued
+,Academy of Art University,info@academyart.edu,https://www.academyart.edu/,wikidata_CA,S2-CA,queued
+,AKQA,hello@akqa.com,https://www.akqa.com/,wikidata_CA,S2-CA,queued
+,Integrity Staffing Solutions,sales@integritystaffing.com,https://integritystaffing.com/,staffing,S2-US (line to approve),queued
+,RezzyCheck,info@rezzycheck.com,https://rezzycheck.com/,staffing,S2-CA,queued
+,Syfter,hello@syfter.com,https://syfter.com/,staffing,S2-NY (line to approve),queued
+,Stellar Staff,info@stellarstaff.com,https://stellarstaff.com/,staffing,S2-CA,queued
+,Mosaic Search Partners,admin@mosaicsearchpartners.com,https://mosaicsearchpartners.com/,staffing,S2-NY (line to approve),queued
+,WorldTeams,info@worldteams.com,https://worldteams.com/,staffing,S2-US (line to approve),queued
+,ApTask,info@aptask.com,https://aptask.com/,staffing,S2-US (line to approve),queued
+,Penmac Staffing,info@penmac.com,https://www.penmac.com/,staffing,S2-US (line to approve),queued
+,Riderflex,info@riderflex.com,https://www.riderflex.com/,staffing,S2-CO,queued
+,HireQuest,hr@hirequest.com,https://hirequest.com/,staffing,S2-US (line to approve),queued
+,Talent One Capital Partners,info@thetalentone.com,https://www.thetalentone.com/contact-talent-one-providence-ri/,staffing,S2-US (line to approve),queued
+,TempGuru,contactus@tempguru.co,https://tempguru.co/,staffing,S2-US (line to approve),queued
+,Ramax Search & Staffing,info@ramaxsearch.com,https://ramaxsearch.com/,staffing,S2-NY (line to approve),queued
+,Alcor,contact@alcor.com,https://alcor.com/,staffing,S2-CA,queued
+,PRL International,connect@prlinternational.com,https://www.prlinternational.com/,staffing,S2-US (line to approve),queued
+,Amundson Group,info@amundsongroup.com,https://amundsongroup.com/,staffing,S2-US (line to approve),queued
+,PRIDESTAFF,info@pridestaff.com,https://www.pridestaff.com/contact-us/,staffing,S2-US (line to approve),queued
+,Airswift,info@airswift.com,https://www.airswift.com/,staffing,S2-US (line to approve),queued
+,Daversa Partners,info@daversa.com,https://daversa.com,staffing,S2-US (line to approve),queued
+,ZConnect,hello@zconnect.biz,https://zconnect.biz/,staffing,S2-US (line to approve),queued
+,FORTUNE Franchise Corporation,getstarted@fpcfranchise.com,https://fpcfranchise.com/,staffing,S2-NY (line to approve),queued
+,WeTalentia,sales@wetalentia.com,https://wetalentia.com/,staffing,S2-US (line to approve),queued
+,IS&T Consulting Group,info@is-t.net,https://www.is-t.net/,staffing,S2-US (line to approve),queued
