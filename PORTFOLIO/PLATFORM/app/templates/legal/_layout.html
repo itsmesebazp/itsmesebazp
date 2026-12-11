@@ -7,7 +7,7 @@
     <h1 style="margin-top:12px;font-size:clamp(30px,4vw,44px)">{{ self.heading() }}</h1>
     {% if LEGAL_DRAFT %}<div class="notice" role="note" style="margin-top:20px"><span><b>Draft.</b> This page is waiting for review by the company and its lawyer. It is not yet in force.</span></div>{% endif %}
     <div class="prose legal" style="margin-top:28px">{% block legal %}{% endblock %}</div>
-    <p class="muted" style="margin-top:40px;font-size:14px">Questions: <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a>. See also our <a href="/legal/terms">Terms</a>, <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/refunds">Refund &amp; Cancellation Policy</a>.</p>
+    <p class="muted" style="margin-top:40px;font-size:14px">Questions: <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a>{% if POSTAL_ADDRESS %} · {{ POSTAL_ADDRESS }}{% endif %}. See also our <a href="/legal/terms">Terms</a>, <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/refunds">Refund &amp; Cancellation Policy</a>.</p>
   </div>
 </section>
 {% endblock %}
