@@ -20,7 +20,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D13 | **Coatings course (business 02): DONE 2026-12-11, paused** (status "Coming soon", no checkout; course kept intact) | — | `02_…/04_AUTHORIZATION_AND_ACCREDITATION.md` §1, §5 |
 
 ## 2. Things only you can do (in this order)
-0. **Stripe activation** (account exists, payments off): paste the answers in `PLATFORM/STRIPE_ACTIVATION.md`. **Email forwarding** for training@ etc. (`DOMAIN_AND_EMAIL_SETUP.md`, Cloudflare Email Routing).
+0. **Stripe activation** (account exists, payments off): paste the answers in `PLATFORM/STRIPE_ACTIVATION.md`. **Email forwarding: verified working 2026-12-11** (all five addresses). Still to do: Gmail "Send mail as" training@ (`DOMAIN_AND_EMAIL_SETUP.md`).
 1. **PECB call: reschedule sent Dec 11**; join when Albert picks a time (Dec 14, 15, 18 or 19). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
 2. **15-minute USPTO search** (`TRADEMARK_CHECK.md` §3), then settle D1 and D4.
 3. **Accountant call** (`company/ACCOUNTANT_QUESTIONS.md`), then **form the LLC + get an EIN + open a bank account** (`LLC_FORMATION_GUIDE.md`; operating agreement draft in `company/`).

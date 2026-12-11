@@ -89,6 +89,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 - 2026-12-11 · Owner: **use the live Stripe key, no test mode** ("go with perfection"). Read-only check: account not yet activated (`details_submitted: false`; charges and payouts off); no webhook; tax pending. The platform prices each order inline, so no Stripe products are needed. Activation answers written in `PLATFORM/STRIPE_ACTIVATION.md` (owner submits; LLC recommended first). `learn.` has no DNS record yet (platform not deployed; main domain resolves on Cloudflare). First real order = owner buys 1 Level 1 seat and refunds it.
 
 - 2026-12-11 · Owner agreed to Claude's quick-decision picks: **D2** single seat **$595**; **D8** manual contacts for 2 weeks, then 1 month of Apollo Basic (monthly); **D9** **NYC yes** as fourth Level 1 market; **D10** old `PLATFORM/site` pages **dropped** (build.py + its test removed); **D13** coatings course **paused** (status coming-soon). Owner activates Stripe; asked Claude to make sure email forwarding works.
+- 2026-12-11 · **Email forwarding VERIFIED**: separate test emails from an outside address to training@, hello@, privacy@, websites@ and admin@ all arrived in equalityconsultation@gmail.com (not spam). Gmail "Send mail as" (replying *from* training@) not yet tested: owner sets it up per `DOMAIN_AND_EMAIL_SETUP.md`.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
