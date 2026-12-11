@@ -43,7 +43,8 @@ def enabled() -> bool:
 
 def _post(url: str, headers: dict, body: dict) -> dict:
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", "Accept": "application/json", **headers})
+                                 headers={"Content-Type": "application/json", "Accept": "application/json",
+                                          "User-Agent": "EqualityConsultation-Platform/1.0", **headers})
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.loads(r.read() or b"{}")
 
