@@ -18,27 +18,27 @@ date,company,email,source,list,draft,status
 2026-12-11,Theta Lake,inquiries@thetalake.com,https://thetalake.com/blog/contact-center-trends/,level2_iso42001,A2 (house voice),sent
 2026-12-11,Workato,info@workato.com,https://www.workato.com/,level2_iso42001,A2 (house voice),sent
 2026-12-11,Writer,hello@writer.com,https://writer.com/,level2_iso42001,A2 (house voice),sent
-,ConverzAI,team@converzai.com,https://www.converzai.com/contact-us/,hiring_ai_ll144,B (referral),queued
-,FactoryFix,sales@factoryfix.com,https://factoryfix.com/contact-us,hiring_ai_ll144,B (referral),queued
-,Findem,marketing@findem.ai,https://www.findem.ai/contact-us,hiring_ai_ll144,B (referral),queued
-,HiPeople,hi@hipeople.io,https://www.hipeople.io/contact,hiring_ai_ll144,B (referral),queued
-,Hireology,info@hireology.com,https://www.hireology.com/contact,hiring_ai_ll144,B (referral),queued
-,inploi,hello@inploi.com,https://www.inploi.com/contact,hiring_ai_ll144,B (referral),queued
-,Reejig,info@reejig.com,https://resources.reejig.com/article/contact,hiring_ai_ll144,B (referral),queued
-,RippleMatch,info@ripplematch.com,https://ripplematch.com/,hiring_ai_ll144,B (referral),queued
-,VONQ,hello@vonq.com,https://www.vonq.com/,hiring_ai_ll144,B (referral),queued
+2026-12-11,ConverzAI,team@converzai.com,https://www.converzai.com/contact-us/,hiring_ai_ll144,B (referral),sent
+2026-12-11,FactoryFix,sales@factoryfix.com,https://factoryfix.com/contact-us,hiring_ai_ll144,B (referral),sent
+2026-12-11,Findem,marketing@findem.ai,https://www.findem.ai/contact-us,hiring_ai_ll144,B (referral),sent
+2026-12-11,HiPeople,hi@hipeople.io,https://www.hipeople.io/contact,hiring_ai_ll144,B (referral),sent
+2026-12-11,Hireology,info@hireology.com,https://www.hireology.com/contact,hiring_ai_ll144,B (referral),sent
+2026-12-11,inploi,hello@inploi.com,https://www.inploi.com/contact,hiring_ai_ll144,B (referral),sent
+2026-12-11,Reejig,info@reejig.com,https://resources.reejig.com/article/contact,hiring_ai_ll144,B (referral),sent
+2026-12-11,RippleMatch,info@ripplematch.com,https://ripplematch.com/,hiring_ai_ll144,B (referral),sent
+2026-12-11,VONQ,hello@vonq.com,https://www.vonq.com/,hiring_ai_ll144,B (referral),sent
 ,Abra (company),hello@abra.com,https://www.abra.com/company/contact,level1_CA,D-CA,queued
-,Acuant,contact@gbg.com,https://www.gbg.com/en/contact/,level1_CA,D-CA,queued
+,Acuant,contact@gbg.com,https://www.gbg.com/en/contact/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,AdmitSee,info@admitsee.com,https://www.admitsee.com/contactus,level1_CA,D-CA,queued
 ,Alpha Motor Corporation,contact@alphamotorinc.com,https://www.alphamotorinc.com/,level1_CA,D-CA,queued
 ,"Amplitude, Inc.",sales@amplitude.com,https://amplitude.com/,level1_CA,D-CA,queued
 ,Audiomachine,info@audiomachine.com,https://audiomachine.com/contact/,level1_CA,D-CA,queued
-,BBAM,humanresources@bbam.com,https://www.bbam.com/contact/,level1_CA,D-CA,queued
-,Benchling,inquiries@benchling.com,https://www.benchling.com/contact-us,level1_CA,D-CA,queued
+2026-12-11,BBAM,humanresources@bbam.com,https://www.bbam.com/contact/,level1_CA,D-CA,sent
+2026-12-11,Benchling,inquiries@benchling.com,https://www.benchling.com/contact-us,level1_CA,D-CA,sent
 ,BetterHelp,contact@betterhelp.com,https://www.betterhelp.com/,level1_CA,D-CA,queued
 ,BioDuro,hello@bioduro.com,https://www.bioduro.com/,level1_CA,D-CA,queued
-,BlackLine Systems,sales@blackline.com,https://www.blackline.com/contact/,level1_CA,D-CA,queued
-,Blumhouse Games,hr@blumhouse.com,https://www.blumhouse.com/games,level1_CA,D-CA,queued
+,BlackLine Systems,sales@blackline.com,https://www.blackline.com/contact/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
+2026-12-11,Blumhouse Games,hr@blumhouse.com,https://www.blumhouse.com/games,level1_CA,D-CA,sent
 ,Bugcrowd,sales@bugcrowd.com,https://www.bugcrowd.com/about/contact/,level1_CA,D-CA,queued
 ,Capella Space,info@capellaspace.com,https://www.capellaspace.com/contact,level1_CA,D-CA,queued
 ,Cerebras Systems,info@cerebras.ai,https://www.cerebras.ai/,level1_CA,D-CA,queued
@@ -49,15 +49,15 @@ date,company,email,source,list,draft,status
 ,Dacast,sales@dacast.com,https://www.dacast.com/contact/,level1_CA,D-CA,queued
 ,DAG Ventures,info@dagventures.com,https://www.dagventures.com/contact,level1_CA,D-CA,queued
 ,Darktrace,sales@darktrace.com,https://www.darktrace.com/contact,level1_CA,D-CA,queued
-,DataStax,info@si.ibm.com,https://www.ibm.com/contact/global,level1_CA,D-CA,queued
+,DataStax,info@si.ibm.com,https://www.ibm.com/contact/global,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,De Passe Jones Entertainment,info@depassejones.com,https://www.depassejones.com/,level1_CA,D-CA,queued
 ,DNAnexus,marketing@dnanexus.com,https://www.dnanexus.com/contact-us,level1_CA,D-CA,queued
 ,Doximity,bd@doximity.com,https://www.doximity.com/about/contact,level1_CA,D-CA,queued
 ,Enfants Riches Déprimés,sales@enfantsrichesdeprimes.com,https://www.enfantsrichesdeprimes.com/contact,level1_CA,D-CA,queued
-,Enplug,sales@spectrio.com,https://www.spectrio.com/company/contact-us/,level1_CA,D-CA,queued
+,Enplug,sales@spectrio.com,https://www.spectrio.com/company/contact-us/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,Everpure,info@everpuredata.com,https://www.everpuredata.com/contact.html,level1_CA,D-CA,queued
-,Flexport,hello@flexport.com,https://www.flexport.com/company/contact/,level1_CA,D-CA,queued
-,Friend Finder Networks,hr@ffn.com,https://www.ffn.com/contact,level1_CA,D-CA,queued
+2026-12-11,Flexport,hello@flexport.com,https://www.flexport.com/company/contact/,level1_CA,D-CA,sent
+,Friend Finder Networks,hr@ffn.com,https://www.ffn.com/contact,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,GI Partners,info@gipartners.com,https://www.gipartners.com/,level1_CA,D-CA,queued
 ,Healthline,partnerships@healthline.com,https://www.healthline.com/about/about-us,level1_CA,D-CA,queued
 ,IdenTrust,sales@identrust.com,https://www.identrust.com/,level1_CA,D-CA,queued
@@ -72,21 +72,21 @@ date,company,email,source,list,draft,status
 ,Linden Lab,business@lindenlab.com,https://lindenlab.com/contact,level1_CA,D-CA,queued
 ,Liquid 2 Ventures,info@liquid2.vc,https://www.liquid2.vc/,level1_CA,D-CA,queued
 ,Litwin Books,inquiries@litwinbooks.com,https://litwinbooks.com/,level1_CA,D-CA,queued
-,Mercury Technologies,hello@mercury.com,https://mercury.com/about,level1_CA,D-CA,queued
+2026-12-11,Mercury Technologies,hello@mercury.com,https://mercury.com/about,level1_CA,D-CA,sent
 ,Mixbook,partners@mixbook.com,https://www.mixbook.com/contact,level1_CA,D-CA,queued
-,ModSquad,hi@modsquad.com,https://modsquad.com/contact/,level1_CA,D-CA,queued
+2026-12-11,ModSquad,hi@modsquad.com,https://modsquad.com/contact/,level1_CA,D-CA,sent
 ,MontaVista,sales@mvista.com,https://www.mvista.com/,level1_CA,D-CA,queued
 ,Motive (company),sales@gomotive.com,https://gomotive.com/,level1_CA,D-CA,queued
-,Nvidia,info@nvidia.com,https://www.nvidia.com/en-us/contact/,level1_CA,D-CA,queued
+,Nvidia,info@nvidia.com,https://www.nvidia.com/en-us/contact/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,"Okta, Inc.",info@okta.com,https://www.okta.com/,level1_CA,D-CA,queued
-,Padlet,hello@padlet.com,https://padlet.com/contact-us,level1_CA,D-CA,queued
+2026-12-11,Padlet,hello@padlet.com,https://padlet.com/contact-us,level1_CA,D-CA,sent
 ,Paradigm (venture capital firm),info@paradigm.xyz,https://www.paradigm.xyz/contact,level1_CA,D-CA,queued
-,Parkwood Entertainment,info@beyonce.com,https://beyonce.com/,level1_CA,D-CA,queued
+,Parkwood Entertainment,info@beyonce.com,https://beyonce.com/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,Penske Media Corporation,info@pmc.com,https://www.pmc.com/contact,level1_CA,D-CA,queued
-,Portfolium,info@instructure.com,https://www.instructure.com,level1_CA,D-CA,queued
+,Portfolium,info@instructure.com,https://www.instructure.com,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,Quid Inc.,info@quid.com,https://www.quid.com/contact-us,level1_CA,D-CA,queued
 ,RenderX,partners@renderx.com,https://www.renderx.com/company/contact,level1_CA,D-CA,queued
-,Samsara (company),partners@samsara.com,https://www.samsara.com/company/contact,level1_CA,D-CA,queued
+,Samsara (company),partners@samsara.com,https://www.samsara.com/company/contact,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,Shift Technologies (online marketplace),partnerships@shift.com,https://shift.com/contact/,level1_CA,D-CA,queued
 ,Soothe,marketing@soothe.com,https://www.soothe.com/contact-us/,level1_CA,D-CA,queued
 ,Stamen Design,info@stamen.com,https://stamen.com/contact/,level1_CA,D-CA,queued
@@ -96,7 +96,7 @@ date,company,email,source,list,draft,status
 ,Sycamore Studios,info@sycamorestudios.com,https://sycamorestudios.com/,level1_CA,D-CA,queued
 ,Team San Jose,sales@sanjose.org,https://www.sanjose.org/contact,level1_CA,D-CA,queued
 ,The Iliad Bookshop,info@iliadbooks.com,https://iliadbooks.com/,level1_CA,D-CA,queued
-,Thinkwell Group,contactus@taittowers.com,https://www.taittowers.com/,level1_CA,D-CA,queued
+,Thinkwell Group,contactus@taittowers.com,https://www.taittowers.com/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,Trilogy Media,info@trilogymedia.com,https://www.trilogymedia.com/,level1_CA,D-CA,queued
 ,Two Lines Press,info@twolinespress.com,https://www.twolinespress.com/about,level1_CA,D-CA,queued
 ,Unnamed Press,info@unnamedpress.com,https://www.unnamedpress.com/,level1_CA,D-CA,queued
@@ -105,7 +105,7 @@ date,company,email,source,list,draft,status
 ,VRSpy,contact@vrspy.com,https://www.vrspy.com/,level1_CA,D-CA,queued
 ,Waze,bizdev@waze.com,https://www.waze.com/contact,level1_CA,D-CA,queued
 ,X1 Discovery,info@x1.com,https://www.x1.com/,level1_CA,D-CA,queued
-,Xactly Corporation,hr@xactlycorp.com,https://www.xactlycorp.com/company/contact-us,level1_CA,D-CA,queued
+2026-12-11,Xactly Corporation,hr@xactlycorp.com,https://www.xactlycorp.com/company/contact-us,level1_CA,D-CA,sent
 ,XBIZ,info@xbiz.com,https://www.xbiz.com/contact,level1_CA,D-CA,queued
 ,Xendo,contact@xendo.co,https://xendo.co/,level1_CA,D-CA,queued
 ,Xumo,sales@xumo.com,https://www.xumo.com/,level1_CA,D-CA,queued
@@ -115,18 +115,18 @@ date,company,email,source,list,draft,status
 ,Zimperium,sales@zimperium.com,https://zimperium.com/,level1_CA,D-CA,queued
 ,Brewers Association,info@brewersassociation.org,https://www.brewersassociation.org/,level1_CO,D-CO,queued
 ,CoreSite,sales@coresite.com,https://www.coresite.com/contact-us,level1_CO,D-CO,queued
-,MYR Group Inc.,info@myrgroup.com,https://myrgroup.com/contact/,level1_CO,D-CO,queued
+2026-12-11,MYR Group Inc.,info@myrgroup.com,https://myrgroup.com/contact/,level1_CO,D-CO,sent
 ,Ping Identity,sales@pingidentity.com,https://www.pingidentity.com/en.html,level1_CO,D-CO,queued
 ,PteroDynamics,info@pterodynamics.com,https://pterodynamics.com/,level1_CO,D-CO,queued
 ,SparkFun Electronics,sales@sparkfun.com,https://www.sparkfun.com/volume-sales,level1_CO,D-CO,queued
-,Adeptia,info@adeptia.com,https://www.adeptia.com/about/contact-us,level1_IL,D-IL,queued
+2026-12-11,Adeptia,info@adeptia.com,https://www.adeptia.com/about/contact-us,level1_IL,D-IL,sent
 ,BDT & MSD Partners,contact@bdtmsd.com,https://bdtmsd.com/,level1_IL,D-IL,queued
 ,Clark Brands,sales@clarkbrands.com,https://www.clarkbrands.com/contact-us/,level1_IL,D-IL,queued
 ,"Daily Herald (Arlington Heights, Illinois)",sales@dailyherald.com,https://www.dailyherald.com/contact-account-rep/,level1_IL,D-IL,queued
 ,Doumak,sales@doumak.com,https://www.doumak.com/,level1_IL,D-IL,queued
-,Envestnet,hr@envestnet.com,https://www.envestnet.com/contact-sales,level1_IL,D-IL,queued
+2026-12-11,Envestnet,hr@envestnet.com,https://www.envestnet.com/contact-sales,level1_IL,D-IL,sent
 ,Guidehouse,inquiries@guidehouse.com,https://guidehouse.com/,level1_IL,D-IL,queued
-,Insureon,info@insureon.com,https://www.insureon.com/contact-us,level1_IL,D-IL,queued
+2026-12-11,Insureon,info@insureon.com,https://www.insureon.com/contact-us,level1_IL,D-IL,sent
 ,Jadu (company),info@jadu.net,https://www.jadu.net/contact,level1_IL,D-IL,queued
 ,Jump Trading,info@jumptrading.com,https://www.jumptrading.com/,level1_IL,D-IL,queued
 ,Kinzie Hotel,info@kinziehotel.com,https://www.kinziehotel.com/,level1_IL,D-IL,queued
