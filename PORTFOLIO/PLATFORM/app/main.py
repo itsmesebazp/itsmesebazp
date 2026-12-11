@@ -1485,6 +1485,16 @@ def owner_orders(request: Request):
 templates.env.globals.update(checkout_on=checkout_on, waitlist_on=waitlist_on, tutor_on=tutor.enabled)
 
 
+@app.api_route("/owner/emails", methods=["GET", "POST"])
+def owner_emails(request: Request, key: str = Form("")):
+    """Plain-text log of the last 50 email attempts (sent / logged / failed, with the error)."""
+    need_owner(request, key)
+    rows = db().execute("SELECT at, to_email, kind, status, provider, error FROM outbox ORDER BY id DESC LIMIT 50")
+    lines = [f"{r['at']}  {r['status']:<7} {r['provider'] or '':<8} {r['kind']:<12} {r['to_email']}"
+             + (f"\n    error: {r['error']}" if r["error"] else "") for r in rows]
+    return Response("\n".join(lines) or "No emails yet.", media_type="text/plain")
+
+
 @app.get("/owner/waitlist.csv")
 def owner_waitlist_csv(request: Request):
     need_owner(request)

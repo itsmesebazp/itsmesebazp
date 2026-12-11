@@ -60,5 +60,18 @@ class SMTPTests(unittest.TestCase):
         self.assertEqual(row, ("sent", "smtp"))
 
 
+class OwnerEmailLog(unittest.TestCase):
+    def test_owner_only(self):
+        os.environ.setdefault("DB_PATH", __import__("tempfile").mktemp(suffix=".db"))
+        os.environ["OWNER_KEY"] = os.environ.get("OWNER_KEY") or "test-owner-key"
+        from fastapi.testclient import TestClient
+        from app import main
+        c = TestClient(main.app)
+        self.assertEqual(c.get("/owner/emails").status_code, 403)
+        r = c.post("/owner/emails", data={"key": os.environ["OWNER_KEY"]})
+        self.assertEqual(r.status_code, 200)
+        self.assertIn("text/plain", r.headers["content-type"])
+
+
 if __name__ == "__main__":
     unittest.main()
