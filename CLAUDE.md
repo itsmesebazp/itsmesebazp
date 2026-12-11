@@ -90,6 +90,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-11 · Owner agreed to Claude's quick-decision picks: **D2** single seat **$595**; **D8** manual contacts for 2 weeks, then 1 month of Apollo Basic (monthly); **D9** **NYC yes** as fourth Level 1 market; **D10** old `PLATFORM/site` pages **dropped** (build.py + its test removed); **D13** coatings course **paused** (status coming-soon). Owner activates Stripe; asked Claude to make sure email forwarding works.
 - 2026-12-11 · **Email forwarding VERIFIED**: separate test emails from an outside address to training@, hello@, privacy@, websites@ and admin@ all arrived in equalityconsultation@gmail.com (not spam). Gmail "Send mail as" (replying *from* training@) not yet tested: owner sets it up per `DOMAIN_AND_EMAIL_SETUP.md`.
+- 2026-12-11 · Owner gave a **Cloudflare API token** (secure form; saved on env `itsmesebazp`; zone DNS edit + read, Email Routing read). Owner approved DNS fixes: **SPF now includes Google** (`include:_spf.google.com`) and **DMARC added** (`p=none`, reports to admin@). MX + DKIM were already set; Email Routing on. `learn.` record: only after the owner approves the deploy. Main-site records untouched.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
