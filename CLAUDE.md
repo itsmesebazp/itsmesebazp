@@ -84,6 +84,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-11 · Owner: PECB meeting **did not happen; reschedule**, citing the owner's military deployment; owner free any time Dec 14, 15, 18, 19. Sent to Albert. AMPP declined US partners (Dec 7, recorded); coatings go/pause = D13.
 
+- 2026-12-11 · Owner: **domain already owned** (equalityconsultation.com) and **Stripe account is up**. Set up a personal cloud environment `itsmesebazp` (limited network) so the Stripe key is not on Default. The key saved there is **live-mode** (checked read-only: $0 balance, no products); **no Stripe writes until a test-mode key replaces it** (owner swaps it in the environment's network secrets). Owner asked for: HRCI pre-approval needs, DPCert needs, step-by-step domain email forwarding to Gmail, options for quick decisions D2/D8/D9/D10/D13, and a view on the PECB agreement (not yet received; comes after the meeting).
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|
