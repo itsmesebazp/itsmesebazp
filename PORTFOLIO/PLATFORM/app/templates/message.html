@@ -1,0 +1,13 @@
+{% extends (layout or "site_base.html") %}
+{% from "_macros.html" import icon with context %}
+{% block title %}{{ heading }}{% endblock %}
+{% block main %}
+<div class="center-page"><div class="center-card">
+  <div class="badge{% if tone == 'bad' %} bad{% endif %}">{{ icon(badge or 'info') }}</div>
+  {% if eyebrow %}<div class="eyebrow">{{ eyebrow }}</div>{% endif %}
+  <h1 style="font-size:clamp(26px,3.4vw,36px)">{{ heading }}</h1>
+  <p class="muted" style="font-size:16px">{{ body }}</p>
+  {% if extra %}<div style="width:100%;text-align:left">{{ extra|safe }}</div>{% endif %}
+  {% if cta_href %}<div class="cluster" style="justify-content:center"><a class="btn" href="{{ cta_href }}">{{ cta_label }}</a>{% if alt_href %}<a class="btn secondary" href="{{ alt_href }}">{{ alt_label }}</a>{% endif %}</div>{% endif %}
+</div></div>
+{% endblock %}

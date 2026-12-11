@@ -1,0 +1,14 @@
+- 2026-12-06 · retrieval · **rejected** · search-k-3: k=3. broke questions that passed before: aig-15.
+- 2026-12-06 · retrieval · **rejected** · search-k-4: k=4. broke questions that passed before: aig-15.
+- 2026-12-06 · retrieval · **rejected** · search-k-6: k=6. train score 0.8108 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-k-8: k=8. train score 0.7708 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-title_weight-2: title_weight=2. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-title_weight-3: title_weight=3. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-expand-fines: query_expand={"fines": "penalties penalty enforcement"}. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-expand-banned: query_expand={"banned": "prohibited"}. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-expand-chatbot: query_expand={"chatbot": "interact transparency notice"}. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-expand-supplier: query_expand={"supplier": "vendor"}. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-expand-vendor: query_expand={"vendor": "supplier"}. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-expand-records: query_expand={"records": "evidence"}. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-expand-resume: query_expand={"resume": "cv candidate personal data"}. train score 0.8308 not above 0.8308.
+- 2026-12-06 · retrieval · **rejected** · search-expand-unfairly: query_expand={"unfairly": "bias discrimination adverse impact"}. train score 0.8308 not above 0.8308.
