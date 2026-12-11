@@ -1,4 +1,4 @@
-# What needs you (as of 2026-12-06)
+# What needs you (as of 2026-12-11)
 
 Everything Claude could do without you is done. This is the full list of what's left, in the order that unblocks the most. Details live in `CHECKLIST.md`.
 
@@ -20,7 +20,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D13 | **Coatings course (business 02)** after AMPP declined US partners (Dec 7) | Keep it as an independent course with our own Certificate of Completion (learners self-report hours as PDH), or pause it | `02_…/04_AUTHORIZATION_AND_ACCREDITATION.md` §1, §5 |
 
 ## 2. Things only you can do (in this order)
-1. **PECB call: missed on Dec 8; reschedule** (reply drafted in Gmail with Dec 15/16/17 options; send it). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
+1. **PECB call: reschedule sent Dec 11**; join when Albert picks a time (Dec 14, 15, 18 or 19). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
 2. **15-minute USPTO search** (`TRADEMARK_CHECK.md` §3), then settle D1 and D4.
 3. **Accountant call** (`company/ACCOUNTANT_QUESTIONS.md`), then **form the LLC + get an EIN + open a bank account** (`LLC_FORMATION_GUIDE.md`; operating agreement draft in `company/`).
 4. **Domain, mailbox, postal address** (`DOMAIN_AND_EMAIL_SETUP.md`). Then tell Claude the addresses: Claude fills the sales sheet, legal pages and drafts.
@@ -34,7 +34,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 ## 3. Waiting on others (Claude watches Gmail)
 | Who | Status | Claude's next check |
 |---|---|---|
-| PECB (Albert) | **Dec 8 call missed**: Albert was on Zoom at 1:08 PM ET and emailed; his invite never reached the inbox. Apology + new times (Dec 15/16/17, 11:30–2:00 ET) **drafted in Gmail, not sent** | You: approve or edit the draft and send; PECB closes Dec 25 – Jan 10 |
+| PECB (Albert) | Dec 8 call did not happen. **Reschedule sent Dec 11** (you're free Dec 14, 15, 18, 19) | Waiting on Albert's pick + Zoom link; PECB closes Dec 25 – Jan 10 |
 | AMPP | **Declined Dec 7**: not taking new US partners or licensees. Our coatings course stays independent (own Certificate of Completion) | Decide whether business 02 still goes ahead as an independent course (D13) |
 | BICSI | Replied Dec 4 (no fee schedule); on hold until business 01 sells | When courses are chosen |
 | IAPP | AIGP voucher/integration questions sent Dec 6 (you approved) | When they reply |

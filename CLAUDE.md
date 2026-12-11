@@ -82,6 +82,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 
 - 2026-12-06 · Owner: **"do everything that's recommended, don't ask"**: paid tutor rounds approved (about USD 1.50–3 per round). Blocked: a Claude API key can't be saved through the secure form (Anthropic hosts excluded); the owner must add `ANTHROPIC_API_KEY` as an environment variable in the cloud environment settings (readable by every session and command in that environment), then start a new session and run `python3 tools/tutor_harness.py loop --rounds 3 --spend`. Gmail checked (no new replies). AMPP and PECB scheduled checks updated (no duplicate AMPP follow-up; PECB call confirmed Tue Dec 8, 1:00 PM ET). Illinois threshold still UNVERIFIED (ilga.gov unreachable).
 
+- 2026-12-11 · Owner: PECB meeting **did not happen; reschedule**, citing the owner's military deployment; owner free any time Dec 14, 15, 18, 19. Sent to Albert. AMPP declined US partners (Dec 7, recorded); coatings go/pause = D13.
+
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
 |---|---|---|
