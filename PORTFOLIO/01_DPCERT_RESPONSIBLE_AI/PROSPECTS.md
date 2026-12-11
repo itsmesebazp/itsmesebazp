@@ -61,6 +61,8 @@ Weights are the documented assumptions in `lead_scoring.py` (recalibrate after r
 
 **Still to do per account before sending:** log in the CRM sheet; for "find by hand", open the site and note the contact URL; Seismic re-checked 2026-12-04 (moved to enterprise/later).
 
+**Sent 2026-12-11 (owner approved):** Coveo and Seeq by email (Draft A2). Bandwidth, Eleos, Greenhouse, Harver, Gem: web-form text handed to the owner. Follow-up once on Dec 18 if no reply.
+
 ## 3. Email drafts (not sent; owner approves each one)
 
 ### House voice (owner, 2026-12-06)
