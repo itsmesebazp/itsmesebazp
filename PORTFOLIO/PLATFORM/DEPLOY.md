@@ -49,7 +49,7 @@ What this repo must keep stable for the main site's `tools/sync.py` (renaming an
 - `PLATFORM/programs.json` and each `course/program.json` keys: `slug`, `title`, `summary` (shown **word for word**), `audience`, `frameworks`, `modules[].title`, `checkout` (`seat_price_usd`, `min_seats`, `tiers`, `max_online_seats`), `access_period`, `pass_mark`; plus the number of files in `site/worksheets`.
 - No "certified", "accredited" or "certification" about our courses in any of those fields.
 
-`PLATFORM/site/build.py` (the old marketing pages) stays only as a local preview. Whether those pages get another address or are dropped: **owner to decide**.
+The old static marketing pages (`PLATFORM/site/`) were **dropped** (owner, 2026-12-11): course pages live on the main site and in the app on `learn.`.
 
 ## 4. Email (owner, after the domain)
 - **Receiving:** Cloudflare → Email → Email Routing → `hello@` forwards to Gmail.
@@ -79,7 +79,7 @@ Needs an Anthropic API key (usage is billed per question; about 30 questions per
 ## Adding a program
 1. In the program's business folder create `course/program.json` (copy the AI governance one), `site/lessons/m01.html…`, `data/question_bank.json`, and optionally `course/landing.html` and `site/worksheets/`.
 2. Add `{"content": "../<folder>"}` to `PLATFORM/programs.json`.
-3. Run `python3 -m unittest discover -s tests` and `python3 site/build.py` from `PLATFORM`. Push: Railway and Pages both redeploy.
+3. Run `python3 -m unittest discover -s tests` from `PLATFORM`. Push: Railway redeploys.
 
 ## Smoke test after deploy
 1. `/healthz` returns `{"ok": true, "programs": [...]}`.

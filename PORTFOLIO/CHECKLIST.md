@@ -9,7 +9,7 @@
 1. PECB call **Tue Dec 8, 1:00 PM ET, Zoom (confirmed)**. Accept the Zoom invite when it arrives. Notes and questions: `01_…/PECB_CALL_NOTES.md`. Paste your notes to Claude afterwards.
 2. 15-minute USPTO search for **"Equality Consultation"** and **"Running AI Governance"** (`TRADEMARK_CHECK.md` §3).
 3. Send the **ANAB quote request** (Gmail draft) through ANAB's inquiry form, or call Caitlin O'Connell, 202-384-0184.
-4. Decide the **individual price** (site shows $695).
+4. ~~Decide the individual price~~ **Done 2026-12-11: $595.**
 5. Accountant call → form the LLC → EIN → bank account.
 6. Domain, mailbox, postal address. These unblock outreach (D5), DPCert and the site launch.
 
@@ -73,7 +73,7 @@
 | ◐ | PECB call **Tue Dec 8, 1:00 PM ET (confirmed)**; Reseller Agreement comes after the call. Questions include K12: PECB Foundation exam with AI Literacy for Teams | Owner |
 | ☐ | Decide: trainer from PECB's network or certify our own; consider the 42001 Lead Implementer yourself | Owner |
 | ☐ | Decide on DPCert (unaccredited, USD 1,000/yr; thank-you draft in Gmail) | Owner |
-| ☐ | **Individual price** ($695 on the site: keep, change or drop) | Owner |
+| ☑ | Individual price: **$595** (2026-12-11) | Owner |
 | ☐ | **Demand check / first sale:** 11 accounts scored, drafts ready (`01_…/PROSPECTS.md`). Blocked on postal address and own-domain mailbox; owner approves each batch | Both |
 | ◐ | Pitch deck: sample built at owner request (HR tech, 11 slides). Prospect-specific versions after a positive reply | AI |
 | ◐ | **Continuing-education credit** researched (`01_…/reports/CE_CREDIT_OPTIONS.md`): IAPP + ISACA self-report free now (certificate must show hours); HRCI $525 after the LLC; SHRM $500 once the company is 1 year old. Certificate hours line, FAQ, sales-sheet line and ISACA email Draft C **done 2026-12-06** (owner go). Owner: decide on HRCI and SHRM later | Both |
@@ -91,7 +91,7 @@
 | ☐ | Item | Who |
 |---|---|---|
 | ☑ | AMPP reply: **declined 2026-12-07** (no new US partners/licensees) | Recorded (A20) |
-| ☐ | Does the coatings course still go ahead as an independent course (no AMPP link)? | Owner (D13) |
+| ☑ | Coatings course **paused** 2026-12-11 (status coming-soon; re-ask AMPP in 12 months) | Owner (D13) |
 | ☐ | Demand check: waitlist built and off (`WAITLIST_ON=1`) | Both |
 | ☐ | Expert review before scaling (waived for pilot) | Owner decides |
 

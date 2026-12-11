@@ -6,18 +6,18 @@ Everything Claude could do without you is done. This is the full list of what's 
 | # | Decision | Options / Claude's suggestion | Where it's explained |
 |---|---|---|---|
 | D1 | **Course name: DONE 2026-12-04, "Running AI Governance"** (USPTO check still to do). "AI Governance Practitioner" is used by at least 5 others, one with a pending trademark | Rename before launch. Candidates: *AI Governance in Practice*, *Running AI Governance*, *AI Governance Operations*, *Applied AI Governance* | `TRADEMARK_CHECK.md` §5 |
-| D2 | **Single-seat price** (site shows $695 for one person) | Keep $695, match the team list ($495), or don't sell single seats yet (team minimum is 5) | `01_…/reports/AI governance training seat pricing.md` |
+| D2 | **Single-seat price: DONE 2026-12-11, $595** (course page updated) | — | `01_…/reports/AI governance training seat pricing.md` |
 | D3 | **DPCert thank-you email**: draft is in Gmail (not sent) | Send it, edit it, or delete it | Gmail drafts |
 | D4 | **Brand name** (2026-12-04: owner chose Equality Consultation as the family name for all courses; USPTO check still needed) "Equality Consultation" may read as DEI consulting | Keep it as the company name and sell under the course name, or choose a new brand before buying the domain | `TRADEMARK_CHECK.md` §2 |
 | D5 | **Outreach**: approve the first batch (Greenhouse, Harver, Gem, then Coveo, Bandwidth, Seeq, Eleos) | Possible only once the mailbox and postal address exist | `01_…/PROSPECTS.md` |
 | D6 | **AI tutor on or off.** Built and tested; answers only from the course, labelled official / course / recommendation / interpretation | Leave off for the pilot (no API cost), or add an Anthropic API key and turn it on | `PLATFORM/DEPLOY.md` §8 |
 | D7 | **Continuing-education credit** (researched 2026-12-06; **(a) approved and done 2026-12-06**: hours on the certificate, FAQ, sales sheet, Draft C). IAPP and ISACA holders can self-report our course for free; ISACA needs the hours printed on the certificate | (a) OK to print "about 8 hours" on the certificate and add the self-report wording to the site? (b) Pursue HRCI ($525/yr) after the LLC, and SHRM ($500/2 yr) once the company is 1 year old? | `01_…/reports/CE_CREDIT_OPTIONS.md` |
-| D8 | **Contact-data tool** for named contacts on the 2,468 leads (`01_…/data/leads/`) | Buy one (Apollo, ZoomInfo or similar; paid) or use company contact pages only | `01_…/data/leads/README.md` |
-| D9 | **New York City** as a fourth Level 1 market | Yes (strong: law in force since 2023, public audit pages) or no | `01_…/PROSPECTS.md` §3 |
-| D10 | **Old platform marketing pages** (`PLATFORM/site`) | Drop them (Claude's suggestion; the main site replaces them) or give them another address | `PLATFORM/DEPLOY.md` §3 |
+| D8 | **Contact data: DONE 2026-12-11**: manual for 2 weeks, then 1 month of Apollo Basic (monthly; owner buys) | — | `01_…/data/leads/README.md` |
+| D9 | **New York City: DONE 2026-12-11, yes** (fourth Level 1 market) | — | `01_…/PROSPECTS.md` §3 |
+| D10 | **Old platform marketing pages: DONE 2026-12-11, dropped** | — | `PLATFORM/DEPLOY.md` §3 |
 | D11 | **Level 1 on the main site:** set its status in `Website/tools/site.config.json` (otherwise it shows "Coming soon") | Set to Pilot or leave | main-site project |
 | D12 | **Expert review** before ANAB: the biggest accreditation gap is subject-matter-expert sign-off of the courses | Who and when (paid or not) | `01_…/ANAB_READINESS_PACK.md` §2 |
-| D13 | **Coatings course (business 02)** after AMPP declined US partners (Dec 7) | Keep it as an independent course with our own Certificate of Completion (learners self-report hours as PDH), or pause it | `02_…/04_AUTHORIZATION_AND_ACCREDITATION.md` §1, §5 |
+| D13 | **Coatings course (business 02): DONE 2026-12-11, paused** (status "Coming soon", no checkout; course kept intact) | — | `02_…/04_AUTHORIZATION_AND_ACCREDITATION.md` §1, §5 |
 
 ## 2. Things only you can do (in this order)
 0. **Stripe activation** (account exists, payments off): paste the answers in `PLATFORM/STRIPE_ACTIVATION.md`. **Email forwarding** for training@ etc. (`DOMAIN_AND_EMAIL_SETUP.md`, Cloudflare Email Routing).

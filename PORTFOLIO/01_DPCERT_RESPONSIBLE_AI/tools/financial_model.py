@@ -22,7 +22,7 @@ MONTHS = 24
 
 # ---------------------------------------------------------------- prices (ASSUMPTIONS)
 PRICE = {
-    "p1_practitioner": 695.0,   # individual list price, Running AI Governance
+    "p1_practitioner": 595.0,   # individual list price, Running AI Governance
     "p1_corp_seat": 465.0,      # blended corporate seat: owner-confirmed tiers 495 (5-9) / 445 (10-24) / 395 (25-49), 2026-12-04; mix ASSUMED
     "p2_literacy_seat": 36.0,   # per seat per year, min 50 seats
     "p3_aigp_prep": 349.0,      # independent AIGP readiness (exam fee NOT included; IAPP charges 649/799 [S30])

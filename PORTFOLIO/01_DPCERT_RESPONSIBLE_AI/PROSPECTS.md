@@ -96,7 +96,7 @@ Not for you? Reply "no thanks" and I won't write again.
 | **California** | Regulations in force since 1 Oct 2025: automated-decision systems are covered by FEHA; 4-year record keeping (S69) | "Already in force": records and fair-outcome checks | Owner focus |
 | **Illinois** | Human Rights Act amendment in force since 1 Jan 2026: no AI with discriminatory effect, no ZIP-code proxies, notice duty (S68). Notice rules only **proposed** (May 2026) | "In force this year": notice and fair outcomes | Owner focus |
 | **Colorado** | Automated-decision law applies from 1 Jan 2027; enforcement currently stayed by a court (S71, X.AI v. Weiser). AG-only enforcement | "Get ready before 2027": notice, explanation, human review. Never say "required now" | Owner focus |
-| **New York City** | Local Law 144 in force since July 2023: bias audit, published results, 10 business days' notice | Teams already living with the law; employers' audit summaries are public, which makes prospects easy to find | **Candidate (owner to confirm)** |
+| **New York City** | Local Law 144 in force since July 2023: bias audit, published results, 10 business days' notice | Teams already living with the law; employers' audit summaries are public, which makes prospects easy to find | **Yes: fourth Level 1 market (owner, 2026-12-11)** |
 | Everywhere else (US) | Federal anti-discrimination law applies to AI tools in every state (Title VII, ADA, ADEA) | Fair hiring; no state hook | Later |
 
 Level 2 (Running AI Governance) is **not** state-based: its buyers are companies with ISO/IEC 42001 certificates or EU exposure, anywhere in the US (Drafts A2, C).

@@ -23,7 +23,7 @@ This repository is the owner's portfolio of online certification and training bu
 | # | Business | Folder | Status |
 |---|---|---|---|
 | 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Level 2 Running AI Governance built (8 modules, 252 items). Level 1 AI Literacy for Teams built (`level1/`, 4 modules, 64 items, $129; Pilot). Partner talks: PECB (accredited) and DPCert (unaccredited) |
-| 02 | AMPP Corrosion & Coatings (merged #14) | `PORTFOLIO/02_AMPP_CORROSION` | Course built (8 modules, 160 items = 20/module, Pilot). AMPP declined US partners (2026-12-07); independent course only, go/pause to confirm |
+| 02 | AMPP Corrosion & Coatings (merged #14) | `PORTFOLIO/02_AMPP_CORROSION` | Course built (8 modules, 160 items). AMPP declined US partners (2026-12-07). **Paused 2026-12-11** (status coming-soon, no checkout) |
 | 03 | BICSI ICT Infrastructure | `PORTFOLIO/03_BICSI_ICT` | Research done; GO via BICSI CEC Provider Program. **No courses chosen yet** |
 | 04+ | ASTM, AEE, NEHA, … (handoff §3 numbering, 26 total) | — | Not started |
 
@@ -87,6 +87,8 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 - 2026-12-11 · Owner: **domain already owned** (equalityconsultation.com) and **Stripe account is up**. Set up a personal cloud environment `itsmesebazp` (limited network) so the Stripe key is not on Default. The key saved there is **live-mode** (checked read-only: $0 balance, no products); **no Stripe writes until a test-mode key replaces it** (owner swaps it in the environment's network secrets). Owner asked for: HRCI pre-approval needs, DPCert needs, step-by-step domain email forwarding to Gmail, options for quick decisions D2/D8/D9/D10/D13, and a view on the PECB agreement (not yet received; comes after the meeting).
 
 - 2026-12-11 · Owner: **use the live Stripe key, no test mode** ("go with perfection"). Read-only check: account not yet activated (`details_submitted: false`; charges and payouts off); no webhook; tax pending. The platform prices each order inline, so no Stripe products are needed. Activation answers written in `PLATFORM/STRIPE_ACTIVATION.md` (owner submits; LLC recommended first). `learn.` has no DNS record yet (platform not deployed; main domain resolves on Cloudflare). First real order = owner buys 1 Level 1 seat and refunds it.
+
+- 2026-12-11 · Owner agreed to Claude's quick-decision picks: **D2** single seat **$595**; **D8** manual contacts for 2 weeks, then 1 month of Apollo Basic (monthly); **D9** **NYC yes** as fourth Level 1 market; **D10** old `PLATFORM/site` pages **dropped** (build.py + its test removed); **D13** coatings course **paused** (status coming-soon). Owner activates Stripe; asked Claude to make sure email forwarding works.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
