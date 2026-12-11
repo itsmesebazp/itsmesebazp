@@ -53,6 +53,7 @@ The old static marketing pages (`PLATFORM/site/`) were **dropped** (owner, 2026-
 
 ## 4. Email (owner, after the domain)
 - **Receiving:** Cloudflare → Email → Email Routing → `hello@` forwards to Gmail.
+- **Sending (simplest): Gmail.** Railway variables `EMAIL_PROVIDER=smtp`, `SMTP_USER=equalityconsultation@gmail.com`, `SMTP_PASSWORD=<Google app password>` (owner pastes it in Railway), `EMAIL_FROM`, `EMAIL_REPLY_TO`. About 500 emails/day. If Railway's plan blocks outgoing SMTP, the outbox shows `failed` and we switch to Resend below.
 - **Sending:** create a Resend (or Postmark) account, add the domain, copy the DNS records it gives into Cloudflare, then set the `EMAIL_*` variables on Railway. The API key goes in Railway's variables, never in the repo or chat.
 
 ## 5. Online checkout with Stripe (owner, optional; off by default)
