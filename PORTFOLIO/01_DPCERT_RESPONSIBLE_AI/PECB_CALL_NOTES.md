@@ -1,7 +1,8 @@
 # PECB call: notes and agenda
 
 **With:** Albert Prelvukaj, Team Leader North America, PECB (noram@pecb.com)
-**When:** Zoom, **Tuesday Dec 8, 2026, 13:00 ET** (Albert confirmed 2026-12-04; Zoom invite by separate email; Reseller Agreement shared after this meeting)
+**When:** Zoom, **Saturday Dec 19, 2026, 9:00 AM ET** (rescheduled; Albert set it 2026-12-14; Zoom link in his email and the calendar hold; Reseller Agreement shared after this meeting). The Dec 8 call did not happen.
+**Pre-call email (2026-12-14, owner asked):** confirmed the time and listed four topics: own material + PECB exam, how learners reach the exam, trainer need for self-paced, partner pricing for Lead Implementer and Foundation; asked for the Reseller Agreement.
 **Our goal:** confirm that we can run **our own self-paced course on our own platform** with the **PECB ISO/IEC 42001 exam as the built-in final step**, and get the numbers we need to price it.
 **Prepared:** 2026-12-03. Background is in `04_AUTHORIZATION_AND_ACCREDITATION.md` (UPDATE sections) and `21_SOURCE_REGISTER.md` (S33, S33a, S33b).
 
