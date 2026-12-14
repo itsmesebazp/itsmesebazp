@@ -82,7 +82,7 @@ date,company,email,source,list,draft,status
 2026-12-11,Padlet,hello@padlet.com,https://padlet.com/contact-us,level1_CA,D-CA,sent
 ,Paradigm (venture capital firm),info@paradigm.xyz,https://www.paradigm.xyz/contact,level1_CA,D-CA,skip (poor fit)
 ,Parkwood Entertainment,info@beyonce.com,https://beyonce.com/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
-2026-12-12,Penske Media Corporation,info@pmc.com,https://www.pmc.com/contact,level1_CA,S2-CA,sent
+2026-12-12,Penske Media Corporation,info@pmc.com,https://www.pmc.com/contact,level1_CA,S2-CA,blocked by recipient server 2026-12-12
 ,Portfolium,info@instructure.com,https://www.instructure.com,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 2026-12-12,Quid Inc.,info@quid.com,https://www.quid.com/contact-us,level1_CA,S2-CA,sent
 ,RenderX,partners@renderx.com,https://www.renderx.com/company/contact,level1_CA,S2-CA,skip (poor fit or defunct)
@@ -92,7 +92,7 @@ date,company,email,source,list,draft,status
 ,Stamen Design,info@stamen.com,https://stamen.com/contact/,level1_CA,S2-CA,queued
 ,Stitch Fix,hello@stitchfix.com,https://support.stitchfix.com/support/home,level1_CA,S2-CA,skip (poor fit or defunct)
 ,Studio Ramsay Global,info@studioramsay.com,https://www.studioramsay.com/,level1_CA,S2-CA,skip (poor fit or defunct)
-2026-12-12,Surge AI,team@surgehq.ai,https://surgehq.ai/contact,level1_CA,S2-CA,sent
+2026-12-12,Surge AI,team@surgehq.ai,https://surgehq.ai/contact,level1_CA,S2-CA,blocked by recipient server 2026-12-12
 ,Sycamore Studios,info@sycamorestudios.com,https://sycamorestudios.com/,level1_CA,D-CA,skip (poor fit)
 ,Team San Jose,sales@sanjose.org,https://www.sanjose.org/contact,level1_CA,S2-CA,queued
 ,The Iliad Bookshop,info@iliadbooks.com,https://iliadbooks.com/,level1_CA,D-CA,skip (poor fit)
