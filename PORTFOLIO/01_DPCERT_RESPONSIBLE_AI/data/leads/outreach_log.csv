@@ -75,7 +75,7 @@ date,company,email,source,list,draft,status
 2026-12-11,Mercury Technologies,hello@mercury.com,https://mercury.com/about,level1_CA,D-CA,sent; support bot auto-reply
 2026-12-12,Mixbook,partners@mixbook.com,https://www.mixbook.com/contact,level1_CA,S2-CA,sent
 2026-12-11,ModSquad,hi@modsquad.com,https://modsquad.com/contact/,level1_CA,D-CA,sent
-,MontaVista,sales@mvista.com,https://www.mvista.com/,level1_CA,S2-CA,queued
+2026-12-16,MontaVista,sales@mvista.com,https://www.mvista.com/,level1_CA,S2-CA,sent
 2026-12-12,Motive (company),sales@gomotive.com,https://gomotive.com/,level1_CA,S2-CA,sent
 ,Nvidia,info@nvidia.com,https://www.nvidia.com/en-us/contact/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 2026-12-12,"Okta, Inc.",info@okta.com,https://www.okta.com/,level1_CA,S2-CA,sent
@@ -89,12 +89,12 @@ date,company,email,source,list,draft,status
 ,Samsara (company),partners@samsara.com,https://www.samsara.com/company/contact,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 2026-12-12,Shift Technologies (online marketplace),partnerships@shift.com,https://shift.com/contact/,level1_CA,S2-CA,sent
 2026-12-12,Soothe,marketing@soothe.com,https://www.soothe.com/contact-us/,level1_CA,S2-CA,sent
-,Stamen Design,info@stamen.com,https://stamen.com/contact/,level1_CA,S2-CA,queued
+2026-12-16,Stamen Design,info@stamen.com,https://stamen.com/contact/,level1_CA,S2-CA,sent
 ,Stitch Fix,hello@stitchfix.com,https://support.stitchfix.com/support/home,level1_CA,S2-CA,skip (poor fit or defunct)
 ,Studio Ramsay Global,info@studioramsay.com,https://www.studioramsay.com/,level1_CA,S2-CA,skip (poor fit or defunct)
 2026-12-12,Surge AI,team@surgehq.ai,https://surgehq.ai/contact,level1_CA,S2-CA,blocked by recipient server 2026-12-12
 ,Sycamore Studios,info@sycamorestudios.com,https://sycamorestudios.com/,level1_CA,D-CA,skip (poor fit)
-,Team San Jose,sales@sanjose.org,https://www.sanjose.org/contact,level1_CA,S2-CA,queued
+2026-12-16,Team San Jose,sales@sanjose.org,https://www.sanjose.org/contact,level1_CA,S2-CA,sent
 ,The Iliad Bookshop,info@iliadbooks.com,https://iliadbooks.com/,level1_CA,D-CA,skip (poor fit)
 ,Thinkwell Group,contactus@taittowers.com,https://www.taittowers.com/,level1_CA,D-CA,"skip (wrong match, duplicate or too large)"
 ,Trilogy Media,info@trilogymedia.com,https://www.trilogymedia.com/,level1_CA,D-CA,skip (poor fit)
@@ -104,15 +104,15 @@ date,company,email,source,list,draft,status
 ,Via-LA,info@via-la.com,https://www.via-la.com/,level1_CA,D-CA,skip (poor fit)
 ,VRSpy,contact@vrspy.com,https://www.vrspy.com/,level1_CA,S2-CA,skip (poor fit or defunct)
 ,Waze,bizdev@waze.com,https://www.waze.com/contact,level1_CA,S2-CA,skip (poor fit or defunct)
-,X1 Discovery,info@x1.com,https://www.x1.com/,level1_CA,S2-CA,queued
+2026-12-16,X1 Discovery,info@x1.com,https://www.x1.com/,level1_CA,S2-CA,sent
 2026-12-11,Xactly Corporation,hr@xactlycorp.com,https://www.xactlycorp.com/company/contact-us,level1_CA,D-CA,sent
 ,XBIZ,info@xbiz.com,https://www.xbiz.com/contact,level1_CA,D-CA,skip (poor fit)
 ,Xendo,contact@xendo.co,https://xendo.co/,level1_CA,S2-CA,skip (poor fit or defunct)
-,Xumo,sales@xumo.com,https://www.xumo.com/,level1_CA,S2-CA,queued
-,Yellowbrick Data,sales@yellowbrick.com,https://www.yellowbrick.com/,level1_CA,S2-CA,queued
-,YourMechanic,hi@yourmechanic.com,https://www.yourmechanic.com/,level1_CA,S2-CA,queued
+2026-12-16,Xumo,sales@xumo.com,https://www.xumo.com/,level1_CA,S2-CA,sent
+2026-12-16,Yellowbrick Data,sales@yellowbrick.com,https://www.yellowbrick.com/,level1_CA,S2-CA,sent
+2026-12-16,YourMechanic,hi@yourmechanic.com,https://www.yourmechanic.com/,level1_CA,S2-CA,sent
 ,Zerogram Press,info@zerogrampress.com,https://zerogrampress.com/contact/,level1_CA,D-CA,skip (poor fit)
-,Zimperium,sales@zimperium.com,https://zimperium.com/,level1_CA,S2-CA,queued
+2026-12-16,Zimperium,sales@zimperium.com,https://zimperium.com/,level1_CA,S2-CA,sent
 ,Brewers Association,info@brewersassociation.org,https://www.brewersassociation.org/,level1_CO,D-CO,skip (poor fit)
 2026-12-12,CoreSite,sales@coresite.com,https://www.coresite.com/contact-us,level1_CO,S2-CO,sent
 2026-12-11,MYR Group Inc.,info@myrgroup.com,https://myrgroup.com/contact/,level1_CO,D-CO,sent
@@ -185,30 +185,30 @@ date,company,email,source,list,draft,status
 ,Zeta Global,info@zetaglobal.com,https://www.zetaglobal.com/about/contact-us/,nyc_employers,S2-NY (line to approve),queued
 ,Zola (company),marketing@zola.com,https://www.zola.com/contact-us,nyc_employers,S2-NY (line to approve),queued
 ,Wave2Wave,sales@wave2wave.io,https://www.wave2wave.io/,wikidata_CA,S2-CA,skip (poor fit or defunct)
-,Altos Labs,info@altoslabs.com,https://www.altoslabs.com/contact,wikidata_CA,S2-CA,queued
-,JFrog Ltd,inquiries@jfrog.com,https://jfrog.com/,wikidata_CA,S2-CA,queued
+2026-12-16,Altos Labs,info@altoslabs.com,https://www.altoslabs.com/contact,wikidata_CA,S2-CA,sent
+2026-12-16,JFrog Ltd,inquiries@jfrog.com,https://jfrog.com/,wikidata_CA,S2-CA,sent
 2026-12-12,Harvey Mudd College,hr@hmc.edu,https://www.hmc.edu/resources/directory/,wikidata_CA,S2-CA,sent
-,Telenav,business@telenav.com,https://www.telenav.com/company/contact,wikidata_CA,S2-CA,queued
+2026-12-16,Telenav,business@telenav.com,https://www.telenav.com/company/contact,wikidata_CA,S2-CA,sent
 2026-12-12,Colorado State University Pueblo,info@csupueblo.edu,https://www.csupueblo.edu/,wikidata_CO,S2-CO,sent
-,Kiteworks,sales@kiteworks.com,https://www.kiteworks.com/,wikidata_CA,S2-CA,queued
-,"California State University, Chico",info@csuchico.edu,https://www.csuchico.edu/about/,wikidata_CA,S2-CA,queued
+2026-12-16,Kiteworks,sales@kiteworks.com,https://www.kiteworks.com/,wikidata_CA,S2-CA,sent
+2026-12-16,"California State University, Chico",info@csuchico.edu,https://www.csuchico.edu/about/,wikidata_CA,S2-CA,sent
 2026-12-12,Pepperdine University,humanresources@pepperdine.edu,https://www.pepperdine.edu/contact/,wikidata_CA,S2-CA,sent
-,3D Robotics,info@3dr.com,https://www.3dr.com/,wikidata_CA,S2-CA,queued
-,Wind River Systems,inquiries@windriver.com,https://www.windriver.com/,wikidata_CA,S2-CA,queued
-,California College of the Arts,info@cca.edu,https://www.cca.edu/,wikidata_CA,S2-CA,queued
+2026-12-16,3D Robotics,info@3dr.com,https://www.3dr.com/,wikidata_CA,S2-CA,sent
+2026-12-16,Wind River Systems,inquiries@windriver.com,https://www.windriver.com/,wikidata_CA,S2-CA,sent
+2026-12-16,California College of the Arts,info@cca.edu,https://www.cca.edu/,wikidata_CA,S2-CA,sent
 ,"Tech.us, Inc",info@tech.us,https://tech.us/,wikidata_CA,S2-CA,skip (poor fit or defunct)
-,Workiz,info@workiz.com,https://www.workiz.com/,wikidata_CA,S2-CA,queued
-,SpinLaunch,info@spinlaunch.com,https://www.spinlaunch.com/,wikidata_CA,S2-CA,queued
+2026-12-16,Workiz,info@workiz.com,https://www.workiz.com/,wikidata_CA,S2-CA,sent
+2026-12-16,SpinLaunch,info@spinlaunch.com,https://www.spinlaunch.com/,wikidata_CA,S2-CA,sent
 2026-12-12,Sprout Social,info@sproutsocial.com,https://sproutsocial.com/,wikidata_IL,S2-IL,sent
-,Neuralink,info@neuralink.com,https://neuralink.com/,wikidata_CA,S2-CA,queued
+2026-12-16,Neuralink,info@neuralink.com,https://neuralink.com/,wikidata_CA,S2-CA,sent
 2026-12-12,Denver Seminary,info@denverseminary.edu,https://denverseminary.edu/about/contact-us/,wikidata_CO,S2-CO,sent
 ,Binghamton University,info@binghamton.edu,https://www.binghamton.edu/index.php,wikidata_NY,S2-NY (line to approve),queued
 ,"Noodle Partners, Inc.",info@noodle.com,https://about.noodle.com/contact-us/,wikidata_NY,S2-NY (line to approve),queued
-,Alpha Teknova,info@teknova.com,https://www.teknova.com/en/company/support.html,wikidata_CA,S2-CA,queued
+2026-12-16,Alpha Teknova,info@teknova.com,https://www.teknova.com/en/company/support.html,wikidata_CA,S2-CA,sent
 ,"Responsive Media Tech Services, LLC",info@responsivemts.com,https://responsivemts.com/,wikidata_NY,S2-NY (line to approve),queued
 2026-12-12,"Vi Senior Living, Classic Residence",info@viliving.com,https://www.viliving.com/,wikidata_IL,S2-IL,sent
 2026-12-12,DePaul University,business@depaul.edu,https://www.depaul.edu/contact-us,wikidata_IL,S2-IL,sent
-,Faraday Future,sales@ff.com,https://www.ff.com/,wikidata_CA,S2-CA,queued
+2026-12-16,Faraday Future,sales@ff.com,https://www.ff.com/,wikidata_CA,S2-CA,sent
 ,Baruch College,human.resources@baruch.cuny.edu,https://www.baruch.cuny.edu//contact/,wikidata_NY,S2-NY (line to approve),queued
 ,Domaine,hello@domaineworldwide.com,https://domaineworldwide.com/,wikidata_NY,S2-NY (line to approve),queued
 ,School of Visual Arts,hr@sva.edu,https://sva.edu/contact-and-maps,wikidata_NY,S2-NY (line to approve),queued
@@ -217,23 +217,23 @@ date,company,email,source,list,draft,status
 ,Charity: Water,info@charitywater.org,https://www.charitywater.org/,wikidata_NY,S2-NY (line to approve),queued
 ,The Lightstone Group,info@lightstonegroup.com,https://www.lightstonegroup.com/,wikidata_NY,S2-NY (line to approve),queued
 ,CB Insights,info@cbinsights.com,https://www.cbinsights.com/contact-us/,wikidata_NY,S2-NY (line to approve),queued
-,MINDBODY,sales@mindbodyonline.com,https://www.mindbodyonline.com/,wikidata_CA,S2-CA,queued
+2026-12-16,MINDBODY,sales@mindbodyonline.com,https://www.mindbodyonline.com/,wikidata_CA,S2-CA,sent
 2026-12-12,Santa Monica College,humanresources@smc.edu,https://www.smc.edu/about/contact/,wikidata_CA,S2-CA,sent
 ,JDS Development Group,info@jdsdevelopment.com,https://jdsdevelopment.com/,wikidata_NY,S2-NY (line to approve),queued
 ,Buffalo State University,hr@buffalostate.edu,https://suny.buffalostate.edu/contact,wikidata_NY,S2-NY (line to approve),queued
-,Softjourn,info@softjourn.com,https://softjourn.com/,wikidata_CA,S2-CA,queued
-,NextGen Healthcare Information Systems,info@nextgen.com,https://www.nextgen.com/contact-us,wikidata_CA,S2-CA,queued
+2026-12-16,Softjourn,info@softjourn.com,https://softjourn.com/,wikidata_CA,S2-CA,sent
+2026-12-16,NextGen Healthcare Information Systems,info@nextgen.com,https://www.nextgen.com/contact-us,wikidata_CA,S2-CA,sent
 ,TechCloudPro,contact@techcloudpro.com,https://techcloudpro.com/,wikidata_CA,S2-CA,skip (poor fit or defunct)
 2026-12-12,Electronic Frontier Foundation,hr@eff.org,https://www.eff.org/about/contact,wikidata_CA,S2-CA,sent
-,San Francisco AIDS Foundation,info@sfaf.org,https://www.sfaf.org/about/contact-us/,wikidata_CA,S2-CA,queued
+2026-12-16,San Francisco AIDS Foundation,info@sfaf.org,https://www.sfaf.org/about/contact-us/,wikidata_CA,S2-CA,sent
 ,Ledger Labs,info@theledgerlabs.com,https://theledgerlabs.com/,wikidata_CA,S2-CA,skip (poor fit or defunct)
-,Warp,sales@wearewarp.com,https://www.wearewarp.com/contact,wikidata_CA,S2-CA,queued
-,Academy of Art University,info@academyart.edu,https://www.academyart.edu/,wikidata_CA,S2-CA,queued
-,AKQA,hello@akqa.com,https://www.akqa.com/,wikidata_CA,S2-CA,queued
+2026-12-16,Warp,sales@wearewarp.com,https://www.wearewarp.com/contact,wikidata_CA,S2-CA,sent
+2026-12-16,Academy of Art University,info@academyart.edu,https://www.academyart.edu/,wikidata_CA,S2-CA,sent
+2026-12-16,AKQA,hello@akqa.com,https://www.akqa.com/,wikidata_CA,S2-CA,sent
 ,Integrity Staffing Solutions,sales@integritystaffing.com,https://integritystaffing.com/,staffing,S2-US (line to approve),queued
 ,RezzyCheck,info@rezzycheck.com,https://rezzycheck.com/,staffing,S2-CA,skip (poor fit or defunct)
 ,Syfter,hello@syfter.com,https://syfter.com/,staffing,S2-NY (line to approve),queued
-,Stellar Staff,info@stellarstaff.com,https://stellarstaff.com/,staffing,S2-CA,queued
+2026-12-16,Stellar Staff,info@stellarstaff.com,https://stellarstaff.com/,staffing,S2-CA,sent
 ,Mosaic Search Partners,admin@mosaicsearchpartners.com,https://mosaicsearchpartners.com/,staffing,S2-NY (line to approve),queued
 ,WorldTeams,info@worldteams.com,https://worldteams.com/,staffing,S2-US (line to approve),queued
 ,ApTask,info@aptask.com,https://aptask.com/,staffing,S2-US (line to approve),queued
