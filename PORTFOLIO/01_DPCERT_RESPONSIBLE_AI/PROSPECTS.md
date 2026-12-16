@@ -77,6 +77,8 @@ Signature: `The training team · Equality Consultation · {owner phone}` then sm
 - CA: "California now treats AI hiring tools like any other hiring decision, and the records have to be kept for four years."
 - IL: "Illinois now bars AI in hiring that has a discriminatory effect, and candidates must be told when AI is used."
 - CO: "From January 2027, Colorado gives candidates notice, an explanation and a human review when automated tools help decide."
+- NY (approved 2026-12-16): "New York City already requires a bias audit and notice to candidates before AI tools are used in hiring."
+- US, staffing elsewhere (approved 2026-12-16): "New AI hiring rules are arriving in California, Illinois, Colorado and NYC, and federal anti-discrimination law already covers AI hiring tools."
 
 **S3: AI hiring-tool vendors.** Subject: *Your customers and AI hiring rules*
 > Hi {Company} team, Your customers are dealing with new AI hiring rules in NYC, California and Colorado. We run a short course that gets their HR teams up to speed. [See the course] Open to a quick chat about pointing them our way?
