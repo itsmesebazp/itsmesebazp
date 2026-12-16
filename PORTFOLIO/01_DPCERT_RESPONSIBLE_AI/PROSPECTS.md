@@ -83,7 +83,7 @@ Signature: `The training team · Equality Consultation · {owner phone}` then sm
 **S3: AI hiring-tool vendors.** Subject: *Your customers and AI hiring rules*
 > Hi {Company} team, Your customers are dealing with new AI hiring rules in NYC, California and Colorado. We run a short course that gets their HR teams up to speed. [See the course] Open to a quick chat about pointing them our way?
 
-**F1: one follow-up, 7 days after the first email (CANDIDATE, owner to approve).** Sent as a reply in the same thread, only to people who did not reply, bounce or auto-reply "retired". Subject stays the same (Re:).
+**F1: one follow-up, 7 days after the first email (owner approved 2026-12-16; scheduled).** Sent as a reply in the same thread, only to people who did not reply, bounce or auto-reply "retired". Subject stays the same (Re:).
 > Hi {Company} team, Quick nudge on my note last week. If AI shows up anywhere in your hiring, a 2-hour course for your recruiters is the easiest fix. [See the course] Happy to send a free seat. Just reply "yes".
 Same short signature and opt-out. No second follow-up.
 
