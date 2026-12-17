@@ -66,7 +66,7 @@ Weights are the documented assumptions in `lead_scoring.py` (recalibrate after r
 ## 3. Email drafts (not sent; owner approves each one)
 
 ### Short format (owner approved 2026-12-11; use these from Dec 12)
-About 50 words, one question, one clickable link. Send as HTML (`See the course` linked to https://equalityconsultation.com/training) with a plain-text copy that spells out the full https:// address.
+About 50 words, one question, one clickable link. Send as HTML (`See the course` linked to the course page that has the Buy button: **S2, S3 and F1 → https://learn.equalityconsultation.com/ai-literacy; S1 → https://learn.equalityconsultation.com/ai-governance**; owner approved 2026-12-17, replacing the main-site /training link, which has no Buy button) with a plain-text copy that spells out the full https:// address.
 Signature: `The training team · Equality Consultation · {owner phone}` then small print `{postal address} · Reply "no thanks" to stop emails` (phone and address are not stored in this repo).
 
 **S1: companies with an ISO/IEC 42001 certificate.** Subject: *Your next 42001 audit*
@@ -95,7 +95,7 @@ Friendly, upbeat and straight to the point; present the offer as something new; 
 - **Structure (every email):** 1) a short, warm hook about something genuinely new (a rule that just started, a new course); 2) one line on why it matters to *them*; 3) what we offer in two sentences, with the price; 4) the equality line; 5) one easy ask (a free review seat); 6) the opt-out and postal address (CAN-SPAM).
 - **Under 120 words.** One exclamation mark at most. No fake urgency or invented deadlines; "new" must be true (new rules, new course).
 - **Two equality angles, both true:** fairer hiring for candidates (the course teaches teams to catch biased AI tools), and a level field for mid-size employers, who get the same compliance training big companies build in-house, at a team price.
-- **Links and addresses (owner, 2026-12-06):** send from and reply to **training@equalityconsultation.com**; course link https://equalityconsultation.com/training; enquiry link https://equalityconsultation.com/contact?type=training&topic={course slug}; free review seat via the same enquiry link. Never link a platform marketing page or the old `/ai-governance` path directly.
+- **Links and addresses (owner, 2026-12-06):** send from and reply to **training@equalityconsultation.com**; course link (from 2026-12-17) https://learn.equalityconsultation.com/ai-literacy (Level 1) or /ai-governance (Level 2), the pages with price and Buy button; enquiry link https://equalityconsultation.com/contact?type=training&topic={course slug}; free review seat via the same enquiry link. (The earlier rule against linking platform pages directly is replaced by the owner's 2026-12-17 decision.)
 - **Words we never use about our own courses:** certified, accredited, certification, credential(ing), approved by. We say "Certificate of Completion".
 
 Claims check: Certificate of Completion only; no "certified", "accredited" or partner wording about our course; no PECB mention until an agreement is signed.
