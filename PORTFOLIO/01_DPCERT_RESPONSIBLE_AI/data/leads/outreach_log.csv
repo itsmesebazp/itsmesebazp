@@ -124,7 +124,7 @@ date,company,email,source,list,draft,status
 2026-12-12,Clark Brands,sales@clarkbrands.com,https://www.clarkbrands.com/contact-us/,level1_IL,S2-IL,sent
 ,"Daily Herald (Arlington Heights, Illinois)",sales@dailyherald.com,https://www.dailyherald.com/contact-account-rep/,level1_IL,D-IL,skip (poor fit)
 ,Doumak,sales@doumak.com,https://www.doumak.com/,level1_IL,D-IL,skip (poor fit)
-2026-12-11,Envestnet,hr@envestnet.com,https://www.envestnet.com/contact-sales,level1_IL,D-IL,sent; mailbox retired (auto-reply names peopleandculture@envestnet.com; re-send needs owner OK)
+2026-12-11,Envestnet,hr@envestnet.com,https://www.envestnet.com/contact-sales,level1_IL,D-IL,sent; mailbox retired; re-sent to new address 2026-12-17
 2026-12-12,Guidehouse,inquiries@guidehouse.com,https://guidehouse.com/,level1_IL,S2-IL,sent
 2026-12-11,Insureon,info@insureon.com,https://www.insureon.com/contact-us,level1_IL,D-IL,sent
 ,Jadu (company),info@jadu.net,https://www.jadu.net/contact,level1_IL,S2-IL,skip (poor fit or defunct)
@@ -221,7 +221,7 @@ date,company,email,source,list,draft,status
 2026-12-12,Santa Monica College,humanresources@smc.edu,https://www.smc.edu/about/contact/,wikidata_CA,S2-CA,sent
 ,JDS Development Group,info@jdsdevelopment.com,https://jdsdevelopment.com/,wikidata_NY,S2-NY,queued
 ,Buffalo State University,hr@buffalostate.edu,https://suny.buffalostate.edu/contact,wikidata_NY,S2-NY,queued
-2026-12-16,Softjourn,info@softjourn.com,https://softjourn.com/,wikidata_CA,S2-CA,sent
+2026-12-16,Softjourn,info@softjourn.com,https://softjourn.com/,wikidata_CA,S2-CA,bounced 2026-12-16 (address not found)
 2026-12-16,NextGen Healthcare Information Systems,info@nextgen.com,https://www.nextgen.com/contact-us,wikidata_CA,S2-CA,sent
 ,TechCloudPro,contact@techcloudpro.com,https://techcloudpro.com/,wikidata_CA,S2-CA,skip (poor fit or defunct)
 2026-12-12,Electronic Frontier Foundation,hr@eff.org,https://www.eff.org/about/contact,wikidata_CA,S2-CA,sent
@@ -253,3 +253,4 @@ date,company,email,source,list,draft,status
 ,FORTUNE Franchise Corporation,getstarted@fpcfranchise.com,https://fpcfranchise.com/,staffing,S2-NY,queued
 2026-12-16,WeTalentia,sales@wetalentia.com,https://wetalentia.com/,staffing,S2-US,sent
 2026-12-16,IS&T Consulting Group,info@is-t.net,https://www.is-t.net/,staffing,S2-US,sent
+2026-12-17,Envestnet,peopleandculture@envestnet.com,auto-reply from hr@envestnet.com naming this address (2026-12-11),level1_IL,S2-IL,sent
