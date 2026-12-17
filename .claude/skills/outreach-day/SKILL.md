@@ -10,6 +10,9 @@ Arguments: number of new emails to send (default 100).
 
 All paths are relative to `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI/data/leads/`. Rules from `CLAUDE.md` apply: published addresses only, no guesses, no web forms, CAN-SPAM opt-out in every email, never re-email anyone who replied, bounced or opted out.
 
+## 0. Daily cap
+Count rows in `outreach_log.csv` with today's date and status starting `sent` (F1 follow-ups excluded). If that is already N or more, send nothing and just report. Otherwise send only the difference.
+
 ## 1. Check Gmail first (equalityconsultation@gmail.com tools)
 - `search_threads` for `after:<yesterday> -in:sent` and `from:mailer-daemon after:<yesterday>`. Read each relevant thread with `get_thread`.
 - Mark in `outreach_log.csv`: bounces (`bounced <date> (...)`), blocks, auto-replies (retired inbox, ticket, bot), "no thanks" (`opted out <date>`), real replies (`REPLIED <date>: <one line>`).
