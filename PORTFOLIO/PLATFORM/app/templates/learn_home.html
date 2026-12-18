@@ -1,0 +1,23 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}My courses{% endblock %}
+{% block main %}
+<div class="topbar"><div class="crumbs">My courses</div><a class="btn ghost sm" href="/logout">{{ icon('logout') }} Sign out</a></div>
+<section class="page-title"><div class="eyebrow">Welcome back</div><h1 style="font-size:clamp(28px,3.4vw,40px)">{{ learner.name }}</h1></section>
+{% if not cards %}
+<div class="card empty">{{ icon('book') }}<p>You're not enrolled in any program yet. Ask your company admin for a seat.</p></div>
+{% endif %}
+<div class="course-list">
+{% for c in cards %}
+  <a class="card course-card" href="{{ c.P.base }}">
+    <div class="stack" style="--gap:6px">
+      <span class="eyebrow">{{ c.P.code }} · v{{ c.P.version }}</span>
+      <h2 style="font-size:21px">{{ c.P.title }}</h2>
+      <span class="muted" style="font-size:14px">{{ c.passed }} of {{ c.P.n_modules }} modules passed{% if c.done %} · final passed{% endif %}</span>
+      <div class="bar" style="max-width:360px"><i style="--v:{{ c.progress * 100 }}%"></i></div>
+    </div>
+    <span class="btn {{ 'secondary' if c.done else '' }}">{{ 'View certificate' if c.done else 'Continue' }} <span class="arrow">{{ icon('arrow') }}</span></span>
+  </a>
+{% endfor %}
+</div>
+{% endblock %}

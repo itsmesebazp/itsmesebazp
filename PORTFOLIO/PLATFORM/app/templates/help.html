@@ -1,0 +1,73 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Help centre{% endblock %}
+{% block main %}
+<style>
+  .help{max-width:860px;margin:0 auto;padding:36px 16px 64px}
+  .help h2{font-size:20px;margin:30px 0 10px}
+  .help .faq details{border-bottom:1px solid var(--line);padding:12px 0}
+  .help .faq summary{font-weight:600;cursor:pointer}
+  .help .faq p{margin:8px 0 0;line-height:1.65}
+  .help table{width:100%;border-collapse:collapse;font-size:14px}
+  .help th,.help td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+</style>
+<div class="help">
+  <div class="eyebrow">Help centre</div>
+  <h1 style="font-size:clamp(28px,3.6vw,40px);margin:6px 0 8px">How can we help?</h1>
+  <p class="muted">Answers to the common questions. For anything else, write to <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a>. A person reads every message.</p>
+
+  <h2>Signing in</h2>
+  <div class="faq">
+    <details><summary>How do I sign in? There's no password.</summary><p>Your company administrator sends you a personal link. To get a fresh one at any time, go to <a href="{{ LEARN }}/signin">Sign in</a> and enter the email address you were enrolled with. The link works once and expires after 30 minutes.</p></details>
+    <details><summary>The email with my link didn't arrive.</summary><p>Check your spam or quarantine folder, then ask for a new link on the sign-in page. If your company filters external email, ask your IT team to allow our address. Still stuck? Your administrator can resend your invitation from their dashboard.</p></details>
+    <details><summary>Can I share my link?</summary><p>No. The link signs you straight into your own account, and your certificate is issued in your name.</p></details>
+  </div>
+
+  <h2>The course and its assessments</h2>
+  <div class="faq">
+    <details><summary>What do I need before I start?</summary><p>No prior qualification. The courses are written for working professionals; each course page lists who it is for. A modern browser is all you need, on a computer, tablet or phone.</p></details>
+    <details><summary>How long do I have?</summary><p>12 months from enrolment. Study at your own pace; your progress is saved as you go.</p></details>
+    <details><summary>How do the quizzes and the final assessment work?</summary><p>Each module ends with a quiz. Pass every module quiz, then pass the final assessment. The pass mark is shown on each quiz. All marking is automatic, and you can retake: a new attempt draws different questions. After each attempt you see the explanation and the source for every answer.</p></details>
+    <details><summary>What are practice sets and the timed simulation?</summary><p>Extra questions to test yourself, by module, on your weak areas, or as a timed run-through of the final. They never count towards your certificate. Your <i>My progress</i> page uses all your answers to show weak topics and a study plan. These figures are a guide, not a prediction of your result.</p></details>
+    <details><summary>I think a question or a lesson is wrong.</summary><p>Use the "Report an error" link on the lesson, or email us with the question text. A person reviews every report and we tell you the outcome.</p></details>
+    <details><summary>I disagree with my result.</summary><p>Email us with the date and the module or final. A person reviews the marking. Disputed results are never decided automatically.</p></details>
+  </div>
+
+  <h2>Certificates</h2>
+  <div class="faq">
+    <details><summary>What do I receive?</summary><p>A Certificate of Completion from {{ BRAND }}, with a unique ID and a QR code. It shows that you completed the course and passed its assessments. It is not a professional certification or accreditation.</p></details>
+    <details><summary>How can an employer check my certificate?</summary><p>Anyone can enter the ID at <a href="{{ LEARN }}/verify">Verify a certificate</a> or scan the QR code. The page shows whether the certificate is valid, for whom, and for which course version.</p></details>
+    <details><summary>My name is wrong on the certificate.</summary><p>Email us from your enrolled address with the correct spelling. Corrections are free.</p></details>
+    <details><summary>Does the course include an exam from another organisation?</summary><p>Only if the course page says so. Where it does, that organisation runs and marks its own exam under its own rules, and only it can award its credential.</p></details>
+  </div>
+
+  <h2>For company administrators</h2>
+  <div class="faq">
+    <details><summary>How do I add people?</summary><p>From your dashboard: add one person at a time or paste a list of names and emails. Each person gets their own sign-in link. You can resend a link at any time.</p></details>
+    <details><summary>How do I get a training record for an audit?</summary><p>Open the completion report from your dashboard: print it, save it as PDF, or download the CSV. It lists each learner's progress, certificate ID and refresh date.</p></details>
+    <details><summary>Will you remind people who haven't started?</summary><p>Yes, a few short reminders by email, and you get a monthly progress summary. A word from you usually helps more.</p></details>
+    <details><summary>Can we buy more seats?</summary><p>Yes. Write to us with the number of seats; prices follow the published per-seat list.</p></details>
+  </div>
+
+  <h2>Payment, refunds and your data</h2>
+  <div class="faq">
+    <details><summary>What is the refund policy?</summary><p>See the <a href="/legal/refunds">refund and cancellation policy</a>. In short: a full refund within 14 days if no more than 2 modules are done and the final assessment has not been attempted.</p></details>
+    <details><summary>What do you do with my data?</summary><p>See the <a href="/legal/privacy">privacy notice</a>. To see, correct or delete your data, email us; we verify your identity first and answer within the legal deadlines.</p></details>
+    <details><summary>Accessibility</summary><p>The platform is built to work with a keyboard, screen readers and zoom up to 400%. If something gets in your way, tell us and we'll help you finish the course another way.</p></details>
+  </div>
+
+  <h2>When a person takes over</h2>
+  <p class="muted">These always go to a person, never to an automated reply:</p>
+  <table>
+    <thead><tr><th>Topic</th><th>What happens</th></tr></thead>
+    <tbody>
+      <tr><td>Refunds outside the policy, chargebacks, complaints</td><td>Reviewed by the owner</td></tr>
+      <tr><td>Disputed assessment results, content-accuracy reports</td><td>Reviewed against the cited source</td></tr>
+      <tr><td>Questions about accreditation or recognition</td><td>Answered with our standard disclosure; disputes go to the owner</td></tr>
+      <tr><td>Privacy requests (access, correction, deletion)</td><td>Identity checked, then handled within the legal deadline</td></tr>
+      <tr><td>Security concerns</td><td>Handled immediately: email {{ CONTACT }} with "Security" in the subject</td></tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:20px">We can't give legal advice about your own organisation. For that, please consult qualified counsel.</p>
+</div>
+{% endblock %}

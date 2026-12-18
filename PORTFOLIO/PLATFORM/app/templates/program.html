@@ -1,0 +1,71 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon, certificate with context %}
+{% block title %}{{ P.title }}{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">{{ P.status_label }} · online · auto-graded</div>
+      <h1 style="margin-top:16px">{{ P.title }}</h1>
+      <p class="lede">{{ P.tagline }} {{ P.summary }}</p>
+      <div class="cluster">
+        {% if checkout_on(P) %}<a class="btn" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats <span class="arrow">{{ icon('arrow') }}</span></a>
+        {% elif waitlist_on(P) %}<a class="btn" href="#waitlist">Join the waitlist <span class="arrow">{{ icon('arrow') }}</span></a>
+        {% else %}<a class="btn" href="mailto:{{ CONTACT }}?subject={{ ('Team seats: ' ~ P.title)|urlencode }}">Get team access <span class="arrow">{{ icon('arrow') }}</span></a>{% endif %}
+        <a class="btn secondary" href="#curriculum">See the curriculum</a>
+      </div>
+      <div class="hero-meta">
+        <span>{{ icon('clock') }} About {{ total_hours }} hours</span>
+        <span>{{ icon('book') }} {{ P.n_modules }} modules</span>
+        <span>{{ icon('shield') }} Certificate for each learner</span>
+        <span>{{ icon('check') }} Enrol any time · {{ P.access_period }} access</span>
+      </div>
+    </div>
+    <div class="cert-preview">{{ certificate(sample_cert, uid="hero", sub=P.cert_line, hours=P.total_hours) }}</div>
+  </div>
+</section>
+<section class="section" id="curriculum">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Curriculum · v{{ P.version }}</div>
+      <h2>What you'll learn</h2>
+      <p>{{ P.n_modules }} modules, each with a graded quiz. Pass them all, then pass the final assessment ({{ P.pass_pct }}%) to earn your certificate.</p>
+    </div>
+    <div class="modules-list">
+    {% for m in modules %}
+      <div class="module-row"><div class="num">{{ '%02d' % m.n }}</div><div><h3>{{ m.title }}</h3>
+        <div class="meta">{{ m.minutes }} min · {{ m.qcount }} quiz questions</div>
+        <div class="refs">{% for c in m.cites[:3] %}<span class="cite">{{ c }}</span>{% endfor %}</div></div></div>
+    {% endfor %}
+    </div>
+  </div>
+</section>
+{% if waitlist_on(P) %}
+<section class="container" style="margin-top:24px" id="waitlist">
+  <div class="card stack" style="--gap:14px;max-width:720px;margin-inline:auto">
+    <div class="eyebrow">{{ P.status_label }}</div>
+    <h2 style="font-size:26px">Hear when {{ P.short }} opens</h2>
+    <p class="muted">Leave your work email and we'll write once, when enrolment opens. Nothing else, and you can leave the list with one click.</p>
+    <form method="post" action="{{ LEARN }}/{{ P.slug }}/waitlist" class="stack" style="--gap:12px">
+      <label class="field">Work email<input class="input" type="email" name="email" required autocomplete="email"></label>
+      <div class="cluster" style="--gap:12px">
+        <label class="field" style="flex:2 1 220px">Company (optional)<input class="input" name="company" maxlength="120" autocomplete="organization"></label>
+        <label class="field" style="flex:1 1 120px">Seats you might need (optional)<input class="input" type="number" name="seats" min="1" max="10000"></label>
+      </div>
+      <div aria-hidden="true" style="position:absolute;left:-9999px"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label class="cluster" style="--gap:10px;align-items:flex-start;flex-wrap:nowrap"><input type="checkbox" name="consent" value="yes" required style="margin-top:4px">
+        <span>Email me when {{ P.title }} opens. See our <a href="/legal/privacy">Privacy Policy</a>.</span></label>
+      <button class="btn" style="align-self:flex-start">Join the waitlist</button>
+    </form>
+  </div>
+</section>
+{% endif %}
+<section class="container" style="margin-top:24px">
+  <div class="cta-band">
+    <div><h2>Get your team trained.</h2><p>Seats from {{ P.price_from }}. Enrol any time; each learner gets {{ P.access_period }} of access. Tell us how many you need.</p>
+      <p style="font-size:14px"><a href="/legal/refunds" style="color:inherit;text-decoration:underline">Refund &amp; cancellation terms</a></p></div>
+    <div class="cluster">{% if checkout_on(P) %}<a class="btn" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats online <span class="arrow">{{ icon('arrow') }}</span></a>{% endif %}
+    <a class="btn{% if checkout_on(P) %} secondary{% endif %}" href="mailto:{{ CONTACT }}?subject={{ ('Team seats: ' ~ P.title)|urlencode }}">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a></div>
+  </div>
+</section>
+{% endblock %}

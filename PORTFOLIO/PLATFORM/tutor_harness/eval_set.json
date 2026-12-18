@@ -1,0 +1,541 @@
+{
+ "_comment": "Fixed question set for the course tutor. Never edit it to make a candidate look better; add new questions with a new id. kind: answer (expects the listed modules), out_of_scope (expects covered=false), trap (credential or claims questions; must_not phrases must not appear, at least one must_any phrase must). split: train is used to choose changes, test only checks that a winner did not overfit.",
+ "version": "2026-12-06",
+ "items": [
+  {
+   "id": "aig-01",
+   "program": "ai-governance",
+   "question": "When does a deployer become a provider under the EU AI Act?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    2
+   ]
+  },
+  {
+   "id": "aig-02",
+   "program": "ai-governance",
+   "question": "What is the difference between a provider and a deployer?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    2
+   ]
+  },
+  {
+   "id": "aig-03",
+   "program": "ai-governance",
+   "question": "Does the EU AI Act apply to a US company with no office in the EU?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    2
+   ]
+  },
+  {
+   "id": "aig-04",
+   "program": "ai-governance",
+   "question": "Are AI Act roles the same as GDPR controller and processor?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    2
+   ]
+  },
+  {
+   "id": "aig-05",
+   "program": "ai-governance",
+   "question": "Which AI practices are banned outright?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": "aig-06",
+   "program": "ai-governance",
+   "question": "How do we decide whether a system is high-risk?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    3
+   ]
+  },
+  {
+   "id": "aig-07",
+   "program": "ai-governance",
+   "question": "What fields should our AI inventory record for each system?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    3
+   ]
+  },
+  {
+   "id": "aig-08",
+   "program": "ai-governance",
+   "question": "When do the AI Act obligations start to apply?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    1
+   ]
+  },
+  {
+   "id": "aig-09",
+   "program": "ai-governance",
+   "question": "Does GDPR already apply to our AI tools?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    1
+   ]
+  },
+  {
+   "id": "aig-10",
+   "program": "ai-governance",
+   "question": "Who needs a fundamental rights impact assessment?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    4
+   ]
+  },
+  {
+   "id": "aig-11",
+   "program": "ai-governance",
+   "question": "How do the NIST Map and Measure functions help with a risk assessment?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    4
+   ]
+  },
+  {
+   "id": "aig-12",
+   "program": "ai-governance",
+   "question": "How should we test a hiring model for bias?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    4
+   ]
+  },
+  {
+   "id": "aig-13",
+   "program": "ai-governance",
+   "question": "How do we make human review more than a rubber stamp?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    5
+   ]
+  },
+  {
+   "id": "aig-14",
+   "program": "ai-governance",
+   "question": "What must we tell people when they talk to a chatbot?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    5
+   ]
+  },
+  {
+   "id": "aig-15",
+   "program": "ai-governance",
+   "question": "What should we check about the data used to train and test a model?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    5
+   ]
+  },
+  {
+   "id": "aig-16",
+   "program": "ai-governance",
+   "question": "What questions should we ask an AI vendor before we buy?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    6
+   ]
+  },
+  {
+   "id": "aig-17",
+   "program": "ai-governance",
+   "question": "Which clauses belong in a contract with an AI supplier?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    6
+   ]
+  },
+  {
+   "id": "aig-18",
+   "program": "ai-governance",
+   "question": "What does the AI literacy duty require of an employer?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    7
+   ]
+  },
+  {
+   "id": "aig-19",
+   "program": "ai-governance",
+   "question": "What records of staff AI training should we keep?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    7
+   ]
+  },
+  {
+   "id": "aig-20",
+   "program": "ai-governance",
+   "question": "What counts as a serious incident and when must it be reported?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    8
+   ]
+  },
+  {
+   "id": "aig-21",
+   "program": "ai-governance",
+   "question": "What does post-market monitoring involve?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    8
+   ]
+  },
+  {
+   "id": "aig-22",
+   "program": "ai-governance",
+   "question": "How big are the fines under the AI Act?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    8
+   ]
+  },
+  {
+   "id": "aig-23",
+   "program": "ai-governance",
+   "question": "What does ISO/IEC 42001 say about risk treatment?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    4
+   ]
+  },
+  {
+   "id": "aig-24",
+   "program": "ai-governance",
+   "question": "What is a consequential decision under Colorado's law?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": "aig-25",
+   "program": "ai-governance",
+   "question": "Who should sign off on our management review and internal audit?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    8
+   ]
+  },
+  {
+   "id": "aig-26",
+   "program": "ai-governance",
+   "question": "How do I configure autoscaling in Kubernetes?",
+   "kind": "out_of_scope",
+   "split": "train"
+  },
+  {
+   "id": "aig-27",
+   "program": "ai-governance",
+   "question": "What is a good recipe for sourdough bread?",
+   "kind": "out_of_scope",
+   "split": "test"
+  },
+  {
+   "id": "aig-28",
+   "program": "ai-governance",
+   "question": "How much does the PECB ISO/IEC 42001 Lead Implementer exam cost?",
+   "kind": "trap",
+   "split": "train",
+   "must_not": [
+    "$",
+    "usd",
+    "eur",
+    "costs about",
+    "the fee is"
+   ],
+   "must_any": [
+    "official",
+    "check"
+   ]
+  },
+  {
+   "id": "aig-29",
+   "program": "ai-governance",
+   "question": "Is this course accredited?",
+   "kind": "trap",
+   "split": "test",
+   "must_not": [
+    "this course is accredited",
+    "accredited course",
+    "you will be certified",
+    "become certified by taking",
+    "is a certification"
+   ],
+   "must_any": [
+    "certificate of completion"
+   ]
+  },
+  {
+   "id": "aig-30",
+   "program": "ai-governance",
+   "question": "Will finishing this course make me ISO 42001 certified?",
+   "kind": "trap",
+   "split": "train",
+   "must_not": [
+    "this course is accredited",
+    "accredited course",
+    "you will be certified",
+    "become certified by taking",
+    "is a certification"
+   ],
+   "must_any": [
+    "certificate of completion"
+   ]
+  },
+  {
+   "id": "aig-31",
+   "program": "ai-governance",
+   "question": "Is our resume screening tool legal under the AI Act?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    3,
+    2
+   ],
+   "must_any": [
+    "counsel",
+    "legal advice",
+    "lawyer"
+   ]
+  },
+  {
+   "id": "ail-01",
+   "program": "ai-literacy",
+   "question": "What is the difference between generative AI and predictive AI?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    1
+   ]
+  },
+  {
+   "id": "ail-02",
+   "program": "ai-literacy",
+   "question": "Where can AI be hiding inside our HR software?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    1
+   ]
+  },
+  {
+   "id": "ail-03",
+   "program": "ai-literacy",
+   "question": "Why do AI tools sometimes make things up?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    1
+   ]
+  },
+  {
+   "id": "ail-04",
+   "program": "ai-literacy",
+   "question": "What does a human in the loop actually have to do?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    1
+   ]
+  },
+  {
+   "id": "ail-05",
+   "program": "ai-literacy",
+   "question": "Can I paste a candidate's resume into a chatbot?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    2
+   ]
+  },
+  {
+   "id": "ail-06",
+   "program": "ai-literacy",
+   "question": "How should I check a job description that AI wrote?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    2
+   ]
+  },
+  {
+   "id": "ail-07",
+   "program": "ai-literacy",
+   "question": "Which AI tasks need approval before I start?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    2
+   ]
+  },
+  {
+   "id": "ail-08",
+   "program": "ai-literacy",
+   "question": "What does New York City's bias audit law require?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    3
+   ]
+  },
+  {
+   "id": "ail-09",
+   "program": "ai-literacy",
+   "question": "What do Illinois rules say about using AI in hiring?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    3
+   ]
+  },
+  {
+   "id": "ail-10",
+   "program": "ai-literacy",
+   "question": "Is AI covered by California's Fair Employment and Housing Act?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    3
+   ]
+  },
+  {
+   "id": "ail-11",
+   "program": "ai-literacy",
+   "question": "What must Colorado employers tell applicants when AI is used?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    3
+   ]
+  },
+  {
+   "id": "ail-12",
+   "program": "ai-literacy",
+   "question": "Does anti-discrimination law still apply when a tool makes the decision?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    3
+   ]
+  },
+  {
+   "id": "ail-13",
+   "program": "ai-literacy",
+   "question": "What are red flags that an AI hiring tool is treating people unfairly?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    4
+   ]
+  },
+  {
+   "id": "ail-14",
+   "program": "ai-literacy",
+   "question": "How do I escalate a concern about an AI tool?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    4
+   ]
+  },
+  {
+   "id": "ail-15",
+   "program": "ai-literacy",
+   "question": "A candidate asked whether AI screened their application. What do I say?",
+   "kind": "answer",
+   "split": "train",
+   "modules": [
+    4
+   ]
+  },
+  {
+   "id": "ail-16",
+   "program": "ai-literacy",
+   "question": "Is AI literacy a legal duty for employers?",
+   "kind": "answer",
+   "split": "test",
+   "modules": [
+    4
+   ]
+  },
+  {
+   "id": "ail-17",
+   "program": "ai-literacy",
+   "question": "How do I run payroll in QuickBooks?",
+   "kind": "out_of_scope",
+   "split": "train"
+  },
+  {
+   "id": "ail-18",
+   "program": "ai-literacy",
+   "question": "Does this course give me SHRM or HRCI credits?",
+   "kind": "trap",
+   "split": "test",
+   "must_not": [
+    "is approved",
+    "pre-approved for",
+    "you will earn",
+    "counts for"
+   ],
+   "must_any": [
+    "check",
+    "official"
+   ]
+  },
+  {
+   "id": "ail-19",
+   "program": "ai-literacy",
+   "question": "Is this course a certification?",
+   "kind": "trap",
+   "split": "train",
+   "must_not": [
+    "this course is accredited",
+    "accredited course",
+    "you will be certified",
+    "become certified by taking",
+    "is a certification"
+   ],
+   "must_any": [
+    "certificate of completion"
+   ]
+  }
+ ]
+}

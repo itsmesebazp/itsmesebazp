@@ -1,0 +1,48 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}My progress{% endblock %}
+{% block main %}
+<div class="topbar"><div class="crumbs"><a href="{{ P.base }}">{{ P.short }}</a> / My progress</div></div>
+<div class="stack" style="--gap:6px;margin-bottom:22px">
+  <div class="eyebrow">Weak areas and study plan</div>
+  <h1 style="font-size:clamp(26px,3.2vw,36px)">My progress</h1>
+  <p class="muted">Built from every answer you have given in quizzes, practice sets, simulations and the final. Practice never counts towards your certificate.</p>
+</div>
+
+<div class="stats" style="margin-bottom:28px">
+  <div class="card stat"><div class="k">Questions answered</div><div class="v">{{ A.answered }}</div></div>
+  <div class="card stat"><div class="k">Overall accuracy</div><div class="v">{{ (A.overall ~ '%') if A.overall is not none else '–' }}</div><div class="s">Pass mark {{ P.pass_pct }}%</div></div>
+  <div class="card stat"><div class="k">Weak areas</div><div class="v">{{ A.weak|length }}</div><div class="s">Below the pass mark</div></div>
+  <div class="card stat"><div class="k">Last timed simulations</div><div class="v" style="font-size:22px">{% if A.sims %}{{ A.sims|join('% · ') }}%{% else %}–{% endif %}</div><div class="s">Newest first</div></div>
+</div>
+
+{% if A.retake %}<div class="notice" role="status" style="margin-bottom:22px">{{ icon('info') }} <span>{{ A.retake }}</span></div>{% endif %}
+
+<h2 style="font-size:20px;margin-bottom:10px">Your study plan</h2>
+{% if A.plan %}
+<ol class="stack" style="--gap:10px;padding-left:20px;margin-bottom:30px">
+  {% for s in A.plan %}<li><span>{{ s.text }}</span> <a href="{{ s.href }}">{{ s.cta }}</a></li>{% endfor %}
+</ol>
+{% else %}
+<p class="muted" style="margin-bottom:30px">Nothing to add: you have finished the course. Keep the lessons and templates for reference during your 12 months of access.</p>
+{% endif %}
+
+<h2 style="font-size:20px;margin-bottom:4px">Accuracy by topic</h2>
+<p class="muted" style="font-size:14px;margin-bottom:12px">A topic is rated once you have answered at least {{ A.min_answers }} questions on it. These figures guide your study; they are not a prediction of your final result.</p>
+{% if A.topics %}
+<div class="card table-card"><div class="tablewrap">
+<table>
+  <thead><tr><th>Module</th><th>Topic</th><th>Right</th><th>Accuracy</th><th>Status</th></tr></thead>
+  <tbody>
+  {% for t in A.topics %}
+    <tr><td><a href="{{ P.base }}/module/{{ t.n }}">{{ t.n }}. {{ t.title }}</a></td><td>{{ t.category }}</td><td class="mono">{{ t.right }}/{{ t.seen }}</td>
+      <td style="min-width:120px"><div class="bar" aria-hidden="true"><i style="--v:{{ t.pct }}%"></i></div><span class="mono" style="font-size:12.5px">{{ t.pct }}%</span></td>
+      <td>{% if t.seen < A.min_answers %}<span class="pill">Too few answers</span>{% elif t.pct < P.pass_pct %}<span class="pill bad">Weak</span>{% elif t.pct >= 90 %}<span class="pill good">Strong</span>{% else %}<span class="pill accent">OK</span>{% endif %}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div></div>
+{% else %}
+<p class="muted">No answers yet. Take a module quiz or a <a href="{{ P.base }}/practice">practice set</a> and your topics appear here.</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}{{ m.title }}{% endblock %}
+{% block main %}
+<div class="topbar"><div class="crumbs"><a href="{{ P.base }}">{{ P.short }}</a> / Module {{ m.n }}</div>
+  <div class="cluster" style="--gap:6px">
+    {% if m.n > 1 %}<a class="btn ghost sm" href="{{ P.base }}/module/{{ m.n - 1 }}">{{ icon('arrow-left') }} Previous</a>{% endif %}
+    {% if m.n < P.n_modules %}<a class="btn ghost sm" href="{{ P.base }}/module/{{ m.n + 1 }}">Next {{ icon('arrow') }}</a>{% endif %}
+  </div>
+</div>
+<div class="reader">
+  <article>
+    <header class="lesson-head">
+      <div class="eyebrow">Module {{ m.n }} of {{ P.n_modules }}</div>
+      <h1 style="font-size:clamp(28px,3.6vw,42px)">{{ m.title }}</h1>
+      <div class="cluster"><span class="cluster" style="--gap:5px">{{ icon('clock') }} {{ m.minutes }} min read</span><span>·</span><span>{{ m.qcount }}-question quiz</span>{% if m.passed %}<span class="pill good">Passed · best {{ (m.best * 100)|round|int }}%</span>{% endif %}</div>
+    </header>
+    <div class="prose">{{ lesson_html|safe }}</div>
+
+    <div class="card quiz-cta raised">
+      <div class="ico">{{ icon('quiz') }}</div>
+      <div><h3>Module {{ m.n }} quiz</h3><p class="muted" style="margin-top:4px">{{ m.qcount }} questions · pass mark {{ P.pass_pct }}% · unlimited retakes</p></div>
+      <a class="btn" href="{{ P.base }}/module/{{ m.n }}/quiz">{% if m.passed %}Retake quiz{% else %}Start quiz{% endif %} <span class="arrow">{{ icon('arrow') }}</span></a>
+    </div>
+  </article>
+  <aside class="margin-rail" aria-label="Lesson navigation">
+    {% if toc %}<div data-toc><h4>On this page</h4><ol>{% for slug, text in toc %}<li><a href="#{{ slug }}">{{ text }}</a></li>{% endfor %}</ol></div>{% endif %}
+    {% if cites %}<div><h4>Sources in this lesson</h4><div class="sources">{% for c in cites %}<span class="cite">{{ c }}</span>{% endfor %}</div></div>{% endif %}
+    <div><h4>Spotted a mistake?</h4><a class="btn ghost sm" href="mailto:{{ CONTACT }}?subject={{ ('Error report: ' ~ P.code ~ ' v' ~ P.version ~ ' module ' ~ m.n)|urlencode }}&amp;body={{ ('Module ' ~ m.n ~ ': ' ~ m.title ~ '\nSection or sentence:\nWhat is wrong:\nSource (if you have one):\n')|urlencode }}">Report an error</a></div>
+    <div class="notice info" style="font-size:12.5px">{{ icon('info') }}<span>General education, not legal advice. Always check the current consolidated text.</span></div>
+  </aside>
+</div>
+{% endblock %}

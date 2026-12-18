@@ -1,0 +1,178 @@
+{
+  "_comment": "Real prospect accounts, public business evidence only (checked 2026-12-04). Employee bands are third-party estimates; where an estimate straddles two bands the lower band is used. Contacts are role routes on the company's own site, never guessed personal emails. Score with: python3 tools/lead_scoring.py score data/prospects.json",
+  "observed_at": "2026-12-04",
+  "accounts": [
+    {
+      "name": "Seeq",
+      "website": "https://www.seeq.com",
+      "industry": "saas",
+      "band": "100-499",
+      "contact": "info@seeq.com (published on Seeq's AWS Marketplace listing for pricing questions; confirm on seeq.com before use)",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, effective 2026-11-09, CB A-LIGN; scope covers employees' AI use",
+          "https://www.prnewswire.com/news-releases/seeq-achieves-isoiec-42001-certification-for-ai-management-system-302956903.html"
+        ]
+      ]
+    },
+    {
+      "name": "Coveo",
+      "website": "https://www.coveo.com",
+      "industry": "saas",
+      "band": "500-1999",
+      "contact": "https://www.coveo.com/en/contact",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, CB Schellman, 2026-11-10",
+          "https://stockhouse.com/news/press-releases/2026/11/10/coveo-achieves-iso-iec-42001-certification-reinforcing-its-commitment-to"
+        ]
+      ]
+    },
+    {
+      "name": "Bandwidth",
+      "website": "https://www.bandwidth.com",
+      "industry": "saas",
+      "band": "500-1999",
+      "contact": "https://www.bandwidth.com/contact/",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, products and operations worldwide, 2026-08-20",
+          "https://www.prnewswire.com/news-releases/bandwidth-achieves-isoiec-42001-certification-for-ai-management-system-reinforcing-leadership-in-trusted-ai-infrastructure-302855868.html"
+        ]
+      ]
+    },
+    {
+      "name": "Greenhouse",
+      "website": "https://www.greenhouse.com",
+      "industry": "hr_tech",
+      "band": "500-1999",
+      "contact": "https://www.greenhouse.com/contact",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, 2026-02-25",
+          "https://www.prnewswire.com/news-releases/greenhouse-achieves-isoiec-42001-certification-for-responsible-ai-governance-302696433.html"
+        ],
+        [
+          "consequential_decision_ai",
+          "Hiring platform with AI features (same release)",
+          "https://www.prnewswire.com/news-releases/greenhouse-achieves-isoiec-42001-certification-for-responsible-ai-governance-302696433.html"
+        ]
+      ]
+    },
+    {
+      "name": "SOCi",
+      "website": "https://www.soci.ai",
+      "industry": "saas",
+      "band": "500-1999",
+      "contact": "find by hand (site blocks automated reading)",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, 2025-01-23",
+          "https://www.prnewswire.com/news-releases/soci-achieves-prestigious-iso-42001-certification-for-ethical-ai-practices-302358742.html"
+        ]
+      ]
+    },
+    {
+      "name": "Eleos Health",
+      "website": "https://eleos.health",
+      "industry": "health_tech",
+      "band": "100-499",
+      "contact": "https://eleos.health/contact-us/",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, CB Mastermind, 2025-11-12",
+          "https://eleos.health/press-releases/eleos-earns-iso-42001-certification/"
+        ]
+      ]
+    },
+    {
+      "name": "Seismic",
+      "website": "https://www.seismic.com",
+      "industry": "saas",
+      "band": "2000+",
+      "contact": "https://www.seismic.com/contact/",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, 2025-07-22. Merged with Highspot 2026-08-18 (Permira release); Highspot alone ~1,024 staff (GeekWire, LinkedIn data), so combined likely >2,000 (UNVERIFIED): enterprise, later",
+          "https://www.seismic.com/newsroom/press-releases/seismic-earns-iso-42001-certification-leading-the-way-in-trusted-enterprise-ai/"
+        ]
+      ]
+    },
+    {
+      "name": "HeyMarvin",
+      "website": "https://heymarvin.com",
+      "industry": "saas",
+      "band": "1-99",
+      "contact": "https://heymarvin.com/contact",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, 2025-10-27",
+          "https://www.businesswire.com/news/home/20251027283599/en/"
+        ]
+      ]
+    },
+    {
+      "name": "Harver (pymetrics)",
+      "website": "https://harver.com",
+      "industry": "hr_tech",
+      "band": "100-499",
+      "contact": "find by hand (site blocks automated reading)",
+      "route": "partnership",
+      "evidence": [
+        [
+          "consequential_decision_ai",
+          "Hiring assessment used in employment decisions",
+          "https://www.sc.com/en/uploads/sites/66/content/docs/Harver_SSP_Public-Summary-2.pdf"
+        ],
+        [
+          "colorado_or_nyc_exposure",
+          "Annual NYC LL144 bias audit by BABL AI",
+          "https://www.sc.com/en/uploads/sites/66/content/docs/Harver_SSP_Public-Summary-2.pdf"
+        ]
+      ]
+    },
+    {
+      "name": "Gem",
+      "website": "https://www.gem.com",
+      "industry": "hr_tech",
+      "band": "1-99",
+      "contact": "https://www.gem.com/contact",
+      "route": "partnership",
+      "evidence": [
+        [
+          "consequential_decision_ai",
+          "AI Ranking of candidates",
+          "https://talent.okta.com/rs/987-NDK-658/images/gem-independent-bias-audit.pdf"
+        ],
+        [
+          "colorado_or_nyc_exposure",
+          "NYC LL144 bias audit by BABL AI, 2024-11-12",
+          "https://talent.okta.com/rs/987-NDK-658/images/gem-independent-bias-audit.pdf"
+        ]
+      ]
+    },
+    {
+      "name": "Cornerstone OnDemand",
+      "website": "https://www.cornerstoneondemand.com",
+      "industry": "hr_tech",
+      "band": "2000+",
+      "contact": "https://www.cornerstoneondemand.com/partners/",
+      "route": "partnership",
+      "evidence": [
+        [
+          "iso42001_pursuit",
+          "42001 certified, 2025-01-06",
+          "https://www.cornerstoneondemand.com/company/news-room/press-releases/cornerstone-announces-iso42001-certification-the-global-standard-for-responsible-ai/"
+        ]
+      ]
+    }
+  ]
+}
