@@ -10,7 +10,10 @@ Arguments: number of new emails to send (default 100).
 
 All paths are relative to `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI/data/leads/`. Rules from `CLAUDE.md` apply: published addresses only, no guesses, no web forms, CAN-SPAM opt-out in every email, never re-email anyone who replied, bounced or opted out.
 
-## 0. Daily cap
+## 0. Sending window (owner rule, 2026-12-17)
+Send outreach and follow-ups **only Mon–Fri, 10:00 AM to 2:00 PM Pacific** (1–5 PM Eastern), so every recipient gets it in business hours. Check `TZ=America/Los_Angeles date` first. Outside the window: send nothing, say so, and leave the rows queued for the next window. No weekend, evening or holiday sends, ever.
+
+## 0b. Daily cap
 Count rows in `outreach_log.csv` with today's date and status starting `sent` (F1 follow-ups excluded). If that is already N or more, send nothing and just report. Otherwise send only the difference.
 
 ## 1. Check Gmail first (equalityconsultation@gmail.com tools)
