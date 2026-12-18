@@ -136,32 +136,32 @@ date,company,email,source,list,draft,status
 2026-12-12,WeatherTech,sales@weathertech.com,https://www.weathertech.com/,level1_IL,S2-IL,sent
 ,Young Horses,business@younghorsesgames.com,https://younghorsesgames.com/contact/,level1_IL,D-IL,skip (poor fit)
 ,Zenith Electronics,info@zenith.com,https://zenith.com/,level1_IL,D-IL,skip (poor fit)
-,5W Public Relations,info@5wpr.com,https://www.5wpr.com/,nyc_employers,S2-NY,queued
-,AlixPartners,info@alixpartners.com,https://www.alixpartners.com/,nyc_employers,S2-NY,queued
+2026-12-17,5W Public Relations,info@5wpr.com,https://www.5wpr.com/,nyc_employers,S2-NY,sent
+2026-12-17,AlixPartners,info@alixpartners.com,https://www.alixpartners.com/,nyc_employers,S2-NY,sent
 2026-12-16,Bernstein Litowitz Berger & Grossmann,humanresources@blbglaw.com,https://www.blbglaw.com/contact,nyc_employers,S2-NY,sent
-,Better.com,hello@better.com,https://better.com/,nyc_employers,S2-NY,queued
-,BetterCloud,info@bettercloud.com,https://www.bettercloud.com/contact/,nyc_employers,S2-NY,queued
-,Bisnow Media,marketing@bisnow.com,https://www.bisnow.com/about,nyc_employers,S2-NY,queued
-,Brooklyn Brewery,info@brooklynbrewery.com,https://www.brooklynbrewery.com/contact,nyc_employers,S2-NY,queued
-,Bulova,info@bulova.com,https://www.bulova.com,nyc_employers,S2-NY,queued
-,Burson (company),contact@bursonglobal.com,https://www.bursonglobal.com/contact,nyc_employers,S2-NY,queued
-,Casebook PBC,sales@casebook.net,https://www.casebook.net/contact-us/,nyc_employers,S2-NY,queued
-,Catchafire,hello@catchafire.org,http://catchafire.org/about,nyc_employers,S2-NY,queued
-,Centrical,sales@centrical.com,https://centrical.com/company/lets-connect/,nyc_employers,S2-NY,queued
-,Chartbeat,hello@chartbeat.com,https://chartbeat.com/,nyc_employers,S2-NY,queued
-,Christie's,info@christies.com,https://www.christies.com/,nyc_employers,S2-NY,queued
-,Corcoran Group,info@corcoran.com,https://www.corcoran.com/,nyc_employers,S2-NY,queued
-,Dandelion Energy,sales@dandelionenergy.com,https://dandelionenergy.com/contact,nyc_employers,S2-NY,queued
-,DataArt,sales@dataart.com,https://www.dataart.com/,nyc_employers,S2-NY,queued
-,Enigma Technologies,contact@enigma.com,https://www.enigma.com/contact-us,nyc_employers,S2-NY,queued
-,Eurasia Group,info@eurasiagroup.net,https://www.eurasiagroup.net/contact-us,nyc_employers,S2-NY,queued
-,Fenton Communications,contact@fenton.com,https://fenton.com/contact/,nyc_employers,S2-NY,queued
-,Fetch Pet Insurance,info@fetchpet.com,https://www.fetchpet.com/contact-us,nyc_employers,S2-NY,queued
-,Focus Financial Partners,info@focuspartners.com,https://corporate.focuspartners.com/contact-us,nyc_employers,S2-NY,queued
-,Gotham Greens,sales@gothamgreens.com,https://www.gothamgreens.com/contact/,nyc_employers,S2-NY,queued
-,Huge (digital agency),business@hugeinc.com,https://www.hugeinc.com/,nyc_employers,S2-NY,queued
-,Innovid,info@innovid.com,https://www.innovid.com/about-us,nyc_employers,S2-NY,queued
-,Insider Inc.,bizdev@businessinsider.com,https://www.businessinsider.com/contact,nyc_employers,S2-NY,queued
+2026-12-17,Better.com,hello@better.com,https://better.com/,nyc_employers,S2-NY,sent
+2026-12-17,BetterCloud,info@bettercloud.com,https://www.bettercloud.com/contact/,nyc_employers,S2-NY,sent
+2026-12-17,Bisnow Media,marketing@bisnow.com,https://www.bisnow.com/about,nyc_employers,S2-NY,sent
+2026-12-17,Brooklyn Brewery,info@brooklynbrewery.com,https://www.brooklynbrewery.com/contact,nyc_employers,S2-NY,sent
+2026-12-17,Bulova,info@bulova.com,https://www.bulova.com,nyc_employers,S2-NY,sent
+2026-12-17,Burson (company),contact@bursonglobal.com,https://www.bursonglobal.com/contact,nyc_employers,S2-NY,sent
+2026-12-17,Casebook PBC,sales@casebook.net,https://www.casebook.net/contact-us/,nyc_employers,S2-NY,sent
+2026-12-17,Catchafire,hello@catchafire.org,http://catchafire.org/about,nyc_employers,S2-NY,sent
+2026-12-17,Centrical,sales@centrical.com,https://centrical.com/company/lets-connect/,nyc_employers,S2-NY,sent
+2026-12-17,Chartbeat,hello@chartbeat.com,https://chartbeat.com/,nyc_employers,S2-NY,sent
+2026-12-17,Christie's,info@christies.com,https://www.christies.com/,nyc_employers,S2-NY,sent
+2026-12-17,Corcoran Group,info@corcoran.com,https://www.corcoran.com/,nyc_employers,S2-NY,sent
+2026-12-17,Dandelion Energy,sales@dandelionenergy.com,https://dandelionenergy.com/contact,nyc_employers,S2-NY,sent
+2026-12-17,DataArt,sales@dataart.com,https://www.dataart.com/,nyc_employers,S2-NY,sent
+2026-12-17,Enigma Technologies,contact@enigma.com,https://www.enigma.com/contact-us,nyc_employers,S2-NY,sent
+2026-12-17,Eurasia Group,info@eurasiagroup.net,https://www.eurasiagroup.net/contact-us,nyc_employers,S2-NY,sent
+2026-12-17,Fenton Communications,contact@fenton.com,https://fenton.com/contact/,nyc_employers,S2-NY,sent
+2026-12-17,Fetch Pet Insurance,info@fetchpet.com,https://www.fetchpet.com/contact-us,nyc_employers,S2-NY,sent
+2026-12-17,Focus Financial Partners,info@focuspartners.com,https://corporate.focuspartners.com/contact-us,nyc_employers,S2-NY,sent
+2026-12-17,Gotham Greens,sales@gothamgreens.com,https://www.gothamgreens.com/contact/,nyc_employers,S2-NY,sent
+2026-12-17,Huge (digital agency),business@hugeinc.com,https://www.hugeinc.com/,nyc_employers,S2-NY,sent
+2026-12-17,Innovid,info@innovid.com,https://www.innovid.com/about-us,nyc_employers,S2-NY,sent
+2026-12-17,Insider Inc.,bizdev@businessinsider.com,https://www.businessinsider.com/contact,nyc_employers,S2-NY,sent
 ,Kohn Pedersen Fox,info@kpf.com,https://www.kpf.com/contact,nyc_employers,S2-NY,queued
 ,LendKey,sales@lendkey.com,https://www.lendkey.com/contact-us/,nyc_employers,S2-NY,queued
 ,Liquidnet,info@liquidnet.com,https://www.liquidnet.com/,nyc_employers,S2-NY,queued
@@ -254,31 +254,31 @@ date,company,email,source,list,draft,status
 2026-12-16,WeTalentia,sales@wetalentia.com,https://wetalentia.com/,staffing,S2-US,sent
 2026-12-16,IS&T Consulting Group,info@is-t.net,https://www.is-t.net/,staffing,S2-US,sent
 2026-12-17,Envestnet,peopleandculture@envestnet.com,auto-reply from hr@envestnet.com naming this address (2026-12-11),level1_IL,S2-IL,sent
-,AdGreetz,hello@adgreetz.com,https://www.adgreetz.com/,level1_il_ca_co,S2-CA,queued
-,Anova Culinary,info@anovaculinary.com,https://anovaculinary.com/pages/contact,level1_il_ca_co,S2-CA,queued
-,AppLovin,jobs@applovin.com,https://www.applovin.com/en/careers,level1_il_ca_co,S2-CA,queued
-,AppsFlyer,careers@appsflyer.com,https://www.appsflyer.com/company/contact/,level1_il_ca_co,S2-CA,queued
-,ATTN:,info@attn.com,https://www.attn.com/,level1_il_ca_co,S2-CA,queued
-,AWE (TV network),hr@awetv.com,https://awetv.com/careers/,level1_il_ca_co,S2-CA,queued
-,BACtrack,info@bactrack.com,https://www.bactrack.com/pages/contact-us,level1_il_ca_co,S2-CA,queued
-,Bento Box Entertainment,info@bentoboxent.com,https://www.bentoboxent.com/about,level1_il_ca_co,S2-CA,queued
-,Betabrand,info@betabrand.com,https://www.betabrand.com/,level1_il_ca_co,S2-CA,queued
-,Blue California,info@bluecal-ingredients.com,https://bluecal-ingredients.com/,level1_il_ca_co,S2-CA,queued
-,Bon Appétit Management Company,info@bamco.com,https://www.bamco.com/,level1_il_ca_co,S2-CA,queued
-,Brit + Co,hello@brit.co,https://www.brit.co/,level1_il_ca_co,S2-CA,queued
-,California Fish Grill,hello@cafishgrill.com,https://www.cafishgrill.com/pages/contact-us,level1_il_ca_co,S2-CA,queued
-,Chartres Lodging Group,contact@chartreslodging.com,https://www.chartreslodging.com/,level1_il_ca_co,S2-CA,queued
-,Circa (company),info@c1rca.com,https://c1rca.com/,level1_il_ca_co,S2-CA,queued
-,City National Bank (California),talentacquisition@cnb.com,https://careers.cnb.com/,level1_il_ca_co,S2-CA,queued
-,Cloudinary,hr.operations@cloudinary.com,https://cloudinary.com/about,level1_il_ca_co,S2-CA,queued
-,Confluent,info@confluent.io,https://www.confluent.io/contact/,level1_il_ca_co,S2-CA,queued
-,Crinetics Pharmaceuticals,talentacquisition@crinetics.com,https://crinetics.com/careers/,level1_il_ca_co,S2-CA,queued
-,"Crossbar, Inc.",info@crossbar-inc.com,https://crossbar-inc.com/,level1_il_ca_co,S2-CA,queued
-,CrowdStrike,recruiting@crowdstrike.com,https://www.crowdstrike.com/en-us/careers/,level1_il_ca_co,S2-CA,queued
-,Cupertino Electric,hrsharedservices@cei.com,https://www.cei.com/contact,level1_il_ca_co,S2-CA,queued
-,Cycling '74,jobs@cycling74.com,https://cycling74.com/contact,level1_il_ca_co,S2-CA,queued
-,DataDirect Networks,info@ddn.com,https://www.ddn.com/,level1_il_ca_co,S2-CA,queued
-,DNEG,info@dneg.com,https://www.dneg.com/contact,level1_il_ca_co,S2-CA,queued
+2026-12-17,AdGreetz,hello@adgreetz.com,https://www.adgreetz.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,Anova Culinary,info@anovaculinary.com,https://anovaculinary.com/pages/contact,level1_il_ca_co,S2-CA,sent
+2026-12-17,AppLovin,jobs@applovin.com,https://www.applovin.com/en/careers,level1_il_ca_co,S2-CA,sent
+2026-12-17,AppsFlyer,careers@appsflyer.com,https://www.appsflyer.com/company/contact/,level1_il_ca_co,S2-CA,sent
+2026-12-17,ATTN:,info@attn.com,https://www.attn.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,AWE (TV network),hr@awetv.com,https://awetv.com/careers/,level1_il_ca_co,S2-CA,sent
+2026-12-17,BACtrack,info@bactrack.com,https://www.bactrack.com/pages/contact-us,level1_il_ca_co,S2-CA,sent
+2026-12-17,Bento Box Entertainment,info@bentoboxent.com,https://www.bentoboxent.com/about,level1_il_ca_co,S2-CA,sent
+2026-12-17,Betabrand,info@betabrand.com,https://www.betabrand.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,Blue California,info@bluecal-ingredients.com,https://bluecal-ingredients.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,Bon Appétit Management Company,info@bamco.com,https://www.bamco.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,Brit + Co,hello@brit.co,https://www.brit.co/,level1_il_ca_co,S2-CA,sent
+2026-12-17,California Fish Grill,hello@cafishgrill.com,https://www.cafishgrill.com/pages/contact-us,level1_il_ca_co,S2-CA,sent
+2026-12-17,Chartres Lodging Group,contact@chartreslodging.com,https://www.chartreslodging.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,Circa (company),info@c1rca.com,https://c1rca.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,City National Bank (California),talentacquisition@cnb.com,https://careers.cnb.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,Cloudinary,hr.operations@cloudinary.com,https://cloudinary.com/about,level1_il_ca_co,S2-CA,sent
+2026-12-17,Confluent,info@confluent.io,https://www.confluent.io/contact/,level1_il_ca_co,S2-CA,sent
+2026-12-17,Crinetics Pharmaceuticals,talentacquisition@crinetics.com,https://crinetics.com/careers/,level1_il_ca_co,S2-CA,sent
+2026-12-17,"Crossbar, Inc.",info@crossbar-inc.com,https://crossbar-inc.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,CrowdStrike,recruiting@crowdstrike.com,https://www.crowdstrike.com/en-us/careers/,level1_il_ca_co,S2-CA,sent
+2026-12-17,Cupertino Electric,hrsharedservices@cei.com,https://www.cei.com/contact,level1_il_ca_co,S2-CA,sent
+2026-12-17,Cycling '74,jobs@cycling74.com,https://cycling74.com/contact,level1_il_ca_co,S2-CA,sent
+2026-12-17,DataDirect Networks,info@ddn.com,https://www.ddn.com/,level1_il_ca_co,S2-CA,sent
+2026-12-17,DNEG,info@dneg.com,https://www.dneg.com/contact,level1_il_ca_co,S2-CA,sent
 ,DripDrop ORS,hello@dripdrop.com,https://dripdrop.com/,level1_il_ca_co,S2-CA,queued
 ,Erply,info@erply.com,https://erply.com/contact-us,level1_il_ca_co,S2-CA,queued
 ,Fentons Creamery,info@fentonscreamery.com,https://www.fentonscreamery.com/,level1_il_ca_co,S2-CA,queued
