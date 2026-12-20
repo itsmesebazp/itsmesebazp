@@ -73,7 +73,7 @@ Signature: `The training team · Equality Consultation · {owner phone}` then sm
 > Hi {Company} team, Congrats on your ISO/IEC 42001 certificate. When the auditor asks how your staff show AI awareness, what will you show them? Our short online course gives each person a Certificate of Completion and gives you a report ready to file. [See the course] Want a free seat to look around?
 
 **S2: HR teams.** Subject: *AI in your hiring tools*
-> Hi {Company} team, {state line} Does your recruiting team know what to look for? Our 2-hour course shows them. [See the course] Want a free seat to try it?
+> Hi {Company} team, {state line} Does your recruiting team know what to look for? Our 2½-hour course shows them. [See the course] Want a free seat to try it?
 - CA: "California now treats AI hiring tools like any other hiring decision, and the records have to be kept for four years."
 - IL: "Illinois now bars AI in hiring that has a discriminatory effect, and candidates must be told when AI is used."
 - CO: "From January 2027, Colorado gives candidates notice, an explanation and a human review when automated tools help decide."
@@ -84,7 +84,7 @@ Signature: `The training team · Equality Consultation · {owner phone}` then sm
 > Hi {Company} team, Your customers are dealing with new AI hiring rules in NYC, California and Colorado. We run a short course that gets their HR teams up to speed. [See the course] Open to a quick chat about pointing them our way?
 
 **F1: one follow-up, 7 days after the first email (owner approved 2026-12-16; scheduled).** Sent as a reply in the same thread, only to people who did not reply, bounce or auto-reply "retired". Subject stays the same (Re:).
-> Hi {Company} team, Quick nudge on my note last week. If AI shows up anywhere in your hiring, a 2-hour course for your recruiters is the easiest fix. [See the course] Happy to send a free seat. Just reply "yes".
+> Hi {Company} team, Quick nudge on my note last week. If AI shows up anywhere in your hiring, a 2½-hour course for your recruiters is the easiest fix. [See the course] Happy to send a free seat. Just reply "yes".
 Same short signature and opt-out. No second follow-up.
 
 The longer drafts below are kept for reference only.
@@ -101,13 +101,13 @@ Friendly, upbeat and straight to the point; present the offer as something new; 
 Claims check: Certificate of Completion only; no "certified", "accredited" or partner wording about our course; no PECB mention until an agreement is signed.
 
 ### Draft D: HR teams, Level 1 (new house voice)
-**Subject:** New for HR teams: 2 hours to fairer AI hiring
+**Subject:** New for HR teams: 2½ hours to fairer AI hiring
 
 Hi {first name},
 
 Something new for your HR team! AI hiring rules just landed in Illinois (2026) and California (2025), Colorado's arrive in 2027, and many AI screening features switch on quietly inside the tools you already use.
 
-*AI Literacy for Teams* is a 2-hour online course that shows recruiters and HR partners how to spot an unfair AI tool, use AI safely with candidate data, and raise a flag the right way. Each person gets a Certificate of Completion; you get a record for your files. $129 a person, $99 each for 5 or more.
+*AI Literacy for Teams* is a 2½-hour online course that shows recruiters and HR partners how to spot an unfair AI tool, use AI safely with candidate data, and raise a flag the right way. Each person gets a Certificate of Completion; you get a record for your files. $129 a person, $99 each for 5 or more.
 
 At Equality Consultation our aim is simple: level the playing field, so every candidate gets a fair look and every team, not just the giants, has the know-how.
 
@@ -141,7 +141,7 @@ Hi {first name},
 
 Quick one for your HR team! Since October 2025, California's civil-rights rules cover AI tools used in hiring, and the related records have to be kept for four years.
 
-*AI Literacy for Teams* is a new 2-hour online course that shows recruiters and HR partners how to spot an unfair AI tool, use AI safely with candidate data, and raise a flag the right way. Each person gets a Certificate of Completion; you get a training record for your files. $129 a person, $99 each for 5 or more.
+*AI Literacy for Teams* is a new 2½-hour online course that shows recruiters and HR partners how to spot an unfair AI tool, use AI safely with candidate data, and raise a flag the right way. Each person gets a Certificate of Completion; you get a training record for your files. $129 a person, $99 each for 5 or more.
 
 At Equality Consultation we're here to level the playing field: a fair look for every candidate, and the same know-how for your team as the giants have.
 
@@ -151,13 +151,13 @@ Want a free seat to try it first?
 Not for you? Reply "no thanks" and I won't write again.
 
 ### Draft D-IL: Illinois HR teams
-**Subject:** Illinois' AI hiring rule is live: a 2-hour course for your HR team
+**Subject:** Illinois' AI hiring rule is live: a 2½-hour course for your HR team
 
 Hi {first name},
 
 Something new for your HR team! Since January, Illinois law says AI used in hiring, promotion or discipline must not have a discriminatory effect, ZIP codes can't stand in for protected traits, and people must be told when AI is used.
 
-*AI Literacy for Teams* is a new 2-hour online course that helps recruiters and HR partners spot an unfair AI tool, handle candidate data safely, and answer "was AI used?" with confidence. Certificate of Completion for each person, a training record for you. $129 a person, $99 each for 5 or more.
+*AI Literacy for Teams* is a new 2½-hour online course that helps recruiters and HR partners spot an unfair AI tool, handle candidate data safely, and answer "was AI used?" with confidence. Certificate of Completion for each person, a training record for you. $129 a person, $99 each for 5 or more.
 
 Equality Consultation exists to level the playing field, for candidates and for teams like yours.
 
@@ -173,7 +173,7 @@ Hi {first name},
 
 A heads-up for your HR team! From January 2027, Colorado's new law gives people notice, an explanation and a human review when automated tools are used in decisions like hiring.
 
-*AI Literacy for Teams* is a new 2-hour online course that gets recruiters and HR partners ready: spotting unfair AI tools, using AI safely with candidate data, and handling requests for explanation or review. Certificate of Completion for each person. $129 a person, $99 each for 5 or more.
+*AI Literacy for Teams* is a new 2½-hour online course that gets recruiters and HR partners ready: spotting unfair AI tools, using AI safely with candidate data, and handling requests for explanation or review. Certificate of Completion for each person. $129 a person, $99 each for 5 or more.
 
 At Equality Consultation our aim is a level playing field: fair decisions for people, and a fair start for your team.
 
