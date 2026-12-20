@@ -6,7 +6,7 @@
   "color": "#0b8a71",
   "icon": "scale",
   "version": "1.1-draft",
-  "status": "draft",
+  "status": "live",
   "pass_mark": 0.75,
   "module_quiz_items": 10,
   "final_items": 20,
@@ -90,5 +90,150 @@
     "GAA-P1-021",
     "GAA-P1-022",
     "GAA-P1-024"
-  ]
+  ],
+  "page": {
+    "eyebrow": "For privacy, compliance, legal and risk teams",
+    "headline": "AI governance training that shows its <em>sources</em>.",
+    "lede": "New AI rules are close: Colorado’s from 1 January 2027, the EU AI Act’s high-risk duties from December 2027. This course teaches the people who own AI risk to build and run the programme those rules expect, with every rule tied to its article or clause.",
+    "who": [
+      {
+        "title": "Privacy and data protection teams",
+        "text": "Adding AI to an existing GDPR and privacy programme, and running assessments that cover both."
+      },
+      {
+        "title": "Compliance, legal and risk",
+        "text": "Owning AI policy, vendor contracts, incident reporting and the regulatory map."
+      },
+      {
+        "title": "AI governance and ISO/IEC 42001 owners",
+        "text": "Building the inventory, controls, training records and internal audit an AI management system needs."
+      }
+    ],
+    "why_now": {
+      "title": "The dates are set. The programme takes months to build.",
+      "intro": "Most companies buy far more AI than they build, and the duties land on them either way. The course maps each rule to the work your team has to do.",
+      "rows": [
+        {
+          "where": "New York City",
+          "when": "Since 5 July 2023",
+          "what": "Bias audit, published results and advance notice before AI tools are used in hiring or promotion."
+        },
+        {
+          "where": "EU AI Act, Art. 4",
+          "when": "Since 2 February 2025",
+          "what": "Providers and deployers take measures to support AI literacy among their staff (wording as amended in 2026)."
+        },
+        {
+          "where": "Colorado",
+          "when": "From 1 January 2027",
+          "what": "Duties for automated decision-making technology in consequential decisions.",
+          "note": "Enforcement is currently on hold under a court-approved stay; the course explains how to check the latest position."
+        },
+        {
+          "where": "EU AI Act, high-risk",
+          "when": "From 2 December 2027",
+          "what": "Annex III high-risk duties: risk management, oversight, logs, transparency and more."
+        }
+      ],
+      "footnote": "A summary for general education, not legal advice. Check the current consolidated text of each law before relying on a date."
+    },
+    "features": [
+      {
+        "icon": "scale",
+        "title": "Every rule cited",
+        "text": "Article and clause references on every duty, a source list for each lesson, and flags on anything that still rests on secondary sources."
+      },
+      {
+        "icon": "quiz",
+        "title": "Real scenarios, fairly graded",
+        "text": "Questions are workplace scenarios, with an explanation for every wrong answer. Grading happens on our server, and each final draws a fresh set."
+      },
+      {
+        "icon": "award",
+        "title": "Templates your team keeps",
+        "text": "Eight working templates, from an AI inventory and impact assessment to a vendor questionnaire and an AI literacy plan, ready to adapt."
+      }
+    ],
+    "outcomes": [
+      "Build a one-page map of the AI rules that apply to your organisation",
+      "Work out your role for each AI system: provider, deployer or something else",
+      "Build an AI inventory and sort each use by risk",
+      "Run one impact assessment that covers the AI Act, GDPR and ISO/IEC 42001",
+      "Design human oversight, notices and controls that work in practice",
+      "Vet AI vendors and write the contract clauses you need",
+      "Run a role-based AI literacy programme and keep the evidence",
+      "Monitor, report incidents, audit and keep the programme current"
+    ],
+    "modules": {
+      "1": [
+        "Sort any AI rule into law, framework or standard",
+        "Find the dates that apply to you",
+        "Build a one-page regulatory map"
+      ],
+      "2": [
+        "Work out your organisation’s role for each AI system",
+        "Spot when a buyer becomes a provider, with all its duties",
+        "Write a role memo an auditor would accept"
+      ],
+      "3": [
+        "Build an AI inventory an auditor would ask for",
+        "Screen each use against banned practices",
+        "Decide which uses are high-risk"
+      ],
+      "4": [
+        "Know which assessment you need, and when",
+        "Run one assessment that covers several rules",
+        "Calculate and read a basic bias check"
+      ],
+      "5": [
+        "Design human oversight that works in practice",
+        "Write the notices people are owed",
+        "Pick controls for generative AI risks"
+      ],
+      "6": [
+        "Vet a vendor with evidence, not promises",
+        "Write the AI clauses your contracts need",
+        "Keep watching vendors after you sign"
+      ],
+      "7": [
+        "Design role-based AI literacy training",
+        "Keep training evidence an auditor will accept",
+        "Meet ISO/IEC 42001 competence requirements"
+      ],
+      "8": [
+        "Spot and report serious AI incidents on time",
+        "Plan an internal audit of your programme",
+        "Keep the programme current as laws change"
+      ]
+    },
+    "single_seat_usd": 595,
+    "faq": [
+      {
+        "q": "Does it count toward IAPP or ISACA continuing education?",
+        "a": "Many IAPP holders (AIGP, CIPP, CIPM, CIPT) and ISACA holders (CISA, CISM, CRISC, CGEIT) can self-report training like this toward their continuing-education requirements. The certificate shows the course length and an ID that can be verified online, which is the record those rules ask for. Each body applies its own rules and decides what it accepts; we are not affiliated with either."
+      },
+      {
+        "q": "Does this make my company compliant with the EU AI Act?",
+        "a": "No course can do that on its own. The course trains people to run an AI governance programme. The AI Act addresses AI literacy of staff in Article 4. Check the current consolidated text, because the 2026 amendments changed parts of the Act. Training records like our completion report can support an AI literacy programme."
+      },
+      {
+        "q": "How current is the content?",
+        "a": "Each certificate records the course version. We review content when the law changes, and lessons flag any statement that still needs confirming against the primary source."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EU",
+        "cite": "AI Act, Regulation (EU) 2024/1689; Digital Omnibus on AI, Regulation (EU) 2026/1744; GDPR, Regulation (EU) 2016/679"
+      },
+      {
+        "label": "Standards and frameworks",
+        "cite": "ISO/IEC 42001:2023; NIST AI RMF 1.0 and Generative AI Profile"
+      },
+      {
+        "label": "US",
+        "cite": "Colorado SB 26-189; NYC Local Law 144 of 2021 and 6 RCNY 5-300 to 5-304"
+      }
+    ]
+  }
 }
