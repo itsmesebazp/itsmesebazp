@@ -91,6 +91,7 @@ class Program:
     color: str = "#0b8a71"
     icon: str = "book"
     diagnostic: list = field(default_factory=list)  # item ids reserved for the free public diagnostic
+    page: dict = field(default_factory=dict)  # optional marketing copy for the public course page (program.json "page")
     modules: list = field(default_factory=list)
     bank: dict = field(default_factory=dict)
 
@@ -173,6 +174,37 @@ class Program:
             sum(m["qcount"] for m in self.modules) + self.final_items)
 
     @property
+    def lesson_minutes(self) -> int:
+        return sum(m["minutes"] for m in self.modules)
+
+    @property
+    def quiz_minutes(self) -> int:
+        return round(1.5 * sum(m["qcount"] for m in self.modules))
+
+    @property
+    def final_minutes(self) -> int:
+        return round(1.5 * self.final_items)
+
+    @property
+    def public_version(self) -> str:
+        """The version as buyers see it on public pages: no "-draft" suffix (certificates keep the full version)."""
+        return re.sub(r"-draft$", "", self.version)
+
+    @property
+    def price_rows(self) -> list:
+        """Seat prices for the public page, from the checkout settings: [(seats label, usd per seat), ...]."""
+        tiers = [(max(n, self.min_seats), p) for n, p in self.tiers]
+        tiers = [t for i, t in enumerate(tiers) if i + 1 == len(tiers) or tiers[i + 1][0] > t[0]]
+        rows = []
+        for i, (n, p) in enumerate(tiers):
+            if n > self.max_online_seats:
+                break
+            top = min(tiers[i + 1][0] - 1, self.max_online_seats) if i + 1 < len(tiers) else self.max_online_seats
+            label = f"{n} seat" if n == top == 1 else f"{n}\u2013{top} seats" if top > n else f"{n} seats"
+            rows.append((label, p))
+        return rows
+
+    @property
     def total_hours(self) -> str:
         return f"{round(self.total_minutes / 30) / 2:g}"
 
@@ -225,7 +257,7 @@ def load_program(content_dir: Path) -> Program:
                 access_period=meta.get("access_period", "12 months"),
                 external_exam=meta.get("external_exam", {}), checkout=meta.get("checkout", {}),
                 color=meta.get("color", "#0b8a71"), icon=meta.get("icon", "book"),
-                diagnostic=[i for i in meta.get("diagnostic_items", []) if i in bank])
+                diagnostic=[i for i in meta.get("diagnostic_items", []) if i in bank], page=meta.get("page", {}))
     for m in meta["modules"]:
         f = content_dir / "site" / "lessons" / f"m{m['n']:02d}.html"
         raw = expand(f.read_text(encoding="utf-8")) if f.exists() else "<p>This lesson is being written.</p>"
