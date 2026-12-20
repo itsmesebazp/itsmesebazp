@@ -21,7 +21,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 
 ## 2. Things only you can do (in this order)
 0. **Stripe activation** (account exists, payments off): paste the answers in `PLATFORM/STRIPE_ACTIVATION.md`. **Email forwarding: verified working 2026-12-11** (all five addresses). Still to do: Gmail "Send mail as" training@ (`DOMAIN_AND_EMAIL_SETUP.md`).
-1. **PECB call: Saturday Dec 19, 9:00 AM Eastern** (Albert set it Dec 14; Zoom link in the calendar hold and his email). Script is in the calendar event and `01_…/PECB_CALL_NOTES.md`. Afterwards, paste your notes to Claude.
+1. **PECB: paused until Level 1 sells** (your decision, Dec 20; the Dec 19 call did not happen). Nothing to do now.
 2. **15-minute USPTO search** (`TRADEMARK_CHECK.md` §3), then settle D1 and D4.
 3. **Accountant call** (`company/ACCOUNTANT_QUESTIONS.md`), then **form the LLC + get an EIN + open a bank account** (`LLC_FORMATION_GUIDE.md`; operating agreement draft in `company/`).
 4. **Domain, mailbox, postal address** (`DOMAIN_AND_EMAIL_SETUP.md`). Then tell Claude the addresses: Claude fills the sales sheet, legal pages and drafts.
@@ -35,7 +35,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 ## 3. Waiting on others (Claude watches Gmail)
 | Who | Status | Claude's next check |
 |---|---|---|
-| PECB (Albert) | **Call set: Sat Dec 19, 9:00 AM ET** (Zoom; calendar hold added) | Join the call; Reseller Agreement comes after it; PECB closes Dec 25 – Jan 10 |
+| PECB (Albert) | **Paused until Level 1 sells** (owner, Dec 20); Dec 19 call did not happen | Nothing until Level 1 sells; PECB is closed Dec 25 – Jan 10 |
 | AMPP | **Declined Dec 7**: not taking new US partners or licensees. Our coatings course stays independent (own Certificate of Completion) | Decide whether business 02 still goes ahead as an independent course (D13) |
 | BICSI | Replied Dec 4 (no fee schedule); on hold until business 01 sells | When courses are chosen |
 | IAPP | AIGP voucher/integration questions sent Dec 6 (you approved) | When they reply |
