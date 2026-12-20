@@ -147,7 +147,7 @@ date,company,email,source,list,draft,status
 2026-12-17,Burson (company),contact@bursonglobal.com,https://www.bursonglobal.com/contact,nyc_employers,S2-NY,sent
 2026-12-17,Casebook PBC,sales@casebook.net,https://www.casebook.net/contact-us/,nyc_employers,S2-NY,sent
 2026-12-17,Catchafire,hello@catchafire.org,http://catchafire.org/about,nyc_employers,S2-NY,sent
-2026-12-17,Centrical,sales@centrical.com,https://centrical.com/company/lets-connect/,nyc_employers,S2-NY,sent
+2026-12-17,Centrical,sales@centrical.com,https://centrical.com/company/lets-connect/,nyc_employers,S2-NY,blocked by recipient server 2026-12-17 (group rejects outside mail)
 2026-12-17,Chartbeat,hello@chartbeat.com,https://chartbeat.com/,nyc_employers,S2-NY,sent
 2026-12-17,Christie's,info@christies.com,https://www.christies.com/,nyc_employers,S2-NY,sent
 2026-12-17,Corcoran Group,info@corcoran.com,https://www.corcoran.com/,nyc_employers,S2-NY,sent
@@ -157,8 +157,8 @@ date,company,email,source,list,draft,status
 2026-12-17,Eurasia Group,info@eurasiagroup.net,https://www.eurasiagroup.net/contact-us,nyc_employers,S2-NY,sent
 2026-12-17,Fenton Communications,contact@fenton.com,https://fenton.com/contact/,nyc_employers,S2-NY,sent
 2026-12-17,Fetch Pet Insurance,info@fetchpet.com,https://www.fetchpet.com/contact-us,nyc_employers,S2-NY,sent
-2026-12-17,Focus Financial Partners,info@focuspartners.com,https://corporate.focuspartners.com/contact-us,nyc_employers,S2-NY,sent
-2026-12-17,Gotham Greens,sales@gothamgreens.com,https://www.gothamgreens.com/contact/,nyc_employers,S2-NY,sent
+2026-12-17,Focus Financial Partners,info@focuspartners.com,https://corporate.focuspartners.com/contact-us,nyc_employers,S2-NY,blocked by recipient server 2026-12-17
+2026-12-17,Gotham Greens,sales@gothamgreens.com,https://www.gothamgreens.com/contact/,nyc_employers,S2-NY,sent; auto-reply 2026-12-17 (no reply content)
 2026-12-17,Huge (digital agency),business@hugeinc.com,https://www.hugeinc.com/,nyc_employers,S2-NY,sent
 2026-12-17,Innovid,info@innovid.com,https://www.innovid.com/about-us,nyc_employers,S2-NY,sent
 2026-12-17,Insider Inc.,bizdev@businessinsider.com,https://www.businessinsider.com/contact,nyc_employers,S2-NY,sent
