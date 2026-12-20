@@ -100,6 +100,20 @@ Owner, 2026-12-20: sell both AI courses through the same email. One main offer s
 
 ("See the course" → /ai-at-work. Same short signature and opt-out.)
 
+### Bold, friendly voice (DRAFT 2026-12-20, owner to approve; daily sends keep the approved wording until then)
+Owner, 2026-12-20: add AI at Work to the follow-up too, and make the emails friendly with the confident, direct energy of a top salesperson. Guardrails kept: short, one clear ask, no false urgency or scarcity, no "certified/accredited", Certificate of Completion only, same signature and "no thanks" opt-out. No celebrity names in the emails.
+
+**S2-B: HR teams (would replace S2 + AI at Work line).** Subject: *AI in your hiring tools*
+> Hi {Company} team, {state line} Your recruiters need to know what to look for, and this is the fastest way to get there: a 2½-hour online course they can finish this week. [See the course] Everyone else on your team? [AI at Work] gets them using AI safely in 2 hours. Reply "yes" and we'll set you up with a free seat.
+
+**S4-B: companies with no HR angle (would replace S4).** Subject: *Your team and AI*
+> Hi {Company} team, Your people are already using AI for email, documents and meetings. The real question: are they using it right? Our 2-hour online course shows them what AI gets wrong and what never to paste in, with a Certificate of Completion for each person. [See the course] Reply "yes" and the free seat is yours.
+
+**F1-B: the one follow-up, now with both courses (would replace F1).** Reply in the same thread, 7 days later, only if no reply.
+> Hi {Company} team, Following up, because this one matters: AI is already in your hiring tools and in your team's inbox. Two quick wins: a 2½-hour course for your recruiters ([AI Literacy for Teams]) and a 2-hour course for everyone else ([AI at Work]). Reply "yes" and we'll send you a free seat.
+
+(Links: AI Literacy for Teams → /ai-literacy; AI at Work → /ai-at-work. Plain-text copy spells out both full addresses.)
+
 The longer drafts below are kept for reference only.
 
 
