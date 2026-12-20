@@ -276,7 +276,7 @@ def hours_label(minutes: int) -> str:
 
 def sample_cert(P: programs.Program) -> dict:
     return dict(learner_name="Alex Morgan", course_title=P.title, cert_id=f"{certs.PREFIX}-{P.code}-2026-SAMPLE",
-                issued_on=date.today().isoformat(), course_version=P.version,
+                issued_on=date.today().isoformat(), course_version=P.public_version,
                 statement="Sample certificate. It confirms course completion and assessment performance. "
                           "It is not a professional certification and is not accredited.")
 

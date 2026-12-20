@@ -35,7 +35,7 @@ Then skim the new rows and drop obvious poor fits (micro shops, defunct, wrong c
 ## 3. Send
 - Subject: `AI in your hiring tools`. From the default send-as (training@).
 - HTML body, with the plain-text copy alongside (`body`):
-  `Hi {Company} team,` / `{opening line for the row's draft}` / `Does your recruiting team know what to look for? Our 2-hour course shows them.` / `<a href="https://learn.equalityconsultation.com/ai-literacy">See the course</a>` (plain text: `See the course: https://learn.equalityconsultation.com/ai-literacy`) / `Want a free seat to try it?` / signature.
+  `Hi {Company} team,` / `{opening line for the row's draft}` / `Does your recruiting team know what to look for? Our 2½-hour course shows them.` / `<a href="https://learn.equalityconsultation.com/ai-literacy">See the course</a>` (plain text: `See the course: https://learn.equalityconsultation.com/ai-literacy`) / `Want a free seat to try it?` / signature.
 - Opening lines (owner approved; draft column): S2-CA, S2-IL, S2-CO, S2-NY, S2-US: exact wording in `../../PROSPECTS.md` §3 and the `CLAUDE.md` decision log.
 - Signature, phone and postal address: **copy them from the most recent sent outreach email in Gmail** (`in:sent subject:"AI in your hiring tools"`). They are never stored in this repo.
 - Use the company name as written on its site (drop "(company)", ", Inc." etc.).

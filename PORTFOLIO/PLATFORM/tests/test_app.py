@@ -156,6 +156,21 @@ class Platform(unittest.TestCase):
         self.assertIn('href="/demo"', home)
         self.assertIn("Equality Consultation", home)
 
+    def test_course_page_for_buyers(self):
+        c = TestClient(main.app)
+        for slug in ("ai-governance", "demo"):
+            page = c.get(f"/{slug}").text
+            for word in ("Pilot", "-draft", "PILOT"):
+                self.assertNotIn(word, page, f"{slug} shows a draft label")
+            self.assertIn("Certificate of Completion", page)
+            self.assertIn(f"About {main.PROGRAMS[slug].total_hours} hours", page)
+            self.assertNotIn('class="cite"', page.split('id="curriculum"')[1].split("</section>")[0])
+        page = c.get("/ai-governance").text
+        for text in ("$495", "$445", "$395", "$595", "50 or more seats", "subject=Free%20seat", "Who should take it",
+                     "Why now", "What is your refund policy?", "What data do you keep"):
+            self.assertIn(text, page)
+        self.assertNotIn("subject=Free%20seat", c.get("/demo").text)  # no free-seat offer on a coming-soon course
+
     def test_bulk_add(self):
         _, admin = new_company("Z", "z@z.com", 3)
         r = admin.post("/admin/learners/bulk", data={"program": AIG.slug, "lines":

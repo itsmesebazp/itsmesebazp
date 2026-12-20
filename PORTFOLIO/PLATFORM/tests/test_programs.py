@@ -31,6 +31,12 @@ class Content(unittest.TestCase):
                     self.assertRegex(q["objective"], r"^LO\d+\.\d+$")
                     self.assertRegex(q["id"], r"^[A-Z]+-[A-Z0-9]+-\d+$")
                 self.assertGreaterEqual(len(p.draw_final()), p.final_items)
+                self.assertNotIn("draft", p.public_version)
+                for label, price in p.price_rows:  # the public price list must match what checkout charges
+                    self.assertEqual(p.price_for(int(label.split("\u2013")[0].split(" ")[0])), price, p.slug)
+        by = {p.slug: p for p in PROGRAMS}
+        if "ai-literacy" in by:
+            self.assertEqual(by["ai-literacy"].price_rows, [("1\u20134 seats", 129), ("5\u201324 seats", 99), ("25\u201349 seats", 79)])
 
 
 if __name__ == "__main__":

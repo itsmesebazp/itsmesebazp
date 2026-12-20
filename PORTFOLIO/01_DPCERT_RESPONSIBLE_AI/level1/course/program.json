@@ -6,7 +6,7 @@
   "color": "#2f6fb0",
   "icon": "book",
   "version": "1.0-draft",
-  "status": "draft",
+  "status": "live",
   "pass_mark": 0.75,
   "module_quiz_items": 8,
   "final_items": 20,
@@ -56,5 +56,129 @@
       "n": 4,
       "title": "When to raise a flag"
     }
-  ]
+  ],
+  "page": {
+    "eyebrow": "For HR teams, recruiters and people managers",
+    "headline": "Help your HR team use AI fairly, safely and within the rules.",
+    "lede": "AI now screens, ranks and drafts inside the tools your recruiters already use. This short online course shows your people how to spot an unfair tool, keep candidate data out of the wrong places, and raise a flag before a complaint does it for them.",
+    "who": [
+      {
+        "title": "Recruiters and sourcers",
+        "text": "They meet AI first: match scores, ranked shortlists, video-interview scoring and chatbots on the careers page."
+      },
+      {
+        "title": "HR business partners",
+        "text": "They field the questions: “Was AI used in this decision?”, requests for review, and accommodation requests."
+      },
+      {
+        "title": "People managers who hire",
+        "text": "They make the final call, and need to know when a tool’s output deserves a second look."
+      }
+    ],
+    "why_now": {
+      "title": "There is no single US “AI hiring law”. There are several, and more are coming.",
+      "intro": "Long-standing anti-discrimination law already covers AI tools, and a growing number of states and cities have added AI-specific duties on top. The course gives your team a working map of each one.",
+      "rows": [
+        {
+          "where": "Everywhere in the US",
+          "when": "Long-standing",
+          "what": "Anti-discrimination law applies to AI tools. No unjustified disparate impact; assessments must allow for disability accommodation."
+        },
+        {
+          "where": "New York City",
+          "when": "Since 5 July 2023",
+          "what": "An independent bias audit within a year before use, the results published, and 10 business days’ notice to candidates."
+        },
+        {
+          "where": "California",
+          "when": "Since 1 October 2025",
+          "what": "Discrimination through an automated-decision system breaks state law. Keep the system’s data and records for 4 years."
+        },
+        {
+          "where": "Illinois",
+          "when": "Since 1 January 2026",
+          "what": "No AI that has a discriminatory effect, no ZIP codes as a stand-in for protected groups, and people must be told when AI is used."
+        },
+        {
+          "where": "Colorado",
+          "when": "From 1 January 2027",
+          "what": "Notice, an explanation of adverse decisions, a chance to correct data, and human review.",
+          "note": "Enforcement is currently on hold under a court-approved stay; the course explains how to check the latest position."
+        },
+        {
+          "where": "The EU",
+          "when": "From 2 December 2027",
+          "what": "AI used in recruitment and decisions about workers is high-risk, with duties on oversight, logs and informing workers."
+        }
+      ],
+      "footnote": "A summary for general education, not legal advice. Your legal team decides how these rules apply to your organisation."
+    },
+    "outcomes": [
+      "Tell predictive and generative AI apart, and see where each already sits in your HR tools",
+      "Decide what candidate and employee data may, and may not, go into an AI tool",
+      "Check an AI-written draft before it is used or sent",
+      "Spot the warning signs of an unfair tool, using a simple pass-rate check",
+      "Explain what NYC, Illinois, California, Colorado and EU rules ask of HR",
+      "Answer “was AI used?” and handle requests for review or accommodation",
+      "Escalate a concern to the right person, with what they need to act"
+    ],
+    "modules": {
+      "1": [
+        "See where AI already sits in your hiring and HR tools",
+        "Know why a working tool can still give unfair results",
+        "Know what a real “human in the loop” has to do"
+      ],
+      "2": [
+        "Keep sensitive candidate and employee data out of the wrong tools",
+        "Check AI-written drafts before they go out",
+        "Find and follow your company’s AI policy, even where it is silent"
+      ],
+      "3": [
+        "Spot a tool that screens out one group far more than another",
+        "Know what NYC, Illinois, California and Colorado require, and when",
+        "Know when EU rules apply to your hiring"
+      ],
+      "4": [
+        "Recognise the red flags in an AI tool’s results",
+        "Escalate a concern with the right evidence",
+        "Handle a candidate’s question about AI, or a request for review"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Does this course make us compliant with NYC, Illinois or Colorado rules?",
+        "a": "No course can do that on its own. Those rules ask for things like bias audits, notices and human review. The course trains your people to recognise when those duties apply and to involve the right person. Training records from the course can support your wider programme. It is general education, not legal advice."
+      },
+      {
+        "q": "We don’t hire in those states. Is it still useful?",
+        "a": "Yes. Federal anti-discrimination law applies to AI tools everywhere in the US, and safe use of AI with candidate and employee data matters wherever you are. Module 3 shows which state and city rules apply where."
+      }
+    ],
+    "sources": [
+      {
+        "label": "US anti-discrimination law",
+        "cite": "Title VII, 42 U.S.C. 2000e-2(k); ADA; ADEA; adverse-impact guideline 29 CFR 1607.4(D)"
+      },
+      {
+        "label": "New York City",
+        "cite": "Local Law 144 of 2021; rules 6 RCNY 5-300 to 5-304"
+      },
+      {
+        "label": "California",
+        "cite": "Civil Rights Council automated-decision systems regulations under FEHA (effective 1 Oct 2025)"
+      },
+      {
+        "label": "Illinois",
+        "cite": "HB 3773 (Public Act 103-0804), amending the Illinois Human Rights Act"
+      },
+      {
+        "label": "Colorado",
+        "cite": "SB 26-189; stay in X.AI LLC v. Weiser, D. Colo. No. 1:26-cv-01515"
+      },
+      {
+        "label": "EU",
+        "cite": "AI Act, Regulation (EU) 2024/1689, Annex III(4) and Art. 4; Digital Omnibus on AI, Regulation (EU) 2026/1744"
+      }
+    ]
+  }
 }

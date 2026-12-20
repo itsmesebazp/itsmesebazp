@@ -60,7 +60,7 @@
           <span class="xp-icon">{{ icon(q.icon) }}</span>
           <span class="pill {{ 'good' if q.status == 'live' else 'accent' if q.status == 'draft' else '' }}">{{ q.status_label }}</span>
         </div>
-        <div class="xp-code mono">{{ q.code }} · v{{ q.version }}</div>
+        <div class="xp-code mono">{{ q.code }} · v{{ q.public_version }}</div>
         <h3>{{ q.title }}</h3>
         <p>{{ q.tagline }}</p>
         <div class="xp-for"><span class="mono">For</span> {{ q.audience }}</div>
