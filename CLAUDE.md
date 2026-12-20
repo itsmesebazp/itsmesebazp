@@ -23,7 +23,7 @@ This repository is the owner's portfolio of online certification and training bu
 ## Portfolio at a glance
 | # | Business | Folder | Status |
 |---|---|---|---|
-| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Level 2 Running AI Governance built (8 modules, 252 items). Level 1 AI Literacy for Teams built (`level1/`, 4 modules, 64 items, $129; Pilot). Partner talks: PECB (accredited) and DPCert (unaccredited) |
+| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Level 2 Running AI Governance built (8 modules, 252 items). Level 1 AI Literacy for Teams built (`level1/`, 4 modules, 64 items, $129). **AI at Work** (every employee; `ai_at_work/`, 4 modules, 64 items, $129) **live 2026-12-20**. Partner talks: PECB (accredited) and DPCert (unaccredited) |
 | 02 | AMPP Corrosion & Coatings (merged #14) | `PORTFOLIO/02_AMPP_CORROSION` | Course built (8 modules, 160 items). AMPP declined US partners (2026-12-07). **Paused 2026-12-11** (status coming-soon, no checkout) |
 | 03 | BICSI ICT Infrastructure | `PORTFOLIO/03_BICSI_ICT` | Research done; GO via BICSI CEC Provider Program. **No courses chosen yet** |
 | 04+ | ASTM, AEE, NEHA, … (handoff §3 numbering, 26 total) | — | Not started |
@@ -83,6 +83,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 - 2026-12-20 · Owner: **AI at Work name and price approved**: name "AI at Work"; $129 list, $99 each (5–24), $79 each (25+), same as Level 1. **Going live (merge into `claude/cool-archimedes-ef3kow`, status → live): owner said "not yet" (2026-12-20); stays on its branch.** Moffatt v. Air Canada (S82) now verified from the decision text (see next line).
 - 2026-12-20 · Owner: **keep the Air Canada chatbot example** (Moffatt v. Air Canada, S82) in AI at Work Module 3. Tried the tribunal site and CanLII again: both refuse automated access (403), so it stays VERIFIED-SECONDARY (ABA, CBC, CTV, law firms agree). Before going live, someone opens canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html in a browser and confirms the holding.
 - 2026-12-20 · Owner pasted the **Moffatt v. Air Canada decision text**. S82 now **VERIFIED-PRIMARY** (paras 2, 15, 17, 22, 27, 32, 44). Module 3 wording matched to it (the tribunal's "remarkable submission" quote; negligent misrepresentation; damages) and the quiz explanation updated. Nothing in AI at Work is now below primary-source level except BACKGROUND course-practice items. Going live still waits on the owner.
+- 2026-12-20 · Owner: **"AI at Work go live."** Merged the live branch into `claude/ai-at-work-course` (page redesign; no conflicts in code), added the redesigned page copy for AI at Work (`page` in its program.json: who, why now, outcomes, per-module points, FAQ, sources; facts only from S77–S82), status **live**, then merged into `claude/cool-archimedes-ef3kow` (auto-deploys to learn.equalityconsultation.com). Tests 60 pass. Buy page at learn.…/ai-at-work/buy ($129 / $99 / $79).
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |

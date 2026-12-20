@@ -42,9 +42,12 @@ class Content(unittest.TestCase):
         self.assertTrue(all(m["title"] for m in META["modules"]))
         self.assertEqual(len(list(P.worksheets.glob("*.csv"))), 2)
 
-    def test_not_for_sale_yet(self):
-        self.assertEqual(P.status, "coming-soon")  # owner approves going live separately
+    def test_live(self):
+        self.assertEqual(P.status, "live")  # owner approved going live 2026-12-20
         self.assertNotIn("draft", P.version.lower())
+        for k in ("headline", "lede", "who", "why_now", "outcomes", "modules", "faq", "sources"):
+            self.assertIn(k, P.page)
+        self.assertEqual(set(P.page["modules"]), {"1", "2", "3", "4"})
 
     def test_candidate_price_same_as_level1(self):
         self.assertEqual(P.tiers, [(1, 129), (5, 99), (25, 79)])
@@ -52,7 +55,7 @@ class Content(unittest.TestCase):
 
     def test_no_credential_claims(self):
         text = json.dumps({k: META[k] for k in ("title", "summary", "tagline", "audience", "frameworks", "cert_line",
-                                                "modules")})
+                                                "modules", "page")})
         for m in P.modules:
             text += m["html"]
         self.assertIsNone(BANNED.search(text), BANNED.search(text) and BANNED.search(text).group(0))
@@ -105,16 +108,16 @@ class App(unittest.TestCase):
         for k in ("STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET"):
             os.environ.pop(k, None)
 
-    def test_page_shows_but_checkout_is_closed(self):
+    def test_page_and_checkout_open(self):
         c = TestClient(main.app)
         page = c.get("/ai-at-work")
         self.assertEqual(page.status_code, 200)
         self.assertIn("AI at Work", page.text)
-        self.assertNotIn("/ai-at-work/buy", page.text)
-        self.assertFalse(main.checkout_on(P))
-        self.assertEqual(c.get("/ai-at-work/buy").status_code, 404)
-        r = c.post("/ai-at-work/buy", data={"company": "X", "admin_email": "a@x.com", "seats": 5, "terms": "yes"})
-        self.assertEqual(r.status_code, 404)
+        self.assertIn("/ai-at-work/buy", page.text)
+        self.assertTrue(main.checkout_on(P))
+        buy = c.get("/ai-at-work/buy")
+        self.assertEqual(buy.status_code, 200)
+        self.assertIn("129", buy.text)
 
     def test_learner_can_finish_and_get_certificate(self):
         r = TestClient(main.app).post("/owner/companies", data={"key": os.environ["OWNER_KEY"], "name": "AAW Co",

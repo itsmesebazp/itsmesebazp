@@ -18,7 +18,7 @@ Everything Claude could do without you is done. This is the full list of what's 
 | D11 | **Level 1 on the main site:** set its status in `Website/tools/site.config.json` (otherwise it shows "Coming soon") | Set to Pilot or leave | main-site project |
 | D12 | **Expert review** before ANAB: the biggest accreditation gap is subject-matter-expert sign-off of the courses | Who and when (paid or not) | `01_…/ANAB_READINESS_PACK.md` §2 |
 | D13 | **Coatings course (business 02): DONE 2026-12-11, paused** (status "Coming soon", no checkout; course kept intact) | — | `02_…/04_AUTHORIZATION_AND_ACCREDITATION.md` §1, §5 |
-| D14 | **AI at Work** (new Level 1 for every employee; built 2026-12-20 on branch `claude/ai-at-work-course`, not live). **Name and price DONE 2026-12-20: "AI at Work", $129 / $99 (5–24) / $79 (25+)** | Still open: go live? Say so and Claude merges it into the live branch and sets status to live | `01_…/ai_at_work/review/`, `21_SOURCE_REGISTER.md` §E |
+| D14 | **AI at Work: DONE 2026-12-20.** Name "AI at Work", $129 / $99 (5–24) / $79 (25+), live at learn.…/ai-at-work | — | `01_…/ai_at_work/` |
 
 ## 2. Things only you can do (in this order)
 0. **Stripe activation** (account exists, payments off): paste the answers in `PLATFORM/STRIPE_ACTIVATION.md`. **Email forwarding: verified working 2026-12-11** (all five addresses). Still to do: Gmail "Send mail as" training@ (`DOMAIN_AND_EMAIL_SETUP.md`).
