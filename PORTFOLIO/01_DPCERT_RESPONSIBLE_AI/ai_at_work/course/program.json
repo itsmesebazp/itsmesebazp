@@ -1,0 +1,57 @@
+{
+  "slug": "ai-at-work",
+  "code": "AAW",
+  "title": "AI at Work",
+  "short": "AI at Work",
+  "color": "#6a4fb3",
+  "icon": "book",
+  "version": "1.0",
+  "status": "coming-soon",
+  "pass_mark": 0.75,
+  "module_quiz_items": 8,
+  "final_items": 20,
+  "tagline": "A short course for every employee on using AI tools safely and well at work.",
+  "summary": "For anyone who uses AI at work, in any role. What AI tools get wrong, how to keep customer, employee and company data out of the wrong tools, how to check and own what AI produces, and how to follow your company's AI rules and speak up when something looks wrong.",
+  "audience": "Every employee who uses or may use AI tools at work",
+  "frameworks": [
+    "EU AI Act Art. 4",
+    "EU Commission AI literacy Q&A",
+    "NIST AI 600-1"
+  ],
+  "price_from": "$129 / learner",
+  "checkout": {
+    "seat_price_usd": 129,
+    "min_seats": 1,
+    "tiers": [
+      [
+        5,
+        99
+      ],
+      [
+        25,
+        79
+      ]
+    ],
+    "max_online_seats": 49
+  },
+  "access_period": "12 months",
+  "cert_line": "Four modules on what AI gets wrong, keeping data safe, checking AI output and following company AI rules, with a final assessment.",
+  "modules": [
+    {
+      "n": 1,
+      "title": "What AI is and what it gets wrong"
+    },
+    {
+      "n": 2,
+      "title": "Keeping data safe with AI tools"
+    },
+    {
+      "n": 3,
+      "title": "Checking and owning AI output"
+    },
+    {
+      "n": 4,
+      "title": "Your company's AI rules and when to speak up"
+    }
+  ]
+}
