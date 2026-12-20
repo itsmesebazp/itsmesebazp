@@ -33,11 +33,16 @@ python3 -I tools/addq.py /tmp/kept.csv outreach_log.csv <list-name>
 Then skim the new rows and drop obvious poor fits (micro shops, defunct, wrong company).
 
 ## 3. Send
-- Subject: `AI in your hiring tools`. From the default send-as (training@).
-- HTML body, with the plain-text copy alongside (`body`):
-  `Hi {Company} team,` / `{opening line for the row's draft}` / `Does your recruiting team know what to look for? Our 2½-hour course shows them.` / `<a href="https://learn.equalityconsultation.com/ai-literacy">See the course</a>` (plain text: `See the course: https://learn.equalityconsultation.com/ai-literacy`) / `Want a free seat to try it?` / signature.
+Both AI courses go in the same email (owner approved 2026-12-20). From the default send-as (training@). HTML body, with the plain-text copy alongside (`body`).
+- **S2 rows (draft S2-CA, S2-IL, S2-CO, S2-NY, S2-US, and every older HR row):** subject `AI in your hiring tools`. Body:
+  `Hi {Company} team,` / `{opening line for the row's draft}` / `Does your recruiting team know what to look for? Our 2½-hour course shows them.` / `<a href="https://learn.equalityconsultation.com/ai-literacy">See the course</a>` / `For everyone else on your team, <a href="https://learn.equalityconsultation.com/ai-at-work">AI at Work</a> covers safe, everyday AI use in 2 hours.` / `Want a free seat to try either one?` / signature.
+  Plain text: `See the course: https://learn.equalityconsultation.com/ai-literacy` and `AI at Work: https://learn.equalityconsultation.com/ai-at-work`.
+- **S4 rows (draft S4):** subject `Your team and AI`. Body:
+  `Hi {Company} team,` / `Your people probably already use AI for email, documents and meetings. Do they know what it gets wrong, and what not to paste in? Our 2-hour online course covers both, with a Certificate of Completion for each person.` / `<a href="https://learn.equalityconsultation.com/ai-at-work">See the course</a>` (plain text: `See the course: https://learn.equalityconsultation.com/ai-at-work`) / `Want a free seat to try it?` / signature.
+  S4 is for companies with no hiring or HR angle. All rows queued before 2026-12-21 stay S2. When a top-up adds companies from a general (not HR, not staffing) list, set their draft to `S4`.
+- Course lengths: AI Literacy for Teams (HR) is **2½-hour**; AI at Work is **2-hour**. Never swap them.
 - Opening lines (owner approved; draft column): S2-CA, S2-IL, S2-CO, S2-NY, S2-US: exact wording in `../../PROSPECTS.md` §3 and the `CLAUDE.md` decision log.
-- Signature, phone and postal address: **copy them from the most recent sent outreach email in Gmail** (`in:sent subject:"AI in your hiring tools"`). They are never stored in this repo.
+- Signature, phone and postal address: **copy them from the most recent sent outreach email in Gmail** (`in:sent subject:"AI in your hiring tools"`, for S4 rows too). They are never stored in this repo.
 - Use the company name as written on its site (drop "(company)", ", Inc." etc.).
 - Stop at N. Set each row to `date=<today>`, `status=sent`.
 

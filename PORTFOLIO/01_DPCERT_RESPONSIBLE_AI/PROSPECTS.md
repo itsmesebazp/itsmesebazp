@@ -87,10 +87,10 @@ Signature: `The training team · Equality Consultation · {owner phone}` then sm
 > Hi {Company} team, Quick nudge on my note last week. If AI shows up anywhere in your hiring, a 2½-hour course for your recruiters is the easiest fix. [See the course] Happy to send a free seat. Just reply "yes".
 Same short signature and opt-out. No second follow-up.
 
-### AI at Work in the same email (DRAFT 2026-12-20, owner to approve; not used by the daily sends yet)
+### AI at Work in the same email (owner APPROVED 2026-12-20; daily sends use these from Dec 21)
 Owner, 2026-12-20: sell both AI courses through the same email. One main offer stays first; AI at Work gets one line with its own link (**https://learn.equalityconsultation.com/ai-at-work**). S1, S3 and F1 stay as they are.
 
-**S2 + AI at Work (replaces S2 once approved).** Subject: *AI in your hiring tools*
+**S2 + AI at Work (replaces S2 from Dec 21).** Subject: *AI in your hiring tools*
 > Hi {Company} team, {state line} Does your recruiting team know what to look for? Our 2½-hour course shows them. [See the course] For everyone else on your team, [AI at Work] covers safe, everyday AI use in 2 hours. Want a free seat to try either one?
 
 (About 60 words. "See the course" → /ai-literacy; "AI at Work" → /ai-at-work. Plain-text copy spells out both full addresses.)
