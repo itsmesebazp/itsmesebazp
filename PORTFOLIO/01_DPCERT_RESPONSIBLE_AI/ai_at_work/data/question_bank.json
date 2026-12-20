@@ -1075,7 +1075,7 @@
    "correct": [
     "C"
    ],
-   "explanation": "The tribunal rejected the idea that the chatbot was separately responsible and ordered the airline to pay.",
+   "explanation": "The tribunal said Air Canada is responsible for all the information on its website, whether from a static page or a chatbot, and ordered it to pay damages.",
    "distractor_explanations": {
     "A": "That argument was rejected.",
     "B": "Not what was decided.",
@@ -1086,7 +1086,7 @@
     "pinpoint": "",
     "source_register": "S82"
    },
-   "verification_status": "VERIFIED-SECONDARY",
+   "verification_status": "VERIFIED-PRIMARY",
    "last_reviewed": "2026-12-20",
    "version": "1.0",
    "sme_approved": false
