@@ -16,6 +16,7 @@ Going live is an owner-only decision (`CLAUDE.md`, "Owner-only actions"). Before
 - If the folder isn't in `programs.json` yet, add one line `{"content": "../<folder>"}` in the order the owner wants it shown (ask if unsure).
 
 ## 2. Pre-flight checks (stop and report on any failure)
+Run `cd PORTFOLIO/PLATFORM && python3 tools/course_check.py <slug>` and have the `course-content-reviewer` agent review the course. Any FAIL or "Must fix" stops the go-live until fixed or the owner explicitly accepts it. The checks below are what they cover:
 1. **Sources.** Every legal or factual claim in the course's lessons is in the business's `21_SOURCE_REGISTER.md`, and none it relies on is marked **UNVERIFIED**. A claim seen only in news or law-firm reports gets read at the primary source now (court, regulator, official journal); if that can't be done, tell the owner which claim and why, and don't go live.
 2. **Wording.** No "certified", "accredited", "certification" or "approved by" about our own course in `program.json`, lessons, worksheets, question bank or `course/landing.html`:
    `grep -rniE '\b(certified|accredited|certification|approved by)\b' <folder>/course <folder>/site <folder>/data`
