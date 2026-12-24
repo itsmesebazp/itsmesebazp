@@ -11,19 +11,19 @@
    "type": "single",
    "stem": "How does an AI chat assistant produce its answer?",
    "options": {
-    "A": "It looks the answer up in a verified database",
+    "A": "It looks up the answer in a database of checked facts kept by the provider",
     "B": "It predicts likely next words based on patterns it learned",
-    "C": "It copies the top search result",
-    "D": "It asks a human expert in the background"
+    "C": "It searches the web and copies the most relevant result word for word",
+    "D": "It follows rules written by experts for every type of question"
    },
    "correct": [
     "B"
    ],
    "explanation": "Language models generate text by predicting what is likely to come next.",
    "distractor_explanations": {
-    "A": "There is no verified database behind a typical answer.",
-    "C": "It generates text rather than copying a result.",
-    "D": "No human writes the answer."
+    "A": "There is no checked-facts database behind a typical answer.",
+    "C": "It generates new text rather than copying a result.",
+    "D": "Answers are generated from learned patterns, not hand-written rules."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -31,7 +31,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -43,19 +43,19 @@
    "type": "single",
    "stem": "Why can an AI answer sound confident and still be wrong?",
    "options": {
-    "A": "Because it generates plausible text without checking whether it is true",
-    "B": "Because confident wording means it double-checked",
-    "C": "Because it only answers when it is sure",
-    "D": "Because it is always out of date"
+    "A": "It generates plausible text without checking whether it is true",
+    "B": "It only sounds confident when its sources agree with each other",
+    "C": "Its confidence drops automatically when it is unsure, so it is rarely wrong",
+    "D": "Confident answers have been reviewed by the provider before release"
    },
    "correct": [
     "A"
    ],
    "explanation": "Fluent, confident text is what the model is built to produce; checking truth is not part of that.",
    "distractor_explanations": {
-    "B": "Confidence is a style, not a check.",
-    "C": "It answers even when it has no reliable basis.",
-    "D": "Being out of date is one risk, not the reason for confident errors."
+    "B": "Confident wording says nothing about whether sources were checked.",
+    "C": "Tone does not reliably signal uncertainty; it can be confidently wrong.",
+    "D": "Individual answers are not reviewed by the provider."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -63,7 +63,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -75,9 +75,9 @@
    "type": "single",
    "stem": "A colleague says an AI assistant is 'like a super search engine'. What is the main problem with that view?",
    "options": {
-    "A": "Search engines are slower",
-    "B": "AI assistants cannot answer questions",
-    "C": "Search engines never show AI answers",
+    "A": "Search engines are more up to date, but otherwise they work the same way",
+    "B": "AI assistants only work offline, so they can't reach the internet",
+    "C": "A search engine shows ads, while an AI assistant never does",
     "D": "The assistant generates text; it does not retrieve checked facts"
    },
    "correct": [
@@ -85,9 +85,9 @@
    ],
    "explanation": "In Mata v. Avianca a lawyer who held this belief filed made-up cases. Generated text is not a lookup.",
    "distractor_explanations": {
-    "A": "Speed is not the issue.",
-    "B": "They answer questions, but the answers may be invented.",
-    "C": "Some search pages now include AI answers too."
+    "A": "The difference is not freshness: the assistant generates rather than retrieves.",
+    "B": "Whether it is online is not the issue; generated text can still be wrong.",
+    "C": "Ads are irrelevant to whether the answer is reliable."
    },
    "source": {
     "ref_id": "Mata v. Avianca (S81)",
@@ -95,7 +95,7 @@
     "source_register": "S81"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -107,19 +107,19 @@
    "type": "single",
    "stem": "A tool flags support tickets as 'high priority' based on past tickets. What kind of AI is this most likely?",
    "options": {
-    "A": "A tool that writes new text",
-    "B": "A fixed spelling checker",
+    "A": "A tool that writes new text from a prompt",
+    "B": "A fixed rule that a person wrote for each ticket type",
     "C": "A tool that scores or sorts using patterns in past data",
-    "D": "A meeting recorder"
+    "D": "A tool that records and transcribes support calls"
    },
    "correct": [
     "C"
    ],
    "explanation": "Scoring and ranking tools learn from past data and repeat its patterns.",
    "distractor_explanations": {
-    "A": "It sorts tickets; it doesn't write.",
-    "B": "A spell checker does not prioritise tickets.",
-    "D": "Not related."
+    "A": "Writing new text is generative AI; this tool sorts and scores.",
+    "B": "A fixed hand-written rule does not learn from past tickets.",
+    "D": "Transcription is a different task from ranking tickets."
    },
    "source": {
     "ref_id": "Module 1, What an AI assistant actually does",
@@ -127,7 +127,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -139,19 +139,19 @@
    "type": "single",
    "stem": "Which of these is most likely an AI feature?",
    "options": {
-    "A": "The 'Bold' button in a word processor",
+    "A": "A button labelled 'Track changes' in a document",
     "B": "A button labelled 'Summarise this thread'",
-    "C": "A calendar's time zone setting",
-    "D": "A password reset link"
+    "C": "A setting that blocks emails from unknown senders",
+    "D": "A shared calendar that suggests free meeting times"
    },
    "correct": [
     "B"
    ],
    "explanation": "Features that summarise, write, translate, rank or recommend are typically AI.",
    "distractor_explanations": {
-    "A": "Formatting is not AI.",
-    "C": "A setting, not AI.",
-    "D": "A standard account function."
+    "A": "Track changes simply records edits; it does not generate anything.",
+    "C": "A simple sender block is usually a fixed rule.",
+    "D": "Finding free slots is usually a simple calendar lookup, not AI."
    },
    "source": {
     "ref_id": "Module 1, Where AI shows up in your day",
@@ -159,7 +159,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -172,18 +172,18 @@
    "stem": "Your meeting app now produces automatic notes and action items. How should you treat these?",
    "options": {
     "A": "As AI output that may contain errors",
-    "B": "As an official record that needs no review",
-    "C": "As something only managers can read",
-    "D": "As identical to a human-written transcript"
+    "B": "As accurate, because they are taken word for word from the call",
+    "C": "As the official record once the meeting organiser has seen them",
+    "D": "As reliable for names and dates, but not for opinions"
    },
    "correct": [
     "A"
    ],
    "explanation": "Automatic notes are AI-generated and can miss or invent points.",
    "distractor_explanations": {
-    "B": "They need checking before being relied on.",
-    "C": "Access rules vary; the point is accuracy.",
-    "D": "They are generated and may differ from what was said."
+    "B": "Notes are generated summaries and can misstate what was said.",
+    "C": "Being seen by the organiser does not make them checked.",
+    "D": "Names, dates and numbers are common places for errors."
    },
    "source": {
     "ref_id": "Module 1, Where AI shows up in your day",
@@ -191,7 +191,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -203,9 +203,9 @@
    "type": "single",
    "stem": "Which words in a software update most suggest a new AI feature?",
    "options": {
-    "A": "'Save', 'print' and 'export'",
-    "B": "'Login', 'logout' and 'settings'",
-    "C": "'Font', 'colour' and 'size'",
+    "A": "'Faster', 'improved' and 'bug fixes'",
+    "B": "'Sync', 'backup' and 'offline mode'",
+    "C": "'Templates', 'themes' and 'shortcuts'",
     "D": "'Copilot', 'suggested' and 'generate'"
    },
    "correct": [
@@ -213,9 +213,9 @@
    ],
    "explanation": "AI often arrives under labels like assistant, copilot, smart, suggested or generate.",
    "distractor_explanations": {
-    "A": "Standard file functions.",
-    "B": "Account functions.",
-    "C": "Formatting."
+    "A": "General improvements don't point to an AI feature.",
+    "B": "Syncing and backups are ordinary features.",
+    "C": "Templates and themes are ordinary features."
    },
    "source": {
     "ref_id": "Module 1, Where AI shows up in your day",
@@ -223,7 +223,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -235,19 +235,19 @@
    "type": "single",
    "stem": "What does NIST call it when generative AI confidently states false content?",
    "options": {
-    "A": "Encryption",
-    "B": "Compression",
+    "A": "Drift, when a model's accuracy changes over time",
+    "B": "Overfitting, when a model memorises its training data",
     "C": "Confabulation, often called hallucination",
-    "D": "Calibration"
+    "D": "Bias, when outputs favour one group"
    },
    "correct": [
     "C"
    ],
    "explanation": "NIST AI 600-1 defines confabulation as confidently stated but erroneous or false content, colloquially hallucinations.",
    "distractor_explanations": {
-    "A": "Unrelated security term.",
-    "B": "Unrelated data term.",
-    "D": "Not the term NIST uses for this."
+    "A": "Drift is a real term but means something else.",
+    "B": "Overfitting is a training problem, not confidently stated falsehoods.",
+    "D": "Bias is a different risk from false content."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -255,7 +255,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -267,19 +267,19 @@
    "type": "single",
    "stem": "In Mata v. Avianca (2023), what happened to the lawyers who filed AI-generated fake case citations?",
    "options": {
-    "A": "Nothing, because the AI made the mistake",
+    "A": "Nothing, because they did not know the AI could invent cases",
     "B": "The court imposed a $5,000 penalty on the lawyers and their firm",
-    "C": "The AI company was fined instead",
-    "D": "The case citations were accepted"
+    "C": "They were disbarred and the case was dismissed",
+    "D": "The AI provider was ordered to pay the other side's costs"
    },
    "correct": [
     "B"
    ],
    "explanation": "The court found the lawyers responsible and imposed a $5,000 penalty, jointly on the lawyers and firm.",
    "distractor_explanations": {
-    "A": "The court held the people responsible.",
-    "C": "The AI company was not a party.",
-    "D": "The cases did not exist."
+    "A": "Not knowing was no defence: they had a duty to check.",
+    "C": "The sanction was a $5,000 penalty, not disbarment.",
+    "D": "The court sanctioned the lawyers and firm, not the AI provider."
    },
    "source": {
     "ref_id": "Mata v. Avianca (S81)",
@@ -287,7 +287,7 @@
     "source_register": "S81"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -299,19 +299,19 @@
    "type": "single",
    "stem": "Why might an AI tool give you an old price list as if it were current?",
    "options": {
-    "A": "It may only know data up to a certain date and not your company's latest facts",
-    "B": "It deliberately hides new prices",
-    "C": "Prices cannot be written by AI",
-    "D": "It always searches your company's files first"
+    "A": "It may only know data up to a certain date, not your latest prices",
+    "B": "It saves your earlier chats and repeats the first price it saw",
+    "C": "It rounds prices to make the answer easier to read",
+    "D": "It reads your company's price files but not the newest version"
    },
    "correct": [
     "A"
    ],
    "explanation": "Models learn from data up to a date and don't know your company's facts unless given them.",
    "distractor_explanations": {
-    "B": "It has no intent.",
-    "C": "It can write prices; they may be wrong.",
-    "D": "Many tools do not search your files at all."
+    "B": "The usual cause is a training cut-off, not your chat history.",
+    "C": "Rounding wouldn't produce an old list.",
+    "D": "A general assistant usually can't see your files at all."
    },
    "source": {
     "ref_id": "Module 1, Four ways AI gets it wrong",
@@ -319,7 +319,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -331,9 +331,9 @@
    "type": "single",
    "stem": "Where does bias in AI output usually come from?",
    "options": {
-    "A": "Only from users typing rude prompts",
-    "B": "From the colour scheme of the app",
-    "C": "It cannot happen in modern tools",
+    "A": "From users who phrase their prompts unfairly",
+    "B": "From settings that the provider forgot to switch off",
+    "C": "From the model breaking down after heavy use",
     "D": "From patterns in the human-made data it learned from"
    },
    "correct": [
@@ -341,9 +341,9 @@
    ],
    "explanation": "AI learns from human-made data, which carries human biases; NIST lists harmful bias as a key risk.",
    "distractor_explanations": {
-    "A": "Bias can appear with perfectly neutral prompts.",
-    "B": "Not relevant.",
-    "C": "NIST lists it as a current risk."
+    "A": "Prompts can matter, but the main source is the training data.",
+    "B": "Bias isn't a setting left on by mistake.",
+    "C": "Models don't become biased through wear."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -351,7 +351,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -363,19 +363,19 @@
    "type": "single",
    "stem": "An AI answer includes a reference to a report that supports its claim. What should you assume?",
    "options": {
-    "A": "The report exists and says this",
-    "B": "References are only added when the answer is correct",
+    "A": "The report exists, because AI tools only cite real sources",
+    "B": "The report exists, but the page number may be wrong",
     "C": "The report may be invented or misquoted until you open it",
-    "D": "AI cannot produce references"
+    "D": "The report is real if the title and author look plausible"
    },
    "correct": [
     "C"
    ],
    "explanation": "NIST notes AI can produce confabulated citations that make wrong answers look supported.",
    "distractor_explanations": {
-    "A": "That is exactly the trap.",
-    "B": "References can be generated for wrong answers too.",
-    "D": "It often produces references, real or not."
+    "A": "AI tools can invent sources, as Mata v. Avianca showed.",
+    "B": "The whole report may not exist.",
+    "D": "Invented references often look completely plausible."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -383,7 +383,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -395,19 +395,19 @@
    "type": "single",
    "stem": "What is automation bias?",
    "options": {
-    "A": "Bias built into a robot's hardware",
+    "A": "A machine treating some groups of people worse than others",
     "B": "Trusting an automated system too much and checking less",
-    "C": "A setting that makes AI faster",
-    "D": "Preferring manual work over AI"
+    "C": "Preferring familiar tools over newer AI ones",
+    "D": "An AI favouring the first option it is given"
    },
    "correct": [
     "B"
    ],
    "explanation": "NIST describes automation bias as excessive deference to automated systems.",
    "distractor_explanations": {
-    "A": "Not this.",
-    "C": "Not a setting.",
-    "D": "That would be closer to algorithm aversion."
+    "A": "That describes unfair bias, not automation bias.",
+    "C": "Preferring familiar tools is a different habit.",
+    "D": "Automation bias is about people over-trusting machines."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -415,7 +415,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -429,17 +429,17 @@
    "options": {
     "A": "Rewording your own internal note to be shorter",
     "B": "Telling a customer their exact refund amount",
-    "C": "Deciding which employee gets a promotion",
-    "D": "Writing the safety instructions for a machine"
+    "C": "Ranking employees for this year's bonuses",
+    "D": "Writing the safety steps for a new machine"
    },
    "correct": [
     "A"
    ],
    "explanation": "Low-stakes work you can easily check is a good fit.",
    "distractor_explanations": {
-    "B": "Customer-facing facts need careful checking.",
-    "C": "Decisions about people need a real human decision.",
-    "D": "Safety content is high stakes."
+    "B": "Exact figures for customers are high-stakes and need careful checking.",
+    "C": "Decisions about people need human judgement and company rules.",
+    "D": "Safety instructions are high-stakes; errors can hurt people."
    },
    "source": {
     "ref_id": "Module 1, Good fits and risky fits",
@@ -447,7 +447,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -459,19 +459,19 @@
    "type": "single",
    "stem": "What is the best rule of thumb for how much to rely on AI for a task?",
    "options": {
-    "A": "Always rely on it if the tool is popular",
-    "B": "Rely on it only on Fridays",
-    "C": "Rely on it fully once it has been right three times",
-    "D": "The higher the cost of a mistake and the harder it is to check, the less you rely on it"
+    "A": "Rely on it more once it has been right several times in a row",
+    "B": "Rely on it fully for any task your company has paid for",
+    "C": "Rely on it for facts, but never for writing or wording",
+    "D": "The higher the cost of a mistake, the less you rely on it"
    },
    "correct": [
     "D"
    ],
-   "explanation": "Stakes and checkability decide how much to rely on AI.",
+   "explanation": "The more a mistake would cost, and the harder it is to check, the less you should rely on AI.",
    "distractor_explanations": {
-    "A": "Popularity says nothing about accuracy.",
-    "B": "Nonsense rule.",
-    "C": "Past accuracy breeds over-trust."
+    "A": "Past correct answers don't make the next one safe.",
+    "B": "Paying for a tool doesn't make every answer reliable.",
+    "C": "Facts are where AI often goes wrong; rewording is lower risk."
    },
    "source": {
     "ref_id": "Module 1, Good fits and risky fits",
@@ -479,7 +479,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -491,19 +491,19 @@
    "type": "single",
    "stem": "You ask an AI 'Are you sure?' and it says yes. What does that tell you?",
    "options": {
-    "A": "The answer is now verified",
-    "B": "It has checked an official source",
+    "A": "The answer is now more likely to be right",
+    "B": "It has re-checked its answer against a source",
     "C": "Very little: it can confirm its own mistakes",
-    "D": "It will be fined if wrong"
+    "D": "It would have said so if it were unsure"
    },
    "correct": [
     "C"
    ],
    "explanation": "Asking the same AI to confirm is not verification.",
    "distractor_explanations": {
-    "A": "Self-confirmation is not checking.",
-    "B": "It does not necessarily consult any source.",
-    "D": "Not relevant."
+    "A": "Asking again doesn't make the answer more reliable.",
+    "B": "It doesn't check a source when you ask 'are you sure?'.",
+    "D": "AI tools can confirm their own mistakes confidently."
    },
    "source": {
     "ref_id": "Module 1, Four ways AI gets it wrong",
@@ -511,7 +511,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -523,19 +523,19 @@
    "type": "single",
    "stem": "What can happen to text you type into an AI tool?",
    "options": {
-    "A": "It always disappears when you close the window",
-    "B": "It is only ever seen by you",
-    "C": "Depending on the tool and terms, it may be stored, reviewed or used for training",
-    "D": "It is automatically encrypted and deleted"
+    "A": "It is deleted as soon as you close the chat window",
+    "B": "It is never seen by anyone outside your company",
+    "C": "It may be stored, reviewed or used for training",
+    "D": "It is kept, but only on your own device"
    },
    "correct": [
     "C"
    ],
-   "explanation": "Input goes to the provider; storage, review and training use depend on tool and agreement.",
+   "explanation": "Depending on the tool and its terms, what you type may be stored, reviewed by people or used for training.",
    "distractor_explanations": {
-    "A": "Closing the window does not delete what was sent.",
-    "B": "Others may see it depending on settings and terms.",
-    "D": "Not guaranteed."
+    "A": "Closing the window doesn't remove it from the provider.",
+    "B": "Depending on the terms, the provider may store or review it.",
+    "D": "It usually goes to the provider's servers."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -543,7 +543,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -555,19 +555,19 @@
    "type": "single",
    "stem": "What question should you ask yourself before pasting something into an AI tool?",
    "options": {
-    "A": "'Is the tool free?'",
-    "B": "'Would I be comfortable emailing this to someone outside the company?'",
-    "C": "'Is it lunchtime?'",
-    "D": "'Will this make the answer longer?'"
+    "A": "'Is this tool popular with other teams here?'",
+    "B": "'Would I email this to someone outside the company?'",
+    "C": "'Will the AI give a better answer with more detail?'",
+    "D": "'Have I used this tool for work before?'"
    },
    "correct": [
     "B"
    ],
    "explanation": "If you wouldn't share it outside, it belongs only in an approved tool or nowhere.",
    "distractor_explanations": {
-    "A": "Free tools often have fewer protections.",
-    "C": "Irrelevant.",
-    "D": "Irrelevant."
+    "A": "Popularity doesn't make sharing safe.",
+    "C": "More detail may help the answer but can expose data.",
+    "D": "Past use doesn't make this data safe to share."
    },
    "source": {
     "ref_id": "Module 2, Where your words go",
@@ -575,7 +575,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -587,19 +587,19 @@
    "type": "single",
    "stem": "You deleted an AI chat that contained a customer's details. Is the data gone?",
    "options": {
-    "A": "Not necessarily; it may already be stored or used by the provider",
-    "B": "Yes, deleting the chat always deletes the data",
-    "C": "Yes, if you used a work laptop",
-    "D": "Only if you deleted it within an hour"
+    "A": "Not necessarily; the provider may already have stored or used it",
+    "B": "Yes, deleting a chat also deletes it from the provider's systems",
+    "C": "Yes, as long as you were using a work laptop",
+    "D": "Yes, if you delete it on the same day"
    },
    "correct": [
     "A"
    ],
    "explanation": "You usually cannot take information back once sent; deletion may not remove provider copies.",
    "distractor_explanations": {
-    "B": "Not guaranteed.",
-    "C": "The device doesn't change the provider's copy.",
-    "D": "No such rule."
+    "B": "Deleting your copy may not delete the provider's.",
+    "C": "The device doesn't control what the provider keeps.",
+    "D": "Timing doesn't guarantee the data is gone."
    },
    "source": {
     "ref_id": "Module 2, Where your words go",
@@ -607,7 +607,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -619,9 +619,9 @@
    "type": "single",
    "stem": "NIST warns that generative AI models may do what with sensitive information about individuals?",
    "options": {
-    "A": "Only ever delete it",
-    "B": "Always anonymise it",
-    "C": "Ignore it completely",
+    "A": "Keep it only for as long as the chat is open",
+    "B": "Remove it automatically before training",
+    "C": "Store it, but never reveal it in answers",
     "D": "Leak, generate or correctly infer it"
    },
    "correct": [
@@ -629,9 +629,9 @@
    ],
    "explanation": "NIST AI 600-1: models may leak, generate, or correctly infer sensitive information about individuals.",
    "distractor_explanations": {
-    "A": "Not what NIST says.",
-    "B": "No such guarantee.",
-    "C": "They can surface it."
+    "A": "NIST warns it can persist and leak.",
+    "B": "Automatic removal is not guaranteed.",
+    "C": "NIST warns models may reveal or infer it."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -639,7 +639,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -651,19 +651,19 @@
    "type": "single",
    "stem": "Which of these should never go into an AI tool unless a specific rule allows it?",
    "options": {
-    "A": "A public press release",
-    "B": "A generic question about spreadsheet formulas",
+    "A": "A public press release you want shortened",
+    "B": "A general question about spreadsheet formulas",
     "C": "A password or API key",
-    "D": "Your own draft of a team lunch invite"
+    "D": "A draft agenda for an internal team meeting"
    },
    "correct": [
     "C"
    ],
    "explanation": "Secrets such as passwords and keys never go in.",
    "distractor_explanations": {
-    "A": "Public information is fine.",
-    "B": "Generic questions are fine.",
-    "D": "Nothing sensitive."
+    "A": "Public information is low risk.",
+    "B": "A general question contains no sensitive data.",
+    "D": "A simple internal agenda is usually low risk, though company rules still apply."
    },
    "source": {
     "ref_id": "Module 2, Three kinds of information",
@@ -671,7 +671,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -683,19 +683,19 @@
    "type": "single",
    "stem": "Customer names and contact details belong in which group?",
    "options": {
-    "A": "Fine to use in any tool",
+    "A": "In any tool, as long as you delete the chat afterwards",
     "B": "Only in tools your company approved for it",
-    "C": "Never allowed anywhere, including the CRM",
-    "D": "Public information"
+    "C": "In any well-known tool, since big providers are secure",
+    "D": "In any tool, because contact details are not sensitive"
    },
    "correct": [
     "B"
    ],
    "explanation": "Personal and internal information goes only into approved tools.",
    "distractor_explanations": {
-    "A": "Not any tool.",
-    "C": "They are used at work, just in approved systems.",
-    "D": "They are not public."
+    "A": "Deleting the chat may not remove the data.",
+    "C": "Brand size doesn't mean the tool is approved for this data.",
+    "D": "Contact details are personal data."
    },
    "source": {
     "ref_id": "Module 2, Three kinds of information",
@@ -703,7 +703,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -715,19 +715,19 @@
    "type": "single",
    "stem": "Your company has no AI policy yet. How should you treat an internal project plan?",
    "options": {
-    "A": "As belonging in an approved tool only, and ask before using it",
-    "B": "As public, since there is no rule",
-    "C": "As fine for any personal AI account",
-    "D": "As something to post online"
+    "A": "As belonging in an approved tool only, and ask first",
+    "B": "As fine for any tool, since no rule says otherwise",
+    "C": "As fine for a personal account if you remove names",
+    "D": "As fine to paste in, as long as it is not marked confidential"
    },
    "correct": [
     "A"
    ],
    "explanation": "Without a policy, treat non-public information cautiously and ask first.",
    "distractor_explanations": {
-    "B": "No rule does not make it public.",
-    "C": "Personal accounts lack company protections.",
-    "D": "Clearly not."
+    "B": "No policy doesn't mean anything goes.",
+    "C": "Internal plans can be sensitive even without names.",
+    "D": "Unmarked internal documents can still be confidential."
    },
    "source": {
     "ref_id": "Module 2, Three kinds of information",
@@ -735,7 +735,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -747,9 +747,9 @@
    "type": "single",
    "stem": "Which of these is most likely to be information you are under a duty to keep secret?",
    "options": {
-    "A": "Your company's published opening hours",
-    "B": "A widely reported news headline",
-    "C": "The weather forecast",
+    "A": "Your company's prices exactly as shown on its public website",
+    "B": "A news story about your industry",
+    "C": "Your team's published office hours",
     "D": "Details a client shared under a confidentiality agreement"
    },
    "correct": [
@@ -757,9 +757,9 @@
    ],
    "explanation": "Confidential client information is in the 'never' group unless a rule allows it.",
    "distractor_explanations": {
-    "A": "Public.",
-    "B": "Public.",
-    "C": "Public."
+    "A": "Published prices are public.",
+    "B": "Published news is public.",
+    "C": "Published opening hours are public."
    },
    "source": {
     "ref_id": "Module 2, Three kinds of information",
@@ -767,7 +767,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -779,19 +779,19 @@
    "type": "single",
    "stem": "You want AI to improve the tone of a complaint reply. What should you do first?",
    "options": {
-    "A": "Paste the full complaint with the customer's name and account number",
-    "B": "Forward it to a personal email to use at home",
+    "A": "Paste the full complaint so the AI understands the context",
+    "B": "Keep the name in, but remove the account number",
     "C": "Remove the name, account number and other identifying details",
-    "D": "Nothing; tone tools don't store data"
+    "D": "Nothing, as long as you use a well-known AI tool"
    },
    "correct": [
     "C"
    ],
    "explanation": "Strip names, numbers and secrets before using AI.",
    "distractor_explanations": {
-    "A": "Includes personal data unnecessarily.",
-    "B": "Moves data further out of control.",
-    "D": "Storage depends on the tool."
+    "A": "Full context can expose personal data.",
+    "B": "The name still identifies the customer.",
+    "D": "A well-known tool may still store what you paste."
    },
    "source": {
     "ref_id": "Module 2, Clean it before you paste it",
@@ -799,7 +799,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -811,19 +811,19 @@
    "type": "single",
    "stem": "You replaced a colleague's name with '[name]' but kept 'the only engineer in our Denver office who was on leave in March'. What is the problem?",
    "options": {
-    "A": "None; the name is gone",
+    "A": "None; once the name is gone, it is anonymous",
     "B": "The description can still identify the person",
-    "C": "'[name]' is not allowed",
-    "D": "AI cannot read brackets"
+    "C": "'[name]' should be replaced by a made-up name",
+    "D": "None, as long as the tool is used only internally"
    },
    "correct": [
     "B"
    ],
    "explanation": "Detailed descriptions can still point to one person.",
    "distractor_explanations": {
-    "A": "Removing names is not always enough.",
-    "C": "Placeholders are fine.",
-    "D": "Irrelevant."
+    "A": "Removing a name doesn't make data anonymous if details identify the person.",
+    "C": "A made-up name doesn't fix the identifying description.",
+    "D": "Internal use doesn't stop the description identifying them."
    },
    "source": {
     "ref_id": "Module 2, Clean it before you paste it",
@@ -831,7 +831,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -844,18 +844,18 @@
    "stem": "To fix the wording of one paragraph in a contract, what should you paste?",
    "options": {
     "A": "Only the paragraph, with names and figures removed",
-    "B": "The whole contract, so the AI has context",
-    "C": "The contract plus the client's contact details",
-    "D": "A photo of the signed contract"
+    "B": "The whole contract, so the AI has the full context",
+    "C": "The paragraph and the clauses that refer to it",
+    "D": "The whole contract, with the client's name removed"
    },
    "correct": [
     "A"
    ],
    "explanation": "Paste only what the task needs.",
    "distractor_explanations": {
-    "B": "More than the task needs.",
-    "C": "Adds personal data.",
-    "D": "Still the whole document, with signatures."
+    "B": "That shares far more than needed.",
+    "C": "Extra clauses add data the task doesn't need.",
+    "D": "The rest of the contract is still confidential."
    },
    "source": {
     "ref_id": "Module 2, Clean it before you paste it",
@@ -863,7 +863,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -875,19 +875,19 @@
    "type": "single",
    "stem": "After AI drafts a reply using details you pasted earlier in the chat, what should you check before sending?",
    "options": {
-    "A": "Only the spelling",
-    "B": "That it is longer than 200 words",
-    "C": "Nothing; you already cleaned the input",
-    "D": "That it doesn't repeat confidential or personal details the reader shouldn't see"
+    "A": "Only the spelling and grammar",
+    "B": "That the tone matches your usual emails",
+    "C": "Nothing more, since you already removed sensitive details from the input",
+    "D": "That it doesn't repeat details the reader shouldn't see"
    },
    "correct": [
     "D"
    ],
-   "explanation": "AI can repeat back what you gave it; check the output too.",
+   "explanation": "AI can carry confidential or personal details from earlier in the chat into the draft, so check before sending.",
    "distractor_explanations": {
-    "A": "Spelling is not enough.",
-    "B": "Length is irrelevant.",
-    "C": "Earlier messages may still contain details."
+    "A": "Spelling misses data leaks.",
+    "B": "Tone matters, but it misses data leaks.",
+    "C": "AI can repeat details from earlier in the chat."
    },
    "source": {
     "ref_id": "Module 2, Clean it before you paste it",
@@ -895,7 +895,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -907,19 +907,19 @@
    "type": "single",
    "stem": "Why is using a personal free AI account for work data risky?",
    "options": {
-    "A": "Personal accounts are always slower",
-    "B": "Personal accounts can't write English",
-    "C": "It lacks the protections your company may have agreed with the provider",
-    "D": "It is never risky if the brand is famous"
+    "A": "Personal accounts get older, less accurate models",
+    "B": "Work content may break the tool's terms of service",
+    "C": "It lacks the protections your company agreed with the provider",
+    "D": "Personal accounts are slower and limit how much you can paste"
    },
    "correct": [
     "C"
    ],
    "explanation": "Protections depend on account type and company agreements, not the brand.",
    "distractor_explanations": {
-    "A": "Speed is not the issue.",
-    "B": "Irrelevant.",
-    "D": "Brand is not a protection."
+    "A": "Model quality isn't the main risk.",
+    "B": "Terms may matter, but the key risk is missing data protections.",
+    "D": "Speed and limits aren't the main risk."
    },
    "source": {
     "ref_id": "Module 2, Risky habits to avoid",
@@ -927,7 +927,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -939,19 +939,19 @@
    "type": "single",
    "stem": "An AI browser extension asks to 'read and change all your data on all websites'. What should you do?",
    "options": {
-    "A": "Install it; it saves time",
+    "A": "Install it, since it is listed in the official browser store",
     "B": "Install it only if your company has approved it",
-    "C": "Install it on your work email only",
-    "D": "Install it and turn off your antivirus"
+    "C": "Install it, but only use it on websites you trust",
+    "D": "Install it on a personal browser profile on your work laptop"
    },
    "correct": [
     "B"
    ],
    "explanation": "Some extensions can read everything you open, including email and HR systems.",
    "distractor_explanations": {
-    "A": "Time saved doesn't outweigh the access.",
-    "C": "Email is exactly what it could read.",
-    "D": "Makes things worse."
+    "A": "Being in a store doesn't mean it is safe or approved.",
+    "C": "It still has access to all sites once installed.",
+    "D": "It would still run on your work device."
    },
    "source": {
     "ref_id": "Module 2, Risky habits to avoid",
@@ -959,7 +959,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -971,19 +971,19 @@
    "type": "single",
    "stem": "An AI note-taker wants to join a confidential HR meeting. What is the right approach?",
    "options": {
-    "A": "Follow company rules; keep it out unless explicitly allowed and tell participants",
-    "B": "Let it join; notes are always helpful",
-    "C": "Let it join but don't tell anyone",
-    "D": "Record on your phone instead"
+    "A": "Follow company rules; keep it out unless allowed, and tell participants",
+    "B": "Let it join, as long as you delete its notes straight after the meeting",
+    "C": "Let it join if the HR lead is happy to use it",
+    "D": "Let it join, but turn off the recording and keep the summary"
    },
    "correct": [
     "A"
    ],
    "explanation": "Meeting bots record everyone; confidential meetings need explicit permission and notice.",
    "distractor_explanations": {
-    "B": "Ignores confidentiality.",
-    "C": "Participants should be told.",
-    "D": "Same problem, less control."
+    "B": "Data may be stored before you delete it.",
+    "C": "One person's preference doesn't replace company rules or telling participants.",
+    "D": "A summary still captures confidential content."
    },
    "source": {
     "ref_id": "Module 2, Risky habits to avoid",
@@ -991,7 +991,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1003,19 +1003,19 @@
    "type": "single",
    "stem": "You realise you pasted a file with customer emails into an unapproved AI tool. What should you do?",
    "options": {
-    "A": "Delete the chat and say nothing",
-    "B": "Wait a week to see if anything happens",
-    "C": "Paste it into another tool to check",
-    "D": "Stop, note what was shared and where, and report it the same day under your company's process"
+    "A": "Delete the chat, then tell your manager if anything goes wrong",
+    "B": "Contact the AI provider and ask them to delete it",
+    "C": "Wait until you are sure there is a real problem",
+    "D": "Stop, note what was shared and where, and report it the same day"
    },
    "correct": [
     "D"
    ],
-   "explanation": "Speed matters: some incidents have strict reporting deadlines.",
+   "explanation": "Report it the same day under your company's process, with what was shared and where; some incidents have strict deadlines.",
    "distractor_explanations": {
-    "A": "Hiding it can make things worse.",
-    "B": "Delay can miss deadlines.",
-    "C": "Spreads the data further."
+    "A": "Deleting may not remove the data, and waiting loses time.",
+    "B": "Your company's process decides who contacts the provider.",
+    "C": "Some data incidents have strict reporting deadlines."
    },
    "source": {
     "ref_id": "Module 2, If something goes in by mistake",
@@ -1023,7 +1023,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1035,9 +1035,9 @@
    "type": "single",
    "stem": "You send a customer an email that an AI drafted, and it contains a wrong price. Who is responsible?",
    "options": {
-    "A": "The AI tool",
-    "B": "The customer, for believing it",
-    "C": "Nobody",
+    "A": "The AI provider, because its tool made the mistake",
+    "B": "The colleague who set up the AI tool",
+    "C": "Nobody, if you didn't know it was wrong",
     "D": "You and your company"
    },
    "correct": [
@@ -1045,9 +1045,9 @@
    ],
    "explanation": "Once you send or act on AI output, it is your work and your company's.",
    "distractor_explanations": {
-    "A": "Courts and tribunals have not accepted that.",
-    "B": "The customer relied on your email.",
-    "C": "Someone always is."
+    "A": "The sender and the company stay responsible for what they send.",
+    "B": "Setting up a tool doesn't make someone responsible for every email.",
+    "C": "Not knowing doesn't remove responsibility."
    },
    "source": {
     "ref_id": "Module 3, You own what you send",
@@ -1055,7 +1055,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1067,19 +1067,19 @@
    "type": "single",
    "stem": "In Moffatt v. Air Canada (2024), what did the tribunal decide about the airline's chatbot?",
    "options": {
-    "A": "The chatbot was responsible for its own words",
-    "B": "The customer should have ignored the chatbot",
+    "A": "The chatbot was a separate entity responsible for its own words",
+    "B": "The customer should have checked the airline's website instead",
     "C": "The airline was responsible for what its chatbot told the customer",
-    "D": "Chatbots cannot give travel information"
+    "D": "The airline was not liable because the chatbot showed a disclaimer"
    },
    "correct": [
     "C"
    ],
    "explanation": "The tribunal said Air Canada is responsible for all the information on its website, whether from a static page or a chatbot, and ordered it to pay damages.",
    "distractor_explanations": {
-    "A": "That argument was rejected.",
-    "B": "Not what was decided.",
-    "D": "Not what was decided."
+    "A": "The tribunal called this a 'remarkable submission' and rejected it.",
+    "B": "The tribunal found the customer could rely on the chatbot.",
+    "D": "The airline was held liable for negligent misrepresentation."
    },
    "source": {
     "ref_id": "Moffatt v. Air Canada (S82)",
@@ -1087,7 +1087,7 @@
     "source_register": "S82"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1099,19 +1099,19 @@
    "type": "single",
    "stem": "What did the judge in Mata v. Avianca say lawyers have regarding their filings?",
    "options": {
-    "A": "No duty once a tool is used",
+    "A": "A duty to tell the court whenever they use AI",
     "B": "A gatekeeping role to ensure their accuracy",
-    "C": "A duty to use AI",
-    "D": "A right to blame software vendors"
+    "C": "A right to rely on research tools they pay for",
+    "D": "A duty that ends once a junior lawyer has checked"
    },
    "correct": [
     "B"
    ],
    "explanation": "The court described a gatekeeping role to ensure the accuracy of filings.",
    "distractor_explanations": {
-    "A": "The opposite.",
-    "C": "Not stated.",
-    "D": "Not stated."
+    "A": "The sanctions turned on accuracy, not disclosure.",
+    "C": "Paying for a tool doesn't shift responsibility.",
+    "D": "The lawyers who sign remain responsible."
    },
    "source": {
     "ref_id": "Mata v. Avianca (S81)",
@@ -1119,7 +1119,7 @@
     "source_register": "S81"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1131,19 +1131,19 @@
    "type": "single",
    "stem": "What is a helpful way to think about AI output?",
    "options": {
-    "A": "As a first draft from a fast, confident new colleague who needs checking",
-    "B": "As a final, approved document",
-    "C": "As a legal opinion",
-    "D": "As always more accurate than people"
+    "A": "As a first draft from a confident new colleague",
+    "B": "As a final document if the tool is approved",
+    "C": "As an expert's view that rarely needs checking",
+    "D": "As correct unless it looks obviously wrong"
    },
    "correct": [
     "A"
    ],
-   "explanation": "Useful, often good, and always checked.",
+   "explanation": "Treat AI output like a first draft from a fast, confident new colleague: useful, but it needs checking.",
    "distractor_explanations": {
-    "B": "It is not approved until checked.",
-    "C": "It is not advice from a qualified person.",
-    "D": "That is automation bias."
+    "B": "Approval of the tool doesn't approve each output.",
+    "C": "AI output needs checking like any first draft.",
+    "D": "Errors often hide in parts that look fine."
    },
    "source": {
     "ref_id": "Module 3, You own what you send",
@@ -1151,7 +1151,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1166,16 +1166,16 @@
     "A": "Facts",
     "B": "Sources",
     "C": "Data",
-    "D": "Font size"
+    "D": "Speed"
    },
    "correct": [
     "D"
    ],
-   "explanation": "The five points are facts, sources, fit, fairness and tone, and data.",
+   "explanation": "The five points are facts, sources, fit, fairness and tone, and data; speed is not one of them.",
    "distractor_explanations": {
-    "A": "One of the five.",
-    "B": "One of the five.",
-    "C": "One of the five."
+    "A": "Facts is one of the five points.",
+    "B": "Sources is one of the five points.",
+    "C": "Data is one of the five points."
    },
    "source": {
     "ref_id": "Module 3, The five-point check",
@@ -1183,7 +1183,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1195,19 +1195,19 @@
    "type": "single",
    "stem": "An AI answer cites a study. What does the 'sources' check ask you to do?",
    "options": {
-    "A": "Trust it if the title sounds real",
-    "B": "Ask the AI whether the study is real",
-    "C": "Open the source and confirm it exists and says this",
-    "D": "Remove the citation and keep the claim"
+    "A": "Search for the title to confirm the study exists",
+    "B": "Ask the AI to give a link to the study",
+    "C": "Open the source and confirm it says this",
+    "D": "Check that the study is from a well-known publisher"
    },
    "correct": [
     "C"
    ],
    "explanation": "AI can invent or misquote sources; open them.",
    "distractor_explanations": {
-    "A": "Titles can be invented.",
-    "B": "Self-confirmation is not checking.",
-    "D": "The claim still needs support."
+    "A": "A real title doesn't mean the study says this.",
+    "B": "The AI can invent links too.",
+    "D": "A real publisher doesn't confirm the claim."
    },
    "source": {
     "ref_id": "Module 3, The five-point check",
@@ -1215,7 +1215,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1227,19 +1227,19 @@
    "type": "single",
    "stem": "An AI draft describes your return policy clearly but generically. Which check catches whether it matches your real policy?",
    "options": {
-    "A": "Tone",
+    "A": "Facts",
     "B": "Fit",
-    "C": "Spelling",
-    "D": "Length"
+    "C": "Tone",
+    "D": "Sources"
    },
    "correct": [
     "B"
    ],
    "explanation": "'Fit' checks that it matches your company's real policy, product and situation.",
    "distractor_explanations": {
-    "A": "Tone is about the reader, not accuracy.",
-    "C": "Not about content.",
-    "D": "Not about content."
+    "A": "Facts checks accuracy; fit checks it matches your situation and policy.",
+    "C": "Fairness and tone checks how it treats and sounds to people.",
+    "D": "Sources checks references."
    },
    "source": {
     "ref_id": "Module 3, The five-point check",
@@ -1247,7 +1247,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1260,18 +1260,18 @@
    "stem": "Why is checking only the parts of AI output that 'look odd' a mistake?",
    "options": {
     "A": "Errors often hide in parts that look fine",
-    "B": "Odd-looking parts are always correct",
-    "C": "It takes too long",
-    "D": "AI never makes visible errors"
+    "B": "Odd-looking parts are usually style, not errors",
+    "C": "It is faster to rewrite the whole thing",
+    "D": "AI marks the parts it is unsure about"
    },
    "correct": [
     "A"
    ],
    "explanation": "Plausible-looking text is exactly where confident errors sit.",
    "distractor_explanations": {
-    "B": "Not the point.",
-    "C": "Targeted checking is faster but misses errors.",
-    "D": "It makes both kinds."
+    "B": "Odd parts can be errors too, but so can normal-looking parts.",
+    "C": "Rewriting isn't the point; checking is.",
+    "D": "AI doesn't reliably flag its own uncertainty."
    },
    "source": {
     "ref_id": "Module 3, The five-point check",
@@ -1279,7 +1279,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1291,9 +1291,9 @@
    "type": "single",
    "stem": "Which is a high-stakes use that needs a second, qualified reviewer?",
    "options": {
-    "A": "An internal brainstorm list",
-    "B": "Rewording your own reminder note",
-    "C": "A rough meeting agenda",
+    "A": "An internal brainstorm of campaign ideas",
+    "B": "A summary of your own meeting notes",
+    "C": "A first draft of a team newsletter",
     "D": "A statement in a contract"
    },
    "correct": [
@@ -1301,9 +1301,9 @@
    ],
    "explanation": "Contracts and legal statements are high stakes.",
    "distractor_explanations": {
-    "A": "Low stakes.",
-    "B": "Low stakes.",
-    "C": "Low stakes."
+    "A": "Low stakes; a quick check is enough.",
+    "B": "Usually low or medium stakes.",
+    "C": "Medium stakes; your own five-point check fits."
    },
    "source": {
     "ref_id": "Module 3, Match the check to the stakes",
@@ -1311,7 +1311,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1323,19 +1323,19 @@
    "type": "single",
    "stem": "An AI summary says a supplier contract 'can be cancelled with 30 days' notice'. What should you do before telling your manager?",
    "options": {
-    "A": "Repeat it; summaries are reliable",
-    "B": "Ask the AI for a shorter summary",
-    "C": "Find and read the termination clause in the contract yourself",
-    "D": "Assume 60 days to be safe"
+    "A": "Ask the AI to confirm the notice period",
+    "B": "Check the summary against last year's contract",
+    "C": "Find and read the termination clause yourself",
+    "D": "Pass it on, noting that AI wrote the summary"
    },
    "correct": [
     "C"
    ],
    "explanation": "High-stakes facts must be checked against the source; summaries miss conditions.",
    "distractor_explanations": {
-    "A": "Summaries can miss key conditions.",
-    "B": "Still unchecked.",
-    "D": "A guess is not a check."
+    "A": "The AI can confirm its own mistake.",
+    "B": "Last year's contract may differ.",
+    "D": "A note doesn't fix a possibly wrong fact."
    },
    "source": {
     "ref_id": "Module 3, Match the check to the stakes",
@@ -1343,7 +1343,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1355,19 +1355,19 @@
    "type": "single",
    "stem": "According to NIST, where does the risk of made-up AI content matter most?",
    "options": {
-    "A": "Only in entertainment apps",
-    "B": "Where AI feeds into consequential decision making",
-    "C": "Only in very short answers",
-    "D": "Nowhere; it is a solved problem"
+    "A": "In creative tasks where accuracy matters less",
+    "B": "Where AI feeds into consequential decisions",
+    "C": "In long answers, where errors are hard to spot",
+    "D": "In older models that have not been updated"
    },
    "correct": [
     "B"
    ],
    "explanation": "NIST AI 600-1 highlights consequential decision making.",
    "distractor_explanations": {
-    "A": "Not limited to that.",
-    "C": "Long, open-ended answers are riskier.",
-    "D": "Not solved."
+    "A": "Creative tasks are lower risk.",
+    "C": "Length isn't the main factor NIST points to.",
+    "D": "Newer models confabulate too."
    },
    "source": {
     "ref_id": "NIST AI 600-1 (S80)",
@@ -1375,7 +1375,7 @@
     "source_register": "S80"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1387,19 +1387,19 @@
    "type": "single",
    "stem": "An AI-written meeting summary will be sent to 40 colleagues. What level of check fits?",
    "options": {
-    "A": "Medium: full five-point check and verify facts and numbers",
-    "B": "None; it's internal",
-    "C": "Only check the title",
-    "D": "Only check it if someone complains"
+    "A": "Medium: full five-point check, verifying facts and numbers",
+    "B": "Low: a quick read is enough, since it stays inside the company",
+    "C": "Low: check the action items and skip the rest",
+    "D": "High: send it to legal before it goes out"
    },
    "correct": [
     "A"
    ],
    "explanation": "A summary sent to others is medium stakes.",
    "distractor_explanations": {
-    "B": "Internal still matters when shared widely.",
-    "C": "Not enough.",
-    "D": "Too late."
+    "B": "Forty readers may act on errors; internal isn't low risk.",
+    "C": "Errors elsewhere in the summary still spread.",
+    "D": "Legal review is for high-stakes outputs such as contracts."
    },
    "source": {
     "ref_id": "Module 3, Match the check to the stakes",
@@ -1407,7 +1407,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1419,19 +1419,19 @@
    "type": "single",
    "stem": "AI suggests which job applicant to reject. What should happen?",
    "options": {
-    "A": "Follow the suggestion automatically",
-    "B": "Let the applicant decide",
-    "C": "Ask a second AI",
-    "D": "A person reviews the facts and makes the decision, following company rules"
+    "A": "Follow it if the AI's confidence score is high and the CV looks weak",
+    "B": "Ask a second AI tool to check the first one",
+    "C": "Follow it, but note that AI was used",
+    "D": "A person reviews the facts and decides, under company rules"
    },
    "correct": [
     "D"
    ],
    "explanation": "Decisions about people need real human review.",
    "distractor_explanations": {
-    "A": "No human decision.",
-    "B": "Not appropriate.",
-    "C": "Still no human decision."
+    "A": "A high score doesn't replace human judgement.",
+    "B": "Another tool isn't human review.",
+    "C": "Noting AI use doesn't make the decision fair."
    },
    "source": {
     "ref_id": "Module 3, Keep a person in charge of decisions about people",
@@ -1439,7 +1439,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1451,19 +1451,19 @@
    "type": "single",
    "stem": "What makes human review of an AI suggestion real?",
    "options": {
-    "A": "Clicking 'approve' quickly on every suggestion",
-    "B": "Reviewing only the AI's confidence score",
+    "A": "A manager approving every suggestion before it goes out",
+    "B": "Checking the AI's confidence score for each one",
     "C": "Having the information, time and authority to disagree",
-    "D": "Letting the AI explain itself"
+    "D": "Asking the AI to explain why it made each suggestion"
    },
    "correct": [
     "C"
    ],
    "explanation": "Real review needs information, time and authority to overrule.",
    "distractor_explanations": {
-    "A": "That is rubber-stamping.",
-    "B": "Not enough information.",
-    "D": "Explanations can be confabulated."
+    "A": "Approving without the means to disagree is rubber-stamping.",
+    "B": "A score isn't a review of the facts.",
+    "D": "The AI's own explanation can be wrong."
    },
    "source": {
     "ref_id": "Module 3, Keep a person in charge of decisions about people",
@@ -1471,7 +1471,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1483,19 +1483,19 @@
    "type": "single",
    "stem": "A client report relies heavily on AI analysis. What is a good habit?",
    "options": {
-    "A": "Never mention AI",
-    "B": "Say AI was used when the reader would reasonably want to know, following your policy",
-    "C": "Label all figures 'verified' even if unchecked",
-    "D": "Delete your sources"
+    "A": "Mention AI only if the client asks how it was made",
+    "B": "Say AI was used when the reader would want to know",
+    "C": "Mention AI in every sentence it helped to write",
+    "D": "Leave AI out, because the analysis was checked"
    },
    "correct": [
     "B"
    ],
-   "explanation": "Be open about AI use when it matters, and keep your sources.",
+   "explanation": "Say AI was used when the reader would reasonably want to know, following your company's policy.",
    "distractor_explanations": {
-    "A": "The reader may reasonably want to know.",
-    "C": "Misrepresents the work.",
-    "D": "You need sources to answer questions."
+    "A": "Waiting to be asked can mislead the reader.",
+    "C": "That is more than the reader needs.",
+    "D": "Checking doesn't remove the reader's interest in knowing."
    },
    "source": {
     "ref_id": "Module 3, Saying that AI helped",
@@ -1503,7 +1503,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1515,19 +1515,19 @@
    "type": "single",
    "stem": "A marketing draft includes a glowing quote from 'a happy customer' that the AI wrote. What should you do?",
    "options": {
-    "A": "Remove it: never present AI output as a real customer quote",
-    "B": "Publish it; it sounds realistic",
-    "C": "Change the customer's name",
-    "D": "Add 'approximately' to it"
+    "A": "Remove it: never present AI text as a real customer quote",
+    "B": "Keep it, but label it as a 'typical customer' view in small print",
+    "C": "Keep it if it matches what customers usually say",
+    "D": "Replace the name with initials and keep it"
    },
    "correct": [
     "A"
    ],
    "explanation": "Never present AI output as something it isn't.",
    "distractor_explanations": {
-    "B": "It is a fabricated quote.",
-    "C": "Still fabricated.",
-    "D": "Still fabricated."
+    "B": "It is still invented, not a real customer's words.",
+    "C": "Similar to real views is still made up.",
+    "D": "Initials don't make an invented quote real."
    },
    "source": {
     "ref_id": "Module 3, Saying that AI helped",
@@ -1535,7 +1535,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1547,19 +1547,19 @@
    "type": "single",
    "stem": "What is a main purpose of a company AI policy?",
    "options": {
-    "A": "To protect customers, colleagues and the company and let staff use AI with confidence",
-    "B": "To ban all AI use",
-    "C": "To make work slower",
-    "D": "To replace the employee handbook"
+    "A": "To protect people and the company and let staff use AI with confidence",
+    "B": "To limit AI use to the IT team until each tool is proven safe for others",
+    "C": "To list the AI tools the company has paid for",
+    "D": "To meet a legal duty to publish an AI policy online"
    },
    "correct": [
     "A"
    ],
-   "explanation": "Policies address the risks in this course and make clear what is allowed.",
+   "explanation": "A good AI policy protects customers, colleagues and the company, and lets staff use AI with confidence.",
    "distractor_explanations": {
-    "B": "Most policies enable safe use.",
-    "C": "Not the goal.",
-    "D": "It complements other policies."
+    "B": "Policies usually enable safe use by everyone, not just IT.",
+    "C": "A list of tools is only one part of a policy.",
+    "D": "Publishing a policy online is not the main purpose."
    },
    "source": {
     "ref_id": "Module 4, Why companies set AI rules",
@@ -1567,7 +1567,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1579,9 +1579,9 @@
    "type": "single",
    "stem": "Which topic does a typical AI policy cover?",
    "options": {
-    "A": "Office plant care",
-    "B": "Parking spaces",
-    "C": "Holiday party themes",
+    "A": "Which AI vendors the company plans to buy next year",
+    "B": "How much each team may spend on AI subscriptions",
+    "C": "Which staff may attend AI conferences",
     "D": "Approved tools and what data may go into them"
    },
    "correct": [
@@ -1589,9 +1589,9 @@
    ],
    "explanation": "Approved tools, data rules, review, restricted uses, disclosure and who to ask.",
    "distractor_explanations": {
-    "A": "Unrelated.",
-    "B": "Unrelated.",
-    "C": "Unrelated."
+    "A": "Purchasing plans are not a typical policy topic.",
+    "B": "Budgets are usually handled elsewhere.",
+    "C": "Training budgets aren't the core of an AI policy."
    },
    "source": {
     "ref_id": "Module 4, Why companies set AI rules",
@@ -1599,7 +1599,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1611,19 +1611,19 @@
    "type": "single",
    "stem": "Which use is most often listed in AI policies as needing approval or being restricted?",
    "options": {
-    "A": "Using spell check",
-    "B": "Using a calculator",
+    "A": "Using AI to draft internal emails",
+    "B": "Using AI to translate public web pages",
     "C": "Using AI to make decisions about people",
-    "D": "Reading a public website"
+    "D": "Using AI to summarise your own notes"
    },
    "correct": [
     "C"
    ],
    "explanation": "Decisions about people are commonly restricted.",
    "distractor_explanations": {
-    "A": "Not AI in this sense.",
-    "B": "Not AI.",
-    "D": "Not restricted."
+    "A": "Usually allowed with care.",
+    "B": "Public content is low risk.",
+    "D": "Usually allowed with care."
    },
    "source": {
     "ref_id": "Module 4, Why companies set AI rules",
@@ -1631,7 +1631,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1643,19 +1643,19 @@
    "type": "single",
    "stem": "You think one of your company's AI rules is unnecessary. What should you do?",
    "options": {
-    "A": "Quietly work around it",
+    "A": "Work around it quietly when it slows you down",
     "B": "Follow it and ask the policy owner to review it",
-    "C": "Tell colleagues to ignore it",
-    "D": "Use a personal account instead"
+    "C": "Follow it, but tell colleagues it is optional",
+    "D": "Ask your manager for a personal exception"
    },
    "correct": [
     "B"
    ],
    "explanation": "Ask to change a rule rather than working around it.",
    "distractor_explanations": {
-    "A": "Working around rules is a common mistake.",
-    "C": "Spreads the problem.",
-    "D": "Worse."
+    "A": "Working around rules creates risk.",
+    "C": "Telling others it's optional spreads risk.",
+    "D": "The policy owner, not a one-off exception, should review the rule."
    },
    "source": {
     "ref_id": "Module 4, When to speak up",
@@ -1663,7 +1663,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1675,19 +1675,19 @@
    "type": "single",
    "stem": "Under the EU AI Act, what does 'AI literacy' mean in short?",
    "options": {
-    "A": "Skills, knowledge and understanding to use AI in an informed way and be aware of its opportunities, risks and possible harm",
-    "B": "The ability to write AI software",
-    "C": "A university degree in computer science",
-    "D": "A licence to use AI"
+    "A": "Skills and understanding to use AI in an informed way, aware of its risks",
+    "B": "The ability to build, train and test the AI models your organisation uses",
+    "C": "Knowing which AI tools are approved at work and how to use their main features",
+    "D": "Passing a recognised test on AI safety"
    },
    "correct": [
     "A"
    ],
-   "explanation": "Article 3(56) definition, in short.",
+   "explanation": "Art. 3(56): skills, knowledge and understanding to use AI in an informed way and be aware of its opportunities, risks and possible harm.",
    "distractor_explanations": {
-    "B": "Not required.",
-    "C": "Not required.",
-    "D": "No licence exists under Art. 4."
+    "B": "Building AI is not required.",
+    "C": "Knowing the tools is part of it, but not the definition.",
+    "D": "No test is required."
    },
    "source": {
     "ref_id": "EU AI Act as amended (S77, S78)",
@@ -1695,7 +1695,7 @@
     "source_register": "S77, S78"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1707,9 +1707,9 @@
    "type": "single",
    "stem": "Since when has Article 4 (AI literacy) of the EU AI Act applied?",
    "options": {
-    "A": "1 January 2030",
+    "A": "2 August 2026",
     "B": "It has not applied yet",
-    "C": "Only from 2 August 2028",
+    "C": "2 December 2027",
     "D": "2 February 2025"
    },
    "correct": [
@@ -1717,9 +1717,9 @@
    ],
    "explanation": "Chapters I and II, including Article 4, apply from 2 February 2025 (Art. 113).",
    "distractor_explanations": {
-    "A": "Wrong date.",
-    "B": "It already applies.",
-    "C": "That date relates to some high-risk rules."
+    "A": "That is when national authorities start supervising and enforcing it.",
+    "B": "It has applied since February 2025.",
+    "C": "That is a later date for other duties."
    },
    "source": {
     "ref_id": "EU AI Act as amended (S77, S78)",
@@ -1727,7 +1727,7 @@
     "source_register": "S77, S78"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1739,19 +1739,19 @@
    "type": "single",
    "stem": "As amended in 2026, what does Article 4 require of organisations that provide or use AI systems?",
    "options": {
-    "A": "Guarantee a specific level of AI literacy for each person",
-    "B": "Stop using AI",
-    "C": "Take measures to support the development of AI literacy of their staff and others using AI on their behalf",
-    "D": "Hire an AI officer"
+    "A": "Guarantee a set level of AI literacy for each person",
+    "B": "Give every employee a certificate in AI use",
+    "C": "Take measures to support AI literacy of staff and others",
+    "D": "Appoint an AI literacy officer"
    },
    "correct": [
     "C"
    ],
-   "explanation": "The amended text requires measures to support AI literacy and says no specific level must be guaranteed.",
+   "explanation": "Article 4 as amended requires measures to support the AI literacy of staff and others using AI on the organisation's behalf.",
    "distractor_explanations": {
-    "A": "The amended text expressly says this is not required.",
-    "B": "Not required.",
-    "D": "No specific structure is mandated (Commission Q&A)."
+    "A": "The amended text says no level must be guaranteed.",
+    "B": "No certificate is required.",
+    "D": "No specific role is required."
    },
    "source": {
     "ref_id": "EU AI Act as amended (S77, S78)",
@@ -1759,7 +1759,7 @@
     "source_register": "S77, S78"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1771,19 +1771,19 @@
    "type": "single",
    "stem": "According to the European Commission's Q&A, does a company whose staff use ChatGPT to write or translate text fall under Article 4?",
    "options": {
-    "A": "No, only AI developers are covered",
-    "B": "Yes; staff should be informed of specific risks such as hallucination",
-    "C": "Only if it has more than 500 staff",
-    "D": "Only if it is based outside the EU"
+    "A": "No; only companies that build AI are covered",
+    "B": "Yes; staff should be told of risks such as hallucination",
+    "C": "No; general-purpose tools like ChatGPT are exempt",
+    "D": "Only if the tool is used to make decisions about people"
    },
    "correct": [
     "B"
    ],
    "explanation": "The Commission answered yes and gave hallucination as an example risk.",
    "distractor_explanations": {
-    "A": "Deployers are covered too.",
-    "C": "No such threshold in the Q&A.",
-    "D": "Not the test."
+    "A": "Deployers that use AI are covered too.",
+    "C": "Using such tools at work is covered.",
+    "D": "Article 4 is not limited to decisions about people."
    },
    "source": {
     "ref_id": "EC AI literacy Q&A (S79)",
@@ -1791,7 +1791,7 @@
     "source_register": "S79"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1804,18 +1804,18 @@
    "stem": "According to the Commission's Q&A, do organisations need a specific certificate to show Article 4 compliance?",
    "options": {
     "A": "No; they can keep an internal record of trainings",
-    "B": "Yes, an EU-issued certificate",
-    "C": "Yes, from a national court",
-    "D": "Yes, renewed every month"
+    "B": "Yes, a certificate issued by the EU AI Office",
+    "C": "Yes, a certificate from an accredited training body",
+    "D": "Only for staff who use high-risk AI systems"
    },
    "correct": [
     "A"
    ],
-   "explanation": "The Q&A says there is no need for a certificate; an internal record of trainings is enough.",
+   "explanation": "The Q&A says no certificate is needed; organisations can keep an internal record of trainings.",
    "distractor_explanations": {
-    "B": "No such certificate exists.",
-    "C": "Not a court matter.",
-    "D": "Not required."
+    "B": "The Q&A says no certificate is needed.",
+    "C": "No external certificate is required.",
+    "D": "No certificate is required for any group."
    },
    "source": {
     "ref_id": "EC AI literacy Q&A (S79)",
@@ -1823,7 +1823,7 @@
     "source_register": "S79"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1835,9 +1835,9 @@
    "type": "single",
    "stem": "Who supervises and enforces Article 4, and from when, according to the Commission?",
    "options": {
-    "A": "The AI Office, from 2024",
-    "B": "Each company's IT team, from 2030",
-    "C": "No one; it is voluntary",
+    "A": "The EU AI Office, from 2 February 2025",
+    "B": "Data protection authorities in each country, from 2 August 2025",
+    "C": "Each company's own AI officer, from 2026",
     "D": "National market surveillance authorities, from 2 August 2026"
    },
    "correct": [
@@ -1845,9 +1845,9 @@
    ],
    "explanation": "The Q&A states national market surveillance authorities supervise and enforce from 2 August 2026.",
    "distractor_explanations": {
-    "A": "Not the AI Office.",
-    "B": "Not correct.",
-    "C": "It is an obligation."
+    "A": "The Commission names national authorities, from 2 August 2026.",
+    "B": "Not according to the Commission's Q&A.",
+    "C": "Companies don't enforce the law on themselves."
    },
    "source": {
     "ref_id": "EC AI literacy Q&A (S79)",
@@ -1855,7 +1855,7 @@
     "source_register": "S79"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1867,19 +1867,19 @@
    "type": "single",
    "stem": "You don't know which AI tools are approved at your company. Where should you look first?",
    "options": {
-    "A": "A social media poll",
-    "B": "The AI tool's advertising",
+    "A": "The AI tool's own website or help pages",
+    "B": "A colleague who uses AI a lot",
     "C": "Your intranet or employee handbook",
-    "D": "A competitor's website"
+    "D": "Your team chat, to see what others use"
    },
    "correct": [
     "C"
    ],
    "explanation": "Start with the intranet or handbook, then IT's approved software list, your manager, then privacy/legal/compliance/IT.",
    "distractor_explanations": {
-    "A": "Not authoritative.",
-    "B": "Not your company's rules.",
-    "D": "Not your company's rules."
+    "A": "The vendor can't tell you what your company approved.",
+    "B": "A colleague may not know the current rules.",
+    "D": "What others use may not be approved."
    },
    "source": {
     "ref_id": "Module 4, Finding your company's rules",
@@ -1887,7 +1887,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1899,19 +1899,19 @@
    "type": "single",
    "stem": "Your company has no AI policy yet. What is a sensible way to work until there is one?",
    "options": {
-    "A": "Use any tool with any data",
-    "B": "Use only public information with AI, check everything, and ask before using it for customers, colleagues' data or decisions about people",
-    "C": "Stop using all software",
-    "D": "Use AI only for decisions about people"
+    "A": "Use any tool, but delete chats after each use",
+    "B": "Use public information only, check everything, ask first otherwise",
+    "C": "Stop using AI until a policy is published",
+    "D": "Use only tools from large, well-known companies, with any information you like"
    },
    "correct": [
     "B"
    ],
-   "explanation": "Cautious defaults until rules exist.",
+   "explanation": "Until there is a policy: use only public information, check everything, and ask before using AI for customers, colleagues' data or decisions about people.",
    "distractor_explanations": {
-    "A": "Too risky.",
-    "C": "Unnecessary.",
-    "D": "The riskiest use."
+    "A": "Deleting chats doesn't stop data being shared.",
+    "C": "Careful use is possible without a policy.",
+    "D": "Brand size doesn't make a tool approved, and data still needs care."
    },
    "source": {
     "ref_id": "Module 4, Finding your company's rules",
@@ -1919,7 +1919,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1931,19 +1931,19 @@
    "type": "single",
    "stem": "Which of these can be 'other persons' under Article 4, according to the Commission?",
    "options": {
-    "A": "Contractors and service providers working on the organisation's behalf",
-    "B": "Only the CEO",
-    "C": "Only people outside the EU",
-    "D": "Members of the public browsing the website"
+    "A": "Contractors and service providers working on its behalf",
+    "B": "Only staff on permanent employment contracts, not temporary workers",
+    "C": "Only employees based in the EU",
+    "D": "Only staff who build or buy AI systems"
    },
    "correct": [
     "A"
    ],
    "explanation": "The Q&A says it covers persons broadly under the organisational remit, such as contractors and service providers.",
    "distractor_explanations": {
-    "B": "Too narrow.",
-    "C": "Not the test.",
-    "D": "They are not acting on the organisation's behalf."
+    "B": "'Other persons' goes beyond permanent staff.",
+    "C": "Location within the EU is not the test.",
+    "D": "Users of AI are covered, not just builders and buyers."
    },
    "source": {
     "ref_id": "EC AI literacy Q&A (S79)",
@@ -1951,7 +1951,7 @@
     "source_register": "S79"
    },
    "verification_status": "VERIFIED-PRIMARY",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1963,19 +1963,19 @@
    "type": "single",
    "stem": "A new 'AI insights' button appears in a team tool that holds client financials. Nobody has approved it. What should you do?",
    "options": {
-    "A": "Use it; it's built in",
-    "B": "Turn it on for everyone",
-    "C": "Post about it publicly",
-    "D": "Ask your manager and IT whether it is approved before using it"
+    "A": "Use it, since it is built into a tool the company approved",
+    "B": "Try it on test data first, then decide",
+    "C": "Use it, but keep client names out of your questions",
+    "D": "Ask your manager and IT whether it is approved"
    },
    "correct": [
     "D"
    ],
    "explanation": "Unapproved AI features should be raised early and specifically.",
    "distractor_explanations": {
-    "A": "Built-in does not mean approved.",
-    "B": "Spreads the risk.",
-    "C": "Inappropriate."
+    "A": "Approval of the tool doesn't cover a new AI feature.",
+    "B": "Even a trial may send client data to a new service.",
+    "C": "The feature may still read the client financials."
    },
    "source": {
     "ref_id": "Module 4, When to speak up",
@@ -1983,7 +1983,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -1995,19 +1995,19 @@
    "type": "single",
    "stem": "What makes a good report of a possible AI problem?",
    "options": {
-    "A": "Waiting until you are certain",
-    "B": "Deleting the evidence first",
-    "C": "What you saw, where and when, with an example, sent promptly to the right team",
-    "D": "Only telling colleagues informally"
+    "A": "A short message once you are certain there is a problem",
+    "B": "A note to your manager later in the week, without any examples",
+    "C": "What you saw, where and when, with an example, sent promptly",
+    "D": "A post in the team chat asking if others have seen it"
    },
    "correct": [
     "C"
    ],
    "explanation": "Specific, prompt and to the right place, keeping evidence.",
    "distractor_explanations": {
-    "A": "Early reports are cheaper to fix.",
-    "B": "Keep evidence.",
-    "D": "Goes nowhere."
+    "A": "Waiting for certainty delays action.",
+    "B": "Report promptly, with examples, so the right team can act.",
+    "D": "Report to the right team, not just colleagues."
    },
    "source": {
     "ref_id": "Module 4, When to speak up",
@@ -2015,7 +2015,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   },
@@ -2027,19 +2027,19 @@
    "type": "single",
    "stem": "An AI tool seems to give worse results for applicants with certain names. What should you do?",
    "options": {
-    "A": "Ignore it; AI is neutral",
+    "A": "Keep using it until you have collected more proof",
     "B": "Report it with examples to the right team",
-    "C": "Change the applicants' names",
-    "D": "Stop telling anyone the tool exists"
+    "C": "Ask the vendor directly whether the tool is biased",
+    "D": "Adjust the scores yourself to even things out"
    },
    "correct": [
     "B"
    ],
    "explanation": "Possible unfair treatment is a reason to speak up.",
    "distractor_explanations": {
-    "A": "AI can carry bias.",
-    "C": "Doesn't fix the tool.",
-    "D": "Hides the problem."
+    "A": "Keeping on may harm more applicants.",
+    "C": "Your company's process decides who contacts the vendor.",
+    "D": "Changing results yourself hides the problem."
    },
    "source": {
     "ref_id": "Module 4, When to speak up",
@@ -2047,7 +2047,7 @@
     "source_register": ""
    },
    "verification_status": "BACKGROUND",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-24",
    "version": "1.0",
    "sme_approved": false
   }

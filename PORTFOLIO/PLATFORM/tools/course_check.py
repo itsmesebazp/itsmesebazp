@@ -153,6 +153,18 @@ def main() -> int:
         # A skew in what is shown would let learners pass by guessing one letter.
         note("FAIL" if top >= fair + 0.20 else "WARN" if top >= fair + 0.10 else "OK", msg)
 
+    # Length cue: if the right answer is usually the longest (or shortest) option, learners can pass by
+    # picking on length alone; shuffling the order doesn't help.
+    if single:
+        def is_extreme(q, pick):
+            lens = sorted(len(v) for v in q["options"].values())
+            c = len(q["options"][q["correct"][0]])
+            return c == pick(lens) and lens.count(c) == 1
+        for name, pick in (("longest", max), ("shortest", min)):
+            rate = sum(is_extreme(q, pick) for q in single) / len(single)
+            lvl = "FAIL" if rate >= 0.5 else "WARN" if rate >= 0.35 else "OK"
+            note(lvl, f"right answer is the {name} option in {rate:.0%} of single-answer questions (aim under 35%; pass mark {meta.get('pass_mark', 0):.0%})")
+
     # 4. sources
     reg_file = find_register(course)
     if not reg_file:
