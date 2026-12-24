@@ -2477,7 +2477,7 @@
       "stem": "What is a 'substantial modification' under the AI Act?",
       "options": {
         "A": "Any update to the model's weights or code, even one the provider planned",
-        "B": "An unforeseen change that affects compliance or the intended purpose",
+        "B": "A change not foreseen in the conformity assessment that affects compliance or purpose",
         "C": "Any change at all a deployer makes, including colours or single sign-on",
         "D": "Only a change that swaps out the underlying model for a different one"
       },
@@ -5142,7 +5142,7 @@
       ],
       "explanation": "Article 26(11) requires deployers to inform natural persons that they are subject to the use of the high-risk system.",
       "distractor_explanations": {
-        "B": "Not required.",
+        "B": "The AI Act does not require consent here; Article 26(11) requires informing people that the high-risk system is used.",
         "C": "Technical documentation is a provider duty and need not be published.",
         "D": "Instructions for use are for deployers, not for the people affected."
       },
@@ -5271,7 +5271,7 @@
       "explanation": "Article 10(4) requires data sets to reflect the geographical, contextual, behavioural or functional setting in which the system is intended to be used.",
       "distractor_explanations": {
         "B": "Labelling responsibility is not the issue.",
-        "C": "Labelling responsibility is not the issue.",
+        "C": "Article 10 does not require deleting training data; the issue is that the data does not reflect the setting of use.",
         "D": "Special-category data may be used for bias testing in limited cases; it is not required."
       },
       "source": {
@@ -5495,7 +5495,7 @@
       "explanation": "Confabulated citations are caught by mandatory verification of outputs before external use.",
       "distractor_explanations": {
         "B": "Prompts do not prevent confabulation.",
-        "C": "Irrelevant.",
+        "C": "Disclosing AI use does not catch invented citations; only checking them does.",
         "D": "Enterprise tools give data protections, but all generative models can confabulate."
       },
       "source": {
@@ -6253,8 +6253,8 @@
       "stem": "When buying an AI hiring tool to use for NYC roles, which document should you request from the vendor or audit provider?",
       "options": {
         "A": "The latest independent bias audit summary",
-        "B": "The vendor's ISO/IEC 42001 certificate and scope",
-        "C": "The vendor's own internal fairness testing report",
+        "B": "The vendor's marketing case studies from employers",
+        "C": "A list of other NYC employers using the tool",
         "D": "A GDPR data protection impact assessment"
       },
       "correct": [
@@ -6262,8 +6262,8 @@
       ],
       "explanation": "LL 144 requires an independent bias audit within the year before use and a published summary.",
       "distractor_explanations": {
-        "B": "A certificate does not replace the LL 144 bias audit.",
-        "C": "LL 144 requires an independent audit; internal testing is not enough.",
+        "B": "Marketing is not evidence; LL 144 requires an independent bias audit and a published summary.",
+        "C": "Customer lists say nothing about bias; ask for the audit summary.",
         "D": "A DPIA may be useful in the EU but is not the LL 144 requirement."
       },
       "source": {
@@ -7831,7 +7831,7 @@
       "explanation": "Article 15(1) requires an appropriate level of accuracy, robustness and cybersecurity, performing consistently throughout the lifecycle.",
       "distractor_explanations": {
         "B": "Article 15 asks for an appropriate level, not perfection.",
-        "C": "Not required.",
+        "C": "Article 15 does not require public code; it requires an appropriate level of accuracy, robustness and cybersecurity.",
         "D": "Not what Article 15 says."
       },
       "source": {
@@ -7854,8 +7854,8 @@
       "options": {
         "A": "Biased outputs feeding back into future training data",
         "B": "Users rating outputs inconsistently, which slows learning",
-        "C": "Competitors copying the model's weights from the server",
-        "D": "The system's response time slowing down as usage grows"
+        "C": "Licensing costs rising as the number of users grows",
+        "D": "Staff losing the skill to do the task without the system"
       },
       "correct": [
         "A"
@@ -7863,8 +7863,8 @@
       "explanation": "Article 15(4) requires systems that continue to learn to be developed to eliminate or reduce the risk of possibly biased outputs influencing future input (feedback loops).",
       "distractor_explanations": {
         "B": "Inconsistent ratings are a data-quality issue, but Article 15(4) targets biased outputs feeding back into training.",
-        "C": "Model theft is a security issue under Article 15(5), not the feedback-loop risk.",
-        "D": "Performance under load is not the feedback-loop risk."
+        "C": "Cost is not a risk Article 15 addresses.",
+        "D": "Deskilling of staff is not the feedback-loop risk that Article 15(4) targets."
       },
       "source": {
         "ref_id": "R-EU-AIA",
