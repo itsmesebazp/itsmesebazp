@@ -620,19 +620,19 @@
       "type": "single",
       "stem": "Following the Digital Omnibus amendments, which approach best positions an organisation to evidence its AI literacy measures under Article 4?",
       "options": {
-        "A": "Relying on staff's general education",
-        "B": "Role-based training matched to how each group uses AI, with completion records and periodic refresh",
-        "C": "A single annual email linking to an external article",
-        "D": "Waiting until a regulator issues a template"
+        "A": "Relying on staff's existing education and experience, without any new measures",
+        "B": "Role-based training fitted to how each group uses AI, with records and refresh",
+        "C": "A single company-wide e-learning course, completed once by every employee",
+        "D": "Waiting for the Commission's practical examples before taking any measures"
       },
       "correct": [
         "B"
       ],
       "explanation": "Since 27 July 2026, Article 4 requires providers and deployers to take measures to support AI literacy, taking into account staff's knowledge and the context of use. Role-based measures with records are the most defensible evidence.",
       "distractor_explanations": {
-        "A": "Gives no evidence of measures taken.",
-        "C": "Unlikely to be a meaningful measure tailored to context.",
-        "D": "The obligation already applies."
+        "A": "Knowledge and experience are factors to take into account, not a substitute for measures, and they give no evidence.",
+        "C": "One course for everyone does not fit roles or context, and taking it once does not keep up with change.",
+        "D": "The obligation already applies; the Commission's examples are support, not a precondition."
       },
       "source": {
         "ref_id": "R-EU-OMNI",
@@ -640,8 +640,8 @@
         "source_register": "S11"
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1036,19 +1036,19 @@
       "type": "single",
       "stem": "Which record is MOST useful to evidence an AI literacy programme to an auditor?",
       "options": {
-        "A": "A slide deck",
-        "B": "Per-person records of role, module completed, date, assessment result and refresh due date",
-        "C": "The vendor's marketing brochure",
-        "D": "A count of AI tools licensed"
+        "A": "The slide deck and speaker notes used in every training session",
+        "B": "Per-person records of role, module, date, test result and refresh due",
+        "C": "The company's AI acceptable-use policy, approved by the board",
+        "D": "A total count of staff who logged in to the training platform this year"
       },
       "correct": [
         "B"
       ],
       "explanation": "Evidence of measures is strongest when it ties individuals and roles to completed, assessed training with dates. ISO/IEC 42001 Clause 7.2 also expects documented evidence of competence.",
       "distractor_explanations": {
-        "A": "Shows content, not delivery.",
-        "C": "Not evidence of your measures.",
-        "D": "Inventory, not literacy."
+        "A": "Shows content, not who learned it or how well.",
+        "C": "A policy shows intent, not that measures reached people.",
+        "D": "Log-ins show attendance, not understanding or fit to role."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -1056,8 +1056,8 @@
         "source_register": "S17"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -6316,19 +6316,19 @@
       "type": "single",
       "stem": "How does the AI Act define AI literacy?",
       "options": {
-        "A": "The ability to write code",
-        "B": "Skills, knowledge and understanding that allow informed deployment of AI and awareness of its opportunities, risks and possible harm",
-        "C": "Holding an AI certificate",
-        "D": "Knowing the history of AI"
+        "A": "The technical ability to build, train and evaluate machine-learning models yourself",
+        "B": "Skills and understanding to use AI in an informed way, aware of risks and harms",
+        "C": "Holding a formal AI qualification from a recognised external training provider",
+        "D": "Familiarity with the history of AI and the main AI vendors in the market"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Article 3(56) defines AI literacy in terms of skills, knowledge and understanding for informed deployment and awareness of risks and harms.",
+      "explanation": "Article 3(56) defines AI literacy as the skills, knowledge and understanding that allow an informed deployment of AI systems, and awareness of the opportunities and risks of AI and possible harm it can cause.",
       "distractor_explanations": {
-        "A": "Coding is not required for literacy.",
-        "C": "No certificate is part of the definition.",
-        "D": "History is not the focus."
+        "A": "Coding and model-building are not required for literacy.",
+        "C": "No certificate or qualification is part of the definition.",
+        "D": "History and market knowledge are not the focus."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6336,8 +6336,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6351,7 +6351,7 @@
         "A": "1 August 2024",
         "B": "2 February 2025",
         "C": "2 August 2026",
-        "D": "2 August 2027"
+        "D": "2 December 2027"
       },
       "correct": [
         "B"
@@ -6360,7 +6360,7 @@
       "distractor_explanations": {
         "A": "Entry into force, not application of Article 4.",
         "C": "General application date for most other provisions.",
-        "D": "Date for Annex I product-related high-risk rules."
+        "D": "2 December 2027 is the amended date for Annex III high-risk rules."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6368,8 +6368,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6382,8 +6382,8 @@
       "options": {
         "A": "Staff's technical knowledge, experience, education and training",
         "B": "The context in which the AI systems are used and the people on whom they are used",
-        "C": "The company's share price",
-        "D": "The number of AI vendors"
+        "C": "The cost of training per employee",
+        "D": "How many AI tools the company licenses"
       },
       "correct": [
         "A",
@@ -6391,8 +6391,8 @@
       ],
       "explanation": "Article 4 referred to technical knowledge, experience, education and training, and the context of use and the persons on whom systems are used.",
       "distractor_explanations": {
-        "C": "Irrelevant.",
-        "D": "Irrelevant."
+        "C": "Cost is not one of the factors Article 4 named.",
+        "D": "The number of tools is not one of the factors Article 4 named."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6400,8 +6400,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6412,10 +6412,10 @@
       "type": "single",
       "stem": "Which approach best meets the AI Act's AI literacy duty?",
       "options": {
-        "A": "One identical course for all staff",
+        "A": "One identical course for all staff, so everyone hears the same message",
         "B": "Role-based training matched to each group's use of and exposure to AI",
-        "C": "Training only for engineers",
-        "D": "No training if staff are experienced"
+        "C": "In-depth technical training for engineers and data scientists only",
+        "D": "No training for staff who are already experienced with AI tools"
       },
       "correct": [
         "B"
@@ -6432,8 +6432,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.2",
+      "last_reviewed": "2026-12-24",
+      "version": "1.3",
       "sme_approved": false
     },
     {
@@ -6444,19 +6444,19 @@
       "type": "single",
       "stem": "Which role group most needs scenario-based training on automation bias and override procedures?",
       "options": {
-        "A": "Overseers and decision-makers who act on AI output about individuals",
-        "B": "Facilities staff",
-        "C": "Shareholders",
-        "D": "External auditors of financial statements"
+        "A": "Overseers who act on AI output about individuals",
+        "B": "Data scientists who build and test the ranking models",
+        "C": "Procurement staff who negotiate AI vendor contracts",
+        "D": "Board members who set the organisation's AI risk appetite"
       },
       "correct": [
         "A"
       ],
       "explanation": "Overseers must interpret output, resist over-reliance and override when needed.",
       "distractor_explanations": {
-        "B": "Not acting on AI output about people.",
-        "C": "Not operational users.",
-        "D": "Not the relevant group."
+        "B": "Builders need technical training on data, testing and documentation.",
+        "C": "Buyers need due-diligence and contract training.",
+        "D": "Leaders need briefings on the risk profile and their accountability."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6464,8 +6464,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6476,19 +6476,19 @@
       "type": "single",
       "stem": "Did the original Article 4 cover only employees?",
       "options": {
-        "A": "Yes, only employees",
-        "B": "No, it also covered other persons dealing with the operation and use of AI systems on the organisation's behalf, such as contractors",
-        "C": "Only board members",
-        "D": "Only IT staff"
+        "A": "Yes, it covered only staff employed directly under an employment contract",
+        "B": "No, it also covered others acting on its behalf, such as contractors",
+        "C": "No, it covered everyone the AI systems were used on, including customers",
+        "D": "No, but only contractors who use high-risk systems were covered as well"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Article 4 referred to staff and other persons dealing with AI systems on the organisation's behalf.",
+      "explanation": "Article 4 referred to staff and other persons dealing with the operation and use of AI systems on the organisation's behalf, such as contractors. The amended Article 4 keeps this coverage.",
       "distractor_explanations": {
-        "A": "It went beyond employees.",
-        "C": "Too narrow.",
-        "D": "Too narrow."
+        "A": "It went beyond employees to others operating AI on the organisation's behalf.",
+        "C": "It covered staff and others acting on the organisation's behalf, not everyone affected by the systems.",
+        "D": "Coverage did not depend on the risk tier of the system."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6496,8 +6496,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6508,19 +6508,19 @@
       "type": "single",
       "stem": "Leadership wants to meet AI literacy expectations by requiring every employee to obtain an external AI certification. What is the best advice?",
       "options": {
-        "A": "Required by law; proceed",
-        "B": "Not required by the Act; design role-appropriate measures and keep records, using external certification only where it fits a role",
-        "C": "Literacy measures are optional for all organisations",
-        "D": "Only board members need certification"
+        "A": "Proceed: an external certificate for every employee is what the Act now requires",
+        "B": "Not required: fit measures to roles, keep records, use certificates where useful",
+        "C": "Drop it: since the 2026 amendments, AI literacy measures are now fully optional",
+        "D": "Require certificates only for board members, as they are accountable for AI risk"
       },
       "correct": [
         "B"
       ],
       "explanation": "The Act does not require any certificate. The amended Article 4 requires measures that support AI literacy and states that it does not require a guaranteed level for any individual. Fit the measures to the role and keep evidence.",
       "distractor_explanations": {
-        "A": "No such legal requirement exists.",
-        "C": "Competence duties remain, including for overseers.",
-        "D": "Not a legal rule."
+        "A": "No certificate is required by law.",
+        "C": "The duty to take supporting measures still applies, and competence duties remain for overseers.",
+        "D": "No legal rule requires board certification; measures should fit every role."
       },
       "source": {
         "ref_id": "R-EU-OMNI",
@@ -6528,8 +6528,8 @@
         "source_register": ""
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-03",
-      "version": "1.2",
+      "last_reviewed": "2026-12-24",
+      "version": "1.3",
       "sme_approved": false
     },
     {
@@ -6542,8 +6542,8 @@
       "options": {
         "A": "Gating access to high-risk systems on completed training",
         "B": "Using scenarios from the organisation's own tools",
-        "C": "Measuring only attendance",
-        "D": "Training once and never again"
+        "C": "Tracking attendance as the main measure of success",
+        "D": "Running one thorough course at launch, then stopping"
       },
       "correct": [
         "A",
@@ -6552,7 +6552,7 @@
       "explanation": "Gating and realistic scenarios make training relevant and enforceable.",
       "distractor_explanations": {
         "C": "Attendance does not show understanding.",
-        "D": "Systems and laws change."
+        "D": "Systems and laws change; training must be refreshed."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -6560,8 +6560,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6572,15 +6572,15 @@
       "type": "single",
       "stem": "Which record best evidences AI literacy for an overseer of a high-risk system?",
       "options": {
-        "A": "A signed attendance sheet only",
-        "B": "Role, systems in scope, outcomes covered, content version, completion date, knowledge-check result and refresh date",
-        "C": "An email saying training happened",
-        "D": "The trainer's CV"
+        "A": "A signed attendance sheet listing everyone who joined the training session",
+        "B": "Role, systems, outcomes, version, completion date, test result and refresh date",
+        "C": "A manager's email confirming that the whole team completed the training",
+        "D": "The trainer's CV and qualifications, kept on file alongside the course slides"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Evidence should show who learned what, when, how well and why it fits their role.",
+      "explanation": "Evidence should show who learned what, when, how well and why it fits their role: role, systems in scope, outcomes covered, content version, completion date, knowledge-check result and refresh date.",
       "distractor_explanations": {
         "A": "Shows attendance, not understanding or fit.",
         "C": "Too vague.",
@@ -6592,8 +6592,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6606,17 +6606,17 @@
       "options": {
         "A": "The role analysis and rationale for each role's content",
         "B": "Course versions and how effectiveness is reviewed",
-        "C": "Staff lunch preferences",
-        "D": "Personal social media accounts"
+        "C": "Each employee's personal performance ratings",
+        "D": "The attendance list as the only effectiveness measure"
       },
       "correct": [
         "A",
         "B"
       ],
-      "explanation": "Programme records show why the measures are sufficient and how they are kept effective.",
+      "explanation": "Programme records show why the measures fit each role and the context of use, and how they are kept effective.",
       "distractor_explanations": {
-        "C": "Irrelevant.",
-        "D": "Irrelevant and intrusive."
+        "C": "Performance ratings are HR records, not evidence of the literacy programme.",
+        "D": "Attendance is not a measure of effectiveness."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -6624,8 +6624,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6636,17 +6636,17 @@
       "type": "single",
       "stem": "When should AI training be refreshed outside the annual cycle?",
       "options": {
-        "A": "When a system, its use or the relevant law changes significantly",
-        "B": "Never",
-        "C": "Only when staff ask",
-        "D": "Only after a fine"
+        "A": "When a system, its use or the law changes significantly",
+        "B": "Never; the annual refresher already covers any changes",
+        "C": "Only when staff ask for more training on a particular tool",
+        "D": "Only after an incident has shown that the training failed"
       },
       "correct": [
         "A"
       ],
       "explanation": "Changes can alter risks and duties; training must follow.",
       "distractor_explanations": {
-        "B": "Static training goes stale.",
+        "B": "Static training goes stale; significant changes need a refresh before the annual cycle.",
         "C": "Reactive only.",
         "D": "Too late."
       },
@@ -6656,8 +6656,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6668,18 +6668,18 @@
       "type": "scenario",
       "stem": "After a staff member leaked confidential data through a generative AI assistant, leadership asks if 'the training box was ticked'. All staff watched a 20-minute generic video. What is the best assessment?",
       "options": {
-        "A": "Training was sufficient because everyone attended",
-        "B": "Attendance was recorded but literacy was not shown: content was generic, risks specific to the tool were not covered and understanding was not tested",
-        "C": "Training is irrelevant to incidents",
-        "D": "The vendor is solely responsible"
+        "A": "The box was ticked: every member of staff watched the video, so training was done",
+        "B": "Attendance was ticked, not literacy: generic, no tool-specific risks, no test",
+        "C": "Training is not the issue; the incident came only from the assistant's data access",
+        "D": "The vendor alone is responsible, since its assistant surfaced the confidential data"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Sufficiency is about relevant knowledge for the role and risk, evidenced by testing.",
+      "explanation": "AI literacy means knowledge that fits the role and the risk, shown by testing. A generic video that everyone watched shows attendance, not understanding of this tool's specific risks.",
       "distractor_explanations": {
         "A": "Attendance is not literacy.",
-        "C": "Literacy directly affects such incidents.",
+        "C": "Restricting the assistant's data access is part of the fix, but training that covered this risk and tested understanding was also missing.",
         "D": "The organisation's own measures are in question."
       },
       "source": {
@@ -6688,8 +6688,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6732,19 +6732,19 @@
       "type": "single",
       "stem": "Under ISO/IEC 42001 clause 7.2, what must an organisation do about competence?",
       "options": {
-        "A": "Determine the competence needed, ensure people are competent, act to close gaps and evaluate effectiveness, and keep documented evidence",
-        "B": "Hire only PhDs",
-        "C": "Outsource all AI work",
-        "D": "Nothing beyond hiring"
+        "A": "Determine needed competence, ensure it, close gaps, evaluate, and keep evidence",
+        "B": "Hire only people who hold formal university qualifications in AI or data science",
+        "C": "Outsource all AI work to a provider whose own staff are certified",
+        "D": "Check competence once, at the point of hiring, and record the result in the HR file"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Clause 7.2 follows the standard pattern: determine, ensure, act and evaluate, and retain evidence.",
+      "explanation": "Clause 7.2 follows the standard pattern: determine the competence needed, ensure people are competent, take action to close gaps and evaluate its effectiveness, and retain documented evidence.",
       "distractor_explanations": {
-        "B": "No qualification is mandated.",
+        "B": "No qualification is mandated; competence can come from education, training or experience.",
         "C": "Outsourcing does not remove the requirement.",
-        "D": "Competence must be managed and evidenced."
+        "D": "Competence must be managed over time: gaps closed, actions evaluated, evidence kept."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -6752,8 +6752,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6767,7 +6767,7 @@
         "A": "The AI policy",
         "B": "Their contribution to the management system's effectiveness",
         "C": "The consequences of not conforming to its requirements",
-        "D": "Competitors' AI strategies"
+        "D": "The AI Act's full legal text"
       },
       "correct": [
         "A",
@@ -6776,7 +6776,7 @@
       ],
       "explanation": "Awareness covers the policy, the person's contribution and the implications of not conforming.",
       "distractor_explanations": {
-        "D": "Not an awareness requirement."
+        "D": "Awareness covers the policy, their contribution and the consequences of not conforming, not the full legal text."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -6784,8 +6784,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6796,15 +6796,15 @@
       "type": "single",
       "stem": "An auditor asks how you know your AI training works. Which answer is strongest?",
       "options": {
-        "A": "98% completion",
-        "B": "Knowledge-check results, plus trends in policy breaches, override quality and incidents since training",
-        "C": "Staff said they liked it",
-        "D": "We spent a large budget"
+        "A": "A 98% completion rate across all staff within the first month of launch",
+        "B": "Knowledge-check results and trends in breaches, overrides and incidents",
+        "C": "Post-course survey results showing that 92% of staff rated it as useful",
+        "D": "The size of this year's training budget and the number of courses delivered"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Clause 7.2 asks you to evaluate the effectiveness of actions taken; outcome measures are stronger evidence than completion.",
+      "explanation": "Clause 7.2 asks you to evaluate the effectiveness of actions taken. Knowledge-check results plus trends in policy breaches, override quality and incidents are stronger evidence than completion.",
       "distractor_explanations": {
         "A": "Completion is not effectiveness.",
         "C": "Satisfaction is weak evidence.",
@@ -6816,8 +6816,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7884,10 +7884,10 @@
       "type": "single",
       "stem": "A regulator asks how you decided what AI training each role needed. Which document answers this best?",
       "options": {
-        "A": "A role analysis linking each role group to the AI systems it uses and the learning outcomes chosen, with the rationale",
-        "B": "The training vendor's invoice",
-        "C": "A screenshot of the course home page",
-        "D": "The total number of courses offered"
+        "A": "A role analysis linking roles, their AI systems and chosen outcomes, with reasons",
+        "B": "The training vendor's invoice, together with the course catalogue it supplied",
+        "C": "A screenshot of the learning platform's home page, listing every course on offer",
+        "D": "The completion report showing that every member of staff finished the course"
       },
       "correct": [
         "A"
@@ -7896,7 +7896,7 @@
       "distractor_explanations": {
         "B": "Proves purchase, not design.",
         "C": "Shows nothing about fit.",
-        "D": "Quantity is not fit."
+        "D": "Completion shows delivery, not why the content fits each role."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -7904,8 +7904,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7916,19 +7916,19 @@
       "type": "scenario",
       "stem": "An overseer of a high-risk hiring tool completed training in 2024. The tool was replaced by a new version with different ranking factors in 2026. What does your evidence record show?",
       "options": {
-        "A": "The training is out of date for the system in scope; refresh is due and access should be reviewed",
-        "B": "Nothing: training never expires",
-        "C": "The overseer must be dismissed",
-        "D": "The vendor is now responsible for training"
+        "A": "Training is out of date for the system in scope: refresh due, review access",
+        "B": "Nothing: the overseer was trained, and completed training does not expire",
+        "C": "The overseer must stop all work until the vendor personally re-certifies them",
+        "D": "The vendor is now responsible for the training, since it changed the tool"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Records should link training to the system version in scope and a refresh trigger; a material change makes the old record insufficient.",
+      "explanation": "Records should link training to the system version in scope and a refresh trigger; a material change to the system makes the old record out of date.",
       "distractor_explanations": {
-        "B": "Change triggers refresh.",
-        "C": "Disproportionate.",
-        "D": "Deployer duties remain."
+        "B": "A material system change triggers a refresh.",
+        "C": "Disproportionate; the deployer refreshes training and reviews access.",
+        "D": "Deployer duties remain, including competent oversight."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7936,8 +7936,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7948,10 +7948,10 @@
       "type": "single",
       "stem": "Under ISO/IEC 42001, whose competence must the organisation determine?",
       "options": {
-        "A": "People doing work under its control that affects its AI performance",
-        "B": "Only its directors",
-        "C": "Only external auditors",
-        "D": "Only its customers"
+        "A": "People under its control whose work affects its AI performance",
+        "B": "Only its directors and the senior managers accountable for AI",
+        "C": "Only employees, as contractors fall under their own employer",
+        "D": "Only staff who hold an AI-related job title, such as data scientist"
       },
       "correct": [
         "A"
@@ -7959,8 +7959,8 @@
       "explanation": "Clause 7.2 covers persons doing work under the organisation's control that affects its AI performance, which can include contractors.",
       "distractor_explanations": {
         "B": "Too narrow.",
-        "C": "Not under its control.",
-        "D": "Not under its control."
+        "C": "Clause 7.2 covers people doing work under the organisation's control, which can include contractors.",
+        "D": "Job title is not the test; the effect of their work on AI performance is."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -7968,8 +7968,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
