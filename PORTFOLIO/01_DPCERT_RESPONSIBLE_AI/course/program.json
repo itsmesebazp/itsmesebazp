@@ -141,7 +141,7 @@
       {
         "icon": "scale",
         "title": "Every rule cited",
-        "text": "Article and clause references on every duty, a source list for each lesson, and flags on anything that still rests on secondary sources."
+        "text": "Article and clause references on every duty, a source list for each lesson, and a clear note wherever a rule is still proposed, paused by a court or not yet in force."
       },
       {
         "icon": "quiz",
@@ -218,7 +218,7 @@
       },
       {
         "q": "How current is the content?",
-        "a": "Each certificate records the course version. We review content when the law changes, and lessons flag any statement that still needs confirming against the primary source."
+        "a": "Each certificate records the course version. We review content when the law changes, and lessons say plainly when a rule is still proposed, paused by a court or not yet in force."
       }
     ],
     "sources": [

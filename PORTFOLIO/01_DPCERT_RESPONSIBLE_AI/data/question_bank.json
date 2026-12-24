@@ -4046,8 +4046,8 @@
       "options": {
         "A": "The categories of people and groups likely to be affected",
         "B": "The human oversight measures",
-        "C": "The vendor's pricing and licence terms",
-        "D": "The model's architecture and parameter count"
+        "C": "An assessment of whether the processing is necessary and proportionate under the GDPR",
+        "D": "The provider's technical documentation describing the training data"
       },
       "correct": [
         "A",
@@ -4055,8 +4055,8 @@
       ],
       "explanation": "Article 27(1) lists processes, period and frequency, affected categories, specific risks, oversight measures and measures if risks materialise.",
       "distractor_explanations": {
-        "C": "Not a FRIA element.",
-        "D": "Not a FRIA element."
+        "C": "That necessity test belongs to the DPIA (GDPR Art. 35(7)(b)), not the Art. 27(1) list.",
+        "D": "Training-data documentation is the provider's Annex IV duty, not part of the deployer's FRIA."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -5294,8 +5294,8 @@
       "options": {
         "A": "Examination of possible biases and measures to detect, prevent and mitigate them",
         "B": "Data collection processes and the origin of data",
-        "C": "Server uptime and response-time targets",
-        "D": "Pricing of the system for customers"
+        "C": "Obtaining consent from every person whose data appears in the training set",
+        "D": "Deleting all personal data from the data sets before training begins"
       },
       "correct": [
         "A",
@@ -5303,8 +5303,8 @@
       ],
       "explanation": "Article 10(2) lists design choices, collection and origin, preparation, assumptions, suitability, bias examination and mitigation, and gaps.",
       "distractor_explanations": {
-        "C": "Performance targets are not an Article 10(2) data governance item.",
-        "D": "Pricing is not an Article 10(2) item."
+        "C": "Article 10(2) sets data governance practices; it does not require consent from each person.",
+        "D": "Not an Article 10(2) item; the article covers collection, preparation, bias and gaps, not blanket deletion."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -5326,8 +5326,8 @@
       "options": {
         "A": "Data poisoning",
         "B": "Adversarial examples (model evasion)",
-        "C": "Theft of laptops from the office",
-        "D": "Staff turnover in the data team"
+        "C": "Feedback loops where biased outputs are fed back into future training",
+        "D": "Gradual accuracy drift as real-world data changes over time"
       },
       "correct": [
         "A",
@@ -5335,8 +5335,8 @@
       ],
       "explanation": "Article 15(5) names data poisoning, model poisoning, adversarial examples or model evasion, confidentiality attacks and model flaws.",
       "distractor_explanations": {
-        "C": "Physical theft is not one of the AI-specific attacks Article 15(5) names.",
-        "D": "Not a cybersecurity attack."
+        "C": "Feedback loops are covered by Article 15(4), not the attack list in Article 15(5).",
+        "D": "Drift is an accuracy and monitoring issue, not an attack by a third party."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7214,8 +7214,8 @@
       "options": {
         "A": "Results of internal audits",
         "B": "Changes in external and internal issues relevant to the AI management system",
-        "C": "The marketing team's campaign calendar",
-        "D": "Individual staff salaries"
+        "C": "A line-by-line review of each AI model's source code",
+        "D": "The certification body's quote for the next surveillance audit"
       },
       "correct": [
         "A",
@@ -7223,8 +7223,8 @@
       ],
       "explanation": "Clause 9.3 lists inputs including audit results, performance, changes in issues and opportunities for improvement.",
       "distractor_explanations": {
-        "C": "Not a management review input.",
-        "D": "Not a management review input."
+        "C": "Clause 9.3 asks for performance information, audit results and changes, not a code review.",
+        "D": "Audit fees are not a management review input under clause 9.3."
       },
       "source": {
         "ref_id": "R-ISO-42001",
