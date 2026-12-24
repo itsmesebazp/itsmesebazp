@@ -19,7 +19,7 @@ from pathlib import Path
 
 PLATFORM = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PLATFORM))
-from app.programs import load_program  # noqa: E402
+from app.programs import load_program, option_order  # noqa: E402
 
 CONTRACT_KEYS = ["slug", "title", "summary", "audience", "frameworks", "modules", "checkout", "access_period", "pass_mark"]
 FORBIDDEN = re.compile(r"\b(certified|accredited|accreditation|certification|approved by)\b", re.I)
@@ -141,13 +141,16 @@ def main() -> int:
     if len(items) < final_n:
         note("FAIL", f"bank has {len(items)} questions, final needs {final_n}")
     single = [q for q in items if len(q.get("correct", [])) == 1]
-    spread = collections.Counter(q["correct"][0] for q in single)
+    # What learners see: options are shown in the platform's fixed shuffled order (programs.option_order).
+    spread = collections.Counter(next(l for l, k, _ in option_order(q) if k == q["correct"][0]) for q in single)
+    stored = collections.Counter(q["correct"][0] for q in single)
     if single:
-        letters = sorted({k for q in single for k in q.get("options", {})})
+        letters = [chr(65 + i) for i in range(max(len(q.get("options", {})) for q in single))]
         top = max(spread.values()) / len(single)
         fair = 1 / max(len(letters), 1)
-        msg = f"correct-answer spread (single-answer, {len(single)}): " + ", ".join(f"{k} {spread.get(k, 0)}" for k in letters)
-        # The platform shows options in stored order, so a skew lets learners pass by guessing one letter.
+        msg = f"correct-answer spread as shown to learners (single-answer, {len(single)}): " + ", ".join(f"{k} {spread.get(k, 0)}" for k in letters)
+        msg += "  (stored: " + ", ".join(f"{k} {stored.get(k, 0)}" for k in sorted(stored)) + ")"
+        # A skew in what is shown would let learners pass by guessing one letter.
         note("FAIL" if top >= fair + 0.20 else "WARN" if top >= fair + 0.10 else "OK", msg)
 
     # 4. sources

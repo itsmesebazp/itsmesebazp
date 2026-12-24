@@ -5,7 +5,7 @@
   "short": "AI Literacy",
   "color": "#2f6fb0",
   "icon": "book",
-  "version": "1.0-draft",
+  "version": "1.0",
   "status": "live",
   "pass_mark": 0.75,
   "module_quiz_items": 8,

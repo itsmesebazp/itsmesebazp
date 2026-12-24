@@ -65,8 +65,8 @@
   <p class="qstem">{{ q.stem }}</p>
   {% if multi %}<p class="qhint">Select all that apply</p>{% endif %}
   <div class="options">
-  {% for k, v in q.options.items() %}
-    <label class="option"><input type="{{ 'checkbox' if multi else 'radio' }}" name="{{ q.id }}" value="{{ k }}"><span class="key">{{ k }}</span><span class="txt">{{ v }}</span></label>
+  {% for lbl, k, v in q|option_order %}
+    <label class="option"><input type="{{ 'checkbox' if multi else 'radio' }}" name="{{ q.id }}" value="{{ k }}"><span class="key">{{ lbl }}</span><span class="txt">{{ v }}</span></label>
   {% endfor %}
   </div>
 </fieldset>
@@ -79,13 +79,14 @@
     <summary><span class="mark {{ 'ok' if r.ok else 'no' }}">{{ icon('check' if r.ok else 'x') }}</span><span>{{ loop.index }}. {{ r.q.stem }}</span><span class="mono muted" style="font-size:12px;font-weight:500">{{ r.q.source.pinpoint }}</span></summary>
     <div class="inner">
       <div class="options" style="margin-top:4px">
-      {% for k, v in r.q.options.items() %}
+      {% set shown = {} %}
+      {% for lbl, k, v in r.q|option_order %}{% set _ = shown.update({k: lbl}) %}
         {% set cls = 'correct' if k in r.q.correct else ('incorrect' if k in r.given else '') %}
-        <div class="option static {{ cls }}"><span class="key">{{ k }}</span><span class="txt">{{ v }}{% if k in r.given %} <span class="muted" style="font-size:12.5px">· your answer</span>{% endif %}</span></div>
+        <div class="option static {{ cls }}"><span class="key">{{ lbl }}</span><span class="txt">{{ v }}{% if k in r.given %} <span class="muted" style="font-size:12.5px">· your answer</span>{% endif %}</span></div>
       {% endfor %}
       </div>
       <div class="explain"><b>{{ 'Correct.' if r.ok else 'Not quite.' }}</b> {{ r.q.explanation }}
-      {% for k in r.given if k not in r.q.correct %}<div class="why"><b>Why not {{ k }}:</b> {{ r.q.distractor_explanations.get(k, '') }}</div>{% endfor %}
+      {% for k in r.given if k not in r.q.correct %}<div class="why"><b>Why not {{ shown.get(k, k) }}:</b> {{ r.q.distractor_explanations.get(k, '') }}</div>{% endfor %}
       </div>
     </div>
   </details>

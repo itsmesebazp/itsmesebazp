@@ -38,6 +38,19 @@ def expand(text: str) -> str:
     return re.sub(r"\[\[(.+?)\]\]", lambda m: cite(m.group(1)), text)
 
 
+def option_order(q: dict) -> list[tuple[str, str, str]]:
+    """Answer options in display order: [(shown letter, stored key, text), ...].
+
+    The order is a fixed hash of the question id and each key, so it is the same on the quiz and on
+    the results page, and the correct answer's position no longer follows the stored letter (banks
+    written with most answers under A or B can't be passed by always picking one letter). Grading
+    still uses the stored keys; only the letters shown to the learner change.
+    """
+    import hashlib
+    keys = sorted(q["options"], key=lambda k: hashlib.sha256(f"{q['id']}|{k}".encode()).hexdigest())
+    return [(chr(65 + i), k, q["options"][k]) for i, k in enumerate(keys)]
+
+
 def prep_lesson(raw: str):
     """Number the h2 headings for the table of contents and collect the citations."""
     toc = []

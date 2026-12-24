@@ -32,11 +32,37 @@ class Content(unittest.TestCase):
                     self.assertRegex(q["id"], r"^[A-Z]+-[A-Z0-9]+-\d+$")
                 self.assertGreaterEqual(len(p.draw_final()), p.final_items)
                 self.assertNotIn("draft", p.public_version)
+                if p.status == "live":  # live courses print their version on real certificates
+                    self.assertNotIn("draft", p.version, p.slug)
                 for label, price in p.price_rows:  # the public price list must match what checkout charges
                     self.assertEqual(p.price_for(int(label.split("\u2013")[0].split(" ")[0])), price, p.slug)
         by = {p.slug: p for p in PROGRAMS}
         if "ai-literacy" in by:
             self.assertEqual(by["ai-literacy"].price_rows, [("1\u20134 seats", 129), ("5\u201324 seats", 99), ("25\u201349 seats", 79)])
+
+
+class OptionOrder(unittest.TestCase):
+    """Answer options are shown in a fixed shuffled order, so a bank whose answers sit mostly under one
+    letter can't be passed by always picking that letter (Level 2 stored: A 70, B 129, C 12, D 4)."""
+
+    def test_keys_kept_and_labels_sequential(self):
+        from app.programs import option_order
+        for P in PROGRAMS:
+            for q in P.bank.values():
+                order = option_order(q)
+                self.assertEqual(sorted(k for _, k, _ in order), sorted(q["options"]))
+                self.assertEqual([l for l, _, _ in order], [chr(65 + i) for i in range(len(order))])
+                self.assertEqual(order, option_order(q))  # same on the quiz and the results page
+
+    def test_shown_answer_spread_is_even(self):
+        from collections import Counter
+        from app.programs import option_order
+        for P in PROGRAMS:
+            single = [q for q in P.bank.values() if len(q["correct"]) == 1 and len(q["options"]) == 4]
+            if len(single) < 40:
+                continue
+            shown = Counter(next(l for l, k, _ in option_order(q) if k == q["correct"][0]) for q in single)
+            self.assertLess(max(shown.values()) / len(single), 0.40, f"{P.slug}: {dict(shown)}")
 
 
 if __name__ == "__main__":

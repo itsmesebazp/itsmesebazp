@@ -223,7 +223,7 @@ templates.env.globals.update(**LEGAL)
 templates.env.globals.update(ICONS=ICONS, SEAL_POINTS=_seal_points(), ASSET_V=_asset_version(), CONTACT=CONTACT, PRIVACY_CONTACT=PRIVACY_CONTACT,
                              POSTAL_ADDRESS=POSTAL_ADDRESS, BRAND=BRAND, BRAND_TAGLINE=BRAND_TAGLINE, LEARN="", STATIC="/static",
                              PROGRAM_LIST=list(PROGRAMS.values()))
-templates.env.filters.update(initials=_initials, longdate=_longdate)
+templates.env.filters.update(initials=_initials, longdate=_longdate, option_order=programs.option_order)
 
 
 def render(request: Request, name: str, status_code: int = 200, **ctx):
