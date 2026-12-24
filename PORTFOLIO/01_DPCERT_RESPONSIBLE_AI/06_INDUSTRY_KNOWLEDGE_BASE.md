@@ -33,7 +33,7 @@ Data rules:
 | R-ISO-42005 | ISO/IEC 42005 AI system impact assessment | ISO/IEC | Published 2025-05 (1st ed.); guidance, not certifiable (checked 2026-12-03, iso.org listing) | current | Paid | S18 |
 | R-ISO-42006 | ISO/IEC 42006 Requirements for AIMS audit/certification bodies | ISO/IEC | Published 2025-05 (1st ed.); guidance, not certifiable (checked 2026-12-03, iso.org listing) | current | Paid | S18 |
 | R-CO-ADMT | Colorado SB 26-189 (repeals and re-enacts SB 24-205) | Colorado | Signed 14 May 2026; effective 1 Jan 2027 | current; AG rules pending | Free | S19 |
-| R-NYC-144 | NYC Local Law 144 (2021) + DCWP rules | NYC | Enforcement from Jul 2023. Admin. Code 20-873: up to $500 first violation, $500–$1,500 later; each day of use a separate violation (checked 2026-12-03 via secondary copies; amlegal blocked) | current | Free | S20 |
+| R-NYC-144 | NYC Local Law 144 (2021) + DCWP rules | NYC | Enforcement from Jul 2023. Admin. Code 20-872: up to $500 first violation, $500–$1,500 later; each day of use a separate violation (checked 2026-12-03 via secondary copies; amlegal blocked) | current | Free | S20 |
 | R-TX-TRAIGA | Texas HB 149 (TRAIGA) | Texas | Signed 22 Jun 2025; effective 1 Jan 2026; AG enforcement; 36-month sandbox (checked 2026-12-03, capitol.texas.gov bill pages + law-firm summary) | current | Free | S21 |
 | R-IN-DPDP | Digital Personal Data Protection Act 2023 + Rules 2025 | India (MeitY) | Rules notified 13 Nov 2025; phased | current, phased (conflicting dates) | Free | S22 |
 | R-OECD | OECD AI Principles | OECD | 2019, updated 2024 | current | Free | S23 |

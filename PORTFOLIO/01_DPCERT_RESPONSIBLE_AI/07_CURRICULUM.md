@@ -20,7 +20,7 @@
 | ISO/IEC 42005 | Published May 2025; a guidance standard. | m04 |
 | CJEU C-203/22 | Dun & Bradstreet Austria (2025): the person must be told the procedure and principles actually applied; trade secrets are weighed by a court or authority. | m05 |
 | MCC-AI | Updated Mar 2025; high-risk and "light" versions; non-binding. | m06 |
-| NYC LL 144 penalties | Up to $500 for a first violation, then $500–$1,500; each day of use is a separate violation (§ 20-873). | m08 |
+| NYC LL 144 penalties | Up to $500 for a first violation, then $500–$1,500; each day of use is a separate violation (§ 20-872). | m08 |
 
 **Confidence:** every finding above rests on official bill or standards pages, a reproduction of the Official Journal text, or two or more independent professional summaries. Direct fetches of EUR-Lex, the NYC code library and the Colorado bill PDF failed. Re-confirm those three against the primary text, and have the SME sign off, before launch. Revised and new items are marked `VERIFIED-SECONDARY`; the rest remain `BACKGROUND`, and none is `sme_approved`.
 
