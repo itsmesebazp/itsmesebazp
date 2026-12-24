@@ -1395,19 +1395,19 @@
    "correct": [
     "D"
    ],
-   "explanation": "The regulations extended the retention period for these records to four years.",
+   "explanation": "The regulations require employers to keep employment records, including automated-decision data, for at least four years.",
    "distractor_explanations": {
-    "A": "Too short.",
-    "B": "Too short.",
-    "C": "Too long."
+    "A": "Far shorter than the four-year minimum.",
+    "B": "Shorter than the four-year minimum.",
+    "C": "Longer than required; the minimum is four years."
    },
    "source": {
-    "ref_id": "CA CRD ADS regulations (S69)",
+    "ref_id": "S69",
     "pinpoint": "",
     "source_register": ""
    },
-   "verification_status": "VERIFIED-SECONDARY",
-   "last_reviewed": "2026-12-06",
+   "verification_status": "VERIFIED-PRIMARY",
+   "last_reviewed": "2026-12-24",
    "version": "1.1",
    "sme_approved": false
   },
