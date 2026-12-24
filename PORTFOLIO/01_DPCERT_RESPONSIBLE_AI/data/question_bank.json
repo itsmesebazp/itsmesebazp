@@ -876,18 +876,18 @@
       "type": "single",
       "stem": "Under the AI Act, what must providers supply to deployers of high-risk AI systems to enable appropriate use and oversight?",
       "options": {
-        "A": "Source code",
-        "B": "Instructions for use with concise, complete, correct and clear information",
-        "C": "Training datasets",
-        "D": "A data processing agreement"
+        "A": "Access to the system's source code, so deployers can audit the model",
+        "B": "Instructions for use that are concise, complete, correct and clear",
+        "C": "The full training data set, so deployers can check for bias",
+        "D": "A GDPR data processing agreement that covers the AI system"
       },
       "correct": [
         "B"
       ],
       "explanation": "Article 13 requires high-risk systems to be accompanied by instructions for use with information relevant, accessible and comprehensible to deployers.",
       "distractor_explanations": {
-        "A": "Not required by Art. 13.",
-        "C": "Not required to be supplied to deployers.",
+        "A": "Source code is not required by Art. 13.",
+        "C": "Training data does not have to be supplied to deployers.",
         "D": "A GDPR Art. 28 instrument, separate from Art. 13."
       },
       "source": {
@@ -896,8 +896,8 @@
         "source_register": "S13"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -1068,10 +1068,10 @@
       "type": "single",
       "stem": "You are about to buy a high-risk AI system. Which document should your due-diligence request ask the provider for first, because the AI Act requires providers to supply it?",
       "options": {
-        "A": "The model's full training dataset",
-        "B": "Instructions for use, including intended purpose, accuracy levels, known risks and human-oversight measures",
-        "C": "The provider's board minutes",
-        "D": "A GDPR data processing agreement only"
+        "A": "The model's full training data set, so you can run your own bias tests",
+        "B": "Instructions for use: purpose, accuracy, known risks and oversight measures",
+        "C": "The provider's ISO/IEC 42001 certificate together with its scope statement",
+        "D": "A GDPR data processing agreement, which also covers the AI Act duties"
       },
       "correct": [
         "B"
@@ -1079,7 +1079,7 @@
       "explanation": "Article 13 requires high-risk AI systems to come with instructions for use that state, among other things, the intended purpose, level of accuracy, known risk circumstances and human-oversight measures. Deployers rely on these to meet their own Article 26 duties.",
       "distractor_explanations": {
         "A": "Not something providers must hand to deployers.",
-        "C": "Irrelevant to AI Act duties.",
+        "C": "A certificate is useful evidence, but the AI Act does not require providers to supply one; it requires instructions for use.",
         "D": "A DPA covers GDPR processor terms; it does not replace Article 13 information."
       },
       "source": {
@@ -1088,8 +1088,8 @@
         "source_register": "S13"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -5646,8 +5646,8 @@
       "options": {
         "A": "The level of accuracy, with relevant metrics",
         "B": "The human oversight measures",
-        "C": "The provider's pricing",
-        "D": "Customer testimonials"
+        "C": "A copy of the source code",
+        "D": "The model's training data set"
       },
       "correct": [
         "A",
@@ -5655,8 +5655,8 @@
       ],
       "explanation": "Article 13(3) lists accuracy and metrics, oversight measures, input data specifications, logging description and more.",
       "distractor_explanations": {
-        "C": "Pricing is not required.",
-        "D": "Testimonials are not required."
+        "C": "Source code is not required.",
+        "D": "Training data is not required in the instructions for use."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -5664,8 +5664,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -5676,19 +5676,19 @@
       "type": "single",
       "stem": "A vendor answers 'Yes' to 'Do you test for bias?' but declines to share any results. How should you treat this?",
       "options": {
-        "A": "As satisfactory",
-        "B": "As a weak answer: request group-level results and methodology, and treat refusal as a red flag",
-        "C": "As proof of bias",
-        "D": "As irrelevant"
+        "A": "As satisfactory, since vendors cannot share confidential test results",
+        "B": "As weak: ask for group-level results and method; refusal is a red flag",
+        "C": "As proof the tool is biased, so the purchase should stop at once",
+        "D": "As enough, provided the vendor also holds an ISO/IEC 42001 certificate"
       },
       "correct": [
         "B"
       ],
       "explanation": "Due diligence should collect evidence, not assertions.",
       "distractor_explanations": {
-        "A": "An unevidenced yes tells you little.",
+        "A": "An unevidenced yes tells you little; confidentiality can be handled in the contract.",
         "C": "Refusal is not proof of bias, but it is a risk signal.",
-        "D": "Fairness evidence is central for people-affecting systems."
+        "D": "A management-system certificate does not show this product's bias results."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -5696,8 +5696,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -5708,19 +5708,19 @@
       "type": "single",
       "stem": "A vendor shows a genuine ISO/IEC 42001 certificate. What must you still check?",
       "options": {
-        "A": "The certificate's scope covers the product you are buying, and the certificate is valid with the issuing body",
-        "B": "Nothing else",
-        "C": "That ISO signed it",
-        "D": "The colour of the certificate"
+        "A": "That its scope covers your product, and that it is valid with the issuing body",
+        "B": "Nothing else; a genuine certificate always covers all of the vendor's products",
+        "C": "That ISO itself has signed and registered the certificate centrally",
+        "D": "That the vendor also holds ISO 9001, which 42001 certification depends on"
       },
       "correct": [
         "A"
       ],
       "explanation": "Certificates have a defined scope and should be verified with the certification body.",
       "distractor_explanations": {
-        "B": "Scope and validity must be checked.",
+        "B": "A certificate covers a defined scope, which can exclude the product you are buying.",
         "C": "ISO does not sign certificates.",
-        "D": "Irrelevant."
+        "D": "42001 shares a structure with ISO 9001 but does not depend on it."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -5728,8 +5728,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -5804,10 +5804,10 @@
       "type": "single",
       "stem": "What must providers of general-purpose AI models make available to downstream providers who integrate the model?",
       "options": {
-        "A": "Information and documentation that helps them understand the model's capabilities and limitations",
-        "B": "The full training data set",
-        "C": "Free unlimited usage",
-        "D": "Nothing"
+        "A": "Documentation that helps them understand the model's capabilities and limits",
+        "B": "The full training data set, so that they can test the model's behaviour themselves",
+        "C": "Free and unlimited access to the model for their compliance testing",
+        "D": "Nothing beyond the licence terms; downstream providers must work it out"
       },
       "correct": [
         "A"
@@ -5815,7 +5815,7 @@
       "explanation": "Article 53(1)(b) requires information and documentation for downstream providers.",
       "distractor_explanations": {
         "B": "Full data is not required; a training-content summary is published separately.",
-        "C": "Pricing is not regulated.",
+        "C": "Pricing and access terms are not regulated.",
         "D": "Article 53 imposes this duty."
       },
       "source": {
@@ -5824,8 +5824,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -5868,19 +5868,19 @@
       "type": "single",
       "stem": "A provider of a high-risk system uses a third party's AI component. What does Article 25(4) require between them?",
       "options": {
-        "A": "Nothing",
-        "B": "A written agreement specifying the information, capabilities, technical access and assistance the provider needs",
-        "C": "A public announcement",
-        "D": "Joint CE marking"
+        "A": "Nothing, since the provider alone is responsible for the final system",
+        "B": "A written agreement on the information, access and help the provider needs",
+        "C": "A joint CE marking and declaration that names both companies as co-providers",
+        "D": "A GDPR processor agreement between the two companies, nothing more"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Article 25(4) requires such a written agreement based on the generally acknowledged state of the art.",
+      "explanation": "Article 25(4) requires a written agreement specifying the information, capabilities, technical access and other assistance the provider needs, based on the generally acknowledged state of the art.",
       "distractor_explanations": {
         "A": "A written agreement is required.",
-        "C": "Not required.",
-        "D": "Not required."
+        "C": "There is no joint CE marking; the provider remains the provider.",
+        "D": "A processor agreement covers personal data; Article 25(4) requires an agreement on information, capabilities, access and assistance."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -5888,8 +5888,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -5900,10 +5900,10 @@
       "type": "single",
       "stem": "Why include a contractual retention period of at least six months for logs of a high-risk system?",
       "options": {
-        "A": "To match the deployer's duty to keep automatically generated logs under its control for at least six months",
-        "B": "Because ISO requires exactly six months",
-        "C": "To reduce storage costs",
-        "D": "It has no purpose"
+        "A": "To match the deployer's duty to keep logs for at least six months",
+        "B": "Because ISO/IEC 42001 requires logs to be kept for exactly six months",
+        "C": "Because the GDPR sets six months as the maximum time to keep logs",
+        "D": "To give the vendor six months of customer data to improve its models"
       },
       "correct": [
         "A"
@@ -5911,8 +5911,8 @@
       "explanation": "Article 26(6) requires deployers to keep logs under their control for at least six months, unless other law provides otherwise.",
       "distractor_explanations": {
         "B": "Not an ISO rule.",
-        "C": "Retention increases storage.",
-        "D": "It supports a legal duty."
+        "C": "The GDPR sets no fixed six-month maximum; six months is the AI Act's minimum for deployer logs.",
+        "D": "Log retention supports the deployer's duty; it is not a licence for model training."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -5920,8 +5920,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -5933,9 +5933,9 @@
       "stem": "Which clause best protects against a vendor's model update silently changing performance or fairness?",
       "options": {
         "A": "Change notification with advance notice and test results",
-        "B": "A longer contract term",
-        "C": "Lower price",
-        "D": "A marketing approval clause"
+        "B": "A longer contract term so the vendor stays committed",
+        "C": "A service-level agreement on system uptime and response times",
+        "D": "A warranty that the system is compliant at signature"
       },
       "correct": [
         "A"
@@ -5943,8 +5943,8 @@
       "explanation": "Change notification lets you re-test before an update affects people.",
       "distractor_explanations": {
         "B": "Term length does not address updates.",
-        "C": "Price does not address updates.",
-        "D": "Irrelevant."
+        "C": "Uptime does not address changes in performance or fairness.",
+        "D": "A warranty at signature does not cover later model updates."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -5952,8 +5952,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -5964,19 +5964,19 @@
       "type": "single",
       "stem": "Standard terms let a vendor use customer data 'to improve our services'. What is the main concern for an AI system processing candidates' data?",
       "options": {
-        "A": "The vendor may train models for other customers on your candidates' data, raising confidentiality and GDPR purpose-limitation issues",
-        "B": "None",
-        "C": "It makes your company the provider",
-        "D": "It voids the vendor's ISO certificate"
+        "A": "The vendor may train its models on your candidates' data, a separate purpose",
+        "B": "None: improving the service is part of providing it, so no new issue arises",
+        "C": "It makes your company the provider of the vendor's improved AI model",
+        "D": "It cancels the vendor's ISO/IEC 42001 certificate for that product"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Use of your data for the vendor's own model improvement is a separate purpose that needs a legal basis and contractual control.",
+      "explanation": "Use of your candidates' data to train models for other customers is the vendor's own, separate purpose. It raises confidentiality and GDPR purpose-limitation issues and needs a legal basis and contractual control.",
       "distractor_explanations": {
-        "B": "There is a real concern.",
+        "B": "Training on your candidates' data for others is a separate purpose needing a legal basis and contractual control.",
         "C": "This does not change your AI Act role.",
-        "D": "Unrelated."
+        "D": "Unrelated to the certificate."
       },
       "source": {
         "ref_id": "R-EU-GDPR",
@@ -5984,8 +5984,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -5996,19 +5996,19 @@
       "type": "single",
       "stem": "Why include an 'intended purpose' clause requiring joint review before any new use of a vendor's AI system?",
       "options": {
-        "A": "To prevent use creep that could give the system a high-risk purpose and make the customer its provider",
-        "B": "To raise the price",
-        "C": "To satisfy ISO 9001",
-        "D": "It is required by Article 50"
+        "A": "To prevent use creep that could make your company a high-risk provider",
+        "B": "To lock in the price before the company adds further uses of the system",
+        "C": "Because Article 50 requires deployers to register every new use with the AI Office",
+        "D": "To make the vendor liable for whatever new use the customer later chooses"
       },
       "correct": [
         "A"
       ],
       "explanation": "Changing the intended purpose to a high-risk one triggers Article 25(1)(c). A joint-review clause catches this early.",
       "distractor_explanations": {
-        "B": "Not the purpose.",
-        "C": "Unrelated standard.",
-        "D": "Article 50 covers transparency."
+        "B": "Price is not the purpose.",
+        "C": "Article 50 covers transparency and has no such registration duty.",
+        "D": "The clause protects both sides from a role shift; it does not make the vendor liable for new uses."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6016,8 +6016,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6031,7 +6031,7 @@
         "A": "Incident notification within a set time",
         "B": "Cooperation with your FRIA, DPIA and regulator requests",
         "C": "A ban on your staff discussing the vendor",
-        "D": "Automatic renewal without review"
+        "D": "Automatic renewal on the same terms each year"
       },
       "correct": [
         "A",
@@ -6048,8 +6048,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6060,19 +6060,19 @@
       "type": "single",
       "stem": "Which clause addresses intellectual property risk in generative AI outputs?",
       "options": {
-        "A": "Vendor indemnity against third-party IP claims arising from outputs or training data",
-        "B": "A non-disclosure agreement",
-        "C": "A service-level agreement on uptime",
-        "D": "A price-lock clause"
+        "A": "Vendor indemnity against third-party IP claims from outputs or training data",
+        "B": "A mutual non-disclosure agreement covering your prompts and the outputs",
+        "C": "A service-level agreement on model uptime and response times",
+        "D": "A data processing agreement covering prompts that contain personal data"
       },
       "correct": [
         "A"
       ],
       "explanation": "IP indemnities allocate the risk that outputs or training infringe third-party rights.",
       "distractor_explanations": {
-        "B": "An NDA protects confidentiality, not IP infringement claims.",
+        "B": "An NDA protects confidentiality, not against infringement claims.",
         "C": "Uptime is unrelated.",
-        "D": "Price is unrelated."
+        "D": "A DPA covers personal data, not intellectual property claims."
       },
       "source": {
         "ref_id": "R-NIST-GAI",
@@ -6080,8 +6080,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6092,19 +6092,19 @@
       "type": "single",
       "stem": "After go-live, how often should fairness of a high-risk vendor system be re-tested at minimum?",
       "options": {
-        "A": "Never",
-        "B": "Periodically (for example quarterly) and after material model updates",
-        "C": "Only when a regulator asks",
-        "D": "Only at contract renewal"
+        "A": "Once a year, at the contract's annual business review meeting",
+        "B": "Regularly, such as quarterly, and after material model updates",
+        "C": "Only when complaints or appeals suggest a problem with outcomes",
+        "D": "Only when the vendor itself publishes a new bias audit summary"
       },
       "correct": [
         "B"
       ],
       "explanation": "Fairness can change with data and updates; periodic and event-driven testing is needed.",
       "distractor_explanations": {
-        "A": "Bias can emerge after launch.",
-        "C": "Too late.",
-        "D": "Too infrequent."
+        "A": "Too infrequent, and it misses model updates between reviews.",
+        "C": "Too late; testing should be periodic and event-driven.",
+        "D": "Re-run impact ratios on your own outcomes; the vendor's audit may not reflect your data."
       },
       "source": {
         "ref_id": "R-NIST-RMF",
@@ -6112,8 +6112,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6124,10 +6124,10 @@
       "type": "single",
       "stem": "A chatbot licensed for FAQs is gradually used to decide credit-limit increases. What is the governance concern?",
       "options": {
-        "A": "Use creep that may give the system a high-risk intended purpose and shift provider duties to your company",
-        "B": "The chatbot will get slower",
-        "C": "Nothing; the vendor is responsible",
-        "D": "Only a branding issue"
+        "A": "Use creep: a high-risk purpose could make your company the provider",
+        "B": "The chatbot may slow down as it handles more complex requests",
+        "C": "None, because the vendor stays the provider however the chatbot is used",
+        "D": "A data-quality issue, since FAQ answers may now be out of date"
       },
       "correct": [
         "A"
@@ -6135,8 +6135,8 @@
       "explanation": "Credit decisions are high-risk under Annex III 5(b); changing the purpose can trigger Article 25(1)(c).",
       "distractor_explanations": {
         "B": "Performance is not the main concern.",
-        "C": "The role shift lands on your company.",
-        "D": "It is a legal role issue."
+        "C": "Changing the purpose can shift provider duties to your company (Article 25(1)(c)).",
+        "D": "The concern is a legal role shift, not FAQ content."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6144,8 +6144,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6158,8 +6158,8 @@
       "options": {
         "A": "A vendor notice of a material model update",
         "B": "A change in your use, users or markets",
-        "C": "The vendor's new logo",
-        "D": "A change in your office address"
+        "C": "The vendor's new pricing for next year",
+        "D": "A new account manager at the vendor"
       },
       "correct": [
         "A",
@@ -6167,8 +6167,8 @@
       ],
       "explanation": "Model changes and use changes can alter performance, fairness and legal role.",
       "distractor_explanations": {
-        "C": "Irrelevant.",
-        "D": "Irrelevant."
+        "C": "Pricing does not affect performance, fairness or your role.",
+        "D": "Staffing at the vendor does not affect performance, fairness or your role."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6176,8 +6176,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6188,19 +6188,19 @@
       "type": "single",
       "stem": "As a deployer, you identify that a high-risk system presents a risk. What does Article 26(5) require?",
       "options": {
-        "A": "Inform the provider or distributor and the relevant market surveillance authority, and suspend use where appropriate",
-        "B": "Ignore it until the annual review",
-        "C": "Post about it publicly",
-        "D": "Retrain the model yourself"
+        "A": "Inform the provider and the authority, and suspend use where appropriate",
+        "B": "Record the risk in the register and review it at the next annual risk review",
+        "C": "Publish a public statement to warn all users about the identified risk",
+        "D": "Retrain or adjust the model yourself to remove the risk, then tell the provider"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Deployers must monitor operation and inform the provider and authorities of risks, suspending use where needed.",
+      "explanation": "Deployers must monitor operation and inform the provider or distributor and the relevant market surveillance authority of risks, suspending use where appropriate.",
       "distractor_explanations": {
         "B": "Delay is not acceptable.",
         "C": "Public posts are not the required channel.",
-        "D": "Deployers are not expected to retrain."
+        "D": "Deployers are not expected to retrain, and the provider and authority must be informed."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6208,8 +6208,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6220,17 +6220,17 @@
       "type": "single",
       "stem": "During a quarterly review, you find the vendor's ISO/IEC 42001 certificate expired two months ago. What is the best action?",
       "options": {
-        "A": "Ignore it; certificates don't matter",
-        "B": "Ask the vendor for the renewal status and any audit findings, record it as a risk, and adjust monitoring until resolved",
-        "C": "Terminate immediately without discussion",
-        "D": "Report the vendor to ISO"
+        "A": "Ignore it, since the product itself has not changed at all in the last two months",
+        "B": "Ask about renewal and audit findings, log it as a risk, and adjust monitoring",
+        "C": "Terminate the contract at once, without discussing it with the vendor",
+        "D": "Report the lapse to ISO and wait for ISO to decide on the vendor's status"
       },
       "correct": [
         "B"
       ],
       "explanation": "Certification lapses are a risk signal; investigate, document and adjust oversight proportionately.",
       "distractor_explanations": {
-        "A": "Certification is relevant evidence.",
+        "A": "Certification is relevant evidence; a lapse is a risk signal.",
         "C": "Usually disproportionate before understanding the cause.",
         "D": "ISO does not handle such reports."
       },
@@ -6240,8 +6240,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6252,18 +6252,18 @@
       "type": "single",
       "stem": "When buying an AI hiring tool to use for NYC roles, which document should you request from the vendor or audit provider?",
       "options": {
-        "A": "The summary of the most recent independent bias audit",
-        "B": "The vendor's annual report",
-        "C": "The vendor's office lease",
-        "D": "A GDPR DPIA"
+        "A": "The latest independent bias audit summary",
+        "B": "The vendor's ISO/IEC 42001 certificate and scope",
+        "C": "The vendor's own internal fairness testing report",
+        "D": "A GDPR data protection impact assessment"
       },
       "correct": [
         "A"
       ],
       "explanation": "LL 144 requires an independent bias audit within the year before use and a published summary.",
       "distractor_explanations": {
-        "B": "Not relevant.",
-        "C": "Not relevant.",
+        "B": "A certificate does not replace the LL 144 bias audit.",
+        "C": "LL 144 requires an independent audit; internal testing is not enough.",
         "D": "A DPIA may be useful in the EU but is not the LL 144 requirement."
       },
       "source": {
@@ -6272,8 +6272,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6284,19 +6284,19 @@
       "type": "single",
       "stem": "What should an AI contract's exit clause cover?",
       "options": {
-        "A": "Return of your data, deletion certificate and transition support",
-        "B": "Automatic price increases",
-        "C": "Vendor's right to keep your data forever",
-        "D": "Nothing"
+        "A": "Return of your data, a deletion certificate and transition support",
+        "B": "Automatic renewal unless notice is given six months ahead",
+        "C": "The vendor's right to keep your data to improve its models",
+        "D": "Immediate deletion of all data, including any you have not yet exported"
       },
       "correct": [
         "A"
       ],
       "explanation": "Exit terms avoid lock-in and support GDPR deletion duties.",
       "distractor_explanations": {
-        "B": "Unrelated to exit.",
+        "B": "Renewal terms are not exit terms.",
         "C": "Conflicts with deletion duties.",
-        "D": "Exit needs planning."
+        "D": "You need your data returned before deletion; immediate deletion risks losing records you must keep."
       },
       "source": {
         "ref_id": "R-EU-GDPR",
@@ -6304,8 +6304,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
