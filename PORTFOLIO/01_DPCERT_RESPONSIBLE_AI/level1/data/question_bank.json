@@ -2050,6 +2050,38 @@
    "last_reviewed": "2026-12-06",
    "version": "1.1",
    "sme_approved": false
+  },
+  {
+   "id": "AIL-P1-065",
+   "category": "Module 4",
+   "difficulty": 1,
+   "objective": "LO4.4",
+   "type": "single",
+   "stem": "Under Article 4 of the EU AI Act, whose AI literacy should a company that uses AI tools take measures to support?",
+   "options": {
+    "A": "Only the IT staff who install and run the tools",
+    "B": "Only the managers who sign off AI purchases",
+    "C": "Its staff and others who use AI on its behalf",
+    "D": "Only the vendor's engineers who built the tools"
+   },
+   "correct": [
+    "C"
+   ],
+   "explanation": "Article 4 covers the company's staff and other people using AI systems on its behalf, taking into account their role and the context of use.",
+   "distractor_explanations": {
+    "A": "Everyone who uses or oversees the tools is covered, not just IT.",
+    "B": "It is not limited to the people who approve purchases.",
+    "D": "A deploying company's duty is about its own staff and people acting for it, not the vendor's engineers."
+   },
+   "source": {
+    "ref_id": "EU AI Act Art. 4, as replaced by the Digital Omnibus on AI (S78)",
+    "pinpoint": "Art. 4(1)",
+    "source_register": "S78"
+   },
+   "verification_status": "VERIFIED-PRIMARY",
+   "last_reviewed": "2026-12-24",
+   "version": "1.1",
+   "sme_approved": false
   }
  ]
 }
