@@ -206,7 +206,7 @@
       "options": {
         "A": "EUR 35 million",
         "B": "EUR 140 million",
-        "C": "EUR 60 million",
+        "C": "EUR 100 million",
         "D": "EUR 15 million"
       },
       "correct": [
@@ -224,8 +224,8 @@
         "source_register": "S13"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -237,14 +237,14 @@
       "stem": "A start-up (SME) with worldwide annual turnover of EUR 10 million engages in a prohibited AI practice. What is the maximum fine under the AI Act?",
       "options": {
         "A": "EUR 35 million",
-        "B": "EUR 700,000",
+        "B": "EUR 0.7 million",
         "C": "EUR 3.5 million",
         "D": "EUR 7 million"
       },
       "correct": [
         "B"
       ],
-      "explanation": "For SMEs, including start-ups, each fine is capped at the percentage or amount, whichever is LOWER. 7% x EUR 10m = EUR 0.7m, lower than EUR 35m.",
+      "explanation": "For SMEs, including start-ups, each fine is capped at the percentage or amount, whichever is LOWER. 7% x EUR 10m = EUR 0.7m (EUR 700,000), lower than EUR 35m.",
       "distractor_explanations": {
         "A": "For SMEs the lower amount applies.",
         "C": "Not an Art. 99 calculation.",
@@ -256,8 +256,8 @@
         "source_register": "S13"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -397,9 +397,9 @@
       "stem": "Under GDPR Article 35(3)(a), a DPIA is specifically required for which processing?",
       "options": {
         "A": "Any processing that uses a new technology, such as AI tools or cloud-based services",
-        "B": "Extensive automated evaluation, including profiling, behind significant decisions",
+        "B": "Systematic, extensive automated evaluation (including profiling) behind significant decisions",
         "C": "Any large-scale processing of employees' ordinary names and contact details",
-        "D": "Any use of an AI system on personal data, whatever the effect on the people"
+        "D": "Any use of an AI system on personal data, whatever the effect on the people concerned"
       },
       "correct": [
         "B"
@@ -748,10 +748,10 @@
       "type": "single",
       "stem": "As reported, how is Colorado SB 26-189 enforced?",
       "options": {
-        "A": "Private lawsuits by affected consumers",
-        "B": "By the Colorado Attorney General, with notice and a 60-day cure period where cure is possible",
-        "C": "By the FTC exclusively",
-        "D": "By certification bodies"
+        "A": "Private lawsuits brought by consumers affected by an automated decision",
+        "B": "The Colorado Attorney General, after notice and a 60-day chance to cure",
+        "C": "The Federal Trade Commission alone, under its unfair-practices powers",
+        "D": "Colorado's Civil Rights Division, acting on complaints from individuals"
       },
       "correct": [
         "B"
@@ -759,8 +759,8 @@
       "explanation": "SB 26-189 creates no private right of action. The Attorney General enforces it under the Colorado Consumer Protection Act and, until 1 January 2030, must give 60 days' notice and an opportunity to cure first.",
       "distractor_explanations": {
         "A": "No private right of action.",
-        "C": "State law enforced by the state AG.",
-        "D": "Certification bodies have no enforcement role."
+        "C": "State law enforced by the state Attorney General.",
+        "D": "Enforcement sits with the Attorney General only."
       },
       "source": {
         "ref_id": "R-CO-ADMT",
@@ -768,8 +768,8 @@
         "source_register": "S19"
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-04",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1004,19 +1004,19 @@
       "type": "single",
       "stem": "A deployer of a high-risk AI system identifies a serious incident. Under Article 26, whom must it inform first?",
       "options": {
-        "A": "Only its customers",
-        "B": "The provider, and then the importer or distributor and the relevant market surveillance authorities",
-        "C": "Nobody unless personal data is involved",
-        "D": "The European Data Protection Board"
+        "A": "The market surveillance authority first, and then the provider afterwards",
+        "B": "The provider first, then the importer or distributor and the authorities",
+        "C": "The data protection authority, but only if personal data is involved",
+        "D": "The affected people first, then the provider when the facts are clear"
       },
       "correct": [
         "B"
       ],
       "explanation": "Art. 26(5) requires deployers who identify a serious incident to immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities.",
       "distractor_explanations": {
-        "A": "Insufficient.",
+        "A": "The order is provider first, then importer or distributor and the authorities.",
         "C": "Incident duties are not limited to personal data.",
-        "D": "Not the designated recipient."
+        "D": "Article 26(5) requires informing the provider first."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -1024,8 +1024,8 @@
         "source_register": "S13"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -4077,8 +4077,8 @@
       "stem": "Which processing ALWAYS requires a DPIA under GDPR Article 35(3)?",
       "options": {
         "A": "Any processing for direct marketing purposes, including customer newsletters",
-        "B": "Extensive automated evaluation, including profiling, behind significant decisions",
-        "C": "Any processing of employee records held in an HR system, whatever the scale",
+        "B": "Systematic, extensive automated evaluation (including profiling) behind significant decisions",
+        "C": "Any processing of the employee records kept in an HR system, whatever its overall scale",
         "D": "Any processing that involves an AI model in any way, whatever its purpose or effect"
       },
       "correct": [
@@ -5964,7 +5964,7 @@
       "type": "single",
       "stem": "Standard terms let a vendor use customer data 'to improve our services'. What is the main concern for an AI system processing candidates' data?",
       "options": {
-        "A": "The vendor may train its models on your candidates' data, a separate purpose",
+        "A": "The vendor may use your candidates' data to train models for other customers",
         "B": "None: improving the service is part of providing it, so no new issue arises",
         "C": "It makes your company the provider of the vendor's improved AI model",
         "D": "It cancels the vendor's ISO/IEC 42001 certificate for that product"
@@ -6828,19 +6828,19 @@
       "type": "single",
       "stem": "Who must establish a post-market monitoring system for a high-risk AI system?",
       "options": {
-        "A": "The provider",
-        "B": "Each end user",
+        "A": "The system's provider",
+        "B": "Each deployer",
         "C": "The AI Office",
-        "D": "The European Parliament"
+        "D": "The national authority"
       },
       "correct": [
         "A"
       ],
       "explanation": "Article 72 requires providers to establish and document a post-market monitoring system.",
       "distractor_explanations": {
-        "B": "Deployers feed information, but the system is the provider's duty.",
+        "B": "Deployers feed information, but the post-market monitoring system is the provider's duty.",
         "C": "The AI Office does not operate providers' monitoring.",
-        "D": "Irrelevant."
+        "D": "Authorities supervise; they do not run providers' monitoring."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6848,8 +6848,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6862,8 +6862,8 @@
       "options": {
         "A": "Serious harm to a person's health",
         "B": "Infringement of EU-law obligations intended to protect fundamental rights",
-        "C": "A minor typo in output",
-        "D": "A user disliking an answer"
+        "C": "A chatbot giving one customer a wrong store opening time",
+        "D": "A short outage of an internal AI writing tool"
       },
       "correct": [
         "A",
@@ -6871,8 +6871,8 @@
       ],
       "explanation": "Article 3(49) covers death or serious harm to health, serious and irreversible disruption of critical infrastructure, fundamental-rights infringements and serious harm to property or the environment.",
       "distractor_explanations": {
-        "C": "Not serious.",
-        "D": "Not an incident under the definition."
+        "C": "Minor errors without serious harm are not serious incidents.",
+        "D": "An outage without serious harm is not within the definition."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -6880,8 +6880,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -6989,18 +6989,18 @@
       "stem": "A deployer identifies a serious incident in a high-risk system. Whom must it inform first?",
       "options": {
         "A": "The provider",
-        "B": "The media",
+        "B": "The affected customers",
         "C": "Its shareholders",
-        "D": "The European Parliament"
+        "D": "The market surveillance authority"
       },
       "correct": [
         "A"
       ],
       "explanation": "Article 26(5) requires deployers to immediately inform first the provider, then the importer or distributor and the relevant authorities.",
       "distractor_explanations": {
-        "B": "Not a legal channel.",
+        "B": "Not the required first step.",
         "C": "Not the required order.",
-        "D": "Not the required order."
+        "D": "The authority is informed, but only after the provider."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7008,8 +7008,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7020,10 +7020,10 @@
       "type": "scenario",
       "stem": "A credit-scoring system appears to reject applicants from one region at three times the rate of comparable others. Why might this be a serious incident under the AI Act?",
       "options": {
-        "A": "It may infringe EU-law obligations intended to protect fundamental rights, such as non-discrimination",
-        "B": "Because any error is a serious incident",
-        "C": "Because credit is critical infrastructure",
-        "D": "It cannot be a serious incident"
+        "A": "It may breach EU-law fundamental-rights duties, such as non-discrimination",
+        "B": "Because any error made by a high-risk system counts as a serious incident",
+        "C": "Because credit scoring counts as critical infrastructure under the Act",
+        "D": "Because a rejected loan is serious harm to the applicants' property"
       },
       "correct": [
         "A"
@@ -7032,7 +7032,7 @@
       "distractor_explanations": {
         "B": "Not every error qualifies.",
         "C": "Credit scoring is not critical infrastructure.",
-        "D": "Fundamental-rights infringements are included."
+        "D": "Refused credit is not serious harm to property; the relevant ground is fundamental rights."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7040,8 +7040,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7052,19 +7052,19 @@
       "type": "single",
       "stem": "An AI incident also involves a personal data breach. Within what period must the controller normally notify the supervisory authority under the GDPR?",
       "options": {
-        "A": "15 days",
+        "A": "Within 15 days, as for AI Act serious incidents",
         "B": "72 hours after becoming aware, where feasible",
-        "C": "10 days",
-        "D": "No notification is needed"
+        "C": "Within 30 days of the breach being fully investigated",
+        "D": "None, if the AI Act report is already being made"
       },
       "correct": [
         "B"
       ],
       "explanation": "GDPR Article 33(1) requires notification without undue delay and, where feasible, within 72 hours.",
       "distractor_explanations": {
-        "A": "15 days is the AI Act general rule.",
-        "C": "10 days is the AI Act rule for deaths.",
-        "D": "Notification is required unless the breach is unlikely to result in risk."
+        "A": "15 days is the AI Act general rule; the GDPR clock is separate.",
+        "C": "The GDPR clock is 72 hours where feasible, not 30 days.",
+        "D": "Each regime has its own clock; an AI Act report does not replace GDPR notification."
       },
       "source": {
         "ref_id": "R-EU-GDPR",
@@ -7072,8 +7072,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7084,19 +7084,19 @@
       "type": "single",
       "stem": "Which step should come immediately after detecting a potentially serious AI incident?",
       "options": {
-        "A": "Contain: suspend or restrict the system if needed and preserve logs",
-        "B": "Publish a press release",
-        "C": "Delete the logs",
-        "D": "Wait for the annual review"
+        "A": "Contain: suspend or restrict the system and preserve its logs",
+        "B": "Investigate the root cause fully before taking any other action",
+        "C": "Notify every affected person before anyone assesses what happened",
+        "D": "Correct the model and re-test it, then decide whether to report"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Containment limits harm and preserves evidence for assessment and reporting.",
+      "explanation": "Containment (suspending or restricting the system if needed and preserving logs) limits harm and preserves evidence for assessment and reporting.",
       "distractor_explanations": {
-        "B": "Premature.",
-        "C": "Destroys evidence and may breach logging duties.",
-        "D": "Far too late."
+        "B": "Investigation comes after containment and assessment; first limit harm and preserve evidence.",
+        "C": "Notification follows an assessment of what is required.",
+        "D": "Fixing before containing and assessing risks further harm and lost evidence."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7104,8 +7104,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7148,19 +7148,19 @@
       "type": "single",
       "stem": "What must be true of internal auditors under ISO/IEC 42001?",
       "options": {
-        "A": "They must be selected to ensure objectivity and impartiality of the audit process",
-        "B": "They must be external consultants",
-        "C": "They must be the owners of the systems audited",
-        "D": "They must be lawyers"
+        "A": "They must be chosen so the audit is objective and impartial",
+        "B": "They must be external consultants, never the company's own staff",
+        "C": "They must be the owners of the systems, as they know them best",
+        "D": "They must hold a lead auditor qualification in ISO/IEC 42001"
       },
       "correct": [
         "A"
       ],
       "explanation": "Clause 9.2 requires auditors who ensure objectivity and impartiality.",
       "distractor_explanations": {
-        "B": "Internal staff can audit if impartial.",
+        "B": "Internal staff can audit if they are objective and impartial.",
         "C": "Auditing your own work undermines impartiality.",
-        "D": "No profession is mandated."
+        "D": "No specific qualification is mandated."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -7168,8 +7168,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7180,19 +7180,19 @@
       "type": "single",
       "stem": "A monthly fairness check was skipped because the only analyst was on leave. How should this be treated under ISO/IEC 42001?",
       "options": {
-        "A": "Ignored",
-        "B": "As a nonconformity: react, find the root cause, take corrective action (e.g. a backup owner) and record it",
-        "C": "As a reason to stop all AI use",
-        "D": "As the auditor's fault"
+        "A": "As a one-off: simply run the check next month as normal and then move on",
+        "B": "As a nonconformity: root cause, corrective action such as a backup, record",
+        "C": "As a reason to suspend every AI system until a full audit is done",
+        "D": "As a personal performance issue for the analyst to discuss at their appraisal"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Clause 10.2 requires handling nonconformities with corrective action and records.",
+      "explanation": "Clause 10.2 requires handling nonconformities: react, find the root cause, take corrective action (for example a backup owner), check it worked and record it.",
       "distractor_explanations": {
-        "A": "Ignoring it leaves the gap.",
+        "A": "Ignoring the gap leaves it in place; clause 10.2 requires corrective action.",
         "C": "Disproportionate.",
-        "D": "Responsibility lies with the process owner."
+        "D": "It is a process gap: a control that depends on one person. Responsibility lies with the process owner."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -7200,8 +7200,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7214,8 +7214,8 @@
       "options": {
         "A": "Results of internal audits",
         "B": "Changes in external and internal issues relevant to the AI management system",
-        "C": "Employees' holiday plans",
-        "D": "The office décor"
+        "C": "The marketing team's campaign calendar",
+        "D": "Individual staff salaries"
       },
       "correct": [
         "A",
@@ -7223,8 +7223,8 @@
       ],
       "explanation": "Clause 9.3 lists inputs including audit results, performance, changes in issues and opportunities for improvement.",
       "distractor_explanations": {
-        "C": "Irrelevant.",
-        "D": "Irrelevant."
+        "C": "Not a management review input.",
+        "D": "Not a management review input."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -7232,8 +7232,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7244,19 +7244,19 @@
       "type": "single",
       "stem": "Which sample test best checks whether your AI inventory is complete?",
       "options": {
-        "A": "Pick tools from procurement and expense records and confirm each appears in the inventory with a triage record",
-        "B": "Ask the inventory owner if it is complete",
-        "C": "Count the rows",
-        "D": "Check the file's last-modified date"
+        "A": "Trace tools from procurement and expense records to the inventory and triage",
+        "B": "Ask each department head to confirm in writing that the inventory is complete",
+        "C": "Check that every inventory entry has a triage record and a named owner",
+        "D": "Compare this year's total row count with last year's inventory total"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Tracing from an independent source to the inventory tests completeness.",
+      "explanation": "Tracing from an independent source (procurement and expense records) to the inventory and its triage records tests completeness.",
       "distractor_explanations": {
-        "B": "Self-assessment is weak evidence.",
-        "C": "Row count says nothing about completeness.",
-        "D": "Recency is not completeness."
+        "B": "Self-assessment is weak evidence; trace from an independent source.",
+        "C": "That tests the entries you have, not whether any are missing.",
+        "D": "Row counts say nothing about missing tools."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -7264,8 +7264,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7277,9 +7277,9 @@
       "stem": "What is the first step in a regulatory change-control process?",
       "options": {
         "A": "Scan named sources on a set schedule with an assigned owner",
-        "B": "Rewrite all policies",
-        "C": "Wait for a regulator's letter",
-        "D": "Hire a new team"
+        "B": "Update all AI policies whenever a new law is announced",
+        "C": "Wait until a regulator or customer raises the change with you",
+        "D": "Assess what must change in each control and who owns it"
       },
       "correct": [
         "A"
@@ -7288,7 +7288,7 @@
       "distractor_explanations": {
         "B": "Premature without triage.",
         "C": "Reactive and late.",
-        "D": "Not a process step."
+        "D": "Assessment comes after scanning and triage."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7296,8 +7296,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7308,19 +7308,19 @@
       "type": "single",
       "stem": "Your regulatory map shows a 'date checked' of January 2026 for the AI Act's high-risk dates. Amendments were adopted later in 2026. What does this indicate?",
       "options": {
-        "A": "The entry is reliable",
-        "B": "The entry is stale and must be re-checked against the current consolidated text",
-        "C": "The AI Act was repealed",
-        "D": "Nothing"
+        "A": "Reliable, since it came from the consolidated text at the time",
+        "B": "Stale: re-check it against the current consolidated text",
+        "C": "Reliable until the next scheduled annual review of the map",
+        "D": "Stale, so use the original 2024 Official Journal dates instead"
       },
       "correct": [
         "B"
       ],
       "explanation": "The Digital Omnibus (Regulation (EU) 2026/1744, OJ 24 July 2026) moved the high-risk dates. Any entry checked before then is stale and must be re-verified.",
       "distractor_explanations": {
-        "A": "It predates the amendment.",
-        "C": "The Act was amended, not repealed.",
-        "D": "It is a finding."
+        "A": "It predates the amendment; a consolidated text is current only to its consolidation date.",
+        "C": "A known amendment makes the entry stale now, not at the next review.",
+        "D": "The original text is the least current source."
       },
       "source": {
         "ref_id": "R-EU-OMNI",
@@ -7328,8 +7328,8 @@
         "source_register": ""
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-03",
-      "version": "1.2",
+      "last_reviewed": "2026-12-24",
+      "version": "1.3",
       "sme_approved": false
     },
     {
@@ -7372,19 +7372,19 @@
       "type": "single",
       "stem": "Who supervises providers of general-purpose AI models under the AI Act?",
       "options": {
-        "A": "The AI Office",
-        "B": "Each company's board",
-        "C": "ISO",
-        "D": "NIST"
+        "A": "The AI Office, part of the Commission",
+        "B": "National data protection authorities",
+        "C": "National market surveillance authorities",
+        "D": "The European Data Protection Board"
       },
       "correct": [
         "A"
       ],
       "explanation": "The Commission, through the AI Office, supervises and enforces the rules on general-purpose AI models.",
       "distractor_explanations": {
-        "B": "Boards are not supervisors.",
-        "C": "ISO is a standards body.",
-        "D": "NIST is a US agency."
+        "B": "Data protection authorities enforce the GDPR, not the rules on general-purpose AI models.",
+        "C": "National authorities enforce most obligations for AI systems; general-purpose AI models are supervised by the AI Office.",
+        "D": "The EDPB coordinates GDPR enforcement."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7392,8 +7392,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7405,18 +7405,18 @@
       "stem": "Who enforces most AI Act obligations for AI systems (as opposed to general-purpose models)?",
       "options": {
         "A": "National market surveillance authorities",
-        "B": "The European Court of Human Rights",
-        "C": "Private certification bodies",
-        "D": "Trade unions"
+        "B": "The European AI Office for all AI systems",
+        "C": "ISO/IEC 42001 certification bodies",
+        "D": "National data protection authorities only"
       },
       "correct": [
         "A"
       ],
       "explanation": "Member States designate market surveillance authorities to enforce the Act for AI systems.",
       "distractor_explanations": {
-        "B": "Not an enforcement body for the Act.",
+        "B": "The AI Office supervises general-purpose AI models; national authorities enforce the Act for AI systems.",
         "C": "Certification bodies are not enforcers.",
-        "D": "Not enforcers."
+        "D": "Market surveillance authorities enforce the Act for AI systems; data protection authorities are not the sole enforcers."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7424,8 +7424,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7437,18 +7437,18 @@
       "stem": "Which body enforces NYC Local Law 144?",
       "options": {
         "A": "NYC Department of Consumer and Worker Protection",
-        "B": "The European AI Office",
-        "C": "The US Securities and Exchange Commission",
-        "D": "ISO"
+        "B": "The New York State Attorney General",
+        "C": "The US Equal Employment Opportunity Commission",
+        "D": "The New York State Department of Labor"
       },
       "correct": [
         "A"
       ],
       "explanation": "DCWP enforces LL 144.",
       "distractor_explanations": {
-        "B": "No jurisdiction.",
-        "C": "Not the enforcing body.",
-        "D": "Not an enforcer."
+        "B": "LL 144 is a city law enforced by the city's DCWP.",
+        "C": "The EEOC enforces federal anti-discrimination law, not LL 144.",
+        "D": "Not the enforcing body."
       },
       "source": {
         "ref_id": "R-NYC-144",
@@ -7456,8 +7456,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7500,19 +7500,19 @@
       "type": "single",
       "stem": "Colorado's 2024 AI Act offered an affirmative defence to organisations that followed a recognised framework such as the NIST AI RMF, but it was repealed in 2026 before taking effect. What does this teach about your regulatory map?",
       "options": {
-        "A": "Record the source and date checked, and re-check before relying on any duty or defence",
-        "B": "Frameworks such as the NIST AI RMF are now worthless",
-        "C": "State laws can be ignored",
-        "D": "A defence, once enacted, lasts forever"
+        "A": "Record the source and date checked, and re-check before relying on it",
+        "B": "Stop using frameworks like the NIST AI RMF, since the defence has gone",
+        "C": "Track state AI laws only once they have actually taken effect in practice",
+        "D": "Assume a defence stays available once a law has been signed into force"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Laws change before and after they take effect. The 'date checked' discipline stops you relying on a provision that no longer exists.",
+      "explanation": "Laws change before and after they take effect. Recording the source and the date checked, and re-checking before relying on any duty or defence, stops you relying on a provision that no longer exists.",
       "distractor_explanations": {
-        "B": "Frameworks remain good practice and contract requirements.",
-        "C": "State laws still apply.",
-        "D": "It was repealed."
+        "B": "Frameworks remain good practice and are often required by contracts.",
+        "C": "Waiting risks missing duties; record and re-check instead.",
+        "D": "It was repealed before it took effect."
       },
       "source": {
         "ref_id": "R-CO-ADMT",
@@ -7520,8 +7520,8 @@
         "source_register": ""
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-03",
-      "version": "1.2",
+      "last_reviewed": "2026-12-24",
+      "version": "1.3",
       "sme_approved": false
     },
     {
@@ -7532,10 +7532,10 @@
       "type": "single",
       "stem": "Across regimes, what most strengthens an organisation's position when an AI failure occurs?",
       "options": {
-        "A": "A working governance programme with inventory, assessments, controls, training and records",
-        "B": "Having no records so nothing can be found",
-        "C": "Blaming the vendor",
-        "D": "Avoiding all AI"
+        "A": "A working programme: inventory, assessments, controls, training and records",
+        "B": "Keeping only minimal records, so there is less for a regulator to find",
+        "C": "Contracts that make the vendor solely responsible for any AI failures",
+        "D": "A public ethics statement saying the company uses AI responsibly"
       },
       "correct": [
         "A"
@@ -7543,8 +7543,8 @@
       "explanation": "Demonstrable governance supports defences, mitigates penalties and speeds response.",
       "distractor_explanations": {
         "B": "Absence of records is itself a failure.",
-        "C": "Deployer duties remain.",
-        "D": "Unrealistic and unnecessary."
+        "C": "Deployer duties remain whatever the contract says.",
+        "D": "A statement is not evidence of governance in practice."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -7552,8 +7552,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -7564,19 +7564,19 @@
       "type": "single",
       "stem": "Which activity belongs in the 'on change' row of a governance calendar?",
       "options": {
-        "A": "Re-triage, role memo and assessment review, and training refresh",
-        "B": "Annual board briefing",
-        "C": "Weekly regulatory scan",
-        "D": "Quarterly fairness re-test"
+        "A": "Re-triage, role memo and assessment review, training refresh",
+        "B": "Board briefing on the AI risk profile and accountability",
+        "C": "Scan of named regulatory sources for new and amended laws",
+        "D": "Fairness re-tests and reconciling the inventory with procurement"
       },
       "correct": [
         "A"
       ],
       "explanation": "Changes to systems, uses or law trigger re-triage, role review, assessment updates and training refreshes.",
       "distractor_explanations": {
-        "B": "Annual activity.",
-        "C": "Weekly activity.",
-        "D": "Quarterly activity."
+        "B": "Board briefings are annual.",
+        "C": "The regulatory scan is weekly.",
+        "D": "These are quarterly activities."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -7584,8 +7584,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -8012,18 +8012,18 @@
       "type": "single",
       "stem": "Why should regulatory dates in your map be taken from the current consolidated text rather than from news articles?",
       "options": {
-        "A": "Articles may predate amendments or summarise incorrectly; the consolidated text is the authoritative source",
-        "B": "News articles are always wrong",
-        "C": "Consolidated texts never change",
-        "D": "Regulators forbid reading news"
+        "A": "Articles may predate amendments or err; the consolidated text is authoritative",
+        "B": "News reports are always out of date by the time they are published online",
+        "C": "The consolidated text is fixed and never changes after it is published",
+        "D": "Regulators fine organisations that cite news articles in their compliance records"
       },
       "correct": [
         "A"
       ],
       "explanation": "Secondary sources are useful for alerts, but entries in the map should cite the authoritative text and the date it was checked.",
       "distractor_explanations": {
-        "B": "Overstated.",
-        "C": "They are updated as laws are amended.",
+        "B": "Overstated; articles are useful alerts but not authoritative.",
+        "C": "Consolidated texts are updated as laws are amended.",
         "D": "No such rule."
       },
       "source": {
@@ -8032,8 +8032,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -8044,19 +8044,19 @@
       "type": "scenario",
       "stem": "Your weekly scan finds that the EU has amended the AI Act to move Annex III high-risk duties to 2 December 2027. Your project plan targeted August 2026. What is the best response?",
       "options": {
-        "A": "Update the map with source and date checked, re-plan sensibly, and keep work already justified by other duties (GDPR, Article 50, contracts, ISO/IEC 42001)",
-        "B": "Stop all AI governance work until 2027",
-        "C": "Ignore the change",
-        "D": "Announce publicly that you are exempt"
+        "A": "Update the map, re-plan sensibly, and keep work justified by other duties",
+        "B": "Pause all AI governance work until late 2027, since the deadline has moved",
+        "C": "Keep the plan and the map unchanged, since earlier is always safer",
+        "D": "Treat the new date as final and stop scanning for further changes"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A deferral changes the legal deadline, not the risks or the other duties. Change control updates the plan without abandoning controls.",
+      "explanation": "A deferral changes the legal deadline, not the risks or the other duties. Update the map with the source and date checked, re-plan, and keep work already justified by other duties (GDPR, Article 50, contracts, ISO/IEC 42001).",
       "distractor_explanations": {
         "B": "Other duties and risks remain.",
-        "C": "The map would be wrong.",
-        "D": "Not accurate or useful."
+        "C": "The map would be wrong; re-planning can free resources without dropping controls.",
+        "D": "Dates have changed before and may change again; scanning continues."
       },
       "source": {
         "ref_id": "R-EU-OMNI",
@@ -8064,8 +8064,8 @@
         "source_register": ""
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     }
   ]
