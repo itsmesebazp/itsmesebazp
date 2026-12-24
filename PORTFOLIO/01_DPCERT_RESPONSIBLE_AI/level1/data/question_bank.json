@@ -1964,14 +1964,14 @@
    "stem": "After the 2026 amendments, what does Article 4 of the EU AI Act require of providers and deployers?",
    "options": {
     "A": "To guarantee every employee passes an AI exam",
-    "B": "To take measures to support sufficient AI literacy among staff",
+    "B": "To take measures to support AI literacy among staff",
     "C": "Nothing; Article 4 was deleted by the 2026 amendments",
     "D": "To ban staff from using AI tools until they have passed training"
    },
    "correct": [
     "B"
    ],
-   "explanation": "The amendments kept Article 4 but changed 'ensure' to 'take measures to support'.",
+   "explanation": "The amendments kept Article 4 but changed 'ensure a sufficient level' to 'take measures to support', with no specific level required.",
    "distractor_explanations": {
     "A": "No exam is required.",
     "C": "It was kept and reworded.",
