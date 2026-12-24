@@ -1,0 +1,270 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon, certificate with context %}
+{#- Public course page, shared by every program. Copy comes from program.json; the optional "page" object adds
+    the buyer-facing sections (who, why now, outcomes, module benefits, FAQ, sources). Prices come from "checkout". -#}
+{% set pg = P.page or {} %}
+{% set live = P.status != 'coming-soon' %}
+{% set rows = P.price_rows %}
+{% set buy = checkout_on(P) %}
+{% set free_seat = 'mailto:' ~ CONTACT ~ '?subject=' ~ 'Free seat'|urlencode ~ '&body=' ~ ('Course: ' ~ P.title ~ '\nCompany:\nYour role:\n')|urlencode %}
+{% set team_mail = 'mailto:' ~ CONTACT ~ '?subject=' ~ ('Team seats: ' ~ P.title)|urlencode %}
+{% macro dur(m) -%}{% if m < 60 %}{{ ((m / 5)|round|int) * 5 }} min{% else %}{{ '%g' % ((m / 30)|round / 2) }} hour{{ 's' if m >= 75 }}{% endif %}{%- endmacro %}
+{% macro usd(n) -%}${{ '{:,}'.format(n) }}{%- endmacro %}
+{% block title %}{{ P.title }}: online course for teams{% endblock %}
+{% block description %}{{ P.tagline }}{% endblock %}
+{% block main %}
+<section class="hero course-hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">{{ pg.eyebrow or ('For ' ~ P.audience) }}</div>
+      <p class="course-kicker">{{ P.title }}{% if not live %} <span class="pill">{{ P.status_label }}</span>{% endif %}</p>
+      <h1>{{ (pg.headline or P.title)|safe }}</h1>
+      <p class="lede">{{ pg.lede or (P.tagline ~ ' ' ~ P.summary) }}</p>
+      <div class="cluster">
+        {% if buy %}<a class="btn" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats <span class="arrow">{{ icon('arrow') }}</span></a>
+        {% elif waitlist_on(P) %}<a class="btn" href="#waitlist">Join the waitlist <span class="arrow">{{ icon('arrow') }}</span></a>
+        {% else %}<a class="btn" href="{{ team_mail }}">Get team access <span class="arrow">{{ icon('arrow') }}</span></a>{% endif %}
+        {% if live %}<a class="btn secondary" href="{{ free_seat }}">Try a free seat</a>{% endif %}
+        {% if P.diagnostic %}<a class="btn ghost" href="{{ LEARN }}/{{ P.slug }}/diagnostic">Free 10-minute diagnostic</a>
+        {% else %}<a class="btn ghost" href="#curriculum">See what’s inside</a>{% endif %}
+      </div>
+      {% if rows and live %}<p class="hero-price">{% for label, p in rows %}<span><b>{{ usd(p) }}</b> a seat{% if loop.first and label.startswith('1') %}{% else %} for {{ label }}{% endif %}</span>{% endfor %}<a href="#pricing">All prices</a></p>{% endif %}
+      <ul class="hero-meta" role="list">
+        <li>{{ icon('clock') }} About {{ P.total_hours }} hours, self-paced</li>
+        <li>{{ icon('book') }} {{ P.n_modules }} modules + final assessment</li>
+        <li>{{ icon('award') }} Certificate of Completion for each learner</li>
+        <li>{{ icon('check') }} {{ P.access_period }} access</li>
+      </ul>
+    </div>
+    <div class="hero-visual">{% block hero_visual %}<div class="cert-preview">{{ certificate(sample_cert, uid="hero", sub=P.cert_line, hours=P.total_hours) }}</div>{% endblock %}</div>
+  </div>
+</section>
+
+<section class="glance" aria-label="Course at a glance">
+  <div class="container">
+    <dl>
+      <div><dt>About {{ P.total_hours }} hours</dt><dd>Lessons {{ dur(P.lesson_minutes) }} · quizzes {{ dur(P.quiz_minutes) }} · final {{ dur(P.final_minutes) }}</dd></div>
+      <div><dt>{{ P.n_modules }} modules</dt><dd>Each with a graded quiz and a short exercise</dd></div>
+      <div><dt>{{ P.pass_pct }}% to pass</dt><dd>Graded automatically; explanations for every answer</dd></div>
+      <div><dt>100% online</dt><dd>Any device, at each learner’s own pace</dd></div>
+    </dl>
+  </div>
+</section>
+
+{% if pg.who %}
+<section class="section" id="who">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Who it’s for</div>
+      <h2>Who should take it.</h2>
+    </div>
+    <div class="feature-grid">
+      {% for w in pg.who %}<div class="card feature"><div class="fi">{{ icon('users') }}</div><h3>{{ w.title }}</h3><p>{{ w.text }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if pg.why_now %}{% set wn = pg.why_now %}
+<section class="section alt" id="why-now">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Why now</div>
+      <h2>{{ wn.title }}</h2>
+      {% if wn.intro %}<p>{{ wn.intro }}</p>{% endif %}
+    </div>
+    <div class="ruletable" role="table" aria-label="Rules covered in the course">
+      <div class="rules-row rules-head" role="row"><span role="columnheader">Where</span><span role="columnheader">When</span><span role="columnheader">What it asks of you</span></div>
+      {% for r in wn.rows %}
+      <div class="rules-row" role="row">
+        <span class="r-where" role="cell">{{ r.where }}</span>
+        <span class="r-when" role="cell">{{ r.when }}</span>
+        <span class="r-what" role="cell">{{ r.what }}{% if r.note %}<small>{{ r.note }}</small>{% endif %}</span>
+      </div>
+      {% endfor %}
+    </div>
+    {% if wn.footnote %}<p class="honest" style="margin-top:14px">{{ wn.footnote }}</p>{% endif %}
+  </div>
+</section>
+{% endif %}
+
+{% if pg.outcomes %}
+<section class="section" id="outcomes">
+  <div class="container split-head">
+    <div class="section-head">
+      <div class="eyebrow">What your team will be able to do</div>
+      <h2>Skills they use the week they finish.</h2>
+      <p>Every module ends with a workplace scenario and a short exercise on your own tools, so the course turns into action, not just awareness.</p>
+    </div>
+    <ul class="outcomes" role="list">
+      {% for o in pg.outcomes %}<li>{{ icon('check') }}<span>{{ o }}</span></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+{% if pg.features %}
+<section class="section{% if pg.outcomes %} alt{% endif %}" id="why">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Why it’s different</div>
+      <h2>Built like an annotated statute, not a slide deck.</h2>
+      <p>Your team will be asked “where does it say that?” by auditors, customers and their own lawyers. Lessons cite the article or clause next to each duty, so learners can answer, and check every claim against the source.</p>
+    </div>
+    <div class="feature-grid">
+      {% for f in pg.features %}<div class="card feature"><div class="fi">{{ icon(f.icon or 'check') }}</div><h3>{{ f.title }}</h3><p>{{ f.text }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section{% if not pg.features %} alt{% endif %}" id="curriculum">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Curriculum</div>
+      <h2>What’s inside, module by module.</h2>
+      <p>{{ P.n_modules }} short modules, each with a graded quiz. Pass them all, then pass the final assessment ({{ P.pass_pct }}%) to earn the certificate.</p>
+    </div>
+    <ol class="mod-cards" role="list">
+    {% for m in modules %}{% set ben = (pg.modules or {}).get(m.n|string) %}
+      <li class="card mod-card">
+        <div class="mod-top"><span class="num" aria-hidden="true">{{ '%02d' % m.n }}</span><span class="mod-time">{{ m.minutes }}-min lesson · {{ m.qcount }}-question quiz</span></div>
+        <h3><span class="sr-only">Module {{ m.n }}: </span>{{ m.title }}</h3>
+        {% if ben %}<ul role="list">{% for b in ben %}<li>{{ icon('check') }}<span>{{ b }}</span></li>{% endfor %}</ul>{% endif %}
+      </li>
+    {% endfor %}
+      <li class="card mod-card mod-final">
+        <div class="mod-top"><span class="num" aria-hidden="true">{{ icon('award') }}</span><span class="mod-time">About {{ P.final_minutes }} min · {{ P.final_items }} questions</span></div>
+        <h3>Final assessment</h3>
+        <ul role="list"><li>{{ icon('check') }}<span>Questions drawn from every module, a fresh set each attempt</span></li><li>{{ icon('check') }}<span>{{ P.pass_pct }}% to pass, then the certificate is issued straight away</span></li></ul>
+      </li>
+    </ol>
+    {% if pg.sources %}
+    <details class="sources">
+      <summary>Sources the course is built on</summary>
+      <p class="muted">Lessons cite the exact article, section or clause next to each point. These are the main sources.</p>
+      <dl>{% for s in pg.sources %}<div><dt>{{ s.label }}</dt><dd>{{ s.cite }}</dd></div>{% endfor %}</dl>
+    </details>
+    {% endif %}
+  </div>
+</section>
+
+{% if live %}
+<section class="section alt" id="teams">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">How it works for a team</div>
+      <h2>From order to a trained team, with nothing to schedule.</h2>
+      <p>Everything runs online. You get a record of who finished, with a certificate ID for each person, ready for your training files.</p>
+    </div>
+    <ol class="steps steps-4" role="list">
+      <li class="card step"><h3>Buy seats</h3><p class="muted">Pay by card online{% if P.min_seats > 1 %} ({{ P.min_seats }} seats minimum){% endif %}, or ask us to invoice larger orders. Once payment goes through, your administrator gets a team dashboard.</p></li>
+      <li class="card step"><h3>Invite your people</h3><p class="muted">Paste names and work emails. Each person gets a personal sign-in link, with no passwords to manage.</p></li>
+      <li class="card step"><h3>Track progress</h3><p class="muted">See each person’s progress as it happens, then download a completion report (print or CSV).</p></li>
+      <li class="card step"><h3>A certificate each</h3><p class="muted">Every learner who passes gets a Certificate of Completion that anyone can check online.</p></li>
+    </ol>
+  </div>
+</section>
+{% endif %}
+
+<section class="section" id="certificate">
+  <div class="container hero-grid">
+    <div class="stack">
+      <div class="eyebrow">The certificate</div>
+      <h2>One certificate per learner, checkable by anyone.</h2>
+      <p style="color:var(--ink-2);font-size:17px">Each certificate carries a unique ID, the course version, the course length and a QR code that opens its verification page. Learners can print it, save it as a PDF or add it to LinkedIn.</p>
+      <p class="honest">Plain wording, on purpose: this is a <b>Certificate of Completion</b>. It confirms course completion and assessment performance. It is not a professional certification and is not accredited.</p>
+      <div><a class="btn secondary" href="{{ LEARN }}/verify">Verify a certificate</a></div>
+    </div>
+    <div class="cert-preview">{{ certificate(sample_cert, uid="sec", sub=P.cert_line, hours=P.total_hours) }}</div>
+  </div>
+</section>
+
+{% if rows and live %}
+<section class="section alt" id="pricing">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Pricing</div>
+      <h2>Simple per-seat pricing. The more seats, the less each costs.</h2>
+      <p>Prices in US dollars, per learner. Each seat includes the full course, every quiz, the final assessment, a certificate and {{ P.access_period }} of access.</p>
+    </div>
+    <div class="price-grid" style="--cols:{{ rows|length + (1 if pg.single_seat_usd else 0) }}">
+      {% if pg.single_seat_usd %}
+      <div class="card plan">
+        <h3>1 seat</h3>
+        <div class="price">{{ usd(pg.single_seat_usd) }} <small>/ person</small></div>
+        <p class="muted">For one professional. Email us and we’ll send an invoice.</p>
+        <a class="btn secondary" href="mailto:{{ CONTACT }}?subject={{ ('Individual seat: ' ~ P.title)|urlencode }}">Ask for one seat</a>
+      </div>
+      {% endif %}
+      {% for label, p in rows %}
+      <div class="card plan{% if loop.index == 2 or rows|length == 1 %} featured{% endif %}">
+        <div class="cluster" style="justify-content:space-between"><h3>{{ label }}</h3>{% if not loop.first %}<span class="pill accent">Save {{ ((1 - p / rows[0][1]) * 100)|round|int }}%</span>{% endif %}</div>
+        <div class="price">{{ usd(p) }} <small>/ seat</small></div>
+        <p class="muted">{% if loop.first and label.startswith('1') %}List price, for one person or a small team.{% elif loop.last %}Best value for larger teams.{% else %}Volume price for a team.{% endif %}</p>
+        {% if buy %}<a class="btn{% if not (loop.index == 2 or rows|length == 1) %} secondary{% endif %}" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats</a>
+        {% else %}<a class="btn secondary" href="{{ team_mail }}">Get team access</a>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <div class="price-notes">
+      <p>{{ icon('building') }} <span><b>{{ P.max_online_seats + 1 }} or more seats?</b> Email us for a quote and an invoice. <a href="{{ team_mail }}">{{ CONTACT }}</a></span></p>
+      <p>{{ icon('users') }} <span>Every team order includes the admin dashboard, bulk invites, the completion report and a certificate for each learner who passes. Unused seats can be moved to another employee at any time.</span></p>
+      <p>{{ icon('shield') }} <span>Unused seats can be cancelled for a full refund within {{ REFUND_DAYS }} days of purchase. <a href="/legal/refunds">Refund terms</a></span></p>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if waitlist_on(P) %}
+<section class="container" style="margin-top:24px" id="waitlist">
+  <div class="card stack" style="--gap:14px;max-width:720px;margin-inline:auto">
+    <div class="eyebrow">{{ P.status_label }}</div>
+    <h2 style="font-size:26px">Hear when {{ P.short }} opens</h2>
+    <p class="muted">Leave your work email and we'll write once, when enrolment opens. Nothing else, and you can leave the list with one click.</p>
+    <form method="post" action="{{ LEARN }}/{{ P.slug }}/waitlist" class="stack" style="--gap:12px">
+      <label class="field">Work email<input class="input" type="email" name="email" required autocomplete="email"></label>
+      <div class="cluster" style="--gap:12px">
+        <label class="field" style="flex:2 1 220px">Company (optional)<input class="input" name="company" maxlength="120" autocomplete="organization"></label>
+        <label class="field" style="flex:1 1 120px">Seats you might need (optional)<input class="input" type="number" name="seats" min="1" max="10000"></label>
+      </div>
+      <div aria-hidden="true" style="position:absolute;left:-9999px"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label class="cluster" style="--gap:10px;align-items:flex-start;flex-wrap:nowrap"><input type="checkbox" name="consent" value="yes" required style="margin-top:4px">
+        <span>Email me when {{ P.title }} opens. See our <a href="/legal/privacy">Privacy Policy</a>.</span></label>
+      <button class="btn" style="align-self:flex-start">Join the waitlist</button>
+    </form>
+  </div>
+</section>
+{% endif %}
+
+<section class="section" id="faq">
+  <div class="container" style="max-width:860px">
+    <div class="section-head"><div class="eyebrow">FAQ</div><h2>Questions buyers ask</h2></div>
+    <div class="faq">
+      {% if live %}<details><summary>Can we try it before we buy?</summary><p>Yes. Email <a href="{{ free_seat }}">{{ CONTACT }}</a> with “Free seat” in the subject and we’ll set up one free seat so you can go through the course yourself.</p></details>{% endif %}
+      <details><summary>What does the certificate mean?</summary><p>Each learner who passes receives a Certificate of Completion from {{ BRAND }}. It confirms that they completed the course and passed its graded assessments. It is not a professional certification and is not accredited, and the certificate says so.</p></details>
+      <details><summary>How long does it take, and how long do learners have?</summary><p>About {{ P.total_hours }} hours in total: lessons of about {{ dur(P.lesson_minutes) }}, module quizzes of about {{ dur(P.quiz_minutes) }} and a final assessment of about {{ dur(P.final_minutes) }}. Learners can stop and pick up where they left off. Each seat gives {{ P.access_period }} of access from enrolment.</p></details>
+      <details><summary>How is it graded?</summary><p>Automatically, on our server. Each module has a quiz with a {{ P.pass_pct }}% pass mark, and learners see an explanation for every answer. The final assessment draws a fresh set of questions on each attempt and also needs {{ P.pass_pct }}%.</p></details>
+      <details><summary>What is your refund policy?</summary><p>For team orders, unused seats can be cancelled for a full refund or credit within {{ REFUND_DAYS }} days of the purchase or invoice date; a seat counts as used once the learner has signed in and opened a module. Unused seats can be moved to another employee at any time during the access period. An individual learner gets a full refund within {{ REFUND_DAYS }} days of purchase if they have completed no more than {{ REFUND_MODULES }} modules and have not attempted the final assessment. <a href="/legal/refunds">Full refund terms</a></p></details>
+      <details><summary>What data do you keep about our people?</summary><p>Only what the course needs: each learner’s name and email, their progress and scores, and their certificate record. Your administrator sees your own team’s progress. We don’t use advertising or tracking cookies, and we don’t sell personal data. Learner data is kept for the access period plus {{ LEGAL_RETENTION }}, then deleted or anonymised; certificate records are kept so certificates stay verifiable. <a href="/legal/privacy">Privacy Policy</a></p></details>
+      <details><summary>How do people sign in?</summary><p>When your administrator adds someone, we email them a personal sign-in link. There are no passwords to manage.</p></details>
+      {% for f in pg.faq or [] %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+      <details><summary>Is it legal advice?</summary><p>No. The course is general education. For decisions about a specific system or situation, consult qualified counsel.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="container" style="margin-top:8px">
+  <div class="cta-band">
+    {% if live %}
+    <div><h2>See it for yourself first.</h2><p>Ask for a free seat and go through the course before you roll it out to your team. Or buy seats now and invite your people today.</p></div>
+    <div class="cluster"><a class="btn on-dark" href="{{ free_seat }}">Try a free seat <span class="arrow">{{ icon('arrow') }}</span></a>
+      {% if buy %}<a class="btn secondary" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats</a>{% else %}<a class="btn secondary" href="{{ team_mail }}">Talk to us</a>{% endif %}</div>
+    {% else %}
+    <div><h2>Want this for your team?</h2><p>Tell us how many people you’d train and we’ll let you know when enrolment opens.</p></div>
+    <div class="cluster"><a class="btn on-dark" href="{{ team_mail }}">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a></div>
+    {% endif %}
+  </div>
+</section>
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Course", "name": P.title, "description": P.tagline, "provider": {"@type": "Organization", "name": BRAND}}|tojson }}</script>
+{% endblock %}

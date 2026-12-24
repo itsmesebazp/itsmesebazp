@@ -1,0 +1,171 @@
+<div class="box objectives"><h3>By the end of this module you can</h3>
+<ul>
+<li>Sort any AI rule you meet into one of three kinds: binding law, voluntary framework or certifiable standard, and explain what each kind can and cannot do for your organisation.</li>
+<li>Describe the EU AI Act's risk-based structure and say which tier a given use falls into.</li>
+<li>Find the dates that apply to you from the current consolidated text, rather than from a blog post.</li>
+<li>Build a one-page regulatory map for your organisation.</li>
+</ul></div>
+
+<p>Most people meet AI governance as a list of acronyms: the AI Act, GDPR, the NIST AI RMF, ISO/IEC 42001, Local Law 144. The list feels endless because it mixes very different kinds of documents. A law can fine you. A framework can't. A standard can be audited against, but only if you choose to be. Once you can tell these apart, the field becomes much smaller and much easier to manage.</p>
+
+<p>This module gives you that map. Every later module hangs off it.</p>
+
+<h2>Three kinds of rules</h2>
+
+<p>Everything you will read about AI governance falls into one of three categories. They behave differently, so you must handle them differently.</p>
+
+<div class="tablewrap"><table>
+<tr><th>Kind</th><th>Who writes it</th><th>Can you be penalised?</th><th>Examples</th></tr>
+<tr><td><b>Binding law</b></td><td>Legislators and regulators</td><td>Yes: fines, orders, bans, lawsuits</td><td>EU AI Act [[Reg. (EU) 2024/1689]]; GDPR [[Reg. (EU) 2016/679]]; NYC Local Law 144 [[LL 144 of 2021]]; Texas TRAIGA [[Tex. HB 149 (2025)]]</td></tr>
+<tr><td><b>Voluntary framework</b></td><td>Government agencies, international bodies</td><td>No, unless a law or contract makes it mandatory</td><td>NIST AI RMF [[NIST AI 100-1]]; NIST Generative AI Profile [[NIST AI 600-1]]; OECD AI Principles</td></tr>
+<tr><td><b>Certifiable standard</b></td><td>Standards bodies (ISO, IEC)</td><td>No penalty, but an auditor can refuse or withdraw certification</td><td>ISO/IEC 42001 [[ISO/IEC 42001:2023]]</td></tr>
+</table></div>
+
+<h3>Binding law</h3>
+<p>Law creates duties. If you don't meet them, a regulator can investigate, fine you or order you to stop. Laws are also the only category that can override your contracts: you cannot agree with a vendor to ignore the GDPR.</p>
+<p>Two features of AI law catch people out. First, most AI law regulates <b>uses</b>, not technologies. The same face-analysis model can be lawful in one setting and banned in another. Second, AI law sits on top of older law that already applies. Discrimination law, consumer protection law, product safety law and data protection law all apply to AI systems today, whether or not a specific AI law exists where you operate.</p>
+
+<h3>Voluntary frameworks</h3>
+<p>A framework describes good practice. The NIST AI Risk Management Framework is the best known. It was published by the US National Institute of Standards and Technology in January 2023 and organises AI risk work into four functions: <b>Govern, Map, Measure and Manage</b> [[NIST AI 100-1, Part 2]]. NIST is clear that the framework is voluntary.</p>
+<p>Voluntary does not mean optional in practice. Frameworks become de facto requirements in three ways:</p>
+<ul>
+<li><b>Contracts:</b> large customers write "follow the NIST AI RMF" into supplier agreements.</li>
+<li><b>Law that points to them:</b> some laws give you a defence or a presumption if you follow a recognised framework. Colorado's 2024 AI law gave an affirmative defence to organisations that followed the NIST AI RMF, ISO/IEC 42001 or another recognised framework [[SB 24-205, 6-1-1706(3)]]. That law was repealed and replaced in 2026 (see below), which shows why you must always check the current text.</li>
+<li><b>Regulator expectations:</b> when a regulator asks "what did you do to manage this risk?", following a recognised framework is a strong answer.</li>
+</ul>
+
+<h3>Certifiable standards</h3>
+<p>ISO/IEC 42001, published in December 2023, specifies requirements for an <b>AI management system</b>: the policies, roles, processes and records an organisation uses to govern its AI [[ISO/IEC 42001:2023]]. It follows the same high-level structure as ISO 27001 for information security and ISO 9001 for quality, so organisations that already hold those certifications can extend existing processes.</p>
+<p>Two facts matter here. ISO writes the standard but <b>does not certify anyone</b>. Certification is done by independent certification bodies, which are themselves accredited by national accreditation bodies. And a 42001 certificate shows that you <b>run a management system</b>. It does not prove that any particular AI system is lawful, safe or fair.</p>
+
+<div class="box key"><h3>Key idea</h3><p>Law tells you <b>what</b> you must achieve. Frameworks and standards help you show <b>how</b> you achieve it. Use the law to set your obligations, then use NIST or ISO to organise the work and the evidence.</p></div>
+
+<h2>The EU AI Act in one page</h2>
+
+<p>The AI Act is the first broad AI law in the world and it reaches well beyond Europe, so it shapes most corporate AI programmes. It was published in the Official Journal on 12 July 2024 and entered into force on 1 August 2024 [[Art. 113]].</p>
+
+<h3>The definition that decides if it applies</h3>
+<p>The Act defines an AI system as a machine-based system designed to operate with varying levels of autonomy, that may adapt after deployment, and that infers from its inputs how to generate outputs such as predictions, content, recommendations or decisions that can influence physical or virtual environments [[Art. 3(1)]]. The key word is <b>infers</b>. A spreadsheet formula that applies fixed rules written by a person usually is not an AI system. A model that learned patterns from data usually is. The European Commission has published guidelines to help with borderline cases.</p>
+
+<h3>Four tiers of risk</h3>
+<p>The Act sorts uses of AI into tiers. Your duties depend on the tier.</p>
+<div class="tablewrap"><table>
+<tr><th>Tier</th><th>What it means</th><th>Typical examples</th><th>Where</th></tr>
+<tr><td><b>Prohibited</b></td><td>Banned outright</td><td>Social scoring leading to unjustified treatment; emotion recognition at work or school (outside medical or safety reasons); untargeted scraping of facial images to build face-recognition databases</td><td>[[Art. 5]]</td></tr>
+<tr><td><b>High-risk</b></td><td>Allowed, with heavy duties for providers and deployers</td><td>AI used to recruit or rank job candidates, to assess creditworthiness, in education admissions, or as a safety component of a regulated product</td><td>[[Art. 6]] [[Annex I]] [[Annex III]]</td></tr>
+<tr><td><b>Transparency</b></td><td>Allowed, but people must be told</td><td>Chatbots; AI-generated or manipulated images, audio and video ("deepfakes")</td><td>[[Art. 50]]</td></tr>
+<tr><td><b>Minimal</b></td><td>No specific duties under the Act</td><td>Spam filters, inventory forecasting, most internal productivity tools</td><td>—</td></tr>
+</table></div>
+
+<p>One duty sits across all tiers: providers and deployers must take measures to support the development of <b>AI literacy</b> among staff and others who operate AI systems on their behalf [[Art. 4]] [[Reg. (EU) 2026/1744]]. The original 2025 wording asked for a "sufficient level" of literacy; the 2026 amendments softened it to a duty to take supporting measures. Module 7 covers what to do about it.</p>
+
+<h3>General-purpose AI models</h3>
+<p>Separately from the risk tiers, the Act regulates <b>general-purpose AI models</b>, such as the large language models behind popular chatbots. Their providers must keep technical documentation, give information to downstream developers, have a copyright policy and publish a summary of training content [[Art. 53]]. Models with "systemic risk" carry extra duties, including evaluations, incident reporting and cybersecurity [[Art. 55]]. A model is presumed to have systemic risk when its training used more than 10<sup>25</sup> floating-point operations [[Art. 51(2)]].</p>
+<p>Most companies are not model providers. They <b>use</b> these models, often through a vendor. Their duties come from the risk tier of what they build or use the model for.</p>
+
+<h3>Penalties</h3>
+<div class="tablewrap"><table>
+<tr><th>Breach</th><th>Maximum fine (whichever is higher)</th><th>Where</th></tr>
+<tr><td>Prohibited practices</td><td>EUR 35 million or 7% of worldwide annual turnover</td><td>[[Art. 99(3)]]</td></tr>
+<tr><td>Most other obligations (including high-risk and transparency duties)</td><td>EUR 15 million or 3%</td><td>[[Art. 99(4)]]</td></tr>
+<tr><td>Supplying incorrect or misleading information to authorities</td><td>EUR 7.5 million or 1%</td><td>[[Art. 99(5)]]</td></tr>
+</table></div>
+<p>For small and medium-sized enterprises, including start-ups, the cap is the <b>lower</b> of the two figures [[Art. 99(6)]].</p>
+
+<h2>Getting the dates right</h2>
+
+<p>The AI Act applies in stages. As originally adopted, the key dates were [[Art. 113]]:</p>
+<ul>
+<li><b>2 February 2025:</b> general provisions (including AI literacy) and the prohibitions.</li>
+<li><b>2 August 2025:</b> rules on general-purpose AI models, governance bodies and penalties.</li>
+<li><b>2 August 2026:</b> most remaining provisions, including high-risk systems listed in Annex III and the transparency duties.</li>
+<li><b>2 August 2027:</b> high-risk AI that is a safety component of products covered by the EU laws listed in Annex I.</li>
+</ul>
+<p>In 2026 the EU adopted the "Digital Omnibus on AI". It was published in the Official Journal on 24 July 2026 and entered into force on 27 July 2026 [[Reg. (EU) 2026/1744]]. It changed the timetable:</p>
+<ul>
+<li><b>2 August 2026:</b> general application date, unchanged. The transparency duties in Article 50 apply from this date. Providers of generative systems already on the market before then have until 2 December 2026 to add machine-readable marking [[Art. 50(2)]] [[Art. 111(4)]].</li>
+<li><b>2 December 2026:</b> new prohibitions on AI that generates non-consensual intimate images or child sexual abuse material [[Art. 5]].</li>
+<li><b>2 December 2027:</b> high-risk systems listed in Annex III (was 2 August 2026) [[Art. 113]].</li>
+<li><b>2 August 2028:</b> high-risk AI in products covered by Annex I (was 2 August 2027) [[Art. 113]].</li>
+</ul>
+<p>It also rewrote the AI literacy duty (Module 7), moved the permission to use sensitive data for bias testing into a new Article 4a (Module 4), and added simplifications for SMEs and small mid-caps. Commentary published before July 2026 is out of date on these points. <i>Dates checked: 3 December 2026.</i></p>
+
+<div class="box warn"><h3>Common mistake</h3><p>Quoting dates from articles, slide decks or vendor marketing. Dates in AI law have already changed once and may change again. Always take them from the <b>current consolidated text on EUR-Lex</b>, note the date you checked, and record it in your regulatory map. That habit is examined in the final assessment.</p></div>
+
+<h3>How to read a consolidated text</h3>
+<ol>
+<li>Go to EUR-Lex and search for "2024/1689".</li>
+<li>Open the "Current consolidated version" rather than the "Official Journal" version. The OJ version is the law as first published.</li>
+<li>Check the consolidation date at the top. Amendments made after that date are not yet included.</li>
+<li>For dates, read Article 113 and any amending articles together.</li>
+</ol>
+
+<h2>GDPR: the law that already applies to most AI</h2>
+
+<p>The GDPR has applied since 25 May 2018 and covers any processing of personal data. Most AI systems that affect people process personal data in training, in use or both, so the GDPR usually applies before the AI Act does. Four provisions come up constantly in AI work:</p>
+<ul>
+<li><b>Lawful basis and purpose limitation:</b> you need a legal basis to use personal data, and reusing data for a new purpose such as model training needs its own assessment [[GDPR Art. 5(1)(b)]] [[GDPR Art. 6]].</li>
+<li><b>Transparency:</b> people must be told about automated decision-making and given meaningful information about the logic involved [[GDPR Art. 13(2)(f)]].</li>
+<li><b>Automated decisions:</b> people have the right not to be subject to decisions based solely on automated processing that produce legal or similarly significant effects, subject to exceptions and safeguards [[GDPR Art. 22]].</li>
+<li><b>DPIAs:</b> processing likely to result in a high risk needs a data protection impact assessment before it starts [[GDPR Art. 35]].</li>
+</ul>
+<p>GDPR fines reach EUR 20 million or 4% of worldwide annual turnover for the most serious breaches [[GDPR Art. 83(5)]].</p>
+
+<h2>The United States: a patchwork</h2>
+
+<p>The US has no single federal AI law. Instead, rules come from three directions.</p>
+<p><b>Existing federal law, applied to AI.</b> Anti-discrimination law in employment, credit and housing applies regardless of whether a human or an algorithm made the decision. The Federal Trade Commission has used its powers against unfair and deceptive practices in AI cases, including misleading claims about what an AI product can do.</p>
+<p><b>State and city laws aimed at AI.</b> These are the ones to track:</p>
+<div class="tablewrap"><table>
+<tr><th>Law</th><th>What it covers</th><th>Status</th></tr>
+<tr><td>New York City Local Law 144</td><td>Automated employment decision tools: independent bias audit within one year before use, public summary of results, notice to candidates</td><td>Enforced since 5 July 2023 [[6 RCNY 5-300]]</td></tr>
+<tr><td>Colorado automated decision-making technology law</td><td>Technology that processes personal data and is used to make, guide or assist "consequential decisions" (education, employment, housing, financial or lending services, insurance, health care, essential government services): notice, explanation of adverse decisions, correction and human review</td><td>The 2024 AI Act [[SB 24-205]] never took effect; it was repealed and re-enacted by SB 26-189, signed 14 May 2026. Main duties apply from 1 January 2027 [[SB 26-189]]</td></tr>
+<tr><td>Texas Responsible AI Governance Act (TRAIGA)</td><td>Prohibited uses (including intentional unlawful discrimination), disclosure duties for government agencies and health care, a regulatory sandbox; enforced by the Attorney General</td><td>Effective 1 January 2026 [[Tex. HB 149 (2025)]]</td></tr>
+<tr><td>Illinois Human Rights Act amendment</td><td>Discriminatory use of AI in employment decisions; notice to employees</td><td>Effective 1 January 2026 [[Ill. HB 3773 (2024)]]; notice details left to rules from the Illinois Department of Human Rights</td></tr>
+<tr><td>California privacy regulations on automated decision-making technology</td><td>Risk assessments, pre-use notices and opt-out rights for significant decisions</td><td>Approved September 2025. Risk-assessment duties phased in from 1 January 2026; automated decision-making duties apply from 1 January 2027 [[CPPA regulations (2025)]]</td></tr>
+</table></div>
+<p><b>Federal policy.</b> Federal executive policy on AI has changed with each administration. Treat it as a moving target and check the current position when you build your map.</p>
+
+<h2>The rest of the world, briefly</h2>
+<ul>
+<li><b>United Kingdom:</b> no general AI statute. Existing regulators (data protection, financial services, competition, health) apply cross-sector principles within their own remits. UK GDPR applies to personal data.</li>
+<li><b>Canada:</b> the proposed federal Artificial Intelligence and Data Act died when Parliament was prorogued on 6 January 2025 [[Bill C-27]]. Privacy law and provincial rules still apply.</li>
+<li><b>International principles:</b> the OECD AI Principles, adopted in 2019 and updated in 2024, are endorsed by dozens of countries and shape many national approaches.</li>
+</ul>
+
+<h2>Build your regulatory map</h2>
+
+<p>A regulatory map is a one-page answer to "which AI rules apply to us, and why?" It is the first document an auditor, a regulator or a new board member will ask for. Build it in four steps.</p>
+<ol>
+<li><b>List where you operate and whom you affect.</b> Countries and states where you have staff, customers or candidates. The AI Act can apply because your system's output is used in the EU, even if you are not based there (Module 2).</li>
+<li><b>List your AI uses at a high level.</b> Hiring, customer service, credit, marketing, internal productivity. You will build the full inventory in Module 3.</li>
+<li><b>For each place and use, note the rules that apply.</b> Binding law first, then frameworks you have chosen or that customers require.</li>
+<li><b>Record the source and the date you checked it.</b> This is what makes the map defensible.</li>
+</ol>
+
+<div class="tablewrap"><table>
+<tr><th>Rule</th><th>Kind</th><th>Why it applies to us</th><th>Our role</th><th>Key dates (source, date checked)</th><th>Owner</th></tr>
+<tr><td>EU AI Act</td><td>Law</td><td>EU customers use our chatbot; EU staff use our hiring tool</td><td>Provider (chatbot); deployer (hiring tool)</td><td>Art. 50 and Annex III dates from consolidated text, checked 2026-11-30</td><td>Head of Compliance</td></tr>
+<tr><td>GDPR</td><td>Law</td><td>We process EU personal data in both systems</td><td>Controller</td><td>In force since 2018</td><td>DPO</td></tr>
+<tr><td>NYC LL 144</td><td>Law</td><td>We hire for New York City offices using a ranking tool</td><td>Employer</td><td>Annual bias audit due 2027-03-01</td><td>HR Director</td></tr>
+<tr><td>NIST AI RMF</td><td>Framework</td><td>Required by two enterprise customer contracts</td><td>—</td><td>Version 1.0</td><td>AI Governance Lead</td></tr>
+<tr><td>ISO/IEC 42001</td><td>Standard</td><td>Board decision to certify by Q4 2027</td><td>—</td><td>2023 edition</td><td>AI Governance Lead</td></tr>
+</table></div>
+
+<div class="box exercise" data-minutes="25"><h3>Exercise · 25 minutes</h3>
+<p>Build the first version of your organisation's regulatory map. Use the columns above (download the blank template from the link below). Aim for 5 to 10 rows. If you don't work in an organisation that uses AI yet, use a company you know well, such as your last employer.</p>
+<p>Check your map against these questions: Have you recorded <b>why</b> each rule applies? Does every date have a source and a "checked on" date? Does every row have an owner who is a real person or role?</p>
+<p><a href="/templates/regulatory-map.csv" download>Download the regulatory map template (CSV)</a></p></div>
+
+<div class="box scenario"><h3>Workplace scenario</h3>
+<p>Your CEO forwards a vendor email: "Our platform is ISO 42001 certified, so using it makes you EU AI Act compliant." She asks if she can tell the board you are now covered.</p>
+<p><b>What do you say?</b> No. The vendor's certificate shows the vendor runs an AI management system. It does not cover <i>your</i> use of the platform, and it does not by itself show that any legal duty is met. Your duties depend on your role and the risk tier of your use. Ask the vendor for its AI Act role analysis and technical documentation (Module 6), map your own duties, and treat the certificate as useful evidence of the vendor's maturity, nothing more.</p></div>
+
+<div class="box key"><h3>Key takeaways</h3>
+<ul>
+<li>Sort every rule into law, framework or standard. Only law can penalise you directly.</li>
+<li>The AI Act regulates uses by risk tier. Prohibited, high-risk and transparency tiers carry duties; AI literacy applies across the board.</li>
+<li>Older law already applies to AI: data protection, discrimination and consumer protection.</li>
+<li>Dates move. Take them from the current consolidated text and record when you checked.</li>
+<li>A one-page regulatory map, with sources and owners, is your first governance deliverable.</li>
+</ul></div>

@@ -1,0 +1,308 @@
+{
+ "version": "1.0",
+ "reviewed": "2026-12-04",
+ "policy": "Definitions are our own wording. Where the law matters, read the cited article or clause: the source text prevails. Paid standards (ISO/IEC) are summarised, not quoted.",
+ "terms": [
+  {
+   "term": "AI literacy",
+   "definition": "The skills, knowledge and understanding that let providers, deployers and affected people make informed use of AI systems and be aware of their opportunities, risks and possible harms. Since 27 July 2026 the amended Article 4 requires providers and deployers to take measures to support the AI literacy of their staff, without guaranteeing any specific level for an individual.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(56); Art. 4 as amended by Reg. (EU) 2026/1744",
+   "module": 7
+  },
+  {
+   "term": "AI management system (AIMS)",
+   "definition": "The set of policies, objectives, processes and roles an organisation uses to govern its development, provision or use of AI, following the requirements of ISO/IEC 42001.",
+   "ref_id": "R-ISO-42001",
+   "pinpoint": "Clause 4 to 10",
+   "module": 1
+  },
+  {
+   "term": "AI system",
+   "definition": "A machine-based system that runs with some degree of autonomy, may adapt after deployment, and infers from its inputs how to produce outputs such as predictions, content, recommendations or decisions that can influence physical or virtual environments.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(1)",
+   "module": 1
+  },
+  {
+   "term": "AI system impact assessment",
+   "definition": "The ISO/IEC 42001 process for assessing the potential consequences of an AI system for individuals, groups and society. ISO/IEC 42005 gives guidance on doing it.",
+   "ref_id": "R-ISO-42001",
+   "pinpoint": "Clause 6.1.4",
+   "module": 4
+  },
+  {
+   "term": "Annex III",
+   "definition": "The AI Act's list of high-risk use areas, including biometrics, critical infrastructure, education, employment, access to essential services, law enforcement, migration and the administration of justice.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Annex III",
+   "module": 3
+  },
+  {
+   "term": "Authorised representative",
+   "definition": "A person or body in the EU appointed in writing by a non-EU provider to carry out the provider's obligations under the AI Act on its behalf.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(5)",
+   "module": 2
+  },
+  {
+   "term": "Automated decision-making technology (ADMT)",
+   "definition": "Colorado's 2026 framing: technology that processes personal data and produces output used to make, guide or assist a decision. Duties apply when it is used for a consequential decision.",
+   "ref_id": "R-CO-ADMT",
+   "pinpoint": "SB 26-189 (see Module 3)",
+   "module": 3
+  },
+  {
+   "term": "Automated employment decision tool (AEDT)",
+   "definition": "Under New York City law, a computational process using machine learning, statistical modelling, data analytics or AI that issues a simplified output used to substantially assist or replace discretionary decisions about hiring or promotion.",
+   "ref_id": "R-NYC-144",
+   "pinpoint": "NYC Admin. Code 20-870; 6 RCNY 5-300",
+   "module": 3
+  },
+  {
+   "term": "Automation bias",
+   "definition": "The tendency to rely too much on an AI system's output. The AI Act requires high-risk systems to be designed so overseers can stay aware of it.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 14(4)(b)",
+   "module": 5
+  },
+  {
+   "term": "Bias audit",
+   "definition": "Under New York City law, an impartial evaluation by an independent auditor of an AEDT's impact across sex and race/ethnicity categories. Employers must have one done within a year before using the tool and publish a summary.",
+   "ref_id": "R-NYC-144",
+   "pinpoint": "NYC Admin. Code 20-871; 6 RCNY 5-301",
+   "module": 4
+  },
+  {
+   "term": "Confabulation",
+   "definition": "A generative AI risk in which the system confidently produces false or erroneous content (sometimes called hallucination).",
+   "ref_id": "R-NIST-GAI",
+   "pinpoint": "Section 2",
+   "module": 5
+  },
+  {
+   "term": "Conformity assessment",
+   "definition": "The process of showing that a high-risk AI system meets the AI Act's requirements before it is placed on the market or put into service.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(20); Art. 43",
+   "module": 3
+  },
+  {
+   "term": "Consequential decision",
+   "definition": "In US state AI laws such as Colorado's, a decision with a material effect on a person's access to, eligibility for, or terms of things like education, employment, housing, lending, insurance, health care or essential government services. Check each law's own wording.",
+   "ref_id": "R-CO-ADMT",
+   "pinpoint": "SB 26-189 (see Module 3)",
+   "module": 3
+  },
+  {
+   "term": "Controller",
+   "definition": "The person or body that decides, alone or with others, the purposes and means of processing personal data.",
+   "ref_id": "R-EU-GDPR",
+   "pinpoint": "Art. 4(7)",
+   "module": 2
+  },
+  {
+   "term": "Data protection impact assessment (DPIA)",
+   "definition": "An assessment a controller must carry out before processing that is likely to result in a high risk to people's rights and freedoms.",
+   "ref_id": "R-EU-GDPR",
+   "pinpoint": "Art. 35",
+   "module": 4
+  },
+  {
+   "term": "Deployer",
+   "definition": "A person or body that uses an AI system under its own authority, unless the use is a personal, non-professional activity.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(4)",
+   "module": 2
+  },
+  {
+   "term": "Distributor",
+   "definition": "A person or body in the supply chain, other than the provider or importer, that makes an AI system available on the EU market.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(7)",
+   "module": 2
+  },
+  {
+   "term": "Fundamental rights impact assessment (FRIA)",
+   "definition": "An assessment certain deployers must carry out before first using certain high-risk AI systems, describing the use, the people affected, the risks of harm and the oversight and mitigation measures.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 27",
+   "module": 4
+  },
+  {
+   "term": "General-purpose AI model",
+   "definition": "An AI model, often trained on large amounts of data, that shows significant generality and can competently perform a wide range of distinct tasks and be integrated into many downstream systems.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(63)",
+   "module": 1
+  },
+  {
+   "term": "Govern, Map, Measure, Manage",
+   "definition": "The four functions of the NIST AI Risk Management Framework: set the culture and accountability (Govern), understand the context and risks (Map), analyse and track them (Measure), and act on them (Manage).",
+   "ref_id": "R-NIST-RMF",
+   "pinpoint": "Part 2",
+   "module": 4
+  },
+  {
+   "term": "High-risk AI system",
+   "definition": "An AI system that is a safety component of (or is itself) a product covered by the EU laws in Annex I and needs third-party conformity assessment, or that is used in one of the areas listed in Annex III, unless the Article 6(3) exception applies.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 6; Annex I; Annex III",
+   "module": 3
+  },
+  {
+   "term": "Human oversight",
+   "definition": "Measures that let the people assigned to oversee a high-risk AI system understand its limits, notice problems, avoid over-relying on it, and override or stop it.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 14",
+   "module": 5
+  },
+  {
+   "term": "Impact ratio",
+   "definition": "The selection rate (or scoring rate) for a category divided by the rate for the most selected (or highest scoring) category.",
+   "ref_id": "R-NYC-144",
+   "pinpoint": "6 RCNY 5-300",
+   "module": 4
+  },
+  {
+   "term": "Importer",
+   "definition": "A person or body located or established in the EU that places on the EU market an AI system bearing the name or trademark of someone established outside the EU.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(6)",
+   "module": 2
+  },
+  {
+   "term": "Intended purpose",
+   "definition": "The use the provider intends for the AI system, including the context and conditions of use, as set out in its instructions, promotional or sales materials and technical documentation.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(12)",
+   "module": 2
+  },
+  {
+   "term": "Internal audit",
+   "definition": "Planned, periodic audits that check whether the AI management system meets the organisation's own requirements and ISO/IEC 42001, and is working effectively.",
+   "ref_id": "R-ISO-42001",
+   "pinpoint": "Clause 9.2",
+   "module": 8
+  },
+  {
+   "term": "Management review",
+   "definition": "Top management's planned review of the AI management system to make sure it remains suitable, adequate and effective.",
+   "ref_id": "R-ISO-42001",
+   "pinpoint": "Clause 9.3",
+   "module": 8
+  },
+  {
+   "term": "Operator",
+   "definition": "The umbrella term for provider, product manufacturer, deployer, authorised representative, importer and distributor.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(8)",
+   "module": 2
+  },
+  {
+   "term": "Personal data",
+   "definition": "Any information relating to an identified or identifiable living person.",
+   "ref_id": "R-EU-GDPR",
+   "pinpoint": "Art. 4(1)",
+   "module": 1
+  },
+  {
+   "term": "Placing on the market",
+   "definition": "The first time an AI system or general-purpose AI model is made available on the EU market.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(9)",
+   "module": 2
+  },
+  {
+   "term": "Post-market monitoring",
+   "definition": "The provider's system for collecting and reviewing experience from AI systems it has placed on the market, to spot any need for corrective or preventive action.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(25); Art. 72",
+   "module": 8
+  },
+  {
+   "term": "Processor",
+   "definition": "A person or body that processes personal data on behalf of a controller.",
+   "ref_id": "R-EU-GDPR",
+   "pinpoint": "Art. 4(8)",
+   "module": 2
+  },
+  {
+   "term": "Profiling",
+   "definition": "Automated processing of personal data to evaluate personal aspects of someone, for example to analyse or predict work performance, economic situation, health, preferences, reliability, behaviour, location or movements.",
+   "ref_id": "R-EU-GDPR",
+   "pinpoint": "Art. 4(4)",
+   "module": 3
+  },
+  {
+   "term": "Prohibited AI practices",
+   "definition": "Uses of AI that the AI Act bans outright, such as certain manipulative techniques, social scoring, and emotion recognition in workplaces and education except for medical or safety reasons.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 5",
+   "module": 3
+  },
+  {
+   "term": "Provider",
+   "definition": "The person or body that develops an AI system or general-purpose AI model, or has it developed, and places it on the market or puts it into service under its own name or trademark, whether for payment or free of charge.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(3)",
+   "module": 2
+  },
+  {
+   "term": "Putting into service",
+   "definition": "Supplying an AI system for first use, directly to the deployer or for the provider's own use, in the EU for its intended purpose.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(11)",
+   "module": 2
+  },
+  {
+   "term": "Serious incident",
+   "definition": "An incident or malfunction of an AI system that directly or indirectly leads to death or serious harm to health, serious and irreversible disruption of critical infrastructure, an infringement of fundamental-rights obligations under EU law, or serious harm to property or the environment.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(49); Art. 73",
+   "module": 8
+  },
+  {
+   "term": "Solely automated decision",
+   "definition": "A decision based only on automated processing, including profiling, that produces legal effects for a person or similarly significantly affects them. People have a right not to be subject to one, with exceptions and safeguards.",
+   "ref_id": "R-EU-GDPR",
+   "pinpoint": "Art. 22",
+   "module": 2
+  },
+  {
+   "term": "Special categories of personal data",
+   "definition": "Sensitive data such as racial or ethnic origin, political opinions, religious beliefs, trade union membership, genetic and biometric data used for identification, health, and sex life or sexual orientation. Processing is prohibited unless an exception applies.",
+   "ref_id": "R-EU-GDPR",
+   "pinpoint": "Art. 9",
+   "module": 5
+  },
+  {
+   "term": "Statement of Applicability",
+   "definition": "The ISO/IEC 42001 record of which Annex A controls an organisation applies, why, and why any are excluded.",
+   "ref_id": "R-ISO-42001",
+   "pinpoint": "Clause 6.1.3",
+   "module": 5
+  },
+  {
+   "term": "Substantial modification",
+   "definition": "A change to an AI system after it is placed on the market that the provider's original conformity assessment did not foresee and that affects compliance or changes the intended purpose. It can turn the person making it into a provider.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 3(23); Art. 25(1)(b)",
+   "module": 2
+  },
+  {
+   "term": "Transparency obligations",
+   "definition": "Duties to tell people when they are interacting with an AI system, and to mark or disclose AI-generated or manipulated content such as deep fakes, subject to exceptions.",
+   "ref_id": "R-EU-AIA",
+   "pinpoint": "Art. 50",
+   "module": 3
+  },
+  {
+   "term": "Trustworthy AI characteristics",
+   "definition": "NIST's seven characteristics: valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; fair with harmful bias managed.",
+   "ref_id": "R-NIST-RMF",
+   "pinpoint": "Part 1, Section 3",
+   "module": 1
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "bank": "demo",
+ "items": [
+  {
+   "id": "DEM-Q-11",
+   "category": "Demo",
+   "difficulty": 1,
+   "objective": "LO1.1",
+   "type": "single",
+   "stem": "Demo question 1.1?",
+   "options": {
+    "A": "Right",
+    "B": "Wrong"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "A is right.",
+   "distractor_explanations": {
+    "B": "Wrong."
+   },
+   "source": {
+    "ref_id": "X",
+    "pinpoint": "1",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-03",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "DEM-Q-12",
+   "category": "Demo",
+   "difficulty": 1,
+   "objective": "LO1.2",
+   "type": "single",
+   "stem": "Demo question 1.2?",
+   "options": {
+    "A": "Right",
+    "B": "Wrong"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "A is right.",
+   "distractor_explanations": {
+    "B": "Wrong."
+   },
+   "source": {
+    "ref_id": "X",
+    "pinpoint": "1",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-03",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "DEM-Q-21",
+   "category": "Demo",
+   "difficulty": 1,
+   "objective": "LO2.1",
+   "type": "single",
+   "stem": "Demo question 2.1?",
+   "options": {
+    "A": "Right",
+    "B": "Wrong"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "A is right.",
+   "distractor_explanations": {
+    "B": "Wrong."
+   },
+   "source": {
+    "ref_id": "X",
+    "pinpoint": "1",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-03",
+   "version": "1.0",
+   "sme_approved": false
+  },
+  {
+   "id": "DEM-Q-22",
+   "category": "Demo",
+   "difficulty": 1,
+   "objective": "LO2.2",
+   "type": "single",
+   "stem": "Demo question 2.2?",
+   "options": {
+    "A": "Right",
+    "B": "Wrong"
+   },
+   "correct": [
+    "A"
+   ],
+   "explanation": "A is right.",
+   "distractor_explanations": {
+    "B": "Wrong."
+   },
+   "source": {
+    "ref_id": "X",
+    "pinpoint": "1",
+    "source_register": ""
+   },
+   "verification_status": "BACKGROUND",
+   "last_reviewed": "2026-12-03",
+   "version": "1.0",
+   "sme_approved": false
+  }
+ ]
+}

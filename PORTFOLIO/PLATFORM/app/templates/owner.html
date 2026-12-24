@@ -1,0 +1,53 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Owner console{% endblock %}
+{% block main %}
+<div class="container" style="padding-block:40px 20px">
+  {% if not authed %}
+  <div class="center-card" style="margin:40px auto">
+    <div class="badge">{{ icon('lock') }}</div>
+    <h1 style="font-size:32px">Owner console</h1>
+    <p class="muted">Enter the owner key to manage customer companies.</p>
+    <form method="post" action="/owner/login" class="stack" style="width:100%;max-width:360px">
+      <label class="sr-only" for="key">Owner key</label>
+      <input class="input" id="key" type="password" name="key" placeholder="Owner key" required>
+      <button class="btn">Sign in</button>
+    </form>
+  </div>
+  {% else %}
+  <div class="topbar"><div class="stack" style="--gap:4px"><div class="eyebrow">Owner console</div><h1 style="font-size:32px">Customers</h1></div><div class="cluster" style="--gap:6px"><a class="btn ghost sm" href="/owner/orders">{{ icon('building') }} Orders</a><a class="btn ghost sm" href="/owner/exams">{{ icon('award') }} Exams</a><a class="btn ghost sm" href="/owner/logout">{{ icon('logout') }} Sign out</a></div></div>
+  {% if created %}
+  <div class="card raised stack" style="--gap:10px;margin-bottom:20px;border-color:var(--accent)">
+    <div class="cluster"><span class="pill good">Created</span><h2 style="font-size:20px">{{ created.name }}</h2></div>
+    <p class="muted">{{ created.program }}: {{ created.seats }} seats. {% if created.emailed %}We've emailed the admin link to <b>{{ created.admin_email }}</b>. A copy is below.{% else %}Email sending is off: send this admin link to <b>{{ created.admin_email }}</b> yourself.{% endif %} Anyone with it can manage this company.</p>
+    <div class="link-box"><code>{{ created.link }}</code><button class="btn sm" type="button" data-copy="{{ created.link }}">{{ icon('copy') }} Copy</button></div>
+  </div>
+  {% endif %}
+  <div class="grid-2 wide-left">
+    <div class="card table-card"><div class="tablewrap"><table class="data">
+      <thead><tr><th>Company</th><th>Programs · seats used · completed</th><th>Admin link</th></tr></thead>
+      <tbody>{% for c in companies %}<tr>
+        <td><b>{{ c.name }}</b><div class="muted" style="font-size:13px">{{ c.admin_email }} · {{ c.created_at[:10] }}</div></td>
+        <td><div class="stack" style="--gap:6px">{% for cp in c.progs %}<div class="mono" style="font-size:12.5px"><b>{{ cp.P.code }}</b> {{ cp.used }}/{{ cp.seats }} · {{ cp.certified }} completed</div>{% endfor %}
+          <form method="post" action="/owner/companies/{{ c.id }}/programs" class="cluster" style="--gap:6px;flex-wrap:nowrap">
+            <label class="sr-only" for="p{{ c.id }}">Program</label>
+            <select class="input" id="p{{ c.id }}" name="program" style="padding:6px 8px;font-size:13px">{% for q in programs %}<option value="{{ q.slug }}">{{ q.code }}</option>{% endfor %}</select>
+            <label class="sr-only" for="s{{ c.id }}">Seats</label>
+            <input class="input" id="s{{ c.id }}" type="number" name="seats" min="1" value="10" style="width:76px;padding:6px 8px;font-size:13px">
+            <button class="btn ghost sm" title="Add the program, or change its seat count">{{ icon('plus') }}<span class="sr-only">Set seats</span></button>
+          </form></div></td>
+        <td><button class="btn ghost sm" type="button" data-copy="{{ c.link }}">{{ icon('copy') }} Copy</button></td></tr>{% endfor %}</tbody>
+    </table>{% if not companies %}<div class="empty">{{ icon('building') }}<p>No customers yet.</p></div>{% endif %}</div></div>
+    <form method="post" action="/owner/companies" class="card stack" style="--gap:12px">
+      <h2 style="font-size:18px">New customer</h2>
+      <label class="field">Company name<input class="input" name="name" required></label>
+      <label class="field">Admin email<input class="input" type="email" name="admin_email" required></label>
+      <label class="field">Program<select class="input" name="program">{% for q in programs %}<option value="{{ q.slug }}">{{ q.title }}</option>{% endfor %}</select></label>
+      <label class="field">Seats purchased<input class="input" type="number" name="seats" min="1" value="10" required></label>
+      <button class="btn">{{ icon('plus') }} Create company</button>
+      <p class="muted" style="font-size:13px">To add another program to an existing customer, use the + next to its programs.</p>
+    </form>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

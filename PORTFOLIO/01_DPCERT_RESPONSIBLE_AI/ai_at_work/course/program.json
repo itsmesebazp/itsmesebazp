@@ -1,0 +1,166 @@
+{
+  "slug": "ai-at-work",
+  "code": "AAW",
+  "title": "AI at Work",
+  "short": "AI at Work",
+  "color": "#6a4fb3",
+  "icon": "book",
+  "version": "1.0",
+  "status": "live",
+  "pass_mark": 0.75,
+  "module_quiz_items": 8,
+  "final_items": 20,
+  "tagline": "A short course for every employee on using AI tools safely and well at work.",
+  "summary": "For anyone who uses AI at work, in any role. What AI tools get wrong, how to keep customer, employee and company data out of the wrong tools, how to check and own what AI produces, and how to follow your company's AI rules and speak up when something looks wrong.",
+  "audience": "Every employee who uses or may use AI tools at work",
+  "frameworks": [
+    "EU AI Act Art. 4",
+    "EU Commission AI literacy Q&A",
+    "NIST AI 600-1"
+  ],
+  "price_from": "$129 / learner",
+  "checkout": {
+    "seat_price_usd": 129,
+    "min_seats": 1,
+    "tiers": [
+      [
+        5,
+        99
+      ],
+      [
+        25,
+        79
+      ]
+    ],
+    "max_online_seats": 49
+  },
+  "access_period": "12 months",
+  "cert_line": "Four modules on what AI gets wrong, keeping data safe, checking AI output and following company AI rules, with a final assessment.",
+  "modules": [
+    {
+      "n": 1,
+      "title": "What AI is and what it gets wrong"
+    },
+    {
+      "n": 2,
+      "title": "Keeping data safe with AI tools"
+    },
+    {
+      "n": 3,
+      "title": "Checking and owning AI output"
+    },
+    {
+      "n": 4,
+      "title": "Your company's AI rules and when to speak up"
+    }
+  ],
+  "page": {
+    "eyebrow": "For every employee who uses AI at work",
+    "headline": "Help everyone on your team use AI safely and well.",
+    "lede": "AI assistants now sit inside email, documents, meetings and search. This short online course shows every employee what AI gets wrong, how to keep company and customer data out of the wrong tools, how to check AI output before it goes anywhere, and when to speak up.",
+    "who": [
+      {
+        "title": "Anyone who writes with AI",
+        "text": "Emails, reports, slides and customer replies drafted or rewritten by an AI assistant."
+      },
+      {
+        "title": "Teams that handle customer or employee data",
+        "text": "Sales, support, finance, operations and HR: the people most likely to paste something they shouldn't."
+      },
+      {
+        "title": "Managers rolling out AI tools",
+        "text": "They need a shared baseline for their team, and a record that the training happened."
+      }
+    ],
+    "why_now": {
+      "title": "AI mistakes now have real costs, and AI literacy is a legal duty in the EU.",
+      "intro": "Courts and tribunals have held people and companies responsible for what their AI produced. In the EU, organisations that provide or use AI must take measures to support their staff's AI literacy.",
+      "rows": [
+        {
+          "where": "US federal court",
+          "when": "June 2023",
+          "what": "Check AI output before you rely on it: lawyers and their firm were fined $5,000 for filing court decisions that ChatGPT had made up (Mata v. Avianca)."
+        },
+        {
+          "where": "Canada (B.C. tribunal)",
+          "when": "2024",
+          "what": "Own what your AI tells customers: Air Canada was held responsible for wrong refund information its website chatbot gave a customer (Moffatt v. Air Canada)."
+        },
+        {
+          "where": "The EU",
+          "when": "Since 2 February 2025",
+          "what": "AI Act Article 4: organisations that provide or use AI must take measures to support the AI literacy of their staff and others using AI on their behalf."
+        },
+        {
+          "where": "The EU",
+          "when": "From 2 August 2026",
+          "what": "National market surveillance authorities supervise and enforce Article 4. The European Commission says everyday use of tools like ChatGPT counts."
+        }
+      ],
+      "footnote": "A summary for general education, not legal advice. Your legal team decides how these rules apply to your organisation."
+    },
+    "outcomes": [
+      "Explain in plain words how an AI assistant produces its answers, and why it can be confidently wrong",
+      "Spot made-up answers, bias, out-of-date information and over-trust",
+      "Decide what information may go into which AI tool, and clean it before pasting",
+      "Check AI output for facts, sources, fit, fairness and data before relying on it",
+      "Keep a real person in charge of decisions about people",
+      "Find your company's AI rules, and work safely where there are none yet",
+      "Report an AI problem early, specifically and to the right team"
+    ],
+    "modules": {
+      "1": [
+        "Know what an AI assistant actually does when it answers",
+        "Recognise the four ways AI gets it wrong",
+        "Tell good uses of AI from risky ones"
+      ],
+      "2": [
+        "Know where your words go when you type them into AI",
+        "Sort information into fine, approved-tools-only and never",
+        "Know what to do the same day if something goes in by mistake"
+      ],
+      "3": [
+        "Own what you send, whatever wrote it",
+        "Use a five-point check on any AI output",
+        "Match the checking to the stakes"
+      ],
+      "4": [
+        "Know what a company AI policy covers and find yours",
+        "Understand the EU AI Act's AI literacy duty in plain words",
+        "Speak up early and well when something looks wrong"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Does this course make us compliant with the EU AI Act's AI literacy rule?",
+        "a": "No course can do that on its own. Article 4 asks organisations to take measures that fit their staff and the AI they use. This course is one such measure for general, everyday AI use, and the European Commission says organisations can keep an internal record of trainings. No certificate is legally required."
+      },
+      {
+        "q": "Is it technical?",
+        "a": "No. It is written for non-specialists, with plain language, workplace scenarios and short quizzes. No coding or prior AI knowledge is needed."
+      },
+      {
+        "q": "We use AI in hiring. Is this the right course?",
+        "a": "This course covers safe AI use for everyone. For recruiters and HR teams, AI Literacy for Teams adds the US and EU rules on AI in hiring and people decisions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EU AI Act",
+        "cite": "Regulation (EU) 2024/1689, Art. 3(56), Art. 4 and Art. 113; Art. 4 as replaced by the Digital Omnibus on AI, Regulation (EU) 2026/1744"
+      },
+      {
+        "label": "European Commission",
+        "cite": "AI Literacy – Questions & Answers (digital-strategy.ec.europa.eu)"
+      },
+      {
+        "label": "NIST",
+        "cite": "NIST AI 600-1, Generative AI Profile (July 2024)"
+      },
+      {
+        "label": "Court cases",
+        "cite": "Mata v. Avianca, No. 22-cv-1461 (S.D.N.Y. June 22, 2023); Moffatt v. Air Canada, 2024 BCCRT 149"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+product,volume_solids_pct,target_dft_um,thinner_pct,wft_um (=dft*(1+thinner/100)/(vs/100)),theoretical_coverage_m2_per_L (=vs*10/dft),notes
+Example epoxy,60,125,0,208,4.8,
+Example epoxy thinned,60,125,10,229,4.8,coverage based on unthinned material

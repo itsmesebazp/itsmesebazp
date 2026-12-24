@@ -1,0 +1,5 @@
+Task,AI tool and account (work or personal),Cost of a mistake (low / medium / high),How I will check the result,Kind of information involved (public / internal / never),Is this tool approved for that information? (yes / no / ask),Answer to my "ask" and who gave it,Notes
+"Example: draft a reply to a customer question",Company AI assistant (work account),Medium,"Check every fact against the policy page; read before sending",Internal (customer name),Ask,,"Remove the customer's name before pasting"
+,,,,,,,
+,,,,,,,
+,,,,,,,

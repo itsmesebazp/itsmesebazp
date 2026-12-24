@@ -1,0 +1,156 @@
+<div class="box objectives"><h3>By the end of this module you can</h3>
+<ul>
+<li>Tell a DPIA, a FRIA and an AI system impact assessment apart, and know when each is required.</li>
+<li>Use the NIST AI RMF's Map and Measure functions to structure an assessment.</li>
+<li>Explain what ISO/IEC 42001 requires for AI risk assessment, risk treatment and impact assessment.</li>
+<li>Calculate and interpret a basic bias metric, including the impact ratio used in NYC Local Law 144.</li>
+<li>Run one integrated assessment that covers all three requirements.</li>
+</ul></div>
+
+<p>Once your triage (Module 3) shows that a system matters, you need to assess it: what could go wrong, for whom, how likely, how bad, and what you will do about it. Three different assessments are often required, by three different sources. Teams that run them separately triple the work and end up with three documents that disagree. This module shows you how to run one assessment that satisfies all three.</p>
+
+<h2>Three assessments, three sources</h2>
+
+<div class="tablewrap"><table>
+<tr><th></th><th>DPIA</th><th>FRIA</th><th>AI system impact assessment</th></tr>
+<tr><td><b>Source</b></td><td>GDPR [[GDPR Art. 35]]</td><td>EU AI Act [[Art. 27]]</td><td>ISO/IEC 42001 [[ISO/IEC 42001 cl. 6.1.4]]</td></tr>
+<tr><td><b>Who must do it</b></td><td>Controllers</td><td>Certain deployers of high-risk AI</td><td>Organisations operating a 42001 management system</td></tr>
+<tr><td><b>Trigger</b></td><td>Processing likely to result in a high risk to people's rights and freedoms</td><td>Before first use of a covered high-risk system</td><td>For AI systems within the management system's scope</td></tr>
+<tr><td><b>Focus</b></td><td>Risks to individuals from processing personal data</td><td>Risks to fundamental rights of affected people and groups</td><td>Consequences of the AI system for individuals, groups and society</td></tr>
+<tr><td><b>Binding?</b></td><td>Law</td><td>Law</td><td>Requirement of a voluntary standard (binding only if you certify)</td></tr>
+</table></div>
+
+<h3>The DPIA</h3>
+<p>A controller must carry out a data protection impact assessment before processing that is likely to result in a high risk to people's rights and freedoms, particularly when using new technologies [[GDPR Art. 35(1)]]. A DPIA is always required for [[GDPR Art. 35(3)]]:</p>
+<ul>
+<li>(a) systematic and extensive evaluation of personal aspects based on automated processing, including profiling, on which decisions with legal or similarly significant effects are based;</li>
+<li>(b) large-scale processing of special categories of data or criminal-offence data;</li>
+<li>(c) systematic monitoring of a publicly accessible area on a large scale.</li>
+</ul>
+<p>Point (a) catches most people-scoring AI. The DPIA must contain at least a description of the processing and its purposes, an assessment of necessity and proportionality, an assessment of the risks, and the measures to address them [[GDPR Art. 35(7)]]. The data protection officer's advice must be sought [[GDPR Art. 35(2)]]. If high risk remains after mitigation, the controller must consult the supervisory authority before starting [[GDPR Art. 36]].</p>
+
+<h3>The FRIA</h3>
+<p>A fundamental rights impact assessment is required before first use of a high-risk system by [[Art. 27(1)]]:</p>
+<ul>
+<li>deployers that are bodies governed by public law, or private entities providing public services; and</li>
+<li>deployers of systems used for creditworthiness assessment or credit scoring, and for risk assessment and pricing in life and health insurance [[Annex III 5(b)-(c)]].</li>
+</ul>
+<p>It must describe [[Art. 27(1)(a)-(f)]]: the deployer's processes in which the system will be used; the period and frequency of use; the categories of people and groups likely to be affected; the specific risks of harm to them; the human oversight measures; and the measures to take if the risks materialise, including internal governance and complaint mechanisms. The deployer must notify the market surveillance authority of the results, using a template from the AI Office [[Art. 27(3)]]. Where a DPIA already covers some of these points, the FRIA complements it rather than repeating it [[Art. 27(4)]].</p>
+
+<h3>The AI system impact assessment</h3>
+<p>ISO/IEC 42001 requires an organisation to define a process for assessing the potential consequences of its AI systems for individuals, groups of individuals and societies, and to document the results [[ISO/IEC 42001 cl. 6.1.4]] [[ISO/IEC 42001 cl. 8.4]]. ISO/IEC 42005, published in May 2025, gives detailed guidance on how to do this [[ISO/IEC 42005:2025]]. It is a guidance standard: you cannot be certified against it. Because 42001 covers all AI in scope, not only legally high-risk systems, this assessment is often the one that catches risks the law does not list.</p>
+
+<div class="box key"><h3>Key idea</h3><p>The three assessments overlap by about two-thirds. Build <b>one</b> integrated assessment with a shared core (system description, affected people, risks, controls) and three short annexes for the elements only one source requires: the GDPR necessity test, the FRIA notification fields, and the 42001 link to your risk treatment plan.</p></div>
+
+<h2>Structure the work with NIST: Map, then Measure</h2>
+
+<p>The NIST AI RMF gives a practical order of work. <b>Govern</b> (Module 8) sets the policies. <b>Map</b> establishes context. <b>Measure</b> analyses and tracks risk. <b>Manage</b> treats it (Module 5) [[NIST AI 100-1, Part 2]].</p>
+
+<h3>Map: understand the context before you measure anything</h3>
+<div class="tablewrap"><table>
+<tr><th>Map category</th><th>Questions to answer</th></tr>
+<tr><td>MAP 1: Context</td><td>What is the intended purpose? Who are the users and the affected people? In what setting and under what laws? What are the expected benefits?</td></tr>
+<tr><td>MAP 2: Categorisation</td><td>What task does the system perform (classify, rank, generate)? What are its knowledge limits? How will humans use its output?</td></tr>
+<tr><td>MAP 3: Capabilities, benefits and costs</td><td>What does it do better than the current process? What does it cost when it is wrong, and who bears that cost?</td></tr>
+<tr><td>MAP 4: Third-party components</td><td>Which models, data and services come from others? What do we know about their risks?</td></tr>
+<tr><td>MAP 5: Impacts</td><td>What is the likelihood and size of each impact on individuals, groups, communities and society?</td></tr>
+</table></div>
+
+<h3>Measure: pick metrics that match the risks you mapped</h3>
+<p>NIST describes seven characteristics of trustworthy AI [[NIST AI 100-1, Sec. 3]]: <b>valid and reliable</b>; <b>safe</b>; <b>secure and resilient</b>; <b>accountable and transparent</b>; <b>explainable and interpretable</b>; <b>privacy-enhanced</b>; and <b>fair, with harmful bias managed</b>. Measure means choosing methods and metrics for the characteristics that matter for this system (MEASURE 1), evaluating the system against them (MEASURE 2), tracking risks over time (MEASURE 3) and gathering feedback about whether your measurement works (MEASURE 4).</p>
+
+<div class="tablewrap"><table>
+<tr><th>Characteristic</th><th>Example measure for a CV-ranking tool</th></tr>
+<tr><td>Valid and reliable</td><td>Agreement between tool rankings and structured interview scores on a held-out set; stability of rankings across re-runs</td></tr>
+<tr><td>Fair, with harmful bias managed</td><td>Impact ratios by sex and race/ethnicity, including intersections</td></tr>
+<tr><td>Explainable and interpretable</td><td>Can a recruiter see which factors drove a ranking?</td></tr>
+<tr><td>Privacy-enhanced</td><td>Fields used are limited to job-relevant data; no inference of sensitive traits</td></tr>
+<tr><td>Secure and resilient</td><td>Resistance to CVs stuffed with hidden keywords or prompt-injection text</td></tr>
+</table></div>
+
+<h2>ISO/IEC 42001: risk assessment and treatment</h2>
+
+<p>ISO/IEC 42001 follows the same pattern as other ISO management-system standards. In plain terms, it asks you to [[ISO/IEC 42001 cl. 6.1]]:</p>
+<ol>
+<li><b>Define criteria</b> for what counts as an acceptable or unacceptable AI risk.</li>
+<li><b>Assess AI risks</b>: identify them, analyse their likelihood and consequences, and evaluate them against your criteria [[ISO/IEC 42001 cl. 6.1.2]].</li>
+<li><b>Treat AI risks</b>: choose treatment options, determine the controls needed, compare them with the reference controls in Annex A, and record your choices and justifications in a <b>Statement of Applicability</b> [[ISO/IEC 42001 cl. 6.1.3]].</li>
+<li><b>Assess impacts</b> on individuals, groups and societies [[ISO/IEC 42001 cl. 6.1.4]].</li>
+<li><b>Do it again</b> at planned intervals and when significant changes occur [[ISO/IEC 42001 cl. 8.2]].</li>
+</ol>
+<p>ISO/IEC 23894 gives guidance on AI risk management that builds on the general risk-management standard ISO 31000 [[ISO/IEC 23894:2023]].</p>
+
+<h2>Bias testing basics</h2>
+
+<p>Every people-affecting AI system needs a fairness check. You don't need to be a statistician, but you must know what the common measures mean and where they mislead.</p>
+
+<h3>Selection rate and impact ratio</h3>
+<p>The <b>selection rate</b> of a group is the share of its members who receive the favourable outcome (selected, approved, shortlisted). The <b>impact ratio</b> compares one group's selection rate with the rate of the most-selected group. NYC Local Law 144 bias audits use exactly this calculation [[6 RCNY 5-300]]:</p>
+<blockquote>Impact ratio = selection rate of a category ÷ selection rate of the most selected category</blockquote>
+
+<div class="box"><h3>Worked example</h3>
+<p>A screening tool reviews 300 applicants.</p>
+<div class="tablewrap"><table>
+<tr><th>Group</th><th>Applicants</th><th>Advanced</th><th>Selection rate</th><th>Impact ratio</th></tr>
+<tr><td>Group A</td><td>100</td><td>40</td><td>40/100 = 0.40</td><td>0.40 ÷ 0.40 = <b>1.00</b></td></tr>
+<tr><td>Group B</td><td>120</td><td>36</td><td>36/120 = 0.30</td><td>0.30 ÷ 0.40 = <b>0.75</b></td></tr>
+<tr><td>Group C</td><td>80</td><td>28</td><td>28/80 = 0.35</td><td>0.35 ÷ 0.40 = <b>0.875</b></td></tr>
+</table></div>
+<p>Group A has the highest selection rate, so it is the reference. Group B's impact ratio of 0.75 is below 0.80.</p></div>
+
+<p>Why 0.80? US federal employment guidelines treat a selection rate below four-fifths (80%) of the highest group's rate as generally regarded as evidence of adverse impact [[29 CFR 1607.4(D)]]. It is a rule of thumb, not a legal safe harbour: a ratio above 0.80 does not prove fairness, and small samples can produce misleading ratios in either direction. LL 144 requires the ratio to be calculated and published, but does not itself set a pass mark.</p>
+
+<p>When a tool produces a <b>score</b> rather than a yes/no outcome, LL 144 uses a <b>scoring rate</b>: the share of a group scoring above the median score of the whole sample. The impact ratio is then calculated the same way [[6 RCNY 5-300]]. LL 144 also requires results for <b>intersectional</b> categories, such as sex combined with race/ethnicity.</p>
+
+<h3>Other fairness measures</h3>
+<div class="tablewrap"><table>
+<tr><th>Measure</th><th>Question it answers</th><th>Use when</th></tr>
+<tr><td>Demographic parity (selection-rate parity)</td><td>Do groups receive favourable outcomes at similar rates?</td><td>Outcomes like hiring, where access itself is the concern</td></tr>
+<tr><td>Equal opportunity</td><td>Among people who truly qualify, are groups approved at similar rates (equal true-positive rates)?</td><td>When you have reliable ground truth about who qualified</td></tr>
+<tr><td>Equalised odds</td><td>Are both true-positive and false-positive rates similar across groups?</td><td>When both kinds of error matter, such as fraud flags</td></tr>
+<tr><td>Calibration</td><td>Does a given score mean the same likelihood for every group?</td><td>Risk scores used directly, such as credit default probabilities</td></tr>
+</table></div>
+<p>These measures can conflict. When base rates differ between groups, a model generally cannot satisfy calibration and equalised odds at the same time. Choosing which measure to prioritise is a governance decision, not a technical one. Record who made it and why.</p>
+
+<h3>Getting the data to test</h3>
+<p>You can't test for bias against a group without knowing who is in it, which often means special-category data. The AI Act originally allowed only providers of high-risk systems to process special categories of personal data where strictly necessary for detecting and correcting bias, subject to safeguards [[Art. 10(5)]]. The 2026 amendments moved this permission into a new Article 4a and extended it, under the same strict conditions (including deletion once the bias is corrected and a record of the processing), to deployers of high-risk systems and to providers and deployers of other AI systems. It is a permission, not a duty to test [[Art. 4a]] [[Reg. (EU) 2026/1744]]. Outside that rule, you need a GDPR basis. Options include voluntary self-identification surveys, statistical inference on aggregated data, and testing by an independent auditor.</p>
+
+<div class="box warn"><h3>Common mistakes</h3>
+<ul>
+<li><b>Testing once at launch.</b> Bias can appear later as applicant pools or data change. Measure over time (MEASURE 3).</li>
+<li><b>Ignoring small groups.</b> Groups that are too small to measure are often the most affected. Record that you couldn't measure them and why.</li>
+<li><b>Treating 0.80 as a pass mark.</b> It is a screening signal for further review, not proof of fairness.</li>
+</ul></div>
+
+<h2>The integrated assessment</h2>
+
+<p>Combine everything into one document per system. This is your second major artefact.</p>
+<div class="tablewrap"><table>
+<tr><th>Section</th><th>Contents</th><th>Satisfies</th></tr>
+<tr><td>1. System and purpose</td><td>Description, intended purpose, processes it is used in, period and frequency of use, role (Module 2), tier (Module 3)</td><td>DPIA 35(7)(a); FRIA 27(1)(a)-(b); NIST MAP 1-2</td></tr>
+<tr><td>2. Necessity and proportionality</td><td>Why AI, why this data, less intrusive alternatives considered</td><td>DPIA 35(7)(b)</td></tr>
+<tr><td>3. Affected people</td><td>Categories of people and groups, including vulnerable groups</td><td>FRIA 27(1)(c); 42001 cl. 6.1.4; NIST MAP 5</td></tr>
+<tr><td>4. Risks and impacts</td><td>Each risk with likelihood, severity, who bears it; rights affected</td><td>DPIA 35(7)(c); FRIA 27(1)(d); 42001 cl. 6.1.2</td></tr>
+<tr><td>5. Measurement</td><td>Metrics chosen, results, bias tests, limits of the testing</td><td>NIST MEASURE 1-3</td></tr>
+<tr><td>6. Controls and oversight</td><td>Measures, human oversight design, residual risk</td><td>DPIA 35(7)(d); FRIA 27(1)(e); 42001 cl. 6.1.3</td></tr>
+<tr><td>7. If things go wrong</td><td>Incident response, complaints, governance, escalation</td><td>FRIA 27(1)(f)</td></tr>
+<tr><td>8. Sign-off and review</td><td>DPO advice, approver, next review date and triggers, FRIA notification status</td><td>DPIA 35(2); FRIA 27(3); 42001 cl. 8.2</td></tr>
+</table></div>
+
+<div class="box exercise" data-minutes="35"><h3>Exercise · 35 minutes</h3>
+<p>Pick the highest-risk system from your Module 3 inventory. Complete sections 1 to 4 and section 8 of the integrated assessment. For section 5, list the three NIST trustworthiness characteristics that matter most for this system and propose one measure for each.</p>
+<p>If the system affects people's access to jobs, credit or services, calculate impact ratios from the sample data in the template and write two sentences interpreting them.</p>
+<p><a href="/templates/integrated-assessment.csv" download>Download the integrated assessment template (CSV)</a></p></div>
+
+<div class="box scenario"><h3>Workplace scenario</h3>
+<p>A regional bank plans to use a vendor's AI model to score personal-loan applicants in Spain. The data protection team has started a DPIA. The product owner asks whether "the DPIA covers everything".</p>
+<p><b>What do you say?</b> Not on its own. Credit scoring is high-risk under Annex III 5(b), so the bank, as a deployer, also needs a FRIA before first use [[Art. 27(1)]], and must notify the market surveillance authority of the results [[Art. 27(3)]]. Use the DPIA as the base and add what the FRIA needs: the categories of affected people and groups, the specific fundamental-rights harms (including discrimination), human oversight, and complaint routes [[Art. 27(4)]]. Include impact ratios and calibration checks by group in section 5.</p></div>
+
+<div class="box key"><h3>Key takeaways</h3>
+<ul>
+<li>DPIA (GDPR), FRIA (AI Act) and AI system impact assessment (ISO/IEC 42001) overlap heavily. Run one integrated assessment.</li>
+<li>FRIAs are required for public-sector-type deployers and for credit and life/health insurance AI, before first use.</li>
+<li>Map before you Measure: understand the context, then choose metrics that fit the risks.</li>
+<li>Impact ratio = group selection rate ÷ highest group's selection rate. Below 0.80 is a signal for review, not a verdict.</li>
+<li>Fairness metrics can conflict. Choosing between them is a documented governance decision.</li>
+</ul></div>

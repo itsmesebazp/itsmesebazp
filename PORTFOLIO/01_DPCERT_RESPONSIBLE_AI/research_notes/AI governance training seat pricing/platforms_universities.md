@@ -1,0 +1,101 @@
+# AI governance training seat pricing: platforms, cohort courses, vendor academies, university exec ed
+
+Checked 2026-12-04. Benchmark target: a self-paced online "AI Governance Practitioner" course (8 modules, about 15-20 h, Certificate of Completion only) sold per seat to mid-market companies.
+
+Verification legend:
+- **VERIFIED**: read on the provider's own page (fetched) on 2026-12-04.
+- **UNVERIFIED (snippet)**: figure seen only in a search-result snippet of the provider's own domain; the page itself was not fetched (blocked 403/404 or not attempted). Verify by opening the URL.
+- **UNVERIFIED (3rd party)**: figure from a reseller or aggregator, not the provider.
+
+## Summary price table
+
+| # | Provider | Product | Format | Hours | Certificate type | List price (USD) | Individual vs team / per-seat | Status | Source | Checked |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Coursera | Coursera Plus (individual subscription; includes AI governance specializations, e.g. Strategic AI Governance, UIUC "AI Governance and Compliance in Law", CU Boulder AI Ethics) | Self-paced library | n/a (library) | Coursera certificate per course or specialization | $59/month; annual about $399 list, often discounted (e.g. $199-$239 in promotions) | Individual | Monthly VERIFIED; annual UNVERIFIED (snippet) | [coursera.org/courseraplus](https://www.coursera.org/courseraplus) | 2026-12-04 |
+| 2 | Coursera | Coursera for Teams | Self-paced library plus admin | n/a | Coursera certificates | About $399 per user per year | Team: 5-125 licences in the promo flow, up to 499 users; Enterprise above that (custom) | Seat cap VERIFIED; $399 UNVERIFIED (snippet of coursera.org/purchase/plan) | [coursera.org/business/teams](https://www.coursera.org/business/teams); [coursera.org/purchase/plan](https://www.coursera.org/purchase/plan) | 2026-12-04 |
+| 3 | LinkedIn Learning | LinkedIn Learning for Teams | Self-paced library | n/a | LinkedIn Learning certificate of completion | $379.88 per licence per year | Team: 2-20 licences online, add up to 50; Enterprise by quote | VERIFIED | [LinkedIn Help a768297](https://www.linkedin.com/help/learning/answer/a768297) | 2026-12-04 |
+| 4 | Udemy Business | Team plan | Self-paced library | n/a | Udemy certificate of completion | $360 per user per year ($30/user/month billed annually) | Team: 2-50 users (Udemy page) or 5-20 users (another Udemy page); Enterprise by quote | UNVERIFIED (snippet; business.udemy.com returned 403) | [business.udemy.com/team](https://business.udemy.com/team/); [business.udemy.com/enterprise-training](https://business.udemy.com/enterprise-training/) | 2026-12-04 |
+| 5 | Maven (CyberEdX) | AI Governance Practitioner Certification + AIGP Cert Prep | Live cohort, 6 weeks (Jan 5 - Feb 12, 2027), 11 live sessions | About 24-36 h (4-6 h/week x 6) | Certificate of completion | $1,297 | Individual; Maven for Teams: 20%+ off for 2+ teammates; private cohorts by request (no price) | VERIFIED | [maven.com/cyberedx/aigp](https://maven.com/cyberedx/aigp) | 2026-12-04 |
+| 6 | Maven (CyberPros) | Agentic AI Governance for GRC & Cybersecurity | Live cohort, 6 weeks, 12 live classes plus labs and capstone | 18 h live + 6 h office hours (+ labs) | Verifiable Certificate of Completion; 24 CPE | $1,500 (enrollment box); $2,500 "employer" price on the same page | Teams 2-9: -20%; 10+: -25%; private cohort by request | VERIFIED (page shows both prices) | [maven.com/cyberpros/agentic-ai-governance](https://maven.com/cyberpros/agentic-ai-governance) | 2026-12-04 |
+| 7 | Maven (ai-governance) | A practical course for Leaders expected to govern AI | Live cohort | Not found | Not found | $600 | Individual | UNVERIFIED (snippet; date/year unclear) | [maven.com link](https://maven.com/ai-governance/a-practical-course-for-professionals-expected-to-govern-ai) | 2026-12-04 |
+| 8 | BABL AI | All-Access subscription (all BABL courses incl. AI & Algorithm Auditor Certification) | Self-paced online | Not found | Certificate of completion (70%+); auditor certification via exam + capstone; Credly badge | $199/month or $1,999/year | Individual | UNVERIFIED (snippet; babl.ai pages returned 404 on fetch) | [courses.babl.ai lifetime-all-access](https://courses.babl.ai/p/lifetime-all-access); [babl.ai auditor program](https://babl.ai/ai-and-algorithm-auditor-certificate-program/) | 2026-12-04 |
+| 9 | BABL AI via TÜV Rheinland Academy India | AI & Algorithm Auditor Certification Program (5 courses + capstone + exam) | Online | Not found | Certification (exam fee included) | INR 190,000 ex GST (about USD 2,100-2,300; conversion not sourced) | Individual | UNVERIFIED (3rd-party reseller) | [academy-in.tuv.com](https://academy-in.tuv.com/product/ai-algorithm-auditor-certification-program-24567) | 2026-12-04 |
+| 10 | ForHumanity | Foundations of Independent Audit of AI Systems (required for FHCA) | Course, 2 days | 14 h | Prerequisite for ForHumanity Certified Auditor (exam fee-based) | EUR 120 ex tax (pages may be dated; site also says courses free, exams paid) | Individual | UNVERIFIED (snippet, possibly dated) | [forhumanity.center/certifications](https://forhumanity.center/certifications/) | 2026-12-04 |
+| 11 | Securiti (education.securiti.ai) | AI Governance Certification | Online modules (10) + quizzes + final exam | Not stated | Certificate + module badges; 1.5 IAPP CPE | Price not stated (account sign-up; likely free, UNVERIFIED) | Individual | Price not found | [education.securiti.ai](https://education.securiti.ai/certifications/ai-governance/recap-ai-governance-certification/) | 2026-12-04 |
+| 12 | OneTrust | Product certifications incl. AI Governance track | Online + paid in-person options | Not stated | OneTrust product certification | Not published | n/a | Price not found | [onetrust.com/certifications](https://www.onetrust.com/certifications/online/) | 2026-12-04 |
+| 13 | eCornell (Cornell Law, Cornell Tech, Brooks School) | AI Law and Policy Certificate (6 courses) | Online, facilitated cohort (not self-paced); each course 2 weeks | 3 months at 3-5 h/week; 60 PDH (6 CEUs) | Cornell professional certificate | $3,750 (instalments offered) | Individual; "Programs for Teams" and custom enterprise by inquiry | VERIFIED | [ecornell.cornell.edu AI Law and Policy](https://ecornell.cornell.edu/certificates/ai/ai-law-and-policy/) | 2026-12-04 |
+| 14 | Oxford Saïd Business School | Oxford AI Ethics, Regulation and Compliance Programme | Online short course; starts 2 Sep and 4 Nov 2026 | About 20 h | Oxford Saïd certificate of attendance (type UNVERIFIED) | GBP 1,750 (about USD 2,200-2,350; conversion not sourced) | Individual | UNVERIFIED (snippet; page returned 403) | [sbs.ox.ac.uk](https://www.sbs.ox.ac.uk/programmes/executive-education/online-programmes/oxford-ai-ethics-regulation-and-compliance-programme) | 2026-12-04 |
+| 15 | LSE (with GetSmarter) | AI: Law, Policy and Governance online certificate course | Online, asynchronous, weekly module release; 6 weeks + orientation | 6-8 h/week (FAQ says 7-10) so about 36-60 h | LSE certificate of competence | GBP 2,420 (about USD 3,000-3,300; conversion not sourced). A third-party listing says USD 3,500 | Individual | GBP VERIFIED; USD figure UNVERIFIED (3rd party) | [lse.ac.uk](https://www.lse.ac.uk/study-at-lse/online-learning/ai-law-policy-and-governance); [Course Report](https://www.coursereport.com/courses/lse-ai-law-policy-and-governance-online-certificate-course-london-school-of-economics) | 2026-12-04 |
+| 16 | UC Berkeley Executive Education | Agentic AI: Strategy, Applications, and Organizational Impact (includes governance structures) | Online, 5 weeks (Sep 24 - Nov 5, 2026) | Not found | Berkeley Exec Ed certificate (type UNVERIFIED) | $3,550 | Individual | UNVERIFIED (snippet) | [executive.berkeley.edu](https://executive.berkeley.edu/programs/agentic-ai-strategy-applications-and-organizational-impact) | 2026-12-04 |
+| 17 | UC Berkeley Executive Education | AI Leadership Sprints (4 x 2-h sessions; governance coverage not confirmed) | Live online | 8 h | Not found | $1,400 | Individual | UNVERIFIED (snippet) | [executive.berkeley.edu](https://executive.berkeley.edu/programs/ai-leadership-sprints) | 2026-12-04 |
+
+## Q1. Self-paced e-learning platforms (Coursera, edX, LinkedIn Learning, Udemy Business): individual and per-seat pricing; notable AI governance courses
+
+### Takeaway
+All-you-can-learn library seats cost about **$360-$400 per user per year** at team scale (LinkedIn $379.88 verified; Coursera about $399 and Udemy about $360 from the providers' pages but not fetched). AI governance courses on these platforms are bundled into the library, not sold per course, so a buyer gets one governance course "free" inside a general seat.
+
+### Cited Findings
+- LinkedIn Learning for Teams: $379.88 USD per licence per year after a one-month free trial; online purchase 2-20 licences, add-ons up to 50 per account; larger buyers sent to enterprise sales. VERIFIED. [LinkedIn Help](https://www.linkedin.com/help/learning/answer/a768297)
+- LinkedIn publishes no enterprise per-seat figure; a UK G-Cloud pricing document says volume-based pricing by seat count. [G-Cloud 14 pricing doc](https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/712281/360528741076486-pricing-document-2026-06-29-0749.pdf) (snippet only)
+- Coursera for Teams covers groups up to 499 people; above that, Enterprise. The 2026 holiday promotion (40% off, 5-125 licences) had to be claimed by Dec 2, so it has likely expired. VERIFIED (cap); [coursera.org/business/teams](https://www.coursera.org/business/teams)
+- Coursera Teams annual price shown as $399 per licence per year on the purchase page. UNVERIFIED (snippet). [coursera.org/purchase/plan](https://www.coursera.org/purchase/plan). A Coursera compare-plans page snippet showed "$798/year" (unit unclear), a conflict. [coursera.org/business/compare-plans](https://coursera.org/business/compare-plans)
+- Vendr (third party) says small teams (5-100 users) often pay $400-$600 per user per year on negotiated deals. UNVERIFIED (3rd party). [Vendr](https://www.vendr.com/marketplace/coursera-e79d6)
+- Coursera Plus individual: $59/month; annual option labelled "Save 40%" without an amount. VERIFIED. [coursera.org/courseraplus](https://www.coursera.org/courseraplus). Other Coursera page snippets show annual $399 regular, $199-$239 on sale, and $49/month (conflicting with $59). UNVERIFIED (snippet). [Strategic AI Governance specialization](https://www.coursera.org/specializations/strategic-ai-governance)
+- AI governance courses included in Coursera Plus: Strategic AI Governance specialization; AI Ethics, Governance and Risk Management (The Skill Valley); AI Ethics (University of Colorado Boulder, 3 courses); AI Governance and Compliance in Law (University of Illinois Urbana-Champaign); Google Cloud "Govern AI for safety, compliance and cost". [Coursera search results](https://www.coursera.org/specializations/ai-governance-and-compliance-in-law); [CU Boulder](https://www.coursera.org/specializations/artificial-intelligence-ethics); [Google Cloud course](https://www.coursera.org/learn/govern-ai-for-safety-compliance-and-cost)
+- Udemy Business Team plan: $360 per user per year (shown as "for teams of 5-20 users" on one Udemy page, "2-50 people" on another); a 30% first-year promotion ran until September 23, 2026 (expired). Enterprise price not published. UNVERIFIED (snippet; fetch blocked 403). [business.udemy.com/team](https://business.udemy.com/team/); [business.udemy.com/enterprise-training](https://business.udemy.com/enterprise-training/)
+- A Udemy individual course "3 Week Responsible AI Governance Certification" exists; price not captured. [udemy.com](https://www.udemy.com/course/3-week-responsible-ai-governance-certification)
+
+### Inferences
+- A mid-market buyer can already get "some" AI governance content at roughly $30-$33 per seat per month bundled with thousands of other courses. Our per-seat price has to be justified by depth and specificity (EU AI Act, ISO/IEC 42001, NIST AI RMF practice), employer reporting and the path to the PECB exam, not by price.
+- The library seat price (about $360-$400 per year) is a useful floor anchor: a single specialist course priced below that would look cheap next to a whole library; priced well above, it needs clear practitioner outcomes.
+
+### Gaps
+- edX: no AI governance course or edX for Business per-seat price found (search returned no edX results; not fetched).
+- LinkedIn Learning individual (Premium) price not captured.
+- Udemy Business and Coursera Teams prices could not be read on the live pages (403 / not shown); confirm on the live pages before quoting.
+
+## Q2. Cohort courses (Maven etc.) and vendor / independent programs
+
+### Takeaway
+Live cohort AI governance courses on Maven cost about **$1,300-$2,500 per person** for 6 weeks (about 18-36 h), with 20-25% team discounts. Vendor academies (Securiti, OneTrust) give product-oriented training with no published price (some apparently free). Independent auditor-style programs (BABL AI, ForHumanity) are sold to individuals by subscription or per course; no per-seat company pricing was found.
+
+### Cited Findings
+- Maven, CyberEdX "AI Governance Practitioner Certification + AIGP Cert Prep": $1,297, live cohort Jan 5 - Feb 12, 2027, 11 live sessions, 4-6 h/week, certificate of completion; Maven for Teams saves 20%+ for 2+ teammates. VERIFIED. [maven.com/cyberedx/aigp](https://maven.com/cyberedx/aigp). Note: this competitor uses the name "AI Governance Practitioner", the same working title as our course.
+- Maven, "Agentic AI Governance for GRC & Cybersecurity": $1,500 live cohort in the enrollment box, $2,500 employer price elsewhere on the page; 6 weeks; 18 h live + 6 h office hours; verifiable Certificate of Completion with 24 CPE; teams 2-9 -20%, 10+ -25%. VERIFIED (internal inconsistency on the page). [maven.com/cyberpros/agentic-ai-governance](https://maven.com/cyberpros/agentic-ai-governance)
+- Maven "A practical course for Leaders expected to govern AI": $600. UNVERIFIED (snippet, year unclear). [maven.com](https://maven.com/ai-governance/a-practical-course-for-professionals-expected-to-govern-ai)
+- Other Maven AI governance cohorts found (no price captured): Technical AI Governance (secure-ai-lab), Become an AI Governance Leader (durgaanalytics), Responsible AI in Practice (georgiana-marsic), AI Governance Management for Non-Technical Professionals (s-bashir), AI Risk Management for Executives (toju-duke), AI Governance for People Leaders (aartimudaliar). [Maven search results, e.g.](https://maven.com/toju-duke/ai-risk-management)
+- BABL AI All-Access: $199/month or $1,999/year for all BABL courses and certifications; AI & Algorithm Auditor program = 5 courses + capstone + exam; certificate of completion at 70%+. UNVERIFIED (snippet; babl.ai fetches returned 404). [courses.babl.ai](https://courses.babl.ai/p/lifetime-all-access); [babl.ai program page](https://babl.ai/ai-and-algorithm-auditor-certificate-program/)
+- BABL AI auditor program resold by TÜV Rheinland Academy India at INR 190,000 ex GST, exam included. UNVERIFIED (reseller). [academy-in.tuv.com](https://academy-in.tuv.com/product/ai-algorithm-auditor-certification-program-24567)
+- BABL AI also announced "AI Governance for Business Professionals" and "AI Governance for Legal Professionals" certificate programs; prices not captured. [babl.ai](https://babl.ai/ai-governance-for-business-professionals-certification/)
+- ForHumanity: Foundations of Independent Audit of AI Systems, 2 days / 14 h, EUR 120 ex tax; site also says courses offered free, exams fee-based. UNVERIFIED and possibly dated. [forhumanity.center/certifications](https://forhumanity.center/certifications/)
+- Securiti AI Governance Certification: 10 modules with quizzes and final exam, certificate and badges, 1.5 IAPP CPE; no price shown (account sign-up). [education.securiti.ai](https://education.securiti.ai/certifications/ai-governance/recap-ai-governance-certification/)
+- OneTrust: AI Governance product-certification track; online courses plus paid in-person options; no price published. [onetrust.com/certifications](https://www.onetrust.com/certifications/online/)
+
+### Inferences
+- Cohort pricing ($1,300-$2,500) sets a ceiling for a premium live experience. A self-paced course of similar hours with no live instructor should sit well below it.
+- Vendor academies offering free or low-cost product-linked AI governance certificates (Securiti) compress willingness to pay for "awareness"-level content; a paid course needs practitioner depth.
+
+### Gaps
+- Trustible, Credo AI, Holistic AI, Responsible AI Institute: no training prices found (not searched individually given budget; one combined search found nothing for Holistic AI and RAI Institute).
+- No per-seat / team pricing published by any vendor or independent program.
+
+## Q3. University executive education short courses (AI governance / policy / ethics)
+
+### Takeaway
+University online short courses on AI governance cost about **$1,400-$3,750** (GBP 1,750-2,420 at Oxford and LSE) for about 20-60 hours, usually cohort-scheduled with a university certificate. These are individual-enrolment prices; team pricing is by inquiry only.
+
+### Cited Findings
+- eCornell AI Law and Policy Certificate: $3,750; 6 courses, 3 months, 3-5 h/week; facilitated online cohort (not self-paced); 60 PDH / 6 CEUs; teams and custom enterprise by inquiry. VERIFIED. [ecornell.cornell.edu](https://ecornell.cornell.edu/certificates/ai/ai-law-and-policy/)
+- eCornell AI Strategy certificate: $3,900. UNVERIFIED (snippet; possibly from test domain). [ecornell.cornell.edu/ai](https://ecornell.cornell.edu/ai/)
+- Oxford Saïd, AI Ethics, Regulation and Compliance Programme: GBP 1,750; about 20 h; online; starts 2 Sep and 4 Nov 2026. UNVERIFIED (snippet; page 403). [sbs.ox.ac.uk](https://www.sbs.ox.ac.uk/programmes/executive-education/online-programmes/oxford-ai-ethics-regulation-and-compliance-programme). Related: Oxford Generative and Agentic AI Programme GBP 1,500 (4 weeks); Oxford AI Programme GBP 2,300 or 2,450 (conflicting snippets). [sbs.ox.ac.uk AI programmes](https://www.sbs.ox.ac.uk/programmes/executive-education/ai-programmes)
+- LSE AI: Law, Policy and Governance: GBP 2,420; 6 weeks + orientation; 6-8 h/week (FAQ says 7-10); asynchronous with weekly release; delivered with GetSmarter; LSE certificate of competence; next start 17 Feb 2027. VERIFIED (fee and format). [lse.ac.uk](https://www.lse.ac.uk/study-at-lse/online-learning/ai-law-policy-and-governance). Course Report lists USD 3,500 (UNVERIFIED). [coursereport.com](https://www.coursereport.com/courses/lse-ai-law-policy-and-governance-online-certificate-course-london-school-of-economics)
+- UC Berkeley Exec Ed: Agentic AI: Strategy, Applications, and Organizational Impact, $3,550, 5 weeks online, includes governance structures and compliance; AI Leadership Sprints $1,400 (4 x 2 h online); AI Leadership Accelerator $6,200 in person (covers governance); AI and Digital Strategy blended program $28,000. UNVERIFIED (snippets). [executive.berkeley.edu agentic AI](https://executive.berkeley.edu/programs/agentic-ai-strategy-applications-and-organizational-impact); [AI Leadership Sprints](https://executive.berkeley.edu/programs/ai-leadership-sprints)
+
+### Inferences
+- Per learning hour, university courses run about $60-$110/h (e.g. Oxford about GBP 88/h for 20 h; eCornell about $3,750 / 60 h = $62/h). Library seats are a few dollars per hour. A 15-20 h self-paced specialist course priced at a few hundred dollars per seat would sit between the two.
+- University brand plus cohort facilitation drives the premium; a self-paced Certificate of Completion course cannot claim that premium.
+
+### Gaps
+- MIT (Sloan / xPRO), Harvard (HBS Online / Harvard Extension / Berkman), Stanford (GSB / SCPD / HAI) AI governance or AI ethics short-course prices: not researched within the search budget.
+- GBP to USD conversions above are approximate and not sourced; convert at the rate on the day of use.
+- Oxford and Berkeley figures need a direct page check (fetch blocked or not attempted).

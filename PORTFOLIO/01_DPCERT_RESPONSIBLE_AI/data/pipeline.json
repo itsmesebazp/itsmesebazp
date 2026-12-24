@@ -1,0 +1,135 @@
+{
+ "_comment": "Sales pipeline for the AI program, one row per account. Update the stage when something happens and add an event; the acquisition dashboard (PLATFORM/tools/acquisition_dashboard.py) reads this file. Stages follow handoff \u00a710D and crm_schema.sql. Spend is real money paid for acquisition (ads, tools, events), in USD.",
+ "as_of": "2026-12-04",
+ "accounts": [
+  {
+   "name": "Greenhouse",
+   "stage": "04_outreach_prepared",
+   "updated": "2026-12-04",
+   "note": "Draft B (seats + partnership) ready; owner approval and own-domain mailbox needed",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "Harver (pymetrics)",
+   "stage": "02_qualified",
+   "updated": "2026-12-04",
+   "note": "Contact route still to find by hand (harver.com); Draft B ready",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "Gem",
+   "stage": "04_outreach_prepared",
+   "updated": "2026-12-04",
+   "note": "Draft B ready; route gem.com/contact",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "Coveo",
+   "stage": "04_outreach_prepared",
+   "updated": "2026-12-04",
+   "note": "Draft A ready; route coveo.com/en/contact",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "Bandwidth",
+   "stage": "04_outreach_prepared",
+   "updated": "2026-12-04",
+   "note": "Draft A ready; route bandwidth.com/contact",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "Seeq",
+   "stage": "04_outreach_prepared",
+   "updated": "2026-12-04",
+   "note": "Draft A ready; info@seeq.com to confirm on seeq.com before sending",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "Eleos Health",
+   "stage": "04_outreach_prepared",
+   "updated": "2026-12-04",
+   "note": "Draft A ready; route eleos.health/contact-us",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "SOCi",
+   "stage": "02_qualified",
+   "updated": "2026-12-04",
+   "note": "Contact route still to find by hand (soci.ai)",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "HeyMarvin",
+   "stage": "03_contact_verified",
+   "updated": "2026-12-04",
+   "note": "Route heymarvin.com/contact; not in the first batch",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "Cornerstone OnDemand",
+   "stage": "02_qualified",
+   "updated": "2026-12-04",
+   "note": "Partnership route; research content-partner terms first",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  },
+  {
+   "name": "Seismic",
+   "stage": "02_qualified",
+   "updated": "2026-12-04",
+   "note": "Enterprise (2,000+): parked until after first revenue",
+   "outreach_sent": 0,
+   "replied": false,
+   "meeting": false,
+   "proposal_usd": null,
+   "won_usd": null
+  }
+ ],
+ "spend": [],
+ "events": [
+  {
+   "date": "2026-12-04",
+   "type": "prepared",
+   "detail": "Prospect list verified and scored; drafts A and B written (not sent)"
+  }
+ ]
+}

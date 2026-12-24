@@ -1,0 +1,17 @@
+Section,Field,Your answer,Satisfies
+1. System and purpose,"System name, version, vendor",,DPIA 35(7)(a); FRIA 27(1)(a)
+1. System and purpose,Intended purpose and processes it is used in,,FRIA 27(1)(a); NIST MAP 1
+1. System and purpose,Period and frequency of use,,FRIA 27(1)(b)
+1. System and purpose,AI Act role and risk tier,,Modules 2-3
+2. Necessity and proportionality,"Why AI, why this data, alternatives considered",,DPIA 35(7)(b)
+3. Affected people,"Categories of people and groups, incl. vulnerable groups",,FRIA 27(1)(c); 42001 6.1.4; NIST MAP 5
+4. Risks and impacts,"Risk | likelihood | severity | who bears it | rights affected",,DPIA 35(7)(c); FRIA 27(1)(d); 42001 6.1.2
+5. Measurement,"Characteristic | metric | result | limits",,NIST MEASURE 1-3
+6. Controls and oversight,"Measures, human oversight design, residual risk",,DPIA 35(7)(d); FRIA 27(1)(e); 42001 6.1.3
+7. If things go wrong,"Incident response, complaints, escalation",,FRIA 27(1)(f)
+8. Sign-off and review,"DPO advice, approver, next review date, FRIA notification status",,DPIA 35(2); FRIA 27(3); 42001 8.2
+,,,
+Sample bias data,Group,Applicants,Selected
+,Group A,100,40
+,Group B,120,36
+,Group C,80,28

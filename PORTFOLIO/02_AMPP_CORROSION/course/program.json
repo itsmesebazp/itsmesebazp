@@ -1,0 +1,62 @@
+{
+  "slug": "coatings",
+  "code": "PCC",
+  "title": "Protective Coatings & Corrosion Practitioner",
+  "short": "Coatings & Corrosion",
+  "color": "#c2571a",
+  "icon": "shield",
+  "version": "1.0-draft",
+  "status": "coming-soon",
+  "pass_mark": 0.75,
+  "module_quiz_items": 10,
+  "final_items": 20,
+  "tagline": "Inspect protective coating work with confidence, from corrosion basics and surface preparation to dew point, film thickness and holiday testing.",
+  "summary": "Self-paced training for new coating inspectors, QC technicians, painters moving into inspection and the engineers who oversee coating work. Every rule cites the standard it comes from. Independent; not affiliated with AMPP.",
+  "audience": "Coating inspectors, QC technicians, contractors and asset owners",
+  "frameworks": [
+    "SSPC / NACE surface preparation",
+    "ISO 8501-1",
+    "ISO 12944",
+    "SSPC-PA 2",
+    "ASTM D4417",
+    "NACE SP0188"
+  ],
+  "price_from": "$145 / learner",
+  "access_period": "12 months",
+  "cert_line": "Eight modules on corrosion, coating systems, surface preparation, ambient conditions, film thickness, testing and inspection practice, with a final knowledge assessment.",
+  "cert_statement": "Study hours are shown on the program page and may be logged as professional development hours; acceptance is decided by the certifying body. Knowledge assessment only; no practical skills were assessed. This course is independent and is not affiliated with, endorsed by or approved by AMPP, NACE or SSPC.",
+  "modules": [
+    {
+      "n": 1,
+      "title": "Why coatings fail: corrosion basics"
+    },
+    {
+      "n": 2,
+      "title": "Coating systems and how they cure"
+    },
+    {
+      "n": 3,
+      "title": "Specifications, ITPs and the inspector's role"
+    },
+    {
+      "n": 4,
+      "title": "Surface preparation"
+    },
+    {
+      "n": 5,
+      "title": "Ambient conditions and dew point"
+    },
+    {
+      "n": 6,
+      "title": "Application and film thickness"
+    },
+    {
+      "n": 7,
+      "title": "Testing and coating defects"
+    },
+    {
+      "n": 8,
+      "title": "Documentation, safety and ethics"
+    }
+  ]
+}
