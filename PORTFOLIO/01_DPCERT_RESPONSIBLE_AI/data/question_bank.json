@@ -637,9 +637,9 @@
       "source": {
         "ref_id": "R-EU-OMNI",
         "pinpoint": "Art. 4 as amended",
-        "source_register": "S11"
+        "source_register": "S78"
       },
-      "verification_status": "VERIFIED-SECONDARY",
+      "verification_status": "VERIFIED-PRIMARY",
       "last_reviewed": "2026-12-24",
       "version": "1.2",
       "sme_approved": false
@@ -1821,9 +1821,9 @@
       "source": {
         "ref_id": "R-EU-OMNI",
         "pinpoint": "Amendments to Art. 113",
-        "source_register": ""
+        "source_register": "S84"
       },
-      "verification_status": "VERIFIED-SECONDARY",
+      "verification_status": "VERIFIED-PRIMARY",
       "last_reviewed": "2026-12-24",
       "version": "1.3",
       "sme_approved": false
@@ -4701,9 +4701,9 @@
       "source": {
         "ref_id": "R-EU-AIA",
         "pinpoint": "Art. 10(5) (original); Art. 4a (as amended 2026)",
-        "source_register": ""
+        "source_register": "S84"
       },
-      "verification_status": "VERIFIED-SECONDARY",
+      "verification_status": "VERIFIED-PRIMARY",
       "last_reviewed": "2026-12-24",
       "version": "1.3",
       "sme_approved": false
@@ -7325,9 +7325,9 @@
       "source": {
         "ref_id": "R-EU-OMNI",
         "pinpoint": "Amendments",
-        "source_register": ""
+        "source_register": "S84"
       },
-      "verification_status": "VERIFIED-SECONDARY",
+      "verification_status": "VERIFIED-PRIMARY",
       "last_reviewed": "2026-12-24",
       "version": "1.3",
       "sme_approved": false
