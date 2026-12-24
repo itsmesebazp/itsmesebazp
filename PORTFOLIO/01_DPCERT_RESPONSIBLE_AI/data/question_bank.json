@@ -5162,7 +5162,7 @@
       "difficulty": 3,
       "objective": "LO5.2",
       "type": "single",
-      "stem": "A lender relies decisively on a third-party credit score to refuse loans. According to the CJEU in SCHUFA (C-634/21), what can the score itself be?",
+      "stem": "A lender draws strongly on a third-party credit score to refuse loans. According to the CJEU in SCHUFA (C-634/21), what can the score itself be?",
       "options": {
         "A": "Outside Article 22, since the lender, not the agency, makes the decision",
         "B": "An automated decision under Article 22, where it plays a determining role",
@@ -5181,9 +5181,9 @@
       "source": {
         "ref_id": "R-EU-GDPR",
         "pinpoint": "CJEU C-634/21, SCHUFA (2023)",
-        "source_register": ""
+        "source_register": "S85"
       },
-      "verification_status": "BACKGROUND",
+      "verification_status": "VERIFIED-PRIMARY",
       "last_reviewed": "2026-12-24",
       "version": "1.2",
       "sme_approved": false
