@@ -300,19 +300,19 @@
       "type": "single",
       "stem": "Who issues an organisation's ISO/IEC 42001 certificate?",
       "options": {
-        "A": "ISO",
-        "B": "An independent certification body (ideally accredited)",
-        "C": "The EU AI Office",
-        "D": "NIST"
+        "A": "ISO, the body that publishes the standard",
+        "B": "An independent certification body",
+        "C": "The EU AI Office, after an AI Act review",
+        "D": "NIST, as the US agency for AI standards"
       },
       "correct": [
         "B"
       ],
-      "explanation": "ISO develops standards but does not certify organisations. Certification is performed by certification bodies, which may themselves be accredited (e.g. by ANAB).",
+      "explanation": "ISO develops standards but does not certify organisations. Certification is performed by independent certification bodies, ideally ones accredited by a national accreditation body (e.g. ANAB).",
       "distractor_explanations": {
-        "A": "ISO does not perform certification.",
-        "C": "The AI Office has no role in ISO certification.",
-        "D": "NIST does not certify against ISO standards."
+        "A": "ISO develops and publishes standards but does not certify organisations.",
+        "C": "The AI Office supervises general-purpose AI models under the AI Act; it has no role in ISO certification.",
+        "D": "NIST publishes voluntary frameworks; it does not certify against ISO standards."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -320,8 +320,8 @@
         "source_register": "S17, S41"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -908,19 +908,19 @@
       "type": "single",
       "stem": "A US company provides an AI system from the US; its outputs are used by customers in the EU. Can the AI Act apply to it?",
       "options": {
-        "A": "No, the Act only applies to EU-established companies",
-        "B": "Yes, it applies to third-country providers and deployers where the system's output is used in the Union",
-        "C": "Only if the company has an EU subsidiary",
-        "D": "Only for prohibited practices"
+        "A": "No, the Act only applies to companies established in the EU",
+        "B": "Yes, where the system's output is used in the EU",
+        "C": "Only if the company also has an EU subsidiary or office",
+        "D": "Only once it appoints an EU authorised representative"
       },
       "correct": [
         "B"
       ],
       "explanation": "Article 2(1)(c) extends scope to providers and deployers established in a third country where the output produced by the AI system is used in the Union.",
       "distractor_explanations": {
-        "A": "Scope is extraterritorial.",
-        "C": "Establishment is not required.",
-        "D": "Scope is not limited to Art. 5."
+        "A": "Scope is extraterritorial: Article 2(1)(c) reaches third-country providers and deployers whose output is used in the EU.",
+        "C": "Establishment in the EU is not required.",
+        "D": "Appointing a representative is a duty that follows from being in scope, not the test for scope."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -928,8 +928,8 @@
         "source_register": "S13"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -975,7 +975,7 @@
         "A": "1 August 2024",
         "B": "2 February 2025",
         "C": "2 August 2025",
-        "D": "2 August 2027"
+        "D": "2 December 2027"
       },
       "correct": [
         "B"
@@ -984,7 +984,7 @@
       "distractor_explanations": {
         "A": "Entry into force, not application of Arts. 4-5.",
         "C": "Date associated with GPAI and governance provisions.",
-        "D": "Not the Art. 4/5 date."
+        "D": "2 December 2027 is the amended date for Annex III high-risk duties, not for Articles 4 and 5."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -992,8 +992,8 @@
         "source_register": "S10"
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-02",
-      "version": "1.0",
+      "last_reviewed": "2026-12-24",
+      "version": "1.1",
       "sme_approved": false
     },
     {
@@ -1164,10 +1164,10 @@
       "type": "single",
       "stem": "A large customer's contract requires your company to manage AI risks 'in line with the NIST AI RMF'. What is the effect?",
       "options": {
-        "A": "None: the NIST AI RMF is voluntary, so the clause cannot be enforced",
-        "B": "Following the framework becomes a contractual obligation to that customer",
-        "C": "NIST can now audit your company",
-        "D": "Your company becomes certified to the NIST AI RMF"
+        "A": "None: the framework is voluntary, so the clause cannot be enforced",
+        "B": "Following the framework becomes a contract duty to that customer",
+        "C": "NIST can now audit your company's AI risk management",
+        "D": "Your company must now obtain NIST AI RMF certification"
       },
       "correct": [
         "B"
@@ -1184,8 +1184,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1196,10 +1196,10 @@
       "type": "single",
       "stem": "Your company holds ISO/IEC 42001 certification. Which statement is accurate?",
       "options": {
-        "A": "Each AI system the company uses has been certified as safe",
-        "B": "The company has shown it meets the EU AI Act",
-        "C": "An accredited certification body has audited the company's AI management system",
-        "D": "ISO has approved the company's AI policy"
+        "A": "Each AI system the company uses has been certified as safe and lawful",
+        "B": "The company has shown that it meets its duties under the EU AI Act",
+        "C": "An accredited certification body audited its AI management system",
+        "D": "ISO has reviewed and approved the company's AI policy and controls"
       },
       "correct": [
         "C"
@@ -1216,8 +1216,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1228,10 +1228,10 @@
       "type": "single",
       "stem": "Which statement best describes the relationship between law and frameworks in an AI governance programme?",
       "options": {
-        "A": "Frameworks replace the need to read the law",
-        "B": "Law sets what must be achieved; frameworks and standards help organise and evidence how",
-        "C": "Law applies only once a framework has been adopted",
-        "D": "Frameworks take priority where they conflict with law"
+        "A": "Frameworks such as NIST replace the need to analyse the law itself",
+        "B": "Law sets what you must achieve; frameworks help organise and evidence how",
+        "C": "Following a recognised framework fully proves that you comply with the law",
+        "D": "Where a framework and the law differ, the framework you adopted wins"
       },
       "correct": [
         "B"
@@ -1239,7 +1239,7 @@
       "explanation": "Legal duties define the outcome. Frameworks such as NIST AI RMF and standards such as ISO/IEC 42001 give structure and evidence for meeting them.",
       "distractor_explanations": {
         "A": "A framework cannot tell you which legal duties apply to your role and use.",
-        "C": "Law applies regardless of whether you adopt any framework.",
+        "C": "A framework helps organise and evidence the work, but compliance depends on meeting the specific legal duties that apply to you.",
         "D": "A voluntary framework can never override a binding legal duty."
       },
       "source": {
@@ -1248,8 +1248,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1260,19 +1260,19 @@
       "type": "single",
       "stem": "Your country has no AI-specific law. A manager concludes that your hiring algorithm is therefore unregulated. What is the main flaw in this reasoning?",
       "options": {
-        "A": "Existing laws such as anti-discrimination and data protection law already apply to AI systems",
-        "B": "Every country has an AI-specific law",
-        "C": "Hiring algorithms are always prohibited",
-        "D": "Only ISO/IEC 42001 regulates hiring"
+        "A": "Anti-discrimination and data protection law already apply to AI",
+        "B": "Only fully automated hiring decisions would need any legal review",
+        "C": "Hiring algorithms are lawful only once certified to ISO/IEC 42001",
+        "D": "The NIST AI RMF becomes mandatory where no AI-specific law exists"
       },
       "correct": [
         "A"
       ],
       "explanation": "AI law sits on top of existing law. Discrimination, data protection and consumer protection law apply whether a decision is made by a person or an algorithm.",
       "distractor_explanations": {
-        "B": "Many countries have no AI-specific statute.",
-        "C": "Hiring AI is generally lawful; in the EU it is high-risk, not prohibited.",
-        "D": "ISO/IEC 42001 is a voluntary standard and does not regulate hiring."
+        "B": "Discrimination and data protection law apply whether a person, an algorithm or both made the decision.",
+        "C": "ISO/IEC 42001 is a voluntary standard; no law makes certification a condition of using a hiring tool.",
+        "D": "The NIST AI RMF stays voluntary unless a law or contract adopts it; the absence of an AI law does not change that."
       },
       "source": {
         "ref_id": "R-OECD",
@@ -1280,8 +1280,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1292,19 +1292,19 @@
       "type": "single",
       "stem": "Which body can grant an organisation ISO/IEC 42001 certification?",
       "options": {
-        "A": "ISO itself",
-        "B": "The European AI Office",
-        "C": "An independent certification body, normally accredited by a national accreditation body",
-        "D": "NIST"
+        "A": "ISO itself, through its central secretariat in Geneva",
+        "B": "The European AI Office, after an AI Act conformity check",
+        "C": "A certification body, normally itself accredited",
+        "D": "The national accreditation body, after reviewing your AIMS"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Certification is carried out by certification bodies. Accreditation bodies check that those certification bodies are competent.",
+      "explanation": "Certification is carried out by independent certification bodies. National accreditation bodies check that those certification bodies are competent; they do not certify organisations themselves.",
       "distractor_explanations": {
         "A": "ISO develops standards but does not certify.",
         "B": "The AI Office supervises general-purpose AI models under the AI Act; it does not issue ISO certificates.",
-        "D": "NIST is a US agency that publishes frameworks; it does not certify against ISO standards."
+        "D": "Accreditation bodies assess certification bodies; they do not certify organisations."
       },
       "source": {
         "ref_id": "R-ISO-42006",
@@ -1312,8 +1312,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.2",
+      "last_reviewed": "2026-12-24",
+      "version": "1.3",
       "sme_approved": false
     },
     {
@@ -1324,10 +1324,10 @@
       "type": "single",
       "stem": "How does the EU AI Act mainly decide which duties apply?",
       "options": {
-        "A": "By the size of the company",
+        "A": "By the size and annual turnover of the company",
         "B": "By the risk level of the use of the AI system",
-        "C": "By the programming language used",
-        "D": "By whether the model is open source"
+        "C": "By how advanced the underlying AI technique is",
+        "D": "By whether the model is open source or proprietary"
       },
       "correct": [
         "B"
@@ -1335,7 +1335,7 @@
       "explanation": "The Act is risk-based: prohibited practices, high-risk systems, transparency cases and minimal risk carry different duties.",
       "distractor_explanations": {
         "A": "Company size affects some penalties and support measures, not which tier a use falls in.",
-        "C": "The technology used is not the test.",
+        "C": "The Act is technology-neutral; the use, not the technique, decides the tier.",
         "D": "Open-source status affects some exemptions, mainly for general-purpose models, but not the basic risk structure."
       },
       "source": {
@@ -1344,8 +1344,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1356,19 +1356,19 @@
       "type": "single",
       "stem": "Which use falls in the AI Act's prohibited tier?",
       "options": {
-        "A": "A chatbot answering customer questions",
-        "B": "Emotion recognition used to monitor employees at work, for no medical or safety reason",
-        "C": "A spam filter",
-        "D": "AI that ranks job applicants"
+        "A": "A chatbot that answers customer questions without saying it is AI",
+        "B": "Emotion recognition to monitor staff, with no medical or safety reason",
+        "C": "A spam filter that scans every employee's incoming email",
+        "D": "AI that ranks job applicants and rejects the lowest scorers"
       },
       "correct": [
         "B"
       ],
       "explanation": "Inferring emotions of people in the workplace or education is prohibited, except for medical or safety reasons.",
       "distractor_explanations": {
-        "A": "A chatbot is a transparency case: people must be told they are interacting with AI.",
-        "C": "A spam filter is minimal risk.",
-        "D": "Ranking job applicants is high-risk under Annex III, not prohibited."
+        "A": "A chatbot is a transparency case: failing to tell people breaches Article 50, but it is not a prohibited practice.",
+        "C": "Spam filtering is minimal risk under the AI Act, even when it scans staff email.",
+        "D": "Ranking and screening job applicants is high-risk under Annex III, not prohibited."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -1376,8 +1376,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1388,10 +1388,10 @@
       "type": "single",
       "stem": "A company deploys a chatbot on its website. Under the AI Act, what is the main duty attached to this use?",
       "options": {
-        "A": "A conformity assessment before use",
-        "B": "Informing people that they are interacting with an AI system",
-        "C": "Registering every conversation with the AI Office",
-        "D": "No duty applies"
+        "A": "A conformity assessment before the chatbot goes live",
+        "B": "Telling people they are interacting with an AI system",
+        "C": "Registering the chatbot in the EU high-risk database",
+        "D": "A fundamental rights impact assessment before use"
       },
       "correct": [
         "B"
@@ -1399,8 +1399,8 @@
       "explanation": "Systems that interact directly with people must be designed so people are informed they are dealing with AI, unless that is obvious.",
       "distractor_explanations": {
         "A": "Conformity assessment is a high-risk duty. An ordinary customer-service chatbot is not high-risk.",
-        "C": "There is no such registration duty.",
-        "D": "The transparency duty in Article 50 applies."
+        "C": "Registration in the EU database is for high-risk systems; an ordinary customer-service chatbot is not high-risk.",
+        "D": "The fundamental rights impact assessment applies to certain deployers of high-risk systems, not to ordinary chatbots."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -1408,8 +1408,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1422,8 +1422,8 @@
       "options": {
         "A": "AI used to evaluate creditworthiness of individuals",
         "B": "AI used to filter job applications",
-        "C": "AI used to forecast warehouse stock",
-        "D": "AI used to recommend songs"
+        "C": "AI used to forecast warehouse stock levels",
+        "D": "AI used to recommend products to shoppers"
       },
       "correct": [
         "A",
@@ -1432,7 +1432,7 @@
       "explanation": "Annex III lists areas including employment (recruitment and selection) and access to essential private services (creditworthiness).",
       "distractor_explanations": {
         "C": "Stock forecasting does not affect people's rights in the listed areas; it is minimal risk.",
-        "D": "Music recommendation is not in Annex III."
+        "D": "Product recommendations are not listed in Annex III."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -1440,8 +1440,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1612,18 +1612,18 @@
       "type": "single",
       "stem": "Which feature is central to the AI Act's definition of an 'AI system'?",
       "options": {
-        "A": "It uses a neural network",
-        "B": "It infers from its inputs how to generate outputs such as predictions, content, recommendations or decisions",
-        "C": "It runs in the cloud",
-        "D": "It was trained on more than one million records"
+        "A": "It uses a neural network or other machine learning",
+        "B": "It infers from its inputs how to generate outputs",
+        "C": "It operates fully autonomously, without human input",
+        "D": "It was trained on more than a million records"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The definition centres on inference: the system infers how to generate outputs from the input it receives, with some level of autonomy.",
+      "explanation": "The definition centres on inference: the system infers from the input it receives how to generate outputs such as predictions, content, recommendations or decisions, with some level of autonomy.",
       "distractor_explanations": {
-        "A": "The definition is technology-neutral; neural networks are not required.",
-        "C": "Where it runs is irrelevant.",
+        "A": "The definition is technology-neutral; it turns on inference, not on a particular technique such as neural networks.",
+        "C": "The definition covers varying levels of autonomy; full autonomy is not required.",
         "D": "Training data size is not part of the definition."
       },
       "source": {
@@ -1632,8 +1632,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1644,19 +1644,19 @@
       "type": "scenario",
       "stem": "An HR team uses a spreadsheet that applies a fixed points formula written by staff (for example, 2 points per year of experience) to shortlist candidates. What is the best initial view?",
       "options": {
-        "A": "It is clearly a high-risk AI system",
-        "B": "It is probably not an AI system, because it applies fixed rules defined by people rather than inferring outputs, but document the analysis",
-        "C": "It is prohibited",
-        "D": "It is a general-purpose AI model"
+        "A": "A high-risk AI system, since Annex III lists tools that shortlist job candidates",
+        "B": "Probably not an AI system, as it applies fixed human rules; document why",
+        "C": "An AI system, because any automated scoring of people counts as AI",
+        "D": "Not an AI system, so no law applies to it and nothing needs recording"
       },
       "correct": [
         "B"
       ],
       "explanation": "Systems that only apply rules defined by people generally fall outside the definition because they do not infer. Record the reasoning; discrimination and data protection law still apply.",
       "distractor_explanations": {
-        "A": "It is only high-risk if it is an AI system in the first place.",
-        "C": "Nothing here matches an Article 5 prohibition.",
-        "D": "A points formula is not a general-purpose model."
+        "A": "Annex III only applies to AI systems. A fixed formula written by people does not infer, so it is probably not one.",
+        "C": "Automated scoring is not enough; the definition turns on inference, and a fixed human-written formula does not infer.",
+        "D": "Even if it is not an AI system, discrimination and data protection law still apply, and the analysis should be documented."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -1664,8 +1664,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1708,10 +1708,10 @@
       "type": "single",
       "stem": "You need the current application date for high-risk obligations to put in a board paper. Which source should you rely on?",
       "options": {
-        "A": "A law firm's 2024 summary",
-        "B": "The current consolidated text of Regulation 2024/1689 on EUR-Lex, noting the date you checked it",
-        "C": "The Official Journal version published in July 2024",
-        "D": "A vendor's compliance webinar"
+        "A": "A leading law firm's detailed 2024 summary of the Act",
+        "B": "The current consolidated text on EUR-Lex, noting the date checked",
+        "C": "The Official Journal version of the Act published in July 2024",
+        "D": "The European Commission's 2024 press release on the Act"
       },
       "correct": [
         "B"
@@ -1720,7 +1720,7 @@
       "distractor_explanations": {
         "A": "Pre-amendment commentary may show dates that have since changed.",
         "C": "The OJ version is the original text without later amendments.",
-        "D": "Marketing material is not an authoritative source."
+        "D": "A 2024 press release predates the 2026 amendments and is not the legal text."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -1728,8 +1728,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1804,19 +1804,19 @@
       "type": "scenario",
       "stem": "Your regulatory map lists a date for Annex III high-risk duties that you took from the consolidated text in March 2026. It is now December 2026. What should you do?",
       "options": {
-        "A": "Nothing; dates in a regulation never change",
-        "B": "Re-check the current consolidated text, because amendments adopted since March may have changed the date, and update the 'date checked' column",
-        "C": "Delete the date to avoid being wrong",
-        "D": "Use the date from the original 2024 text instead"
+        "A": "Keep the date; it came from the consolidated text, so it stays reliable",
+        "B": "Re-check the current consolidated text and update the 'date checked' column",
+        "C": "Add a note that the date may change, but keep using it until the audit",
+        "D": "Replace it with the date given in the original 2024 Official Journal text"
       },
       "correct": [
         "B"
       ],
       "explanation": "Regulation (EU) 2026/1744, in force since 27 July 2026, moved Annex III high-risk duties from 2 August 2026 to 2 December 2027. A defensible map records the source and the date checked, and is re-checked when the law may have changed.",
       "distractor_explanations": {
-        "A": "AI Act dates have already been amended.",
-        "C": "Owners need the date; the fix is to verify it, not remove it.",
-        "D": "The original text is the least current source."
+        "A": "The source was right in March, but AI Act dates were amended in July 2026. A consolidated text is only current up to its consolidation date.",
+        "C": "A caveat does not fix a stale date; the entry must be re-verified against the current text.",
+        "D": "The original text is the least current source; it predates the 2026 amendments."
       },
       "source": {
         "ref_id": "R-EU-OMNI",
@@ -1824,8 +1824,8 @@
         "source_register": ""
       },
       "verification_status": "VERIFIED-SECONDARY",
-      "last_reviewed": "2026-12-03",
-      "version": "1.2",
+      "last_reviewed": "2026-12-24",
+      "version": "1.3",
       "sme_approved": false
     },
     {
@@ -1836,19 +1836,19 @@
       "type": "single",
       "stem": "Why does the GDPR often apply to an AI system before the AI Act does?",
       "options": {
-        "A": "Because the GDPR applies to all software",
-        "B": "Because most AI systems that affect people process personal data, and the GDPR has applied since 2018",
-        "C": "Because the AI Act repealed the GDPR",
-        "D": "Because the GDPR only covers AI"
+        "A": "The GDPR covers all automated processing, whether or not personal data is used",
+        "B": "Most people-facing AI uses personal data, and the GDPR has applied since 2018",
+        "C": "The AI Act cannot apply until a GDPR impact assessment has been completed",
+        "D": "The GDPR was written specifically to regulate AI and automated decisions"
       },
       "correct": [
         "B"
       ],
       "explanation": "The GDPR covers processing of personal data, which most people-facing AI involves in training, use or both. It has applied since 25 May 2018.",
       "distractor_explanations": {
-        "A": "The GDPR applies to processing of personal data, not to all software.",
-        "C": "The AI Act does not repeal the GDPR; they apply together.",
-        "D": "The GDPR covers all processing of personal data, not just AI."
+        "A": "The GDPR applies to processing of personal data, not to all software or all automated processing.",
+        "C": "The two laws apply side by side; the AI Act does not wait for a DPIA.",
+        "D": "The GDPR covers all processing of personal data; it is not AI-specific."
       },
       "source": {
         "ref_id": "R-EU-GDPR",
@@ -1856,8 +1856,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1868,10 +1868,10 @@
       "type": "single",
       "stem": "Under the GDPR, a person has the right not to be subject to which kind of decision?",
       "options": {
-        "A": "Any decision made using software",
-        "B": "A decision based solely on automated processing that produces legal or similarly significant effects",
-        "C": "Any decision that uses personal data",
-        "D": "A decision reviewed by a manager"
+        "A": "Any decision about a person in which software played some part",
+        "B": "A solely automated decision with legal or similarly significant effects",
+        "C": "Any decision that uses personal data without the person's consent",
+        "D": "Any significant decision where AI was used, even with meaningful human review"
       },
       "correct": [
         "B"
@@ -1879,8 +1879,8 @@
       "explanation": "Article 22 covers decisions based solely on automated processing, including profiling, with legal or similarly significant effects, subject to exceptions.",
       "distractor_explanations": {
         "A": "Software assistance alone does not trigger Article 22.",
-        "C": "Using personal data alone does not trigger Article 22.",
-        "D": "Meaningful human review takes a decision outside 'solely automated'."
+        "C": "Using personal data, with or without consent, does not by itself trigger Article 22.",
+        "D": "Meaningful human review takes a decision outside 'solely automated', so Article 22 does not apply."
       },
       "source": {
         "ref_id": "R-EU-GDPR",
@@ -1888,8 +1888,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1900,19 +1900,19 @@
       "type": "single",
       "stem": "What does New York City Local Law 144 require before an employer uses an automated employment decision tool?",
       "options": {
-        "A": "Approval from the city",
-        "B": "An independent bias audit conducted within the past year, a public summary of results, and notice to candidates",
-        "C": "ISO/IEC 42001 certification",
-        "D": "That the tool never uses AI"
+        "A": "Registration of the tool with the city and approval before first use",
+        "B": "An independent bias audit in the past year, a public summary and notice",
+        "C": "An internal bias review by the vendor, kept on file for the city on request",
+        "D": "Human review of every decision the tool makes, plus notice to candidates"
       },
       "correct": [
         "B"
       ],
       "explanation": "LL 144 requires a bias audit within one year before use, publication of a summary of results and notice to candidates and employees.",
       "distractor_explanations": {
-        "A": "There is no city approval process.",
-        "C": "The law does not require ISO certification.",
-        "D": "The law regulates such tools; it does not ban them."
+        "A": "There is no city registration or approval process.",
+        "C": "The audit must be independent and its summary published; a vendor's internal review kept on file is not enough.",
+        "D": "LL 144 does not require human review of every decision; it requires a bias audit, a public summary and notice."
       },
       "source": {
         "ref_id": "R-NYC-144",
@@ -1920,8 +1920,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1932,10 +1932,10 @@
       "type": "single",
       "stem": "Which statement about US AI regulation is most accurate?",
       "options": {
-        "A": "A single federal AI act regulates all private AI use",
-        "B": "Rules come from existing federal law applied to AI, plus a growing set of state and city laws",
-        "C": "There are no rules affecting AI in the US",
-        "D": "Only the NIST AI RMF applies, and it is mandatory"
+        "A": "A single federal AI act now regulates all private-sector AI use",
+        "B": "Existing federal law applies to AI, plus a growing set of state and city laws",
+        "C": "Only state and city AI laws apply; older federal law does not reach AI decisions",
+        "D": "The NIST AI RMF is binding on all companies under federal law"
       },
       "correct": [
         "B"
@@ -1943,7 +1943,7 @@
       "explanation": "The US has no general federal AI statute. Existing laws (discrimination, consumer protection) apply, and states and cities have passed AI-specific laws.",
       "distractor_explanations": {
         "A": "No general federal AI act exists.",
-        "C": "Existing federal law and state laws apply.",
+        "C": "Anti-discrimination and consumer protection law apply to AI decisions; the FTC has acted in AI cases.",
         "D": "The NIST AI RMF is voluntary."
       },
       "source": {
@@ -1952,8 +1952,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -1998,8 +1998,8 @@
       "options": {
         "A": "The source you used for key dates and the date you checked it",
         "B": "An owner responsible for tracking it",
-        "C": "The vendor's marketing claim about the law",
-        "D": "The number of pages in the law"
+        "C": "A summary of the law from the vendor's compliance webinar",
+        "D": "The dates as first published, with no later check"
       },
       "correct": [
         "A",
@@ -2007,8 +2007,8 @@
       ],
       "explanation": "A regulatory map is defensible when each entry shows where the information came from, when it was checked, and who owns it.",
       "distractor_explanations": {
-        "C": "Marketing claims are not a reliable source.",
-        "D": "Length of the text is irrelevant."
+        "C": "Marketing material is not an authoritative source.",
+        "D": "Dates can be amended; the entry needs the current source and the date you checked it."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2016,8 +2016,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2028,19 +2028,19 @@
       "type": "single",
       "stem": "A vendor tells your CEO: 'Our platform is ISO 42001 certified, so using it makes you EU AI Act compliant.' What is the best response?",
       "options": {
-        "A": "Accept the claim; certification covers customers",
-        "B": "Reject the vendor; certification is meaningless",
-        "C": "Treat the certificate as evidence of the vendor's management maturity, and still assess your own role and duties for your use of the platform",
-        "D": "Ask ISO to confirm the claim"
+        "A": "Accept it: the vendor's certificate extends to customers' use of the platform",
+        "B": "Reject the vendor, since ISO certification has no value for AI Act work",
+        "C": "Treat it as evidence of the vendor's maturity and still assess your own duties",
+        "D": "Ask the vendor's certification body to confirm the claim before telling the board"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The vendor's certificate covers the vendor's management system. Your duties depend on your own role and the risk tier of your use.",
+      "explanation": "The vendor's certificate covers the vendor's management system. It is useful evidence of maturity, but your duties depend on your own role and the risk tier of your use.",
       "distractor_explanations": {
         "A": "Certification does not transfer to customers or prove legal compliance.",
         "B": "Certification is useful evidence; it just doesn't settle your duties.",
-        "D": "ISO does not certify organisations or confirm such claims."
+        "D": "A certification body audits the vendor's management system; it cannot confirm that your use of the platform meets your legal duties."
       },
       "source": {
         "ref_id": "R-ISO-42001",
@@ -2048,8 +2048,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2060,10 +2060,10 @@
       "type": "scenario",
       "stem": "A marketing team publishes an AI-generated video that realistically shows a real person saying things they never said. Under the AI Act, what must the deployer do?",
       "options": {
-        "A": "Nothing, if it is for marketing",
-        "B": "Disclose that the content has been artificially generated or manipulated",
-        "C": "Obtain a conformity assessment",
-        "D": "Register the video with the AI Office"
+        "A": "Nothing, as long as it is clearly used for marketing purposes",
+        "B": "Disclose that it is artificially generated or manipulated",
+        "C": "Get the person's consent, after which no AI disclosure is needed",
+        "D": "Register the video with the EU AI Office before it is published"
       },
       "correct": [
         "B"
@@ -2071,7 +2071,7 @@
       "explanation": "Deployers of AI systems that generate or manipulate image, audio or video content constituting a deep fake must disclose that it is artificially generated or manipulated.",
       "distractor_explanations": {
         "A": "The transparency duty applies regardless of purpose, with limited adjustments for evidently artistic or satirical works.",
-        "C": "Conformity assessment is for high-risk systems.",
+        "C": "Consent may matter under other law, but the AI Act's deep-fake disclosure duty still applies.",
         "D": "There is no registration of individual content."
       },
       "source": {
@@ -2080,8 +2080,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2092,19 +2092,19 @@
       "type": "single",
       "stem": "Which of the following is prohibited under Article 5 of the AI Act?",
       "options": {
-        "A": "Untargeted scraping of facial images from the internet or CCTV to create or expand facial recognition databases",
-        "B": "Using AI to translate documents",
-        "C": "Using AI to detect fraudulent transactions",
-        "D": "Using AI to schedule staff shifts"
+        "A": "Untargeted scraping of facial images to build face-recognition databases",
+        "B": "Using AI to rank job applicants by predicted job performance",
+        "C": "Using AI to detect fraudulent card transactions in real time",
+        "D": "Using AI to monitor staff productivity from keystrokes and screen activity"
       },
       "correct": [
         "A"
       ],
       "explanation": "Creating or expanding facial recognition databases through untargeted scraping is a prohibited practice.",
       "distractor_explanations": {
-        "B": "Translation is minimal risk.",
+        "B": "Ranking job applicants is high-risk under Annex III, not prohibited.",
         "C": "Fraud detection is not prohibited; Annex III even excludes fraud detection from the creditworthiness item.",
-        "D": "Shift scheduling is not prohibited, though AI used for task allocation based on behaviour or traits can be high-risk under Annex III."
+        "D": "Monitoring performance can be high-risk under Annex III, but it is not an Article 5 prohibition; emotion recognition at work is."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2112,8 +2112,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2124,10 +2124,10 @@
       "type": "single",
       "stem": "Under the AI Act, which statement defines a deployer?",
       "options": {
-        "A": "Anyone who develops an AI system",
-        "B": "A person or body using an AI system under its own authority, other than for purely personal non-professional activity",
-        "C": "Any EU company that resells AI",
-        "D": "A person affected by an AI decision"
+        "A": "Anyone who develops an AI system and places it on the market under its own name",
+        "B": "Anyone using an AI system under its own authority, except purely personal use",
+        "C": "Any EU company that resells AI systems or makes them available to others",
+        "D": "Any person whose application or job is affected by an AI system's decision"
       },
       "correct": [
         "B"
@@ -2135,7 +2135,7 @@
       "explanation": "Article 3(4) defines a deployer by use under its own authority, excluding purely personal, non-professional use.",
       "distractor_explanations": {
         "A": "Developing and placing on the market under your own name describes a provider.",
-        "C": "Reselling describes a distributor.",
+        "C": "Making systems available to others describes a distributor.",
         "D": "Affected persons are protected by the Act but are not deployers."
       },
       "source": {
@@ -2144,8 +2144,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2223,7 +2223,7 @@
         "A": "Provider",
         "B": "Importer",
         "C": "Distributor",
-        "D": "Deployer"
+        "D": "Authorised representative"
       },
       "correct": [
         "C"
@@ -2232,7 +2232,7 @@
       "distractor_explanations": {
         "A": "It did not develop the systems or brand them.",
         "B": "It did not place them on the market from outside the EU.",
-        "D": "Making a system available is not using it."
+        "D": "An authorised representative acts under a written mandate from a non-EU provider; nothing suggests a mandate here."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2240,8 +2240,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2252,19 +2252,19 @@
       "type": "single",
       "stem": "What does 'placing on the market' mean under the AI Act?",
       "options": {
-        "A": "Every sale of an AI system",
-        "B": "The first making available of an AI system or general-purpose AI model on the EU market",
-        "C": "Advertising an AI system",
-        "D": "Using an AI system internally"
+        "A": "Every sale or supply of an AI system to a customer in the EU market",
+        "B": "The first making available of an AI system or model on the EU market",
+        "C": "Announcing or advertising an AI system to EU customers",
+        "D": "Starting to use your own AI system internally for the first time in the EU"
       },
       "correct": [
         "B"
       ],
       "explanation": "Placing on the market is the first making available. Later supplies are 'making available'.",
       "distractor_explanations": {
-        "A": "Only the first supply is placing on the market.",
+        "A": "Only the first supply is placing on the market; later supplies are 'making available'.",
         "C": "Advertising alone is not making available.",
-        "D": "Internal use is 'putting into service', a separate concept."
+        "D": "First use for your own purposes is 'putting into service', a separate concept."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2272,8 +2272,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2284,18 +2284,18 @@
       "type": "single",
       "stem": "Why does a system's 'intended purpose' matter so much under the AI Act?",
       "options": {
-        "A": "It sets the price",
-        "B": "It determines the risk tier and therefore the duties that apply",
-        "C": "It decides who owns the copyright",
-        "D": "It is only relevant for general-purpose models"
+        "A": "It decides whether the system counts as an AI system at all",
+        "B": "It drives the risk tier and so the duties that apply",
+        "C": "It decides whether the Act reaches companies outside the EU",
+        "D": "It only matters for general-purpose AI models, not other systems"
       },
       "correct": [
         "B"
       ],
       "explanation": "The intended purpose, as stated by the provider, drives whether a use falls into Annex III and other tiers, and changing it can change roles under Article 25.",
       "distractor_explanations": {
-        "A": "Pricing is not regulated by the Act.",
-        "C": "Copyright ownership is not decided by intended purpose.",
+        "A": "Whether something is an AI system depends on the definition (inference), not on its intended purpose.",
+        "C": "Territorial scope depends on market placement, establishment or where output is used (Article 2).",
         "D": "Intended purpose matters for all AI systems."
       },
       "source": {
@@ -2304,8 +2304,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2350,7 +2350,7 @@
       "options": {
         "A": "Only the national market surveillance authority",
         "B": "Workers' representatives and the affected workers",
-        "C": "Its shareholders",
+        "C": "Its shareholders and the company's board of directors",
         "D": "No one; informing is the provider's job"
       },
       "correct": [
@@ -2359,7 +2359,7 @@
       "explanation": "Deployers who are employers must inform workers' representatives and affected workers before putting a high-risk AI system into service at the workplace.",
       "distractor_explanations": {
         "A": "This specific duty is to inform workers, not the authority.",
-        "C": "Shareholders are not addressed by this duty.",
+        "C": "This duty is owed to workers and their representatives, not to shareholders or the board.",
         "D": "This is a deployer duty in its own right."
       },
       "source": {
@@ -2368,8 +2368,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2412,19 +2412,19 @@
       "type": "single",
       "stem": "A distributor puts its own trademark on a high-risk AI system that is already on the market. What happens under the AI Act?",
       "options": {
-        "A": "Nothing changes",
+        "A": "Nothing changes if the contract keeps the original provider responsible",
         "B": "The distributor is considered a provider of that high-risk system",
         "C": "The original provider loses all duties for every system it sells",
-        "D": "The system becomes prohibited"
+        "D": "The distributor and original provider become joint providers"
       },
       "correct": [
         "B"
       ],
       "explanation": "Putting your name or trademark on a high-risk system already on the market makes you its provider.",
       "distractor_explanations": {
-        "A": "Rebranding changes the role.",
+        "A": "Contracts can split the work between the parties, but the regulator treats the rebrander as the provider.",
         "C": "The original provider is no longer the provider of that specific system only, and must still cooperate.",
-        "D": "Rebranding does not make a system prohibited."
+        "D": "The Act moves provider status for that system to the rebrander; it does not create joint providers."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2432,8 +2432,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2444,19 +2444,19 @@
       "type": "scenario",
       "stem": "A company configures a general-purpose AI model, with prompts and a scoring rubric, to rank job applicants for its own hiring. Under Article 25, what is the most likely result?",
       "options": {
-        "A": "It stays a deployer because it wrote no model code",
-        "B": "It becomes the provider of a high-risk AI system, because it gave the system a high-risk intended purpose",
-        "C": "The model's provider becomes responsible for the hiring decisions",
-        "D": "The use is prohibited"
+        "A": "It stays a deployer, because it only wrote prompts and wrote no model code",
+        "B": "It becomes a provider of a high-risk system, since it gave it a high-risk purpose",
+        "C": "The model's provider becomes the provider of the new hiring system",
+        "D": "It stays a deployer, as a general-purpose model can never become high-risk"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Changing the intended purpose of a non-high-risk system, including a general-purpose system, so that it becomes high-risk makes the operator a provider.",
+      "explanation": "Changing the intended purpose of a non-high-risk system, including a general-purpose system, so that it becomes high-risk makes the operator a provider (Article 25(1)(c)). Ranking job applicants is an Annex III high-risk purpose.",
       "distractor_explanations": {
         "A": "The test is the intended purpose, not the amount of code written.",
-        "C": "The model provider is not the provider of the new high-risk system.",
-        "D": "Hiring AI is high-risk, not prohibited."
+        "C": "The model provider is not the provider of the new high-risk system; the company that gave it the purpose is.",
+        "D": "General-purpose tools are not high-risk in themselves, but giving one a high-risk purpose makes the resulting system high-risk."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2464,8 +2464,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2476,19 +2476,19 @@
       "type": "single",
       "stem": "What is a 'substantial modification' under the AI Act?",
       "options": {
-        "A": "Any software update",
-        "B": "A change not foreseen or planned in the initial conformity assessment that affects compliance or modifies the intended purpose",
-        "C": "Changing the user interface colours",
-        "D": "Moving the system to a new server"
+        "A": "Any update to the model's weights or code, even one the provider planned",
+        "B": "An unforeseen change that affects compliance or the intended purpose",
+        "C": "Any change at all a deployer makes, including colours or single sign-on",
+        "D": "Only a change that swaps out the underlying model for a different one"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Article 3(23) defines substantial modification by reference to the initial conformity assessment and its effect on compliance or intended purpose.",
+      "explanation": "Article 3(23) defines a substantial modification as a change not foreseen or planned in the initial conformity assessment that affects compliance or modifies the intended purpose.",
       "distractor_explanations": {
-        "A": "Routine updates foreseen by the provider are not substantial modifications.",
-        "C": "Cosmetic changes do not affect compliance.",
-        "D": "Hosting changes do not usually affect compliance or purpose."
+        "A": "Updates foreseen and planned in the initial conformity assessment are not substantial modifications.",
+        "C": "Cosmetic and authentication changes do not affect compliance or intended purpose.",
+        "D": "The test is whether an unforeseen change affects compliance or purpose, not whether the model is swapped."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2496,8 +2496,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2508,19 +2508,19 @@
       "type": "single",
       "stem": "A deployer becomes the provider of a high-risk system under Article 25(1). What is the position of the original provider?",
       "options": {
-        "A": "It remains jointly the provider with full duties",
-        "B": "It is no longer the provider of that specific system, but must cooperate and supply information and access, unless it clearly ruled out conversion to high-risk use",
-        "C": "It must withdraw the system from the market",
-        "D": "It is fined"
+        "A": "It remains jointly the provider of that system, with full duties",
+        "B": "It is no longer its provider, but must cooperate and share information",
+        "C": "It must withdraw that system from the EU market at once",
+        "D": "It is released from every further duty for that system, including cooperation"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Article 25(2) relieves the initial provider of provider status for that specific system and imposes a duty to cooperate, subject to the exception for clearly prohibited conversion.",
+      "explanation": "Article 25(2) relieves the initial provider of provider status for that specific system and imposes a duty to cooperate and supply information and access, unless it clearly ruled out conversion to high-risk use.",
       "distractor_explanations": {
         "A": "The Act moves provider status; it does not double it.",
         "C": "No withdrawal duty arises from this.",
-        "D": "Nothing in the facts suggests a breach."
+        "D": "It must still cooperate and supply information and access, unless it clearly ruled out high-risk use."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2528,8 +2528,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2542,7 +2542,7 @@
       "options": {
         "A": "Selling the system under the deployer's own brand",
         "B": "Retraining the high-risk model in a way not foreseen by the provider's conformity assessment",
-        "C": "Adding single sign-on",
+        "C": "Adding single sign-on and changing dashboard colours",
         "D": "Translating the user manual for staff"
       },
       "correct": [
@@ -2551,7 +2551,7 @@
       ],
       "explanation": "Rebranding and substantial modification are two of the three Article 25(1) triggers.",
       "distractor_explanations": {
-        "C": "Authentication changes do not affect compliance or intended purpose.",
+        "C": "Authentication and cosmetic changes do not affect compliance or intended purpose.",
         "D": "Translating instructions for internal use is not a substantial modification."
       },
       "source": {
@@ -2560,8 +2560,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2604,19 +2604,19 @@
       "type": "scenario",
       "stem": "A company writes a role memo concluding 'deployer' for a vendor's chatbot. Six months later, product managers connect the chatbot to the loan-approval workflow so it recommends who gets credit. What should happen?",
       "options": {
-        "A": "Nothing; the memo is final",
-        "B": "Revisit the memo: the new use may give the system a high-risk intended purpose and make the company a provider",
-        "C": "Ask the vendor to update its marketing",
-        "D": "Stop logging conversations"
+        "A": "Nothing; the memo covered the chatbot and the vendor stays provider",
+        "B": "Revisit the memo: a high-risk purpose may make the company a provider",
+        "C": "Ask the vendor to update its documentation to cover credit decisions",
+        "D": "Keep the memo, since the company still only uses the vendor's own chatbot"
       },
       "correct": [
         "B"
       ],
       "explanation": "Creditworthiness assessment is high-risk under Annex III. Giving a system that purpose can trigger Article 25(1)(c). A new purpose is a classic review trigger.",
       "distractor_explanations": {
-        "A": "Role memos must be reviewed when purpose changes.",
-        "C": "Vendor marketing does not change the company's own role.",
-        "D": "Reducing logs would undermine compliance and evidence."
+        "A": "Role memos must be reviewed when the purpose changes; creditworthiness assessment is high-risk.",
+        "C": "The vendor's documents do not change the company's role; the company itself gave the system a new purpose.",
+        "D": "Using a system for a new high-risk purpose can trigger Article 25(1)(c), even if the company changed no code."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2624,8 +2624,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2636,10 +2636,10 @@
       "type": "single",
       "stem": "A US company with no EU presence uses AI in the US to score loan applications from people living in France. Does the AI Act apply?",
       "options": {
-        "A": "No, the company is not established in the EU",
-        "B": "Yes, because the output of the AI system is used in the EU",
-        "C": "Only if the company has EU employees",
-        "D": "Only if the model was trained in the EU"
+        "A": "No, because the company has no establishment in the EU",
+        "B": "Yes, because the system's output is used in the EU",
+        "C": "Only if the system was also placed on the EU market",
+        "D": "Only if the model was trained on personal data from the EU"
       },
       "correct": [
         "B"
@@ -2647,7 +2647,7 @@
       "explanation": "The Act applies to providers and deployers outside the EU where the output produced by the AI system is used in the EU.",
       "distractor_explanations": {
         "A": "Establishment is not required where output is used in the EU.",
-        "C": "EU employees are not the test.",
+        "C": "Placing on the market is one route into scope; output used in the EU is another.",
         "D": "Training location is not the test."
       },
       "source": {
@@ -2656,8 +2656,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2668,19 +2668,19 @@
       "type": "single",
       "stem": "A provider established in Singapore wants to sell a high-risk AI system in the EU. What must it do before making the system available?",
       "options": {
-        "A": "Open an EU subsidiary",
-        "B": "Appoint, by written mandate, an authorised representative established in the EU",
-        "C": "Get approval from the European Commission",
-        "D": "Nothing extra"
+        "A": "Open an EU subsidiary to act as the system's provider",
+        "B": "Appoint an EU authorised representative by written mandate",
+        "C": "Obtain approval from the European Commission for the system",
+        "D": "Appoint an EU distributor, who then takes over provider duties"
       },
       "correct": [
         "B"
       ],
       "explanation": "Non-EU providers of high-risk systems must appoint an EU authorised representative by written mandate before making the system available.",
       "distractor_explanations": {
-        "A": "A subsidiary is not required.",
+        "A": "A subsidiary is not required; Article 22 requires a mandated representative.",
         "C": "There is no general Commission approval.",
-        "D": "Article 22 imposes this extra step."
+        "D": "A distributor makes the system available; it does not take over provider duties or replace the authorised representative."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2688,8 +2688,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2700,19 +2700,19 @@
       "type": "single",
       "stem": "Which of these is OUTSIDE the scope of the AI Act?",
       "options": {
-        "A": "An AI system developed and put into service solely for scientific research and development",
-        "B": "A hiring tool used by a company in Spain",
-        "C": "A US chatbot whose answers are used by people in Italy",
-        "D": "A credit-scoring system sold to EU banks"
+        "A": "An AI system developed and used solely for scientific research",
+        "B": "A hiring tool used by a Spanish company, bought from a US vendor",
+        "C": "A chatbot run from the US whose answers are used by people in Italy",
+        "D": "A credit-scoring system released free of charge to EU banks"
       },
       "correct": [
         "A"
       ],
       "explanation": "Systems and models developed and put into service solely for scientific R&D are excluded.",
       "distractor_explanations": {
-        "B": "A deployer in the EU is in scope.",
+        "B": "A deployer in the EU is in scope, wherever the provider is.",
         "C": "Output used in the EU brings it into scope.",
-        "D": "Placing on the EU market brings it into scope."
+        "D": "Supplying a system, even free of charge, places it on the EU market."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2720,8 +2720,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2732,10 +2732,10 @@
       "type": "single",
       "stem": "A person uses an AI image tool at home to make birthday cards for family. Are they a deployer with duties under the AI Act?",
       "options": {
-        "A": "Yes, everyone who uses AI is a deployer",
-        "B": "No, purely personal non-professional activity is excluded",
-        "C": "Yes, but only for deepfake labelling",
-        "D": "Only if the tool is high-risk"
+        "A": "Yes, anyone who uses AI under their own authority is one",
+        "B": "No, purely personal, non-professional use is excluded",
+        "C": "Yes, but only the duty to label deepfakes applies to them",
+        "D": "Only if the image tool they use is classed as high-risk"
       },
       "correct": [
         "B"
@@ -2752,8 +2752,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2766,7 +2766,7 @@
       "options": {
         "A": "When it is placed on the market or put into service as a high-risk system",
         "B": "When it falls under Article 5 (prohibited practices)",
-        "C": "Never, open-source is always exempt",
+        "C": "Never, since open-source releases are always exempt",
         "D": "When it is downloaded more than 1,000 times"
       },
       "correct": [
@@ -2784,8 +2784,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2828,15 +2828,15 @@
       "type": "single",
       "stem": "Which activity is excluded from the AI Act by Article 2(8)?",
       "options": {
-        "A": "Testing in real-world conditions",
-        "B": "Research, testing and development before a system is placed on the market or put into service",
-        "C": "Selling a beta product to customers",
-        "D": "Deploying a pilot to all employees"
+        "A": "Testing in real-world conditions before the system goes on sale",
+        "B": "Research, testing and development before market placement or service",
+        "C": "Selling an early beta version to a few paying customers",
+        "D": "Running a pilot of the system with all of the company's staff"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Pre-market research, testing and development is excluded, but testing in real-world conditions is not.",
+      "explanation": "Research, testing and development before a system is placed on the market or put into service is excluded, but testing in real-world conditions is not.",
       "distractor_explanations": {
         "A": "Real-world testing is expressly not covered by the exclusion.",
         "C": "Selling, even a beta, is placing on the market.",
@@ -2848,8 +2848,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2860,19 +2860,19 @@
       "type": "scenario",
       "stem": "An HR software vendor provides a hiring tool to an employer and also uses the employer's candidate data to improve its own model for all customers. How are the roles best described?",
       "options": {
-        "A": "AI Act: vendor provider, employer deployer. GDPR: employer controller; vendor likely controller for its own model training",
-        "B": "AI Act: employer provider. GDPR: vendor processor only",
-        "C": "AI Act and GDPR roles are always the same",
-        "D": "The vendor has no role under either law"
+        "A": "AI Act: vendor provider, employer deployer. GDPR: employer controller; vendor likely controller for training",
+        "B": "AI Act: vendor provider, employer deployer. GDPR: employer controller; vendor a processor for all of its uses",
+        "C": "AI Act: employer provider, since it chose the use. GDPR: employer controller; vendor processor",
+        "D": "Provider maps to controller and deployer to processor: vendor controller, employer processor"
       },
       "correct": [
         "A"
       ],
       "explanation": "AI Act roles follow who built and who uses the system. GDPR roles follow who decides purposes and means; using data for your own model improvement is your own purpose.",
       "distractor_explanations": {
-        "B": "The employer did not build or brand the tool, and the vendor acts for its own purpose when training.",
-        "C": "The laws ask different questions.",
-        "D": "The vendor is the provider and processes personal data."
+        "B": "Using candidate data to improve its own model for all customers is the vendor's own purpose, so it is likely a controller for that training.",
+        "C": "The employer did not build or brand the tool, so it is the deployer, not the provider.",
+        "D": "AI Act and GDPR roles answer different questions and do not map onto each other; the employer decides the hiring purposes, so it is a controller."
       },
       "source": {
         "ref_id": "R-EU-GDPR",
@@ -2880,8 +2880,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2892,15 +2892,15 @@
       "type": "single",
       "stem": "What is an 'operator' under the AI Act?",
       "options": {
-        "A": "Only the provider",
-        "B": "A collective term covering providers, product manufacturers, deployers, authorised representatives, importers and distributors",
-        "C": "The person who presses the button",
-        "D": "A national regulator"
+        "A": "Only the provider that places the system on the market under its name",
+        "B": "A collective term for providers, deployers and other value-chain roles",
+        "C": "The member of staff who operates and monitors the AI system day to day",
+        "D": "The national market surveillance authority that supervises AI systems"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Operator is the umbrella term for the roles in the AI value chain.",
+      "explanation": "Operator is the umbrella term for the roles in the AI value chain: providers, product manufacturers, deployers, authorised representatives, importers and distributors (Art. 3(8)).",
       "distractor_explanations": {
         "A": "It covers more than providers.",
         "C": "It is a legal role, not a person at a console.",
@@ -2912,8 +2912,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
@@ -2926,8 +2926,8 @@
       "options": {
         "A": "Changes made to the system and whether the provider's documentation foresaw them",
         "B": "A review trigger, such as a new intended purpose or rebranding",
-        "C": "The vendor's share price",
-        "D": "The colour scheme of the interface"
+        "C": "The vendor's sales price and licence fee",
+        "D": "A list of every staff member who has a login to the system"
       },
       "correct": [
         "A",
@@ -2935,8 +2935,8 @@
       ],
       "explanation": "A defensible memo records the facts that drive the Article 25 analysis and when the analysis must be repeated.",
       "distractor_explanations": {
-        "C": "Irrelevant to the role analysis.",
-        "D": "Irrelevant to the role analysis."
+        "C": "Price does not affect the role analysis.",
+        "D": "User access lists belong in access-control records; they do not affect the role analysis."
       },
       "source": {
         "ref_id": "R-EU-AIA",
@@ -2944,8 +2944,8 @@
         "source_register": ""
       },
       "verification_status": "BACKGROUND",
-      "last_reviewed": "2026-12-03",
-      "version": "1.1",
+      "last_reviewed": "2026-12-24",
+      "version": "1.2",
       "sme_approved": false
     },
     {
