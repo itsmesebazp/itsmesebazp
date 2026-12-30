@@ -16,7 +16,8 @@ Send outreach and follow-ups **only Mon–Fri, 10:00 AM to 2:00 PM Pacific** (1�
 ## 0b. Daily cap
 Count rows in `outreach_log.csv` with today's date and status starting `sent` (F1 follow-ups excluded). If that is already N or more, send nothing and just report. Otherwise send only the difference.
 
-## 1. Check Gmail first (equalityconsultation@gmail.com tools)
+## 1. Check Gmail first (both mailboxes)
+Since 2026-12-30 outreach SENDS from the Google Workspace mailbox **Sebastian@mail.equalityconsultation.com** (Gmail connector whose account address is that mailbox; DKIM/SPF/DMARC pass, verified 2026-12-30). Replies to emails sent before then arrive in **equalityconsultation@gmail.com** (connector "equality consultation", Gmail 44130f19). Check both.
 - `search_threads` for `after:<yesterday> -in:sent` and `from:mailer-daemon after:<yesterday>`. Read each relevant thread with `get_thread`.
 - Mark in `outreach_log.csv`: bounces (`bounced <date> (...)`), blocks, auto-replies (retired inbox, ticket, bot), "no thanks" (`opted out <date>`), real replies (`REPLIED <date>: <one line>`).
 - Any real reply goes at the top of the report to the owner. Do not answer it without the owner's OK (draft only).
@@ -33,18 +34,18 @@ python3 -I tools/addq.py /tmp/kept.csv outreach_log.csv <list-name>
 Then skim the new rows and drop obvious poor fits (micro shops, defunct, wrong company).
 
 ## 3. Send
-Both AI courses go in the same email, in the friendly, bold voice (owner approved S2-B and S4-B 2026-12-20). From the default send-as (training@). HTML body, with the plain-text copy alongside (`body`).
+Both AI courses go in the same email, in the friendly, bold voice (owner approved S2-B and S4-B 2026-12-20). Send with the **Workspace mailbox's** `send_message` (Sebastian@mail.equalityconsultation.com), never the equalityconsultation@gmail.com tools. If the Workspace connector is missing, send nothing and report it. HTML body, with the plain-text copy alongside (`body`).
 - **S2 rows (draft S2-CA, S2-IL, S2-CO, S2-NY, S2-US, and every older HR row):** subject `AI in your hiring tools`. Body:
   `Hi {Company} team,` / `{opening line for the row's draft}` / `Your recruiters need to know what to look for, and this is the fastest way to get there: a 2½-hour online course they can finish this week.` / `<a href="https://learn.equalityconsultation.com/ai-literacy">See the course</a>` / `Everyone else on your team? <a href="https://learn.equalityconsultation.com/ai-at-work">AI at Work</a> gets them using AI safely in 2 hours.` / `Reply "yes" and we'll set you up with a free seat.` / signature.
   Plain text: `See the course: https://learn.equalityconsultation.com/ai-literacy` and `AI at Work: https://learn.equalityconsultation.com/ai-at-work`.
 - **S4 rows (draft S4):** subject `Your team and AI`. Body:
   `Hi {Company} team,` / `Your people are already using AI for email, documents and meetings. The real question: are they using it right? Our 2-hour online course shows them what AI gets wrong and what never to paste in, with a Certificate of Completion for each person.` / `<a href="https://learn.equalityconsultation.com/ai-at-work">See the course</a>` (plain text: `See the course: https://learn.equalityconsultation.com/ai-at-work`) / `Reply "yes" and the free seat is yours.` / signature.
   S4 is for companies with no hiring or HR angle. All rows queued before 2026-12-21 stay S2. When a top-up adds companies from a general (not HR, not staffing) list, set their draft to `S4`.
-- **Follow-up F1-B** (once, 7 days after, reply in the same thread; wording in the routine prompt and `../../PROSPECTS.md` §3) names both courses.
+- **Follow-up F1-B** (once, 7 days after; wording in the routine prompt and `../../PROSPECTS.md` §3) names both courses. For emails sent from the Workspace mailbox, reply in the same thread. For emails sent before 2026-12-30 (old mailbox), send F1 from the Workspace mailbox as a new email with the original subject (no "Re:") and open with `Following up on our note from December:`.
 - Voice: friendly, confident, direct. Never add false urgency or scarcity, hype claims, celebrity names, or "certified/accredited".
 - Course lengths: AI Literacy for Teams (HR) is **2½-hour**; AI at Work is **2-hour**. Never swap them.
 - Opening lines (owner approved; draft column): S2-CA, S2-IL, S2-CO, S2-NY, S2-US: exact wording in `../../PROSPECTS.md` §3 and the `CLAUDE.md` decision log.
-- Signature, phone and postal address: **copy them from the most recent sent outreach email in Gmail** (`in:sent subject:"AI in your hiring tools"`, for S4 rows too). They are never stored in this repo.
+- Signature, phone and postal address: **copy them from the most recent sent outreach email** (search the Workspace mailbox first, then equalityconsultation@gmail.com: `in:sent subject:"AI in your hiring tools"`, for S4 rows too). They are never stored in this repo.
 - Use the company name as written on its site (drop "(company)", ", Inc." etc.).
 - Stop at N. Set each row to `date=<today>`, `status=sent`.
 
