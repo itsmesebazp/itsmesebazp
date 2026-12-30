@@ -24,6 +24,13 @@ All outreach mail lives in ONE Google Workspace mailbox, Sebastian@mail.equality
 - Mark in `outreach_log.csv`: bounces (`bounced <date> (...)`), blocks, auto-replies (retired inbox, ticket, bot), "no thanks" (`opted out <date>`), real replies (`REPLIED <date>: <one line>`).
 - Any real reply goes at the top of the report to the owner. Do not answer it without the owner's OK (draft only).
 
+## 1b. Answer replies (owner approved R1–R5 on 2026-12-30)
+Use the drafts in `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI/sales/README.md` ("Reply drafts"), in the prospect's thread, with the same signature, postal address and "no thanks" line. Answer only real human replies, inside the sending window, once each.
+- Price or details question → R3. Wrong person, with a named address → R4 (then a new queued row, source "referred by {Name}"). Not now → R5 and mark `opted out`. "no thanks" → no reply, mark `opted out`.
+- **"Yes" (wants a free seat)** → do NOT send R1 yet: a cloud run can't create the seat. Put it at the very top of the summary: "SEAT NEEDED: {Company}, {address}, course {ai-literacy|ai-at-work}". The owner creates the seat in the owner console, then a session sends R1. Mark the row `REPLIED <date>: yes; seat pending`.
+- Anything else (complaint, legal, odd question) → don't answer; report it at the top.
+- Log every reply sent: `REPLIED <date>: <type>; R<n> sent`.
+
 ## 2. Top up the queue if fewer than N rows are `queued`
 Run the scripts (cheap; no browsing in model turns):
 ```

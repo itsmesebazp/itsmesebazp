@@ -7,14 +7,14 @@
 
 ## Free review seat for a prospect (after they say yes)
 The platform is live, so use the **owner console** (it works from a cloud session; no server access needed). Only for someone who asked for a seat in reply to an approved email.
-1. Owner console → "Create company": company `<Company> (review)`, admin email = the address that replied, **1 seat**, program = the course they asked about (`ai-literacy` for the HR email, `ai-at-work` for the "Your team and AI" email; both if they're unsure). Same as `POST /owner/companies` with the owner key (key is a Railway variable; never paste it in chat or the repo).
+1. **Owner does this** (a cloud session can't read the owner key): owner console at learn.equalityconsultation.com/owner → "Create company": company `<Company> (review)`, admin email = the address that replied, **1 seat**, program = the course they asked about (`ai-literacy` for the HR email, `ai-at-work` for the "Your team and AI" email; both if they're unsure). Same as `POST /owner/companies` with the owner key (key is a Railway variable; never paste it in chat or the repo).
 2. The platform emails the admin their dashboard link automatically (Resend, from learn@). Check `/owner/emails` shows `sent`.
-3. Reply in the prospect's thread with draft R1 below (owner approves the first one; after that R1 is standing approval only if the owner says so).
+3. Reply in the prospect's thread with R1 below (standing approval). Send R1 only after the seat exists, or the link email won't arrive.
 4. Mark the row in `data/leads/outreach_log.csv`: `REPLIED <date>: yes; review seat <course>`.
 5. Seven days later, one check-in (R2). If they buy, add paid seats to the same company in the owner console (keeps their progress). If not, nothing more: access ends after 12 months.
 (Old route, still works on a machine with the database: `python3 tools/demo_seat.py create ...`, which prints links and sends no email.)
 
-## Reply drafts (CANDIDATE: owner to approve before first use)
+## Reply drafts (APPROVED by the owner 2026-12-30; standing approval to send them)
 Same signature, postal address and "no thanks" line as the outreach emails. Plain, friendly, short. Never "certified"/"accredited".
 
 **R1: they said yes**
