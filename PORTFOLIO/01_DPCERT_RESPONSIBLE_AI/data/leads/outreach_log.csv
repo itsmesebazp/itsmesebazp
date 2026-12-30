@@ -481,7 +481,7 @@ date,company,email,source,list,draft,status
 ,Trollbäck + Company,careers@trollback.com,https://www.trollback.com/contact,wikidata_hq_nyc_chi_den,S2-NY,queued
 ,FEIT,info@feitdirect.com,https://www.feitdirect.com/,wikidata_hq_nyc_chi_den,S2-NY,queued
 ,HYPR Corp,info@hypr.com,https://www.hypr.com/contact,wikidata_hq_nyc_chi_den,S2-NY,queued
-,Gemini,hello@news.gemini.com,https://www.gemini.com/,wikidata_hq_nyc_chi_den,S2-NY,queued
+,Gemini,hello@news.gemini.com,https://www.gemini.com/,wikidata_hq_nyc_chi_den,S2-NY,"skip (domain has no mail server: news.gemini.com NXDOMAIN, 2026-12-30)"
 ,StudioMDA,admin@studiomda.com,https://studiomda.com/contact,wikidata_hq_nyc_chi_den,S2-NY,queued
 ,EpiBone,info@epibone.com,https://www.epibone.com/,wikidata_hq_nyc_chi_den,S2-NY,queued
 ,Via,careers@ridewithvia.com,https://ridewithvia.com/careers/,wikidata_hq_nyc_chi_den,S2-NY,queued
