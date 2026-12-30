@@ -1000,3 +1000,123 @@ date,company,email,source,list,draft,status
 ,Performance Driven Workforce,info@pdworkforce.com,https://www.pdworkforce.com/contact-us,asa_staffing_firms,S2-US,queued
 ,FoxHire,sales@foxhire.com,https://www.foxhire.com/,asa_staffing_firms,S2-US,queued
 ,Bennett & Game,info@bennettandgame.com,https://www.bennettandgame.com/,asa_staffing_firms,S2-US,queued
+,SRI International,employment@sri.com,https://www.sri.com/careers/,wikidata_hq_headcount,S2-CA,queued
+,Equinix,careers@equinix.com,https://careers.equinix.com/,wikidata_hq_headcount,S2-CA,queued
+,Santa Clara University,careers@scu.edu,https://www.scu.edu/hr/careers/,wikidata_hq_headcount,S2-CA,queued
+,Epicor,recruiting@epicor.com,https://www.epicor.com/en/jobs/,wikidata_hq_headcount,S2-CA,queued
+,Chapman University,hroffice@chapman.edu,https://www.chapman.edu/about/connect/index.aspx,wikidata_hq_headcount,S2-CA,queued
+,UST,hello@ust.com,https://www.ust.com/,wikidata_hq_headcount,S2-CA,queued
+,Palo Alto University,peopleoperations@paloaltou.edu,https://paloaltou.edu/careers,wikidata_hq_headcount,S2-CA,queued
+,International Technological University,hr@itu.edu,https://itu.edu/home/contact/,wikidata_hq_headcount,S2-CA,queued
+,Notre Dame de Namur University,hr@ndnu.edu,https://www.ndnu.edu/,wikidata_hq_headcount,S2-CA,queued
+,Pony.ai,contacts@pony.ai,https://pony.ai/,wikidata_hq_headcount,S2-CA,queued
+,Confie,hrd@confie.com,https://www.confie.com/contact/,wikidata_hq_headcount,S2-CA,queued
+,Grid Dynamics Holdings,jobs@griddynamics.com,https://www.griddynamics.com/careers,wikidata_hq_headcount,S2-CA,queued
+,BizLink Holding,recruitment@bizlinktech.com,https://www.bizlinktech.com/careers,wikidata_hq_headcount,S2-CA,queued
+,Creative Commons,info@creativecommons.org,https://creativecommons.org/,wikidata_hq_headcount,S2-CA,queued
+,D.E. Shaw,recruiting-inquiries@deshaw.com,https://www.deshaw.com/contact,wikidata_hq_headcount,S2-NY,queued
+,Pace University,talentac@pace.edu,https://www.pace.edu/careers,wikidata_hq_headcount,S2-NY,queued
+,Union College,hr@union.edu,https://www.union.edu/human-resources/careers,wikidata_hq_headcount,S2-NY,queued
+,Sotheby's,careers@sothebys.com,https://www.sothebys.com/en/about/careers?locale=en,wikidata_hq_headcount,S2-NY,queued
+,Stony Brook University,hrs_info@stonybrook.edu,https://www.stonybrook.edu/contact/,wikidata_hq_headcount,S2-NY,queued
+,Mercy University,hr@mercy.edu,https://www.mercy.edu/about/human-resources/employment-mercy,wikidata_hq_headcount,S2-NY,queued
+,UncommonGoods,people@uncommongoods.com,https://www.uncommongoods.com/about/careers,wikidata_hq_headcount,S2-NY,queued
+,Tankfarm,careers@tankfarm.io,https://www.tankfarm.io/careers,wikidata_hq_headcount,S2-NY,queued
+,TRITEC Real Estate Company,info@tritecre.com,https://tritecre.com/,wikidata_hq_headcount,S2-NY,queued
+,Knox College,hr@knox.edu,https://www.knox.edu/employment-at-knox,wikidata_hq_headcount,S2-IL,queued
+,OSI Group,contact@osigroup.com,https://www.osigroup.com/,wikidata_hq_headcount,S2-IL,queued
+,Kenway Consulting,info@kenwayconsulting.com,https://www.kenwayconsulting.com/,wikidata_hq_headcount,S2-IL,queued
+,Cornerstone Research,recruiting2@cornerstone.com,https://www.cornerstone.com/careers/,level1_il_ca_co,S2-CA,queued
+,AXS TV,humanresources@axs.tv,https://axs.tv/jobs-and-opportunities/,level1_il_ca_co,S2-CO,queued
+,CorePower Yoga,info@corepoweryoga.com,https://www.corepoweryoga.com/,level1_il_ca_co,S2-CO,queued
+,Fruition,hello@fruition.net,https://fruition.net/contact,level1_il_ca_co,S2-CO,queued
+,Hamilton-Ryker,staffing@hamilton-ryker.com,https://www.hamilton-ryker.com/contact/,asa_staffing_firms,S2-US,queued
+,HireLevel,hello@hirelevel.com,https://hirelevel.com/locations/,asa_staffing_firms,S2-US,queued
+,CHG Healthcare,talent.acquisition@chghealthcare.com,https://chghealthcare.com/work-with-us/chg-careers/careers-overview,asa_staffing_firms,S2-US,queued
+,Astrix Technology Group,hr@astrixinc.com,https://www.astrixinc.com/corporate-jobs/,asa_staffing_firms,S2-US,queued
+,Integrated Human Capital,info@ihcus.com,https://ihcus.com/,asa_staffing_firms,S2-US,queued
+,A Hire Power,contact@ahirepower.com,https://ahirepower.com/contact-us/,asa_staffing_firms,S2-US,queued
+,Emmerick Group LLC,info.us@emmerick-group.com,https://emmerick-group.com/,asa_staffing_firms,S2-US,queued
+,Heart of the House Hospitality,info@heartofthehouse.com,https://www.heartofthehouse.com/,asa_staffing_firms,S2-US,queued
+,Employ Partners,info@employpartners.com,https://www.employpartners.com/contact-us-staffing-job-search/,asa_staffing_firms,S2-US,queued
+,Arena Staffing,recruiter@arenastaffing.net,https://www.arenastaffing.net/employers,asa_staffing_firms,S2-US,queued
+,CITY STAFFING,hello@citystaffing.com,https://citystaffing.com/contact/,asa_staffing_firms,S2-US,queued
+,PCS Technical Services,info@pcsts.com,https://pcsts.com/,asa_staffing_firms,S2-US,queued
+,Davron,jobs@davron.net,https://www.davron.net/employers-guide-specialized-recruiting-support/,asa_staffing_firms,S2-US,queued
+,The Royster Group,info@roystergroup.com,https://roystergroup.com/,asa_staffing_firms,S2-US,queued
+,Symphony Placements,info@symphonyplacements.com,https://www.symphonyplacements.com/contact-us/,asa_staffing_firms,S2-US,queued
+,All Tex Staffing & Personnel,info@alltexpersonnel.com,http://alltexpersonnel.com/,asa_staffing_firms,S2-US,queued
+,Talent Tigers LLC,sales.rpo@talenttigers.com,https://www.talenttigers.com/,asa_staffing_firms,S2-US,queued
+,LabMinds Staffing & Recruiting LLC,info@labmindstaffing.com,https://labmindstaffing.com/,asa_staffing_firms,S2-US,queued
+,Saige Partners,info@saigepartners.com,https://saigepartners.com/,asa_staffing_firms,S2-US,queued
+,Arrow Search Partners,info@arrowsearchpartners.com,https://arrowsearchpartners.com/,asa_staffing_firms,S2-US,queued
+,Systematic Services & Solutions,info@systematicsvcs.com,http://www.systematicsvcs.com/,asa_staffing_firms,S2-US,queued
+,Vigore Staffing and Consulting Services,careers@vigoresc.com,http://www.vigoresc.com/,asa_staffing_firms,S2-US,queued
+,ARC Document Solutions,careers@e-arc.com,https://www.e-arc.com/careers/,wikidata_hq_state,S2-CA,queued
+,Access Business Technologies,careers@myabt.com,https://www.myabt.com/careers,wikidata_hq_state,S2-CA,queued
+,Acellent Technologies,careers@acellent.com,https://www.acellent.com/careers,wikidata_hq_state,S2-CA,queued
+,Adsys Controls,careers@adsyscontrols.com,https://www.adsyscontrols.com/careers/,wikidata_hq_state,S2-CA,queued
+,Advanced FLOW engineering,recruiting@afepower.com,https://afepower.com/careers,wikidata_hq_state,S2-CA,queued
+,Aerin Medical,careers@aerinmedical.com,https://aerinmedical.com/company/careers/,wikidata_hq_state,S2-CA,queued
+,Alien Technology,careers@alientechnology.com,https://www.alientechnology.com/company/careers-2/,wikidata_hq_state,S2-CA,queued
+,Alivecor,recruiting-inquiries@alivecor.com,https://alivecor.com/,wikidata_hq_state,S2-CA,queued
+,AlterG,careers@alterg.com,https://alterg.com/careers,wikidata_hq_state,S2-CA,queued
+,Amyris,hr@amyris.com,https://job-boards.greenhouse.io/amyrisinc,wikidata_hq_state,S2-CA,queued
+,Applied StemCell,hr@appliedstemcell.com,https://appliedstemcell.com/careers/,wikidata_hq_state,S2-CA,queued
+,Aptitude Medical Systems,careers@aptitudemedical.com,https://www.aptitudemedical.com/careers,wikidata_hq_state,S2-CA,queued
+,Architectural Glass and Aluminum,hr@aga-ca.com,https://www.aga-ca.com/careers/,wikidata_hq_state,S2-CA,queued
+,Areté Associates,jobs@arete.com,https://arete.com/careers/,wikidata_hq_state,S2-CA,queued
+,Atom Computing,hr@atom-computing.com,https://atom-computing.com/careers/,wikidata_hq_state,S2-CA,queued
+,Attollo Engineering,jobs@attolloengineering.com,https://attolloengineering.com/about/careers/,wikidata_hq_state,S2-CA,queued
+,AvantStay,careers@avantstay.com,https://careers.kula.ai/avantstay,wikidata_hq_state,S2-CA,queued
+,Aviso AI,careers@aviso.com,https://www.aviso.com/careers,wikidata_hq_state,S2-CA,queued
+,BairesDev,recruiting.process@bairesdev.com,https://www.bairesdev.com/join-us/,wikidata_hq_state,S2-CA,queued
+,Beachhead Solutions,careers@beachheadsolutions.com,https://www.beachheadsolutions.com/careers,wikidata_hq_state,S2-CA,queued
+,Bespoke Collection,careers@bespokecollection.com,https://www.bespokecollection.com/careers,wikidata_hq_state,S2-CA,queued
+,BioChain Institute,hr@biochain.com,http://www.biochain.com/careers,wikidata_hq_state,S2-CA,queued
+,Broadata Communications,careers@broadatacom.com,https://www.broadatacom.com/careers/,wikidata_hq_state,S2-CA,queued
+,CCS Associates,careers@ccsainc.com,https://ccsainc.com/careers/,wikidata_hq_state,S2-CA,queued
+,COROS Wearables Inc,careers@coros.com,https://coros.com/contact,wikidata_hq_state,S2-CA,queued
+,CUJO AI,career@cujo.com,https://cujo.com/careers/,wikidata_hq_state,S2-CA,queued
+,Capricor Therapeutics,careers@capricor.com,https://www.capricor.com/contact,wikidata_hq_state,S2-CA,queued
+,Center for Autism and Related Disorders,careers@centerforautism.com,https://centerforautism.com/,wikidata_hq_state,S2-CA,queued
+,Cetera Financial Group,talentacquisition@cetera.com,https://cetera.com/careers,wikidata_hq_state,S2-CA,queued
+,Clear Labs,hr@clearlabs.com,https://www.clearlabs.com/careers/,wikidata_hq_state,S2-CA,queued
+,Credit Sesame,recruiting@creditsesame.com,https://www.creditsesame.com/company/careers/,wikidata_hq_state,S2-CA,queued
+,Digital Watchdog,careers@digital-watchdog.com,https://digital-watchdog.com/careers/,wikidata_hq_state,S2-CA,queued
+,"DivX, Inc.",careers@divx.com,https://www.divx.com/solutions/company-careers/,wikidata_hq_state,S2-CA,queued
+,Dorado Software,hr@doradosoftware.com,https://www.doradosoftware.com/contact,wikidata_hq_state,S2-CA,queued
+,"ENFOS, Inc.",recruiting@enfos.com,https://enfos.com/careers,wikidata_hq_state,S2-CA,queued
+,Ekso Bionics,hr@eksobionics.com,https://eksobionics.com/careers/,wikidata_hq_state,S2-CA,queued
+,Electro Rent,hr@electrorent.com,https://www.electrorent.com/us/careers,wikidata_hq_state,S2-CA,queued
+,Enbio,employment@enbiocorp.com,https://enbiocorp.com/about-enbio/careers/,wikidata_hq_state,S2-CA,queued
+,Engineering and Software System Solutions,hr@es3inc.com,https://www.es3inc.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,Epsilon Systems,careers@epsilonsystems.com,https://www.epsilonsystems.com/contact-us,wikidata_hq_state,S2-CA,queued
+,Evidation Health,recruiting@evidation.com,https://evidation.com/careers,wikidata_hq_state,S2-CA,queued
+,Exelixis,hr@exelixis.com,https://www.exelixis.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,First Resonance,careers@firstresonance.io,https://www.firstresonance.io/contact/support,wikidata_hq_state,S2-CA,queued
+,Fremont Bank,jobs@fremontbank.com,https://www.fremontbank.com/contact,wikidata_hq_state,S2-CA,queued
+,Frequency,careers@frequency.com,https://www.frequency.com/careers,wikidata_hq_state,S2-CA,queued
+,Frieda's Inc.,humanresources@friedas.com,https://www.friedas.com/careers/,wikidata_hq_state,S2-CA,queued
+,Glaukos,hr@glaukos.com,https://www.glaukos.com/careers/,wikidata_hq_state,S2-CA,queued
+,Gooding & Company,careers@goodingco.com,https://www.goodingco.com/careers,wikidata_hq_state,S2-CA,queued
+,HydroPoint Data Systems,hr@hydropoint.com,https://www.hydropoint.com/contact/,wikidata_hq_state,S2-CA,queued
+,IC Manage,recruiting@icmanage.com,https://www.icmanage.com/careers/,wikidata_hq_state,S2-CA,queued
+,ICU Medical,humanresources@icumed.com,https://www.icumed.com/about-us/careers/,wikidata_hq_state,S2-CA,queued
+,IDrive Inc.,jobs@idrive.com,https://www.idrive.com/jobs/,wikidata_hq_state,S2-CA,queued
+,Ibis,jobs@ibiscycles.com,https://www.ibiscycles.com/,wikidata_hq_state,S2-CA,queued
+,ImmunityBio,careers@immunitybio.com,https://immunitybio.com/careers/,wikidata_hq_state,S2-CA,queued
+,Inductive Automation,jobs@inductiveautomation.com,https://inductiveautomation.com/about/careers/,wikidata_hq_state,S2-CA,queued
+,InferLink,hr@inferlink.com,https://www.inferlink.com/about,wikidata_hq_state,S2-CA,queued
+,Information Systems Laboratories,jobs@islinc.com,https://www.islinc.com/careers,wikidata_hq_state,S2-CA,queued
+,Intelligent Fiber Optic Systems,jobs@ifos.com,https://ifos.com/jobs/,wikidata_hq_state,S2-CA,queued
+,"Iteris, Inc.",careers@iteris.com,https://www.iteris.com/contact,wikidata_hq_state,S2-CA,queued
+,Jazz Pharmaceuticals,talentacquisitionprograms@jazzpharma.com,https://careers.jazzpharma.com/,wikidata_hq_state,S2-CA,queued
+,LGarde,jobs@lgarde.com,https://www.lgarde.com/careers,wikidata_hq_state,S2-CA,queued
+,Locus Technologies,hr@locustec.com,https://www.locustec.com/contact/,wikidata_hq_state,S2-CA,queued
+,Macerich,hr-info@macerich.com,https://www.macerich.com/careers,wikidata_hq_state,S2-CA,queued
+,Marin Bikes,careers@marinbikes.com,https://marinbikes.com/pages/careers,wikidata_hq_state,S2-CA,queued
+,Mattel,talentacquisition@mattel.com,https://corporate.mattel.com/contact-us,wikidata_hq_state,S2-CA,queued
+,McGuff Companies,employment.mci@mcguff.com,https://www.mcguff.com/career-opportunities,wikidata_hq_state,S2-CA,queued
+,Membrane Technology & Research,careers@mtrinc.com,https://www.mtrinc.com/careers/,wikidata_hq_state,S2-CA,queued
+,Mirum Pharmaceuticals,hr@mirumpharma.com,https://mirumpharma.com/careers/,wikidata_hq_state,S2-CA,queued
