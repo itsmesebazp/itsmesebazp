@@ -1240,3 +1240,121 @@ date,company,email,source,list,draft,status
 ,Steinway & Sons,careers@steinway.com,https://www.steinway.com/careers,wikidata_hq_state,S2-NY,queued
 ,StrapsCo,careers@strapsco.com,https://strapsco.com/careers/,wikidata_hq_state,S2-NY,queued
 ,Synacor,hrdept@synacor.com,https://synacor.com/contact-us,wikidata_hq_state,S2-NY,queued
+,The DeMatteis Organization,recruiting@dematteisorg.com,https://www.dematteisorg.com/about/careers/,wikidata_hq_state,S2-NY,queued
+,The Related Companies,recruitinggrp@related.com,https://www.related.com/careers,wikidata_hq_state,S2-NY,queued
+,Tonix Pharmaceuticals,careers@tonixpharma.com,https://www.tonixpharma.com/careers/,wikidata_hq_state,S2-NY,queued
+,Translation Cloud,hr@translation-services-usa.com,https://www.translation-services-usa.com/jobs.php,wikidata_hq_state,S2-NY,queued
+,USI Insurance Brokerage and Consulting,careerinfo@usi.com,https://www.usi.com/contact-us,wikidata_hq_state,S2-NY,queued
+,Ulster Savings Bank,hr@ulstersavings.com,https://www.ulstersavings.com/why-us/career-opportunities/,wikidata_hq_state,S2-NY,queued
+,Addepar,inquiries@addepar.com,https://addepar.com/,wikidata_hq_state,S2-CA,queued
+,Aerospike,info@aerospike.com,https://aerospike.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,Alpha & Omega Semiconductor,inquiries@aosmd.com,https://www.aosmd.com/contact-us,wikidata_hq_state,S2-CA,queued
+,Ambry Genetics,info@ambrygen.com,https://ambrygen.com/,wikidata_hq_state,S2-CA,queued
+,Applied Minds,hello@appliedminds.com,https://www.appliedminds.com/,wikidata_hq_state,S2-CA,queued
+,Ariat,info@ariat.com,https://www.ariat.com/,wikidata_hq_state,S2-CA,queued
+,Arteris,info@arteris.com,https://www.arteris.com/contact/,wikidata_hq_state,S2-CA,queued
+,Aryaka,info@aryaka.com,https://www.aryaka.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,Barracuda Networks,info@barracuda.com,https://www.barracuda.com/,wikidata_hq_state,S2-CA,queued
+,Berkeley Research Group,info@thinkbrg.com,https://www.thinkbrg.com/contact,wikidata_hq_state,S2-CA,queued
+,BetterWorks,contact@betterworks.com,https://www.betterworks.com/contact-us,wikidata_hq_state,S2-CA,queued
+,Biolase,info@biolase.com,https://www.biolase.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,CYPHER Learning,info@cypherlearning.com,https://www.cypherlearning.com/,wikidata_hq_state,S2-CA,queued
+,Carbon,info@carbon3d.com,https://www.carbon3d.com/contact,wikidata_hq_state,S2-CA,queued
+,Chatsworth Products,info@chatsworth.com,https://www.chatsworth.com/en-us/,wikidata_hq_state,S2-CA,queued
+,DPR Construction,info@dpr.com,https://www.dpr.com/,wikidata_hq_state,S2-CA,queued
+,ECOSENSE LIGHTING INC,info@ecosenselighting.com,https://www.ecosenselighting.com/about-us/contact-us/,wikidata_hq_state,S2-CA,queued
+,Elastic,info@elastic.co,https://www.elastic.co/contact,wikidata_hq_state,S2-CA,queued
+,Electronics for Imaging,info@efi.com,https://www.efi.com/,wikidata_hq_state,S2-CA,queued
+,Ethernovia,info@ethernovia.com,https://www.ethernovia.com/,wikidata_hq_state,S2-CA,queued
+,Exagen Inc.,info@exagen.com,https://exagen.com/,wikidata_hq_state,S2-CA,queued
+,Five9 Inc.,info@five9.com,https://www.five9.com/,wikidata_hq_state,S2-CA,queued
+,Fulgent Genetics,info@fulgentgenetics.com,https://www.fulgentgenetics.com/,wikidata_hq_state,S2-CA,queued
+,"Gibson, Dunn & Crutcher",inquiries@gibsondunn.com,https://www.gibsondunn.com/contact/,wikidata_hq_state,S2-CA,queued
+,Hurricane Electric,info@he.net,https://he.net/,wikidata_hq_state,S2-CA,queued
+,IXL Learning,info@ixl.com,https://www.ixl.com/contact,wikidata_hq_state,S2-CA,queued
+,Internet Brands,contact@internetbrands.com,https://www.internetbrands.com/,wikidata_hq_state,S2-CA,queued
+,Iovance Biotherapeutics,info@iovance.com,https://www.iovance.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,Irvine Company,information@irvinecompany.com,https://www.irvinecompany.com/,wikidata_hq_state,S2-CA,queued
+,Kura Oncology,info@kuraoncology.com,https://kuraoncology.com/about/contact/,wikidata_hq_state,S2-CA,queued
+,LaserAway,contact@laseraway.com,https://www.laseraway.com/,wikidata_hq_state,S2-CA,queued
+,Mattson Technology,info@mattson.com,https://mattson.com/,wikidata_hq_state,S2-CA,queued
+,MediciNova,info@medicinova.com,https://medicinova.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,Mission Bio,info@missionbio.com,https://www.missionbio.com/,wikidata_hq_state,S2-CA,queued
+,MyOutDesk,info@myoutdesk.com,https://www.myoutdesk.com/contact/,wikidata_hq_state,S2-CA,queued
+,Nuvve Holding Corp,info@nuvve.com,https://nuvve.com/,wikidata_hq_state,S2-CA,queued
+,Parasoft,info@parasoft.com,https://www.parasoft.com/,wikidata_hq_state,S2-CA,queued
+,Personalis,info@personalis.com,https://www.personalis.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,Placer.ai,info@placer.ai,https://www.placer.ai/company/contact-us,wikidata_hq_state,S2-CA,queued
+,Puma Biotechnology,info@pumabiotechnology.com,https://www.pumabiotechnology.com/,wikidata_hq_state,S2-CA,queued
+,Real-Time Innovations,info@rti.com,https://www.rti.com/company/contact,wikidata_hq_state,S2-CA,queued
+,SI-Bone,info@si-bone.com,https://si-bone.com/,wikidata_hq_state,S2-CA,queued
+,SM&A,info@smawins.com,https://smawins.com/,wikidata_hq_state,S2-CA,queued
+,Scribe Therapeutics,info@scribetx.com,https://www.scribetx.com/contact,wikidata_hq_state,S2-CA,queued
+,Seyond,info@seyond.com,https://seyond.com/,wikidata_hq_state,S2-CA,queued
+,Sift,info@sift.com,https://sift.com/,wikidata_hq_state,S2-CA,queued
+,Simulations Plus,info@simulations-plus.com,https://www.simulations-plus.com/,wikidata_hq_state,S2-CA,queued
+,Smart Wires Inc.,info@smartwires.com,https://www.smartwires.com/,wikidata_hq_state,S2-CA,queued
+,Sonendo,info@sonendo.com,https://sonendo.com/,wikidata_hq_state,S2-CA,queued
+,Stottler Henke Associates,info@stottlerhenke.com,https://www.stottlerhenke.com/about/,wikidata_hq_state,S2-CA,queued
+,Structural Integrity Associates,info@structint.com,https://www.structint.com/,wikidata_hq_state,S2-CA,queued
+,Sutro Biopharma,general@sutrobio.com,https://www.sutrobio.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,Tescra,info@tescra.com,https://www.tescra.com/,wikidata_hq_state,S2-CA,queued
+,The FruitGuys,info@fruitguys.com,https://fruitguys.com/,wikidata_hq_state,S2-CA,queued
+,Tom Sawyer Software,administration@tomsawyer.com,https://www.tomsawyer.com/careers,wikidata_hq_state,S2-CA,queued
+,Tongal,info@tongal.com,https://tongal.com/tongies,wikidata_hq_state,S2-CA,queued
+,UNICOM Global,info@unicomglobal.com,https://www.unicomglobal.com/contact/,wikidata_hq_state,S2-CA,queued
+,Veracyte,hello@veracyte.com,https://www.veracyte.com/,wikidata_hq_state,S2-CA,queued
+,Veritone Inc.,info@veritone.com,https://www.veritone.com/applications/contact/,wikidata_hq_state,S2-CA,queued
+,Weber Logistics,info@weberlogistics.com,https://www.weberlogistics.com/,wikidata_hq_state,S2-CA,queued
+,Willdan Group,info@willdan.com,https://www.willdan.com/error404.html?aspxerrorpath=/contact.aspx,wikidata_hq_state,S2-CA,queued
+,Zoox,hello@zoox.com,https://zoox.com/support,wikidata_hq_state,S2-CA,queued
+,Zuora,info@zuora.com,https://www.zuora.com:443/,wikidata_hq_state,S2-CA,queued
+,CSG International,info@csgi.com,https://www.csgi.com/,wikidata_hq_state,S2-CO,queued
+,Dynamic Materials Corporation,info@dmcglobal.com,https://dmcglobal.com/,wikidata_hq_state,S2-CO,queued
+,Infleqtion,info@infleqtion.com,https://infleqtion.com/,wikidata_hq_state,S2-CO,queued
+,Klein Buendel,info@kleinbuendel.com,https://www.kleinbuendel.com/,wikidata_hq_state,S2-CO,queued
+,Pearl Izumi,info@pearlizumi.com,https://www.pearlizumi.com/,wikidata_hq_state,S2-CO,queued
+,PharmaJet,info@pharmajet.com,https://pharmajet.com/,wikidata_hq_state,S2-CO,queued
+,Solid Power,info@solidpowerbattery.com,https://www.solidpowerbattery.com/contact/,wikidata_hq_state,S2-CO,queued
+,Tolmar,info@tolmar.com,https://tolmar.com:443/contact-us/,wikidata_hq_state,S2-CO,queued
+,True Anomaly,info@trueanomaly.space,https://www.trueanomaly.space/,wikidata_hq_state,S2-CO,queued
+,Great Lakes Dredge and Dock Company,info@gldd.com,https://gldd.com/,wikidata_hq_state,S2-IL,queued
+,Hydro-Gear,info@hydro-gear.com,https://www.hydro-gear.com/,wikidata_hq_state,S2-IL,queued
+,Ideal Industries,contactus@idealindustries.com,https://www.idealindustries.com/,wikidata_hq_state,S2-IL,queued
+,Intersog,contact@intersog.com,https://intersog.com/,wikidata_hq_state,S2-IL,queued
+,Libman Company,info@libman.com,https://www.libman.com/,wikidata_hq_state,S2-IL,queued
+,MedGyn,info@medgyn.com,https://www.medgyn.com/contact-us/,wikidata_hq_state,S2-IL,queued
+,Orochem Technologies,info@orochem.com,https://orochem.com/,wikidata_hq_state,S2-IL,queued
+,Raw Thrills,info@rawthrills.com,https://rawthrills.com/,wikidata_hq_state,S2-IL,queued
+,SurePayroll,info@surepayroll.com,https://www.surepayroll.com/,wikidata_hq_state,S2-IL,queued
+,YASH Technologies,info@yash.com,https://www.yash.com/,wikidata_hq_state,S2-IL,queued
+,AccuVein,hello@accuvein.com,https://www.accuvein.com/contact/,wikidata_hq_state,S2-NY,queued
+,Center for Financial Research and Analysis,info@cfraresearch.com,https://www.cfraresearch.com/contact/,wikidata_hq_state,S2-NY,queued
+,Central National-Gottesman,info@cng-inc.com,https://www.cng-inc.com/careers/,wikidata_hq_state,S2-NY,queued
+,Chelsea Piers,info@chelseapiers.com,https://www.chelseapiers.com/,wikidata_hq_state,S2-NY,queued
+,Creighton Manning Engineering,info@cmellp.com,https://cmellp.com/,wikidata_hq_state,S2-NY,queued
+,DERRICK CORPORATION,info@derrick.com,https://derrick.com/contact/,wikidata_hq_state,S2-NY,queued
+,E. Gluck Corporation,info@armitron.com,https://www.armitron.com/,wikidata_hq_state,S2-NY,queued
+,Ellicott Development Co.,contactus@ellicottdevelopment.com,https://www.ellicottdevelopment.com/contact-us/,wikidata_hq_state,S2-NY,queued
+,"Ennead, a CannonDesign Company",info@ennead.com,https://ennead.com/,wikidata_hq_state,S2-NY,queued
+,Infodesk,info@infodesk.com,https://www.infodesk.com/contact,wikidata_hq_state,S2-NY,queued
+,"Karp Associates, Inc.",info@karpinc.com,https://karpinc.com/,wikidata_hq_state,S2-NY,queued
+,Modern Meadow,info@modernmeadow.com,https://www.modernmeadow.com/,wikidata_hq_state,S2-NY,queued
+,Moroccanoil Inc.,contactus@moroccanoil.com,https://www.moroccanoil.com/,wikidata_hq_state,S2-NY,queued
+,Ovid Therapeutics,info@ovidrx.com,https://ovidrx.com/contact-us/,wikidata_hq_state,S2-NY,queued
+,Stallion Bus and Transit Corp.,info@stallionbus.com,https://www.stallionbus.com/,wikidata_hq_state,S2-NY,queued
+,StrawberryFrog,hello@strawberryfrog.com,https://strawberryfrog.com/,wikidata_hq_state,S2-NY,queued
+,Sundog Solar,info@sundogsolar.net,https://sundogsolar.net/,wikidata_hq_state,S2-NY,queued
+,Talker Research,hello@talkerresearch.com,https://talkerresearch.com/,wikidata_hq_state,S2-NY,queued
+,The Pyramid Companies,info@pyramidmg.com,https://www.pyramidmg.com/contact/,wikidata_hq_state,S2-NY,queued
+,Twinlab,contactus@twinlab.com,https://twinlab.com/contact-us/,wikidata_hq_state,S2-NY,queued
+,Underground Systems,info@usi-power.com,https://www.usi-power.com/contact/,wikidata_hq_state,S2-NY,queued
+,Vaccinex,info@vaccinex.com,https://www.vaccinex.com/,wikidata_hq_state,S2-NY,queued
+,WorldStaff USA,info@worldstaffusa.com,https://www.worldstaffusa.com/,wikidata_hq_state,S2-US,queued
+,Aehr Test Systems,sales@aehr.com,https://www.aehr.com/contact-us/,wikidata_hq_state,S2-CA,queued
+,Identiv,sales@identiv.com,https://identiv.com/,wikidata_hq_state,S2-CA,queued
+,Sumo Logic,sales@sumologic.com,https://www.sumologic.com/,wikidata_hq_state,S2-CA,queued
+,"Mersive Technologies, Inc.",sales@mersive.com,https://www.mersive.com/contact,wikidata_hq_state,S2-CO,queued
+,Cleo,sales@cleo.com,https://www.cleo.com/contact,wikidata_hq_state,S2-IL,queued
+,Richardson Electronics,sales@rell.com,https://www.rell.com/contact-us/,wikidata_hq_state,S2-IL,queued
+,Forter,sales@forter.com,https://www.forter.com/,wikidata_hq_state,S2-NY,queued
