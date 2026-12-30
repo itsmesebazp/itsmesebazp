@@ -10,6 +10,8 @@ Arguments: number of new emails to send (default 100).
 
 All paths are relative to `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI/data/leads/`. Rules from `CLAUDE.md` apply: published addresses only, no guesses, no web forms, CAN-SPAM opt-out in every email, never re-email anyone who replied, bounced or opted out.
 
+**Do-not-send (owner, 2026-12-30):** never email any row whose status starts with `bounced`, `blocked`, `opted out` or `REPLIED`, nor any address that ever bounced from this domain (e.g. info@softjourn.com, sales@centrical.com, info@focuspartners.com, contact@orolabs.ai, info@pmc.com, team@surgehq.ai). **Skip free-mail addresses** (gmail, yahoo, aol, icloud, hotmail, outlook, live, msn, me, ymail, comcast, att): mark the row `skip (free-mail)`. **Bounce stop:** after each ~25 sends, check the mailbox for bounces/blocks from today's sends; if more than about 3% of today's sends bounced or were blocked, stop for the day, leave the rest queued and report it. Both businesses send from equalityconsultation.com, so bounces on either side hurt both.
+
 ## 0. Sending window (owner rule, 2026-12-17)
 Send outreach and follow-ups **only Mon–Fri, 10:00 AM to 2:00 PM Pacific** (1–5 PM Eastern), so every recipient gets it in business hours. Check `TZ=America/Los_Angeles date` first. Outside the window: send nothing, say so, and leave the rows queued for the next window. No weekend, evening or holiday sends, ever.
 
