@@ -18,6 +18,7 @@ This repository is the owner's portfolio of online certification and training bu
 - **Git:** develop on branch `claude/cool-archimedes-ef3kow`; no pull requests unless asked; no model names in commits or code.
 - **Main website contract:** the main site's `tools/sync.py` reads `PLATFORM/programs.json` and each `course/program.json` (`slug`, `title`, `summary` shown word for word, `audience`, `frameworks`, `modules[].title`, `checkout` keys, `access_period`, `pass_mark`, count of `site/worksheets` files). Never rename these keys; no "certified/accredited/certification" in them. Never put `equalityconsultation.com` or `www` on anything from this repo (details: `PLATFORM/DEPLOY.md` §3).
 - **One business at a time:** finish one through to first revenue before going deep on the next (handoff rule; see checklist).
+- **Stay in scope:** never message, include or touch the owner's unrelated projects (e.g. UpWind, PPL study app, AI Work Companion, S-1 analysis). Only Equality Consultation sessions and work.
 - **Don't decide for the owner** things they haven't decided. Mark them "candidate" or "to confirm" instead (e.g. course topics).
 
 ## Portfolio at a glance
@@ -119,6 +120,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 - 2026-12-30 · Pre-launch checks for Jan 4: **inbound to training@ VERIFIED** (outside test email arrived in the Workspace inbox in about 2 minutes); live site, course and Buy pages 200; queue 756; no prospect replies since Dec 17. **Risk found:** the AI business sends from sebastian@equalityconsultation.com (same root domain) on Dec 22–23 drew many hard bounces and blocks (Yahoo/AOL blocks, unknown addresses, dead domains), which can hurt the shared domain's reputation. Owner to decide how that business cleans its list and how the two businesses share daily volume.
 - 2026-12-30 · Owner: **tell the AI business session to clean its list.** Message sent to session "ai businesses": mark all Dec bounces/blocks do-not-send, only addresses printed on the company's own live site, skip free-mail (Yahoo/AOL/iCloud/Gmail), low volume Mon–Fri 10–2 PT, stop above ~3% bounces. Volume split between the two businesses still owner to decide.
 - 2026-12-30 · Owner: **get all sessions on the same page.** Status brief (one mailbox, training@ default sender verified, Jan 4 routine ready, courses live, AI-business list clean-up, volume split owner to decide) sent to the Equality Consultation sessions: "Equality consultation services" (both), "ai businesses", "New Level 1 course: AI at Work". The older "Equality consultation services" session was offline; message stored. Unrelated projects (UpWind, PPL app, AI Work Companion, S-1 analysis) not messaged.
+- 2026-12-30 · Owner: **never include unrelated projects.** Added as a standing rule.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
