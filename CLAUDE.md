@@ -122,6 +122,7 @@ Platform: `PORTFOLIO/PLATFORM`, one shared FastAPI app on `learn.equalityconsult
 - 2026-12-30 · Owner: **get all sessions on the same page.** Status brief (one mailbox, training@ default sender verified, Jan 4 routine ready, courses live, AI-business list clean-up, volume split owner to decide) sent to the Equality Consultation sessions: "Equality consultation services" (both), "ai businesses", "New Level 1 course: AI at Work". The older "Equality consultation services" session was offline; message stored. Unrelated projects (UpWind, PPL app, AI Work Companion, S-1 analysis) not messaged.
 - 2026-12-30 · Owner: **never include unrelated projects.** Added as a standing rule.
 - 2026-12-30 · Owner (clean-up note before Jan 4): training outreach never emails info@softjourn.com, sales@centrical.com, info@focuspartners.com (checked: all already marked bounced/blocked, none queued; also do-not-send: orolabs, pmc, surgehq), only addresses on the company's own live site, **skip free-mail** (none in the 756 queue), **stop for the day above ~3% bounces**. Added to `/outreach-day` skill and routine `trig_01QCopdb8c6XViqdVgZjcmgf`. **AI business Autopilot: on hold until Mon Jan 11, then 5 a day, rising weekly to 10, 15, 20.**
+- 2026-12-30 · Owner: **training outreach stays at 100 a day** from Mon Jan 4 (the 5→20 ramp applies only to the AI business Autopilot). Routine already set to 100; the ~3% bounce stop can still end a bad day early.
 
 ## Open threads (who we're waiting on)
 | Thread | Status | Next action |
