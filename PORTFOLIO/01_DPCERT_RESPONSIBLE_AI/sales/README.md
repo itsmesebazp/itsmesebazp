@@ -6,11 +6,35 @@
 | `SAMPLE_COMPLETION_REPORT.html` | The completion report a customer's admin gets, filled with a **fictional** company (marked SAMPLE) | Attach to a reply, or open and "Print → Save as PDF". Regenerate after course changes: `cd PLATFORM && python3 tools/demo_seat.py sample --program ai-governance --out ../01_DPCERT_RESPONSIBLE_AI/sales/SAMPLE_COMPLETION_REPORT.html` |
 
 ## Free review seat for a prospect (after they say yes)
-Only once the platform is deployed (owner action) and the prospect has asked for a seat in reply to an approved email.
-1. On the server: `python3 tools/demo_seat.py create --company "<Company>" --admin-email <their address> --learner "<Name> <their address>" --program ai-governance`
-2. The tool prints two sign-in links (admin dashboard and learner) and **sends no email**. Paste them into your reply. Each link signs the person straight in, so send it only to them.
-3. The company shows in the owner console as "<Company> (review)". The reviewer gets the full course and, if they pass, a real Certificate of Completion.
-4. Follow up after 7 days. If they buy, add seats to the same company in the owner console (keeps their progress). If not, leave it: access ends with the 12-month period.
+The platform is live, so use the **owner console** (it works from a cloud session; no server access needed). Only for someone who asked for a seat in reply to an approved email.
+1. Owner console → "Create company": company `<Company> (review)`, admin email = the address that replied, **1 seat**, program = the course they asked about (`ai-literacy` for the HR email, `ai-at-work` for the "Your team and AI" email; both if they're unsure). Same as `POST /owner/companies` with the owner key (key is a Railway variable; never paste it in chat or the repo).
+2. The platform emails the admin their dashboard link automatically (Resend, from learn@). Check `/owner/emails` shows `sent`.
+3. Reply in the prospect's thread with draft R1 below (owner approves the first one; after that R1 is standing approval only if the owner says so).
+4. Mark the row in `data/leads/outreach_log.csv`: `REPLIED <date>: yes; review seat <course>`.
+5. Seven days later, one check-in (R2). If they buy, add paid seats to the same company in the owner console (keeps their progress). If not, nothing more: access ends after 12 months.
+(Old route, still works on a machine with the database: `python3 tools/demo_seat.py create ...`, which prints links and sends no email.)
+
+## Reply drafts (CANDIDATE: owner to approve before first use)
+Same signature, postal address and "no thanks" line as the outreach emails. Plain, friendly, short. Never "certified"/"accredited".
+
+**R1: they said yes**
+> Hi {Name}, done. You'll get an email from learn@equalityconsultation.com with your sign-in link (check spam if it isn't there in a few minutes). The course takes about {2½ hours / 2 hours}, and you can stop and pick up any time. When you finish, you'll see exactly what your team would get, including the Certificate of Completion and the admin report. Any questions, just reply here.
+
+**R2: 7-day check-in (once)**
+> Hi {Name}, how is the course going? If it fits your team, seats are $129 each, $99 each for 5–24 and $79 each for 25 or more, and you can buy them here: {course link}/buy. Happy to send a quote instead if that's easier.
+
+**R3: price or details question**
+> Hi {Name}, thanks for asking. {Course} is ${129} per person, $99 each for 5–24 people and $79 each for 25 or more, with 12 months' access and a Certificate of Completion for each person who passes. You can see the full outline here: {course link}. Want a free seat to look it over first?
+
+**R4: wrong person / "send to X"**
+> Thanks, {Name}, appreciated. I'll reach out to {X} directly and won't email you about this again.
+(Only email X if the reply names them and their address; log the new row with source "referred by {Name}".)
+
+**R5: not now**
+> Understood, thanks for letting me know. I won't follow up. If AI training comes up later, the course is here: {course link}.
+(Mark `opted out <date> (not now)`; never email again.)
+
+**"no thanks" / unsubscribe:** no reply needed. Mark `opted out <date>` the same day.
 
 ## What the report says, and doesn't
 It says what training each person completed, with signed, verifiable certificate IDs, and that it **can be filed as a record** of training measures (ISO/IEC 42001 cl. 7.2/7.3; EU AI Act Art. 4). It says plainly that it is **not** a certification and does not by itself show compliance (claims rule).
