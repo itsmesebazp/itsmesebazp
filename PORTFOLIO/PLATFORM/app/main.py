@@ -109,6 +109,8 @@ CREATE TABLE IF NOT EXISTS tutor_log(id INTEGER PRIMARY KEY, learner_id INTEGER 
   at TEXT NOT NULL, question TEXT NOT NULL, status TEXT NOT NULL, excerpts TEXT, answer TEXT);
 CREATE TABLE IF NOT EXISTS login_links(token TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_id INTEGER NOT NULL,
   email TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used_at TEXT);
+CREATE TABLE IF NOT EXISTS page_views(day TEXT NOT NULL, path TEXT NOT NULL, src TEXT NOT NULL, n INTEGER NOT NULL,
+  PRIMARY KEY(day, path, src));
 """ + mailer.OUTBOX_SCHEMA
 
 
@@ -339,10 +341,68 @@ async def http_error(request: Request, exc: StarletteHTTPException):
                   tone="bad", eyebrow=f"Error {exc.status_code}", cta_href=cta[0], cta_label=cta[1])
 
 
+# ------------------------------------------------------------------ visit counts
+# Aggregate counts only (day, page, source): no IP, no cookie, no user agent stored.
+BOT_RE = re.compile(r"bot|crawl|spider|slurp|preview|monitor|curl|wget|python|httpx|headless|sitecheck", re.I)
+
+
+def view_source(request: Request) -> str:
+    q = request.query_params
+    src = q.get("src") or q.get("utm_source") or ""
+    if not src:
+        ref = request.headers.get("referer", "")
+        host = re.sub(r"^https?://(www\.)?", "", ref).split("/")[0].lower()
+        src = "" if (not host or host.endswith("equalityconsultation.com")) else host
+    src = re.sub(r"[^a-z0-9.-]", "", src.lower())[:40]
+    return src or "direct"
+
+
+def count_view(request: Request, path: str):
+    if BOT_RE.search(request.headers.get("user-agent", "")):
+        return
+    try:
+        con = db()
+        con.execute("INSERT INTO page_views(day, path, src, n) VALUES (?,?,?,1) "
+                    "ON CONFLICT(day, path, src) DO UPDATE SET n = n + 1",
+                    (now()[:10], path, view_source(request)))
+        con.commit()
+    except sqlite3.Error:
+        pass  # counting must never break a page
+
+
 # ------------------------------------------------------------------ public pages
 @app.get("/", response_class=HTMLResponse)
 def home(request: Request):
+    count_view(request, "/")
     return render(request, "home.html", **home_ctx())
+
+
+@app.get("/robots.txt")
+def robots_txt():
+    body = ("User-agent: *\nDisallow: /owner\nDisallow: /admin\nDisallow: /learn\nDisallow: /signin\n"
+            "Disallow: /stripe\n" + f"Sitemap: {base_url()}/sitemap.xml\n")
+    return Response(body, media_type="text/plain")
+
+
+@app.get("/sitemap.xml")
+def sitemap_xml():
+    paths = ["/"] + [f"/{p.slug}" for p in PROGRAMS.values() if p.status == "live"] + \
+            [f"/{p.slug}/buy" for p in PROGRAMS.values() if p.status == "live" and checkout_on(p)] + \
+            ["/help", "/verify"] + [f"/legal/{n}" for n in LEGAL_PAGES]
+    urls = "".join(f"<url><loc>{base_url()}{u}</loc></url>" for u in paths)
+    return Response('<?xml version="1.0" encoding="UTF-8"?>'
+                    f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
+                    media_type="application/xml")
+
+
+FAVICON_SVG = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' "
+               "fill='#0b6e5b'/><path d='m11 16.5 3.5 3.5 6.5-7' fill='none' stroke='white' stroke-width='3' "
+               "stroke-linecap='round' stroke-linejoin='round'/></svg>")
+
+
+@app.get("/favicon.ico")
+def favicon():
+    return Response(FAVICON_SVG, media_type="image/svg+xml", headers={"Cache-Control": "public, max-age=86400"})
 
 
 def home_ctx() -> dict:
@@ -1327,6 +1387,7 @@ def buy_page(request: Request, slug: str):
     P = prog(slug)
     if not checkout_on(P):
         raise HTTPException(404, "Online ordering isn't open for this program yet. Email us for team seats.")
+    count_view(request, f"/{slug}/buy")
     return render(request, "buy.html", **buy_ctx(P, form={}, error=""))
 
 
@@ -1482,7 +1543,7 @@ def owner_orders(request: Request):
                   progs=list(PROGRAMS.values()))
 
 
-templates.env.globals.update(checkout_on=checkout_on, waitlist_on=waitlist_on, tutor_on=tutor.enabled)
+templates.env.globals.update(checkout_on=checkout_on, waitlist_on=waitlist_on, tutor_on=tutor.enabled, BASE_URL=base_url())
 
 
 @app.api_route("/owner/emails", methods=["GET", "POST"])
@@ -1493,6 +1554,27 @@ def owner_emails(request: Request, key: str = Form("")):
     lines = [f"{r['at']}  {r['status']:<7} {r['provider'] or '':<8} {r['kind']:<12} {r['to_email']}"
              + (f"\n    error: {r['error']}" if r["error"] else "") for r in rows]
     return Response("\n".join(lines) or "No emails yet.", media_type="text/plain")
+
+
+@app.api_route("/owner/visits", methods=["GET", "POST"])
+def owner_visits(request: Request, key: str = Form("")):
+    """Plain-text page-view counts for the last 30 days: by page, by source, and day by day."""
+    need_owner(request, key)
+    con = db()
+    since = (datetime.now(timezone.utc) - timedelta(days=30)).date().isoformat()
+    out = ["Visits, last 30 days (people only; bots skipped; no personal data kept)", "", "By page:"]
+    out += [f"  {r['n']:>6}  {r['path']}" for r in con.execute(
+        "SELECT path, SUM(n) n FROM page_views WHERE day >= ? GROUP BY path ORDER BY n DESC", (since,))]
+    out += ["", "By source (src= link tag, or the referring site):"]
+    out += [f"  {r['n']:>6}  {r['src']}" for r in con.execute(
+        "SELECT src, SUM(n) n FROM page_views WHERE day >= ? GROUP BY src ORDER BY n DESC", (since,))]
+    out += ["", "Day by day:"]
+    out += [f"  {r['day']}  {r['n']:>5}" for r in con.execute(
+        "SELECT day, SUM(n) n FROM page_views WHERE day >= ? GROUP BY day ORDER BY day DESC", (since,))]
+    o = con.execute("SELECT COUNT(*) started, SUM(paid_at IS NOT NULL) paid FROM orders WHERE created_at >= ?",
+                    (since,)).fetchone()
+    out += ["", f"Checkouts started: {o['started']}   Paid: {o['paid'] or 0}"]
+    return Response("\n".join(out), media_type="text/plain")
 
 
 @app.get("/owner/waitlist.csv")
@@ -1635,4 +1717,5 @@ def glossary_learner(request: Request, slug: str):
 @app.get("/{slug}", response_class=HTMLResponse)
 def program_page(request: Request, slug: str):
     P = prog(slug)
+    count_view(request, f"/{slug}")
     return render(request, program_template(P), **program_page_ctx(P))
