@@ -33,7 +33,7 @@
 | `CERT_SIGNING_KEY` | long random secret. **Never change it**: every issued certificate would fail verification. Keep an offline copy. |
 | `BASE_URL` | `https://learn.equalityconsultation.com` |
 | `SITE_URL` | `https://equalityconsultation.com` |
-| `CONTACT_EMAIL` | `training@equalityconsultation.com` (until that mailbox exists, `equalityconsultation@gmail.com`) |
+| `CONTACT_EMAIL` | `training@equalityconsultation.com` |
 | `PRIVACY_EMAIL` | `privacy@equalityconsultation.com` (defaults to `CONTACT_EMAIL`) |
 | `POSTAL_ADDRESS` | required before any marketing email (CAN-SPAM) |
 | `EMAIL_PROVIDER`, `EMAIL_API_KEY`, `EMAIL_FROM` | after the sending domain is verified; leave unset to keep email in log-only mode |
@@ -53,7 +53,7 @@ The old static marketing pages (`PLATFORM/site/`) were **dropped** (owner, 2026-
 
 ## 4. Email (owner, after the domain)
 - **Receiving:** Cloudflare → Email → Email Routing → `hello@` forwards to Gmail.
-- **Sending (simplest): Gmail.** Railway variables `EMAIL_PROVIDER=smtp`, `SMTP_USER=equalityconsultation@gmail.com`, `SMTP_PASSWORD=<Google app password>` (owner pastes it in Railway), `EMAIL_FROM`, `EMAIL_REPLY_TO`. About 500 emails/day. If Railway's plan blocks outgoing SMTP, the outbox shows `failed` and we switch to Resend below.
+- **Sending: Resend** (live since 2026-12-11; Railway blocks outgoing SMTP, verified). `EMAIL_PROVIDER=resend`, `EMAIL_API_KEY`, `EMAIL_FROM=Equality Consultation <learn@equalityconsultation.com>`, reply-to training@. The SMTP option in `mailer.py` stays for other hosts.
 - **Sending:** create a Resend (or Postmark) account, add the domain, copy the DNS records it gives into Cloudflare, then set the `EMAIL_*` variables on Railway. The API key goes in Railway's variables, never in the repo or chat.
 
 ## 5. Online checkout with Stripe (owner, optional; off by default)

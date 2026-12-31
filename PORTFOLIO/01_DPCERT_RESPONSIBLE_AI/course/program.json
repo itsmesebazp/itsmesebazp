@@ -23,9 +23,13 @@
   ],
   "price_from": "$495 / seat",
   "checkout": {
-    "seat_price_usd": 495,
-    "min_seats": 5,
+    "seat_price_usd": 595,
+    "min_seats": 1,
     "tiers": [
+      [
+        5,
+        495
+      ],
       [
         10,
         445
@@ -206,7 +210,6 @@
         "Keep the programme current as laws change"
       ]
     },
-    "single_seat_usd": 595,
     "faq": [
       {
         "q": "Does it count toward IAPP or ISACA continuing education?",

@@ -65,7 +65,7 @@ from . import tutor
 APP_DIR = Path(__file__).resolve().parent
 BRAND = os.environ.get("BRAND_NAME", "Equality Consultation")
 BRAND_TAGLINE = os.environ.get("BRAND_TAGLINE", "Compliance and technical training")
-CONTACT = os.environ.get("CONTACT_EMAIL", "equalityconsultation@gmail.com")
+CONTACT = os.environ.get("CONTACT_EMAIL", "training@equalityconsultation.com")
 PRIVACY_CONTACT = os.environ.get("PRIVACY_EMAIL", "") or CONTACT
 POSTAL_ADDRESS = os.environ.get("POSTAL_ADDRESS", "")
 SIGNIN_MINUTES = 30

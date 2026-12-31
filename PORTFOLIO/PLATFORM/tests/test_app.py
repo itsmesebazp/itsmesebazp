@@ -340,7 +340,8 @@ class Checkout(unittest.TestCase):
             main.PROGRAMS["ai-governance"] = AIG
         if AIG.status != "coming-soon":  # the real AI program shows its volume tiers
             buy = c.get("/ai-governance/buy").text
-            self.assertIn("$495 per seat, $445 from 10 seats, $395 from 25 seats", buy)
+            self.assertIn("$595 per seat, $495 from 5 seats, $445 from 10 seats, $395 from 25 seats", buy)
+            self.assertIn("buy as few as 1 seat", buy)
         form = {"company": "Paycorp", "admin_email": "boss@paycorp.com", "seats": 2, "terms": "yes"}
         self.assertEqual(c.post("/demo/buy", data=form).status_code, 400)
         self.assertEqual(c.post("/demo/buy", data=dict(form, seats=3, terms="")).status_code, 400)
@@ -532,7 +533,7 @@ class SalesTools(unittest.TestCase):
         self.assertFalse(quote.build_quote(AIG, "Acme", "", 12, date(2026, 12, 4), discount_pct=10,
                                            owner_approved=True)["needs_approval"])
         with self.assertRaises(ValueError):
-            quote.build_quote(AIG, "Acme", "", 3, date(2026, 12, 4))  # below the minimum
+            quote.build_quote(AIG, "Acme", "", 0, date(2026, 12, 4))  # below the minimum
         with self.assertRaises(ValueError):
             quote.build_quote(AIG, "Acme", "", 60, date(2026, 12, 4))  # 50+ needs the owner's price
         self.assertTrue(quote.build_quote(AIG, "Acme", "", 60, date(2026, 12, 4), unit_price=350)["needs_approval"])
