@@ -69,7 +69,7 @@
           <div><b>{{ q.n_modules }}</b><span>modules</span></div>
           <div><b>~{{ q.total_hours }} h</b><span>study time</span></div>
           <div><b>{{ q.pass_pct }}%</b><span>pass mark</span></div>
-          <div><b>{{ q.price_from }}</b><span>team price</span></div>
+          {% if q.tiers %}{% set lo = q.tiers|map(attribute=1)|min %}<div><b>${{ '{:,}'.format(q.tiers[0][1]) }}</b><span>per seat{% if lo < q.tiers[0][1] %}, ${{ '{:,}'.format(lo) }} at volume{% endif %}</span></div>{% else %}<div><b>{{ q.price_from }}</b><span>team price</span></div>{% endif %}
         </div>
         <span class="xp-cta">View program {{ icon('arrow') }}</span>
       </a>
