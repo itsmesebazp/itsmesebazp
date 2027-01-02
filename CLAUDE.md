@@ -24,7 +24,7 @@ This repository is the owner's portfolio of online certification and training bu
 ## Portfolio at a glance
 | # | Business | Folder | Status |
 |---|---|---|---|
-| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Level 2 Running AI Governance built (8 modules, 252 items). Level 1 AI Literacy for Teams built (`level1/`, 4 modules, 64 items, $129). **AI at Work** (every employee; `ai_at_work/`, 4 modules, 64 items, $129) **live 2026-12-20**. Partner talks: PECB (accredited) and DPCert (unaccredited) |
+| 01 | AI Governance & Privacy (merged #1 DPCert, #6 ISO AI, #18 IAPP) | `PORTFOLIO/01_DPCERT_RESPONSIBLE_AI` | Level 2 Running AI Governance built (8 modules, 252 items). Level 1 AI Literacy for Teams built (`level1/`, 4 modules, 64 items, $129). **AI at Work** (every employee; `ai_at_work/`, 4 modules, 64 items, $49 / $39 / $29 from 2027-01-02) **live 2026-12-20**. Partner talks: PECB (accredited) and DPCert (unaccredited) |
 | 02 | AMPP Corrosion & Coatings (merged #14) | `PORTFOLIO/02_AMPP_CORROSION` | Course built (8 modules, 160 items). AMPP declined US partners (2026-12-07). **Paused 2026-12-11** (status coming-soon, no checkout) |
 | 03 | BICSI ICT Infrastructure | `PORTFOLIO/03_BICSI_ICT` | Research done; GO via BICSI CEC Provider Program. **No courses chosen yet** |
 | 04+ | ASTM, AEE, NEHA, … (handoff §3 numbering, 26 total) | — | Not started |

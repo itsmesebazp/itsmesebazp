@@ -1,4 +1,4 @@
-# What needs you (as of 2026-12-30)
+# What needs you (as of 2027-01-02)
 
 The platform is live (learn.equalityconsultation.com: AI Literacy for Teams, AI at Work, Running AI Governance), checkout and email work, and training outreach restarts **Mon Jan 4** at 100 emails a day from training@ (DKIM/SPF/DMARC passing). This page lists only what still needs you. Full history: `../CLAUDE.md` decision log; to-do detail: `CHECKLIST.md`.
 
@@ -8,6 +8,7 @@ The platform is live (learn.equalityconsultation.com: AI Literacy for Teams, AI 
 | A1 | **Create free seats when the daily run says "SEAT NEEDED"** (you get a phone notification) | learn.equalityconsultation.com/owner → Create company "<Company> (review)", their address as admin, 1 seat, the course they asked about. Then tell any session "seat done for <Company>" and it sends reply R1 |
 | A2 | **Display name** on the mailbox still shows your personal name | Gmail (Sebastian@mail.equalityconsultation.com) → Settings → Accounts → "Send mail as" → edit training@ → name "Equality Consultation" |
 | A3 | **Google Workspace billing**: if it's a free trial, add a payment method before it ends, or the mailbox stops mid-campaign | Google Admin console → Billing (trial length UNVERIFIED; check there) |
+| A5 | **Run the main-site sync** (`tools/sync.py`, then `deploy.bat` in your Website folder) | equalityconsultation.com/training still shows AI at Work at $129 (now $49 / $39 / $29) and "Enquire" for 1–4 seats of Running AI Governance (now $595 online) |
 | A4 | **AI business session is waiting on you**: "Have you approved the access in Google?" | Open the "ai businesses" session and answer; it then confirms Autopilot (100 a day from Jan 11) and its list clean-up |
 
 ## 2. Open decisions (just tell Claude)
