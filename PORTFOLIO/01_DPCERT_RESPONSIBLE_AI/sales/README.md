@@ -17,14 +17,19 @@ The platform is live, so use the **owner console** (it works from a cloud sessio
 ## Reply drafts (APPROVED by the owner 2026-12-30; standing approval to send them)
 Same signature, postal address and "no thanks" line as the outreach emails. Plain, friendly, short. Never "certified"/"accredited".
 
+**{price line}** (use the one for the course they're asking about; must match checkout):
+- AI at Work: "$49 each, $39 each for 10–49 people and $29 each for 50 or more" (from 2027-01-02)
+- AI Literacy for Teams: "$129 each, $99 each for 5–24 people and $79 each for 25 or more"
+- Running AI Governance: "$595 each for 1–4 people, $495 each for 5–9, $445 each for 10–24 and $395 each for 25 or more"
+
 **R1: they said yes**
 > Hi {Name}, done. You'll get an email from learn@equalityconsultation.com with your sign-in link (check spam if it isn't there in a few minutes). The course takes about {2½ hours / 2 hours}, and you can stop and pick up any time. When you finish, you'll see exactly what your team would get, including the Certificate of Completion and the admin report. Any questions, just reply here.
 
 **R2: 7-day check-in (once)**
-> Hi {Name}, how is the course going? If it fits your team, seats are $129 each, $99 each for 5–24 and $79 each for 25 or more, and you can buy them here: {course link}/buy. Happy to send a quote instead if that's easier.
+> Hi {Name}, how is the course going? If it fits your team, seats are {price line}, and you can buy them here: {course link}/buy. Happy to send a quote instead if that's easier.
 
 **R3: price or details question**
-> Hi {Name}, thanks for asking. {Course} is ${129} per person, $99 each for 5–24 people and $79 each for 25 or more, with 12 months' access and a Certificate of Completion for each person who passes. You can see the full outline here: {course link}. Want a free seat to look it over first?
+> Hi {Name}, thanks for asking. {Course} is {price line}, with 12 months' access and a Certificate of Completion for each person who passes. You can see the full outline here: {course link}. Want a free seat to look it over first?
 
 **R4: wrong person / "send to X"**
 > Thanks, {Name}, appreciated. I'll reach out to {X} directly and won't email you about this again.

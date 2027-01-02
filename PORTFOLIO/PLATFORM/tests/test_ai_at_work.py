@@ -50,8 +50,8 @@ class Content(unittest.TestCase):
         self.assertEqual(set(P.page["modules"]), {"1", "2", "3", "4"})
 
     def test_candidate_price_same_as_level1(self):
-        self.assertEqual(P.tiers, [(1, 129), (5, 99), (25, 79)])
-        self.assertEqual([P.price_for(n) for n in (1, 4, 5, 24, 25)], [129, 129, 99, 99, 79])
+        self.assertEqual(P.tiers, [(1, 49), (10, 39), (50, 29)])
+        self.assertEqual([P.price_for(n) for n in (1, 9, 10, 49, 50, 499)], [49, 49, 39, 39, 29, 29])
 
     def test_no_credential_claims(self):
         text = json.dumps({k: META[k] for k in ("title", "summary", "tagline", "audience", "frameworks", "cert_line",
@@ -117,7 +117,7 @@ class App(unittest.TestCase):
         self.assertTrue(main.checkout_on(P))
         buy = c.get("/ai-at-work/buy")
         self.assertEqual(buy.status_code, 200)
-        self.assertIn("129", buy.text)
+        self.assertIn("$49 per seat, $39 from 10 seats, $29 from 50 seats", buy.text)
 
     def test_learner_can_finish_and_get_certificate(self):
         r = TestClient(main.app).post("/owner/companies", data={"key": os.environ["OWNER_KEY"], "name": "AAW Co",
