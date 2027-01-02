@@ -39,3 +39,11 @@ Goal: first paying customer, then a repeatable weekly flow of team orders. Every
 ## 5. Owner to decide
 - Search Console sign-up (candidate 4), LinkedIn page (5), reseller terms (6).
 - A second follow-up (F2) 14 days after the first: currently "one follow-up only, ever" (owner rule); not proposed unless the numbers say so.
+
+## Email test plan (owner approved 2027-01-02)
+Why: 179 December emails, 0 real replies. December mail lacked DKIM (likely spam), and half the queue goes to inboxes that don't buy training. Fix targeting and delivery first, then test wording one change at a time.
+- **Order:** `data/leads/tools/next_batch.py` sends buyer inboxes first (HR, talent, recruiting, people: 232 rows, about 2½ days), then general inboxes (info@, contact@: 723), then job-applicant inboxes (careers@, jobs@: 301) last.
+- **Test 1 (from Jan 4): price line.** Each day's 100 alternate P (with "$49 a person (less for bigger teams)") and N (without). Links tagged `?src=email-p` / `?src=email-n`; log status `sent; variant P/N`.
+- **Read it:** Friday review. Clicks per variant at learn.…/owner/visits (by source), replies and "yes" per variant in `outreach_log.csv`. After about 500 sends (250 per arm), keep the winner; a tie keeps P (the price helps buyers who click). Then Test 2: subject line.
+- **Stop rule:** if 500 well-aimed, signed sends bring 0 replies and fewer than 5 course-page clicks in total, stop adding volume and change the offer (owner to decide), e.g. one course per email, or a free 15-minute team demo.
+- **Not email only:** staffing-firm referral terms, LinkedIn company page, Google Search Console (owner to decide; §5).

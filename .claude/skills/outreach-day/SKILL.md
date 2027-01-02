@@ -43,12 +43,21 @@ python3 -I tools/addq.py /tmp/kept.csv outreach_log.csv <list-name>
 Then skim the new rows and drop obvious poor fits (micro shops, defunct, wrong company).
 
 ## 3. Send
+**Pick the rows with the script (owner, 2027-01-02: buyers first + A/B test):**
+```
+python3 -I PORTFOLIO/01_DPCERT_RESPONSIBLE_AI/data/leads/tools/next_batch.py PORTFOLIO/01_DPCERT_RESPONSIBLE_AI/data/leads/outreach_log.csv <N>
+```
+It lists today's rows in order: tier 1 (HR/talent/recruiting/people inboxes), then tier 2 (info@, contact@ ...), then tier 3 (careers@, jobs@ and other job-applicant inboxes, last). Send in that order; don't reorder. Each row has a **variant**:
+- **P** = the email exactly as below (with the $49 price sentence). Every course link ends `?src=email-p` (not `?src=email-{p|n}`).
+- **N** = the same email **without** the price sentence: S2 line ends "…gets them using AI safely in 2 hours." and S4 drops "It's $49 a person, less for bigger teams." Every course link ends `?src=email-n`.
+Log status `sent; variant P` or `sent; variant N` (the daily cap counts both). Plain-text copies use the same tagged addresses. The test runs until the owner picks a winner (Friday review: clicks per variant in learn.equalityconsultation.com/owner/visits, replies per variant in the log).
+
 Both AI courses go in the same email, in the friendly, bold voice (owner approved S2-B and S4-B 2026-12-20; AI at Work $49 price wording approved 2027-01-02). Prices in the emails must match checkout: if AI at Work's price changes, stop and report instead of sending the old price. Send with the **Workspace mailbox's** `send_message` (Sebastian@mail.equalityconsultation.com), never the equalityconsultation@gmail.com tools. If the Workspace connector is missing, send nothing and report it. HTML body, with the plain-text copy alongside (`body`).
 - **S2 rows (draft S2-CA, S2-IL, S2-CO, S2-NY, S2-US, and every older HR row):** subject `AI in your hiring tools`. Body:
-  `Hi {Company} team,` / `{opening line for the row's draft}` / `Your recruiters need to know what to look for, and this is the fastest way to get there: a 2½-hour online course they can finish this week.` / `<a href="https://learn.equalityconsultation.com/ai-literacy?src=email">See the course</a>` / `Everyone else on your team? <a href="https://learn.equalityconsultation.com/ai-at-work?src=email">AI at Work</a> gets them using AI safely in 2 hours, for $49 a person (less for bigger teams).` / `Reply "yes" and we'll set you up with a free seat.` / signature.
-  Plain text: `See the course: https://learn.equalityconsultation.com/ai-literacy?src=email` and `AI at Work: https://learn.equalityconsultation.com/ai-at-work?src=email`.
+  `Hi {Company} team,` / `{opening line for the row's draft}` / `Your recruiters need to know what to look for, and this is the fastest way to get there: a 2½-hour online course they can finish this week.` / `<a href="https://learn.equalityconsultation.com/ai-literacy?src=email-{p|n}">See the course</a>` / `Everyone else on your team? <a href="https://learn.equalityconsultation.com/ai-at-work?src=email-{p|n}">AI at Work</a> gets them using AI safely in 2 hours, for $49 a person (less for bigger teams).` / `Reply "yes" and we'll set you up with a free seat.` / signature.
+  Plain text: `See the course: https://learn.equalityconsultation.com/ai-literacy?src=email-{p|n}` and `AI at Work: https://learn.equalityconsultation.com/ai-at-work?src=email-{p|n}`.
 - **S4 rows (draft S4):** subject `Your team and AI`. Body:
-  `Hi {Company} team,` / `Your people are already using AI for email, documents and meetings. The real question: are they using it right? Our 2-hour online course shows them what AI gets wrong and what never to paste in, with a Certificate of Completion for each person. It's $49 a person, less for bigger teams.` / `<a href="https://learn.equalityconsultation.com/ai-at-work?src=email">See the course</a>` (plain text: `See the course: https://learn.equalityconsultation.com/ai-at-work?src=email`) / `Reply "yes" and the free seat is yours.` / signature.
+  `Hi {Company} team,` / `Your people are already using AI for email, documents and meetings. The real question: are they using it right? Our 2-hour online course shows them what AI gets wrong and what never to paste in, with a Certificate of Completion for each person. It's $49 a person, less for bigger teams.` / `<a href="https://learn.equalityconsultation.com/ai-at-work?src=email-{p|n}">See the course</a>` (plain text: `See the course: https://learn.equalityconsultation.com/ai-at-work?src=email-{p|n}`) / `Reply "yes" and the free seat is yours.` / signature.
   S4 is for companies with no hiring or HR angle. All rows queued before 2026-12-21 stay S2. When a top-up adds companies from a general (not HR, not staffing) list, set their draft to `S4`.
 - **Follow-up F1-B** (once, 7 days after; wording in the routine prompt and `../../PROSPECTS.md` §3) names both courses. Reply in the original thread (`search_threads in:sent to:<address>`, then `replyThreadId`), December sends included: they are in the same mailbox.
 - Voice: friendly, confident, direct. Never add false urgency or scarcity, hype claims, celebrity names, or "certified/accredited".
@@ -56,7 +65,7 @@ Both AI courses go in the same email, in the friendly, bold voice (owner approve
 - Opening lines (owner approved; draft column): S2-CA, S2-IL, S2-CO, S2-NY, S2-US: exact wording in `../../PROSPECTS.md` §3 and the `CLAUDE.md` decision log.
 - Signature, phone and postal address: **copy them from the most recent sent outreach email** (`in:sent subject:"AI in your hiring tools"`, for S4 rows too). They are never stored in this repo.
 - Use the company name as written on its site (drop "(company)", ", Inc." etc.).
-- Stop at N. Set each row to `date=<today>`, `status=sent`.
+- Stop at N. Set each row to `date=<today>`, `status=sent; variant P` or `sent; variant N`.
 
 ## 4. Finish
 - One dated line in the `CLAUDE.md` decision log (sent, replies, bounces, queue left).
