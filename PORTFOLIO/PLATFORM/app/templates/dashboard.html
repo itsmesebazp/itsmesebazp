@@ -1,0 +1,42 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon, ring with context %}
+{% block title %}My course{% endblock %}
+{% block main %}
+<div class="topbar"><div class="crumbs">{{ P.title }} · v{{ P.version }}</div><a class="btn ghost sm" href="/logout">{{ icon('logout') }} Sign out</a></div>
+<section class="welcome" style="margin-bottom:24px">
+  <div class="stack" style="--gap:10px">
+    <div class="eyebrow">Welcome back</div>
+    <h1 style="font-size:clamp(28px,3.4vw,40px)">{{ learner.name }}</h1>
+    <p class="muted">{{ passed_count }} of {{ P.n_modules }} modules passed{% if final_passed %} · final assessment passed{% endif %}. {% if not final_passed %}About {{ remaining_label }} of study left.{% endif %}</p>
+  </div>
+  {{ ring(progress, (progress * 100)|round|int ~ '%', 'complete') }}
+</section>
+
+<div class="card continue raised" style="margin-bottom:24px">
+  <div class="stack" style="--gap:6px">
+    <span class="eyebrow">{{ next.eyebrow }}</span>
+    <h2 style="font-size:22px">{{ next.title }}</h2>
+    <p class="muted">{{ next.sub }}</p>
+  </div>
+  <a class="btn" href="{{ next.href }}">{{ next.cta }} <span class="arrow">{{ icon('arrow') }}</span></a>
+</div>
+
+<div class="stats" style="margin-bottom:32px">
+  <div class="card stat"><div class="k">Modules passed</div><div class="v">{{ passed_count }}<span class="muted" style="font-size:18px">/{{ P.n_modules }}</span></div><div class="bar" style="margin-top:10px"><i style="--v:{{ passed_count / P.n_modules * 100 }}%"></i></div></div>
+  <div class="card stat"><div class="k">Average quiz score</div><div class="v">{{ avg_label }}</div><div class="s">Best attempt per module</div></div>
+  <div class="card stat"><div class="k">Study time left</div><div class="v">{{ remaining_label }}</div><div class="s">Estimated reading time</div></div>
+  <div class="card stat"><div class="k">Final assessment</div><div class="v" style="font-size:22px;margin-top:10px">{% if final_passed %}<span class="pill good">Passed · {{ final_pct }}%</span>{% elif passed_count == P.n_modules %}<span class="pill accent">Ready</span>{% else %}<span class="pill">Locked</span>{% endif %}</div><div class="s">Pass mark {{ P.pass_pct }}%</div></div>
+</div>
+
+<div class="cluster" style="justify-content:space-between;margin-bottom:14px"><h2 style="font-size:20px">Modules</h2><span class="muted" style="font-size:13.5px">Take them in any order. Quizzes can be retaken.</span></div>
+<div class="module-grid">
+{% for m in nav_modules %}
+  <a class="card mcard" href="{{ P.base }}/module/{{ m.n }}">
+    <div class="top"><span class="n">MODULE {{ '%02d' % m.n }}</span>
+      {% if m.passed %}<span class="pill good">Passed</span>{% elif m.best is not none %}<span class="pill warn">Retake</span>{% else %}<span class="pill">Not started</span>{% endif %}</div>
+    <h3>{{ m.title }}</h3>
+    <div class="foot"><span>{{ icon('clock') }} {{ m.minutes }} min</span><span class="mono">{% if m.best is not none %}Best {{ (m.best * 100)|round|int }}%{% else %}{{ m.qcount }} questions{% endif %}</span></div>
+  </a>
+{% endfor %}
+</div>
+{% endblock %}

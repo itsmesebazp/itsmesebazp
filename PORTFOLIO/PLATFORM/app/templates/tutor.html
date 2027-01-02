@@ -1,0 +1,31 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Ask the tutor{% endblock %}
+{% block main %}
+{% set labels = {'official': ('Official requirement', 'accent'), 'course': ('Course explanation', ''), 'recommend': ('Recommendation', 'good'), 'unverified': ('Interpretation: check it', 'warn')} %}
+<div class="topbar"><div class="crumbs"><a href="{{ P.base }}">{{ P.short }}</a> / Ask the tutor</div></div>
+<div class="stack" style="--gap:6px;margin-bottom:18px;max-width:760px">
+  <div class="eyebrow">AI tutor · answers from this course only</div>
+  <h1 style="font-size:clamp(26px,3.2vw,36px)">Ask the tutor</h1>
+  <p class="muted">The tutor is an AI that answers from the lessons and glossary of this course. Each part of an answer is labelled: an official requirement (with its article or clause), the course's explanation, a recommendation, or an interpretation you should check. It can be wrong: the cited source always prevails. It can't give legal advice or speak for any certification body.</p>
+</div>
+<form method="post" action="{{ P.base }}/ask" class="card stack" style="--gap:10px;max-width:760px;margin-bottom:22px">
+  <label for="q"><b>Your question</b></label>
+  <textarea class="input" id="q" name="question" rows="3" maxlength="600" required placeholder="e.g. When does a deployer become a provider?">{{ q }}</textarea>
+  <div><button class="btn" type="submit">{{ icon('search') }} Ask</button></div>
+</form>
+{% if A %}
+<section class="stack" style="--gap:12px;max-width:760px" aria-live="polite">
+  {% if A.status == 'limit' %}<div class="notice">{{ icon('info') }} <span>You've reached today's limit of questions. Try again tomorrow, or email <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a>.</span></div>
+  {% elif A.status in ('busy', 'error') %}<div class="notice">{{ icon('info') }} <span>The tutor isn't available right now. Please try again in a few minutes.</span></div>
+  {% elif not A.covered %}<div class="notice">{{ icon('info') }} <span>The course doesn't answer this directly{% if A.excerpts %}. The closest sections are listed below{% endif %}. For anything else, a person can help: <a href="mailto:{{ CONTACT }}?subject={{ ('Question: ' ~ P.short)|urlencode }}">{{ CONTACT }}</a>.</span></div>{% endif %}
+  {% for p in A.parts %}
+    <div class="card"><span class="pill {{ labels[p.kind][1] }}">{{ labels[p.kind][0] }}</span>
+      <p style="margin:10px 0 0;line-height:1.65">{{ p.text }}</p>
+      {% if p.source %}<p class="muted mono" style="font-size:12.5px;margin:6px 0 0">{{ p.source }}</p>{% endif %}</div>
+  {% endfor %}
+  {% if A.modules %}<p>Read more: {% for n in A.modules %}<a href="{{ P.base }}/module/{{ n }}">Module {{ n }}: {{ P.mod[n].title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+  {% if A.excerpts %}<p class="muted" style="font-size:13px">Based on: {{ A.excerpts|join('; ') }}</p>{% endif %}
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,11 @@
+task,eu_ai_act,nist_ai_rmf,iso_iec_42001,gdpr,colorado_sb_26_189,verification
+AI inventory & role,Art. 3; Art. 6; Art. 25,MAP,Cl. 4 (scope/context),Art. 30,Identify ADMT in consequential decisions,SME verify CO text
+Risk classification,Art. 5; Art. 6 + Annex III; Art. 50,MAP 1-5,Cl. 6.1,Art. 35(1),Consequential decision scope,SME verify CO text
+Impact assessment,Art. 27 (FRIA; certain deployers),MAP; MEASURE,Cl. 6.1 AI system impact assessment,Art. 35 DPIA,Per statute + AG rules,verify
+Human oversight,Art. 14; Art. 26(2),MANAGE,Annex A (paraphrase only),Art. 22(3),Per statute,verify
+Transparency & notice,Art. 13; Art. 50,GOVERN; MAP,Annex A (paraphrase only),Arts. 13-15,Notice duties,verify
+Logging & records,Art. 12; Art. 26(6) (>=6 months),MEASURE,Cl. 7.5 documented information,Art. 30,—,
+AI literacy & competence,Art. 4 (as amended: support measures),GOVERN 2,Cl. 7.2; 7.3,Art. 39(1)(b),—,verify amended Art. 4 text
+Vendor management,Art. 13; Art. 25; Art. 26,GOVERN 6,Cl. 8 + Annex A (paraphrase only),Art. 28,—,
+Monitoring & incidents,Art. 26(5); Art. 72; Art. 73,MANAGE 4,Cl. 9; Cl. 10,Arts. 33-34,AG enforcement; 60-day cure,
+Workforce notice,Art. 26(7),GOVERN,Cl. 7.4 communication,Art. 88 (national employment rules),—,

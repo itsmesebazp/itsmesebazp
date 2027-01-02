@@ -1,0 +1,56 @@
+<div class="box objectives"><h3>By the end of this module you can</h3>
+<ul>
+<li>Calculate the wet film thickness (WFT) needed for a target dry film thickness (DFT), with and without thinner.</li>
+<li>Calculate the theoretical spreading rate of a coating.</li>
+<li>Describe how DFT gauges are verified and how SSPC-PA 2 sets measurement frequency.</li>
+<li>Judge whether readings meet a specification.</li>
+</ul></div>
+
+<p>Film thickness is the most measured property in coating inspection, because both too little and too much cause failure. Too thin: holidays, poor barrier, early rust. Too thick: cracking (especially inorganic zincs), sagging, solvent entrapment, poor cure and wasted money.</p>
+
+<h2>Mixing and application checks</h2>
+<ul>
+<li>Check the product, batch numbers and shelf life against the approved list.</li>
+<li>Two-component products: whole kits mixed at the stated ratio, induction time observed, pot life tracked.</li>
+<li>Thinner: the type and maximum percentage on the PDS; record the amount added.</li>
+<li>Application method (brush, roller, conventional or airless spray, plural component) as specified. Stripe coats on edges, welds and corners if specified, because sprayed films pull thin on edges.</li>
+</ul>
+
+<h2>From DFT to WFT</h2>
+<p>Only the solids remain in the dry film. So:</p>
+<div class="box key"><p><b>WFT = DFT ÷ volume solids</b><br>
+With thinner added (as a percentage of the paint volume): <b>WFT = DFT × (1 + thinner fraction) ÷ volume solids</b></p></div>
+<p><b>Example.</b> Target DFT 125 µm (5 mils), volume solids 60%: WFT = 125 / 0.60 ≈ <b>208 µm</b> (8.3 mils). With 10% thinning: WFT = 125 × 1.10 / 0.60 ≈ <b>229 µm</b> (9.2 mils).</p>
+<p>The applicator checks WFT with a notched wet-film comb as they spray [[ASTM D4414]]. WFT is a control during application. Acceptance is based on DFT.</p>
+<p><a href="/templates/wft_dft_calculator.csv" download>Download the WFT/DFT worksheet (CSV)</a></p>
+
+<h2>Spreading rate</h2>
+<p>One US gallon spread at 1 mil wet covers 1,604 ft². So the theoretical coverage is:</p>
+<div class="box key"><p><b>ft²/gal = (1,604 × volume solids fraction) ÷ DFT in mils</b><br>
+<b>m²/L = (volume solids % × 10) ÷ DFT in µm</b></p></div>
+<p><b>Example.</b> Volume solids 60%, DFT 5 mils: 1,604 × 0.60 / 5 ≈ <b>192 ft²/gal</b>. Metric: 60 × 10 / 125 = <b>4.8 m²/L</b>. Real coverage is lower because of losses (overspray, profile, waste), which may be 20–50% or more on complex steel [[?]].</p>
+
+<h2>Measuring DFT</h2>
+<p>On steel, DFT is measured non-destructively with magnetic gauges. ASTM D7091 and SSPC-PA 2 describe two types [[ASTM D7091]][[SSPC-PA 2]]:</p>
+<ul>
+<li><b>Type 1 (magnetic pull-off):</b> a permanent magnet and spring, for example "banana" gauges.</li>
+<li><b>Type 2 (electronic):</b> a probe with electronic circuitry. Most gauges in use today are Type 2.</li>
+</ul>
+<p>Before use, the gauge's <b>accuracy is verified</b> on certified coated thickness standards that bracket the expected thickness. Type 2 gauges may also be <b>adjusted</b> to the job, for example on the blasted, uncoated surface or with shims, to account for profile and steel. The gauge's calibration (done by the manufacturer or a lab, with a certificate) is separate from these daily checks. Record what you did and the results.</p>
+
+<h3>How many readings: SSPC-PA 2</h3>
+<p>SSPC-PA 2 builds up measurements in three levels [[SSPC-PA 2]]:</p>
+<ul>
+<li>A <b>gauge reading</b>: one reading.</li>
+<li>A <b>spot measurement</b>: the average of at least three gauge readings taken within a circle about 1.5 in (4 cm) in diameter.</li>
+<li>An <b>area measurement</b>: five spot measurements spaced over a 100 ft² (about 10 m²) area.</li>
+</ul>
+<p>The number of 100 ft² areas measured depends on the size of the job. For structures up to 300 ft², each 100 ft² area is measured; for 300–1,000 ft², three 100 ft² areas are chosen at random; and above 1,000 ft², three areas for the first 1,000 ft² plus one for each additional 1,000 ft² [[SSPC-PA 2]][[?]].</p>
+<p>By default (restriction level 3), individual <b>spot</b> measurements may be as low as 80% of the specified minimum and as high as 120% of the specified maximum, but the <b>area average</b> must fall within the specified range. The specification can choose stricter or looser levels [[SSPC-PA 2, App. 1]][[?]].</p>
+
+<div class="box scenario"><h3>Workplace scenario</h3>
+<p>Specified DFT is 100–150 µm. In one 100 ft² area your five spot measurements are 95, 110, 128, 175 and 140 µm.</p>
+<p><b>Is it acceptable at restriction level 3?</b> Spot limits are 80–180 µm, so every spot is within limits (95 is above 80; 175 is below 180). The area average is (95 + 110 + 128 + 175 + 140) / 5 = 129.6 µm, which is inside 100–150. <b>Conforms.</b> Still record the 175 µm spot: if this is an inorganic zinc, excess thickness can mud-crack, so look closely.</p></div>
+
+<div class="box exercise" data-minutes="10"><h3>Exercise · 10 minutes</h3>
+<p>A specification calls for 75–100 µm of a primer with 72% volume solids, thinned 5%. (a) What WFT should the painter aim for at 90 µm DFT? (b) What is the theoretical spreading rate at 90 µm in m²/L? (c) If spot readings in an area are 60, 85, 92, 98 and 104 µm, does it conform at restriction level 3?</p></div>

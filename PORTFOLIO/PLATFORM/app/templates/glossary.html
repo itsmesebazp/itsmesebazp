@@ -1,0 +1,46 @@
+{% extends layout %}
+{% block title %}Glossary · {{ P.title }}{% endblock %}
+{% block main %}
+<style>
+  .gloss{max-width:860px;margin:0 auto;padding:32px 16px 64px}
+  .gloss .letters{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 22px}
+  .gloss .letters a{font:600 13px var(--mono);padding:4px 9px;border:1px solid var(--line);border-radius:8px;text-decoration:none}
+  .gloss dl{margin:0}
+  .gloss dt{font-weight:650;font-size:17px;margin-top:22px;scroll-margin-top:80px}
+  .gloss dd{margin:6px 0 0;line-height:1.65}
+  .gloss .src{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+  .gloss .filter{max-width:360px}
+</style>
+<div class="gloss">
+  {% if layout == 'app_base.html' %}<div class="topbar" style="margin:-32px -16px 18px"><div class="crumbs"><a href="{{ P.base }}">{{ P.short }}</a> / Glossary</div></div>{% endif %}
+  <div class="eyebrow">{{ P.title }}</div>
+  <h1 style="font-size:clamp(28px,3.6vw,40px);margin:6px 0 8px">Glossary</h1>
+  <p class="muted">{{ terms|length }} terms used in the course, in plain words, each with the article or clause it comes from. Where the exact wording matters, read the source: it always prevails over our summary.</p>
+  <label class="stack" style="--gap:4px;margin-top:16px"><span class="sr-only">Filter terms</span>
+    <input class="input filter" type="search" placeholder="Filter terms…" data-gloss-filter></label>
+  <nav class="letters" aria-label="Jump to letter">{% for l in letters %}<a href="#letter-{{ l }}">{{ l }}</a>{% endfor %}</nav>
+  <dl>
+  {% set ns = namespace(prev='') %}
+  {% for t in terms %}
+    {% set l = t.term[0]|upper %}
+    <div data-term="{{ (t.term ~ ' ' ~ t.definition)|lower }}">
+      <dt id="{{ ('letter-' ~ l) if l != ns.prev else ('t-' ~ loop.index) }}">{{ t.term }}</dt>
+      <dd>{{ t.definition }}
+        <span class="src">Source: {{ refs[t.ref_id].title if t.ref_id in refs else t.ref_id }}, {{ t.pinpoint }}{% if refs[t.ref_id] and refs[t.ref_id].url %} · <a href="{{ refs[t.ref_id].url }}" rel="noopener">official text</a>{% endif %} · Module {{ t.module }}</span></dd>
+    </div>
+    {% set ns.prev = l %}
+  {% endfor %}
+  </dl>
+  {% if layout != 'app_base.html' %}<p class="muted" style="margin-top:32px">These terms come from <a href="/{{ P.slug }}">{{ P.title }}</a>, a self-paced online course that awards a Certificate of Completion.</p>{% endif %}
+</div>
+<script>
+  (() => {
+    const f = document.querySelector('[data-gloss-filter]');
+    if (!f) return;
+    f.addEventListener('input', () => {
+      const q = f.value.trim().toLowerCase();
+      document.querySelectorAll('[data-term]').forEach(el => { el.hidden = q && !el.dataset.term.includes(q); });
+    });
+  })();
+</script>
+{% endblock %}

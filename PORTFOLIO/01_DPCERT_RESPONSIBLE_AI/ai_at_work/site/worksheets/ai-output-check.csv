@@ -1,0 +1,5 @@
+Output checked (what and when),Facts: names / numbers / dates / prices correct? What did I fix?,Sources: do they exist and say this?,Fit: matches our real policy / product / situation?,Fairness and tone: anything that could stereotype or offend?,Data: anything confidential or personal that should not go to this reader?,Stakes (low / medium / high),Second reviewer needed? Who?,Result (used as is / edited / not used)
+"Example: AI summary of supplier contract, 3 Mar","Notice period said 30 days; contract says 90 days after the first 24 months","No sources given","No: missed the cancellation fee",OK,"Contains contract value; internal only",High,Contracts team,Edited
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,

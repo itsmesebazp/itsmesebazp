@@ -1,0 +1,2 @@
+location,time,air_temp_C,rh_pct,dew_point_C (Magnus formula; see lesson 5),surface_temp_C,margin_C (surface minus dew point),product_min_surface_C,product_max_rh_pct,go_no_go (margin >= 3 C and within product limits),initials
+Tank course 3 north,08:00,20,70,14.4,16.0,1.6,10,85,NO-GO (margin < 3),

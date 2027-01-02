@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2026-12-06",
+  "candidate": "search-k-3",
+  "mode": "retrieval",
+  "change": "k=3",
+  "kept": false,
+  "why": "broke questions that passed before: aig-15",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-k-4",
+  "mode": "retrieval",
+  "change": "k=4",
+  "kept": false,
+  "why": "broke questions that passed before: aig-15",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-k-6",
+  "mode": "retrieval",
+  "change": "k=6",
+  "kept": false,
+  "why": "train score 0.8108 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-k-8",
+  "mode": "retrieval",
+  "change": "k=8",
+  "kept": false,
+  "why": "train score 0.7708 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-title_weight-2",
+  "mode": "retrieval",
+  "change": "title_weight=2",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-title_weight-3",
+  "mode": "retrieval",
+  "change": "title_weight=3",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-expand-fines",
+  "mode": "retrieval",
+  "change": "query_expand={\"fines\": \"penalties penalty enforcement\"}",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-expand-banned",
+  "mode": "retrieval",
+  "change": "query_expand={\"banned\": \"prohibited\"}",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-expand-chatbot",
+  "mode": "retrieval",
+  "change": "query_expand={\"chatbot\": \"interact transparency notice\"}",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-expand-supplier",
+  "mode": "retrieval",
+  "change": "query_expand={\"supplier\": \"vendor\"}",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-expand-vendor",
+  "mode": "retrieval",
+  "change": "query_expand={\"vendor\": \"supplier\"}",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-expand-records",
+  "mode": "retrieval",
+  "change": "query_expand={\"records\": \"evidence\"}",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-expand-resume",
+  "mode": "retrieval",
+  "change": "query_expand={\"resume\": \"cv candidate personal data\"}",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ },
+ {
+  "date": "2026-12-06",
+  "candidate": "search-expand-unfairly",
+  "mode": "retrieval",
+  "change": "query_expand={\"unfairly\": \"bias discrimination adverse impact\"}",
+  "kept": false,
+  "why": "train score 0.8308 not above 0.8308",
+  "note": ""
+ }
+]

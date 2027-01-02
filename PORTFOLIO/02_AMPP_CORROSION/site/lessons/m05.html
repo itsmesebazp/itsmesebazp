@@ -1,0 +1,50 @@
+<div class="box objectives"><h3>By the end of this module you can</h3>
+<ul>
+<li>Measure air temperature, relative humidity, dew point and surface temperature.</li>
+<li>Calculate dew point from temperature and relative humidity.</li>
+<li>Apply the "surface at least 3 °C (5 °F) above dew point" rule and the product's own limits to make a go/no-go decision.</li>
+</ul></div>
+
+<p>If the steel surface is at or below the dew point, water condenses on it: a film you often cannot see. Blasted steel flash-rusts, and coating applied over it loses adhesion or traps moisture. Ambient checks are cheap and quick, and skipping them is one of the most common causes of coating failure.</p>
+
+<h2>The four readings</h2>
+<div class="tablewrap"><table>
+<tr><th>Reading</th><th>Instrument</th></tr>
+<tr><td>Air (dry-bulb) temperature</td><td>Psychrometer or electronic hygrometer</td></tr>
+<tr><td>Relative humidity (RH)</td><td>Sling or electronic psychrometer (wet- and dry-bulb), or electronic hygrometer [[ASTM E337]]</td></tr>
+<tr><td>Dew point</td><td>Calculated, from psychrometric tables or by an electronic gauge</td></tr>
+<tr><td>Surface temperature</td><td>Contact thermometer or electronic surface probe, measured on the steel itself</td></tr>
+</table></div>
+<p>Take readings <b>where the work is</b>: inside the tank, under the bridge deck, on the shaded side. Conditions can differ a lot from the site office. Take them before work starts, before each coat, and periodically during the shift (the specification may set a frequency, often every few hours), and whenever conditions change.</p>
+
+<h2>Calculating dew point</h2>
+<p>Electronic gauges calculate it for you, but you should be able to check it. A widely used approximation is the Magnus formula [[Magnus–Tetens approximation]]:</p>
+<div class="box key"><p>γ = ln(RH/100) + (17.62 × T) / (243.12 + T)<br>
+Dew point T<sub>d</sub> = (243.12 × γ) / (17.62 − γ)<br>
+with T in °C. It is accurate to within a few tenths of a degree in normal painting conditions.</p></div>
+<p><b>Worked example.</b> Air 20 °C, RH 70%.<br>
+γ = ln(0.70) + (17.62 × 20)/(263.12) = −0.357 + 1.339 = 0.983.<br>
+T<sub>d</sub> = (243.12 × 0.983)/(17.62 − 0.983) = 239.0/16.64 ≈ <b>14.4 °C</b>.</p>
+<p>Rules of thumb: at 100% RH the dew point equals the air temperature; each drop of roughly 5% RH near 50–90% RH lowers the dew point by about 1 °C at room temperature [[?]].</p>
+<p><a href="/templates/dew_point_calculator.csv" download>Download the dew-point worksheet (CSV)</a></p>
+
+<h2>The go/no-go decision</h2>
+<p>Most specifications and data sheets require:</p>
+<ul>
+<li><b>Surface temperature at least 3 °C (5 °F) above the dew point</b>, a near-universal industry practice [[ISO 8502-4]][[?]];</li>
+<li>Air and surface temperatures within the product's minimum and maximum limits;</li>
+<li>RH below the product's maximum (often 85%), and for moisture-cure products, <b>above</b> a minimum;</li>
+<li>Conditions expected to stay within limits until the coating has dried enough to resist condensation.</li>
+</ul>
+<p>Use whichever limit is strictest. Note the 3 °C / 5 °F margin is not an exact conversion (3 °C is 5.4 °F). Follow the unit the specification uses.</p>
+<p><b>Worked example continued.</b> Dew point 14.4 °C; steel surface measured at 16.0 °C. Margin = 1.6 °C, which is less than 3 °C. <b>No-go</b>, even though no water is visible. Options: wait for the steel to warm, use dehumidification or heating (if the specification allows), or reschedule.</p>
+
+<div class="box key"><h3>Watch the time of day</h3>
+<p>Steel cools quickly at dusk and under clear night skies, often faster than the air. A coat applied at 3 p.m. that is still wet at 6 p.m. can be hit by condensation. Check the forecast and the product's dry-to-touch time before allowing a late-afternoon coat.</p></div>
+
+<div class="box scenario"><h3>Workplace scenario</h3>
+<p>Inside an enclosed tank with dehumidification running, the readings are: air 18 °C, RH 45%, steel 17 °C. Outside, it's raining. The contractor asks whether the rain means they must stop.</p>
+<p><b>What do you do?</b> Calculate: dew point at 18 °C and 45% RH is about 5.9 °C. The steel is about 11 °C above the dew point, so conditions <i>inside</i> are acceptable if they're within the product's limits. Record the readings and the location, and keep monitoring in case the dehumidifier fails.</p></div>
+
+<div class="box exercise" data-minutes="10"><h3>Exercise · 10 minutes</h3>
+<p>Using the worksheet or the formula, find the dew point and decide go/no-go for each case (product limits: surface 10–40 °C, RH ≤ 85%): (a) air 25 °C, RH 60%, steel 22 °C; (b) air 12 °C, RH 88%, steel 12 °C; (c) air 8 °C, RH 50%, steel 6 °C.</p></div>

@@ -1,0 +1,33 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Exams · Owner console{% endblock %}
+{% block main %}
+<div class="container" style="padding-block:40px 20px">
+  <div class="topbar"><div class="stack" style="--gap:4px"><div class="eyebrow">Owner console</div><h1 style="font-size:32px">External exams</h1></div><a class="btn ghost sm" href="/owner">Customers</a></div>
+  {% if not progs %}<div class="card empty">{{ icon('award') }}<p>No program has an external exam set up. Add <code>external_exam</code> to a program's <code>program.json</code> once the agreement with the exam body is signed.</p></div>{% endif %}
+  {% for g in progs %}
+  <section class="card stack" style="--gap:14px;margin-bottom:20px">
+    <div class="cluster"><h2 style="font-size:20px">{{ g.P.title }}</h2><span class="pill">{{ g.P.external_exam.provider }} · {{ g.P.external_exam.mode }}</span>{% if not g.P.exam_on %}<span class="pill bad">switched off</span>{% endif %}</div>
+    {% if g.P.external_exam.mode == 'voucher' %}
+    <form method="post" action="/owner/exams/vouchers" class="stack" style="--gap:8px">
+      <input type="hidden" name="program" value="{{ g.P.slug }}">
+      <label class="field">Add voucher codes (one per line) · <b>{{ g.free }}</b> unused<textarea class="input" name="codes" rows="3" required></textarea></label>
+      <button class="btn sm">{{ icon('plus') }} Add codes</button>
+    </form>
+    {% endif %}
+    <div class="tablewrap"><table class="data">
+      <thead><tr><th>Learner</th><th>Company</th><th>Status</th><th>Change</th></tr></thead>
+      <tbody>{% for r in g.rows %}<tr>
+        <td><b>{{ r.name }}</b><div class="muted" style="font-size:13px">{{ r.email }}</div></td>
+        <td>{{ r.company or '–' }}</td>
+        <td>{{ statuses[r.status] }}{% if r.note %}<div class="muted" style="font-size:12.5px">{{ r.note }}</div>{% endif %}</td>
+        <td><form method="post" action="/owner/exams/status" class="cluster" style="--gap:6px;flex-wrap:nowrap">
+          <input type="hidden" name="learner_id" value="{{ r.learner_id }}"><input type="hidden" name="program" value="{{ g.P.slug }}">
+          <label class="sr-only" for="st{{ r.learner_id }}{{ g.P.slug }}">Status</label>
+          <select class="input" id="st{{ r.learner_id }}{{ g.P.slug }}" name="status" style="padding:6px 8px;font-size:13px">{% for k, v in statuses.items() %}<option value="{{ k }}" {{ 'selected' if k == r.status }}>{{ v }}</option>{% endfor %}</select>
+          <button class="btn ghost sm">Save</button></form></td></tr>{% endfor %}</tbody>
+    </table>{% if not g.rows %}<div class="empty"><p>No learners have reached the exam yet.</p></div>{% endif %}</div>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "site_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}Sign in{% endblock %}
+{% block main %}
+<div class="center-page"><div class="center-card">
+  {% if not sent %}
+  <div class="badge">{{ icon('mail') }}</div>
+  <div class="eyebrow">Sign in</div>
+  <h1 style="font-size:clamp(26px,3.4vw,36px)">Sign in with your email</h1>
+  <p class="muted" style="font-size:16px">No password needed. Enter the work email your company enrolled you with, and we'll email you a one-time sign-in link.</p>
+  <form method="post" action="/signin" class="stack" style="--gap:10px;width:100%;max-width:380px;text-align:left">
+    <label class="field">Work email<input class="input" type="email" name="email" required autocomplete="email" autofocus placeholder="you@company.com"></label>
+    <button class="btn">Email me a sign-in link</button>
+  </form>
+  <p class="muted" style="font-size:13.5px">Company admins use the same form with their admin email.</p>
+  {% else %}
+  <div class="badge">{{ icon('check') }}</div>
+  <div class="eyebrow">Check your inbox</div>
+  <h1 style="font-size:clamp(26px,3.4vw,36px)">Check your email</h1>
+  <p class="muted" style="font-size:16px">If <b>{{ email }}</b> is enrolled, a sign-in link is on its way. It works once and expires in 30 minutes. Check your spam folder if you don't see it within a few minutes.</p>
+  <div class="cluster" style="justify-content:center"><a class="btn secondary" href="/signin">Use a different email</a></div>
+  <p class="muted" style="font-size:13.5px">Still stuck? Ask your company admin, or email <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a>.</p>
+  {% endif %}
+</div></div>
+{% endblock %}

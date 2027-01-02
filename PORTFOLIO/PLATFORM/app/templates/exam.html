@@ -1,0 +1,50 @@
+{% extends "app_base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}{{ X.name }}{% endblock %}
+{% block main %}
+<div class="topbar"><div class="crumbs"><a href="{{ P.base }}">{{ P.short }}</a> / Exam</div></div>
+<section class="page-title"><div class="eyebrow">Final step · {{ X.provider }}</div>
+  <h1 style="font-size:clamp(28px,3.4vw,40px)">{{ X.name }}</h1>
+  <p>This exam is set, invigilated and graded by {{ X.provider }}, independently of {{ BRAND }}. {{ X.provider }} decides the result and which credential it awards.</p></section>
+{% if not ready %}
+<div class="card empty">{{ icon('lock') }}<p>Finish all modules and the final assessment first. Your exam opens as soon as you have your Certificate of Completion.</p>
+  <a class="btn" href="{{ P.base }}">Back to my course</a></div>
+{% else %}
+<div class="grid-2" style="align-items:start">
+  <div class="card stack" style="--gap:14px">
+    {% if st %}<div class="cluster"><span class="pill {{ 'good' if st.status == 'passed' else '' }}">{{ st_label }}</span><span class="muted" style="font-size:13px">updated {{ st.updated_at[:10] }}</span></div>{% endif %}
+    {% if X.mode == 'voucher' %}
+      {% if voucher %}
+        <h2 style="font-size:20px">Your exam voucher</h2>
+        <div class="link-box"><code class="mono">{{ voucher.code }}</code><button class="btn sm" type="button" data-copy="{{ voucher.code }}" data-copied="Voucher copied">{{ icon('copy') }} Copy</button></div>
+        <p class="muted" style="font-size:14px">Keep this code private. It works once, in your own name.</p>
+      {% elif st and st.status == 'requested' %}
+        <h2 style="font-size:20px">Your voucher is on its way</h2>
+        <p>We've been told you're ready and will email your voucher within 2 business days.</p>
+      {% else %}
+        <h2 style="font-size:20px">Get your exam voucher</h2>
+        <p>Your course includes the exam. Get your personal voucher, then book the exam with {{ X.provider }}.</p>
+        <form method="post"><button class="btn">{{ icon('award') }} Get my voucher</button></form>
+      {% endif %}
+    {% elif X.mode == 'dashboard' %}
+      {% if st %}
+        <h2 style="font-size:20px">You're on the list</h2>
+        <p>We register you with {{ X.provider }} within 2 business days. {{ X.provider }} then emails you how to book your exam.</p>
+      {% else %}
+        <h2 style="font-size:20px">Ask for your exam seat</h2>
+        <p>Your course includes the exam. We register you with {{ X.provider }}; they email you how to book it.</p>
+        <form method="post"><button class="btn">{{ icon('award') }} Register me for the exam</button></form>
+      {% endif %}
+    {% else %}
+      <h2 style="font-size:20px">Book your exam with {{ X.provider }}</h2>
+    {% endif %}
+    {% if X.url %}<a class="btn secondary" href="{{ X.url }}" target="_blank" rel="noopener">Open {{ X.provider }} exams <span class="arrow">{{ icon('arrow') }}</span></a>{% endif %}
+  </div>
+  <div class="card stack" style="--gap:10px">
+    <h3>How it works</h3>
+    <ol class="stack" style="--gap:6px;padding-left:20px">{% for s in X.steps or [] %}<li>{{ s }}</li>{% endfor %}</ol>
+    {% if X.note %}<p class="muted" style="font-size:13.5px">{{ X.note }}</p>{% endif %}
+  </div>
+</div>
+{% endif %}
+{% endblock %}

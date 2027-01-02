@@ -1,0 +1,23 @@
+{% extends "program.html" %}
+{% from "_macros.html" import certificate with context %}
+{#- Running AI Governance: the shared course page (PLATFORM/app/templates/program.html) with a lesson preview in the hero. -#}
+{% block hero_visual %}
+<div class="preview" aria-hidden="true">
+  <div class="preview-bar"><div class="dots"><i></i><i></i><i></i></div><span class="mono">Module 2 · Roles and scope</span><span>12 min left</span></div>
+  <div class="preview-body">
+    <div class="preview-main">
+      <div class="eyebrow" style="font-size:11px">§ 1</div>
+      <h4>When a deployer becomes a provider</h4>
+      <p>Article 25(1) shifts provider duties onto a deployer that puts its own name on a high-risk system <span class="cite">Art. 25(1)(a)</span>, makes a substantial modification <span class="cite">Art. 25(1)(b)</span>, or changes its intended purpose <span class="cite">Art. 25(1)(c)</span>.</p>
+      <p>The Act also reaches companies outside the EU when the system's output is used in the EU <span class="cite">Art. 2(1)(c)</span>.</p>
+    </div>
+    <div class="preview-margin">
+      <div><b>Source</b>Reg. (EU) 2024/1689</div>
+      <div><b>Defined in</b>Art. 3(3), 3(4)</div>
+      <div><b>Also see</b>ISO/IEC 42001 cl. 4.3</div>
+    </div>
+  </div>
+  <div class="preview-foot"><span class="mono" style="font-size:12px;color:var(--muted)">Progress</span><div class="bar"><i style="--v:62%"></i></div><span class="pill accent">Quiz next</span></div>
+</div>
+<div class="hero-cert" aria-hidden="true">{{ certificate(sample_cert, uid="hero", sub=P.cert_line, hours=P.total_hours) }}</div>
+{% endblock %}
