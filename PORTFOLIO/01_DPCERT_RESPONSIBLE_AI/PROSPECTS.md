@@ -100,6 +100,13 @@ Owner, 2026-12-20: sell both AI courses through the same email. One main offer s
 
 ("See the course" → /ai-at-work. Same short signature and opt-out.)
 
+### AI at Work price line (CANDIDATE 2027-01-02, owner to approve; daily sends keep the approved S2-B line until then)
+Replaces only the AI at Work sentence in S2-B. Prices must match checkout ($49 for 1–9, $39 for 10–49, $29 for 50–499).
+- Current (approved): "Everyone else on your team? AI at Work gets them using AI safely in 2 hours."
+- **Option A (recommended):** "Everyone else on your team? AI at Work gets them using AI safely in 2 hours, for $49 a person (less for bigger teams)."
+- **Option B:** "Everyone else on your team? AI at Work gets them using AI safely in 2 hours: $49 a person, or $29 each for 50 or more."
+- Optional matching S4-B sentence, added after "...with a Certificate of Completion for each person.": "It's $49 a person, less for bigger teams."
+
 ### Bold, friendly voice (owner APPROVED 2026-12-20; daily sends use S2-B, S4-B and F1-B from Dec 21; they replace S2 + AI at Work line, S4 and F1)
 Owner, 2026-12-20: add AI at Work to the follow-up too, and make the emails friendly with the confident, direct energy of a top salesperson. Guardrails kept: short, one clear ask, no false urgency or scarcity, no "certified/accredited", Certificate of Completion only, same signature and "no thanks" opt-out. No celebrity names in the emails.
 
