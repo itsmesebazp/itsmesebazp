@@ -329,6 +329,22 @@ class Checkout(unittest.TestCase):
         sig = hmac.new(secret.encode(), ts.encode() + b"." + body, hashlib.sha256).hexdigest()
         return c.post("/stripe/webhook", content=body, headers={"stripe-signature": f"t={ts},v1={sig}"})
 
+    def test_link_tag_follows_visitor_to_order(self):
+        c = TestClient(main.app)
+        page = c.get("/demo?src=email-p").text
+        self.assertIn('/demo/buy?src=email-p"', page)  # buy links carry the email tag
+        self.assertIn('/demo/buy"', c.get("/demo").text)  # no tag, plain link
+        buy = c.get("/demo/buy?src=Email-P<x>").text
+        self.assertIn('name="src" value="email-px"', buy)  # sanitised
+        r = c.post("/demo/buy", data={"company": "Tagco", "admin_email": "a@tagco.com", "seats": 3,
+                                       "terms": "yes", "src": "email-p"}, follow_redirects=False)
+        self.assertIn(r.status_code, (302, 303))
+        row = main.db().execute("SELECT src FROM orders WHERE company='Tagco'").fetchone()
+        self.assertEqual(row["src"], "email-p")
+        self.assertTrue(self.calls[-1][1]["cancel_url"].endswith("/demo/buy?src=email-p"))
+        report = c.post("/owner/visits", data={"key": os.environ["OWNER_KEY"]}).text
+        self.assertIn("email-p", report.split("Orders by source")[1])
+
     def test_min_order_and_paid_webhook_creates_company(self):
         self.assertEqual(DEMO.min_seats, 3)  # $250 minimum at $100 a seat
         c = TestClient(main.app)

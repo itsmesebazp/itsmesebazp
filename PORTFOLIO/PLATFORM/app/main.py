@@ -97,7 +97,7 @@ CREATE TABLE IF NOT EXISTS exam_status(learner_id INTEGER NOT NULL, program TEXT
   updated_at TEXT NOT NULL, note TEXT, PRIMARY KEY(learner_id, program));
 CREATE TABLE IF NOT EXISTS orders(id INTEGER PRIMARY KEY, program TEXT NOT NULL, seats INTEGER NOT NULL,
   amount_cents INTEGER NOT NULL, company TEXT NOT NULL, admin_email TEXT NOT NULL, status TEXT NOT NULL,
-  stripe_session TEXT UNIQUE, company_id INTEGER, created_at TEXT NOT NULL, paid_at TEXT);
+  stripe_session TEXT UNIQUE, company_id INTEGER, created_at TEXT NOT NULL, paid_at TEXT, src TEXT);
 CREATE TABLE IF NOT EXISTS waitlist(id INTEGER PRIMARY KEY, program TEXT NOT NULL, email TEXT NOT NULL,
   company TEXT, seats INTEGER, consent_at TEXT NOT NULL, removed_at TEXT, UNIQUE(program, email));
 CREATE TABLE IF NOT EXISTS practice_attempts(id INTEGER PRIMARY KEY, learner_id INTEGER NOT NULL, program TEXT NOT NULL,
@@ -122,6 +122,12 @@ def db() -> sqlite3.Connection:
     con = sqlite3.connect(os.environ.get("DB_PATH", str(APP_DIR / "platform.db")))
     con.row_factory = sqlite3.Row
     con.executescript(SCHEMA)
+    if "src" not in {r[1] for r in con.execute("PRAGMA table_info(orders)")}:
+        try:
+            con.execute("ALTER TABLE orders ADD COLUMN src TEXT")  # campaign tag of the link that led to the order
+            con.commit()
+        except sqlite3.OperationalError:
+            pass  # another request added it first
     return con
 
 
@@ -355,6 +361,12 @@ def view_source(request: Request) -> str:
         src = "" if (not host or host.endswith("equalityconsultation.com")) else host
     src = re.sub(r"[^a-z0-9.-]", "", src.lower())[:40]
     return src or "direct"
+
+
+def link_src(request: Request) -> str:
+    """The src= tag from the link the visitor followed (not the referrer), safe to carry to the buy page."""
+    q = request.query_params
+    return re.sub(r"[^a-z0-9.-]", "", (q.get("src") or q.get("utm_source") or "").lower())[:40]
 
 
 def count_view(request: Request, path: str):
@@ -1388,16 +1400,17 @@ def buy_page(request: Request, slug: str):
     if not checkout_on(P):
         raise HTTPException(404, "Online ordering isn't open for this program yet. Email us for team seats.")
     count_view(request, f"/{slug}/buy")
-    return render(request, "buy.html", **buy_ctx(P, form={}, error=""))
+    return render(request, "buy.html", **buy_ctx(P, form={"src": link_src(request)}, error=""))
 
 
 @app.post("/{slug}/buy", response_class=HTMLResponse)
 def buy_start(request: Request, slug: str, company: str = Form(""), admin_email: str = Form(""),
-              seats: int = Form(0), terms: str = Form("")):
+              seats: int = Form(0), terms: str = Form(""), src: str = Form("")):
     P = prog(slug)
     if not checkout_on(P):
         raise HTTPException(404, "Online ordering isn't open for this program yet. Email us for team seats.")
-    form = dict(company=company.strip(), admin_email=admin_email.strip().lower(), seats=seats)
+    form = dict(company=company.strip(), admin_email=admin_email.strip().lower(), seats=seats,
+                src=re.sub(r"[^a-z0-9.-]", "", src.lower())[:40])
     error = ("Enter your company name." if not form["company"] else
              "Enter a valid email address for the person who will manage seats." if not EMAIL_RE.match(form["admin_email"]) else
              f"The minimum online order is {P.min_seats} seats." if seats < P.min_seats else
@@ -1408,12 +1421,12 @@ def buy_start(request: Request, slug: str, company: str = Form(""), admin_email:
     unit = P.price_for(seats)
     amount = seats * unit * 100
     con = db()
-    oid = con.execute("INSERT INTO orders(program, seats, amount_cents, company, admin_email, status, created_at) "
-                      "VALUES (?,?,?,?,?,?,?)", (P.slug, seats, amount, form["company"], form["admin_email"],
-                                                 "pending", now())).lastrowid
+    oid = con.execute("INSERT INTO orders(program, seats, amount_cents, company, admin_email, status, created_at, src) "
+                      "VALUES (?,?,?,?,?,?,?,?)", (P.slug, seats, amount, form["company"], form["admin_email"],
+                                                   "pending", now(), form["src"] or None)).lastrowid
     con.commit()
     data = {"mode": "payment", "client_reference_id": str(oid), "customer_email": form["admin_email"],
-            "success_url": f"{base_url()}/buy/done?order={oid}", "cancel_url": f"{base_url()}/{P.slug}/buy",
+            "success_url": f"{base_url()}/buy/done?order={oid}", "cancel_url": f"{base_url()}/{P.slug}/buy" + (f"?src={form['src']}" if form["src"] else ""),
             "line_items[0][quantity]": str(seats), "line_items[0][price_data][currency]": "usd",
             "line_items[0][price_data][unit_amount]": str(unit * 100),
             "line_items[0][price_data][product_data][name]": f"{P.title}: one learner seat ({P.access_period} access)",
@@ -1573,7 +1586,10 @@ def owner_visits(request: Request, key: str = Form("")):
         "SELECT day, SUM(n) n FROM page_views WHERE day >= ? GROUP BY day ORDER BY day DESC", (since,))]
     o = con.execute("SELECT COUNT(*) started, SUM(paid_at IS NOT NULL) paid FROM orders WHERE created_at >= ?",
                     (since,)).fetchone()
-    out += ["", f"Checkouts started: {o['started']}   Paid: {o['paid'] or 0}"]
+    out += ["", f"Checkouts started: {o['started']}   Paid: {o['paid'] or 0}", "", "Orders by source (started / paid):"]
+    out += [f"  {r['started']:>3} / {r['paid'] or 0:<3} {r['src']}" for r in con.execute(
+        "SELECT COALESCE(src, 'direct') src, COUNT(*) started, SUM(paid_at IS NOT NULL) paid FROM orders "
+        "WHERE created_at >= ? GROUP BY COALESCE(src, 'direct') ORDER BY started DESC", (since,))]
     return Response("\n".join(out), media_type="text/plain")
 
 
@@ -1718,4 +1734,4 @@ def glossary_learner(request: Request, slug: str):
 def program_page(request: Request, slug: str):
     P = prog(slug)
     count_view(request, f"/{slug}")
-    return render(request, program_template(P), **program_page_ctx(P))
+    return render(request, program_template(P), src_q=link_src(request), **program_page_ctx(P))

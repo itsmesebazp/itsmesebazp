@@ -21,7 +21,7 @@
       <h1>{{ (pg.headline or P.title)|safe }}</h1>
       <p class="lede">{{ pg.lede or (P.tagline ~ ' ' ~ P.summary) }}</p>
       <div class="cluster">
-        {% if buy %}<a class="btn" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats <span class="arrow">{{ icon('arrow') }}</span></a>
+        {% if buy %}<a class="btn" href="{{ LEARN }}/{{ P.slug }}/buy{% if src_q %}?src={{ src_q }}{% endif %}">Buy seats <span class="arrow">{{ icon('arrow') }}</span></a>
         {% elif waitlist_on(P) %}<a class="btn" href="#waitlist">Join the waitlist <span class="arrow">{{ icon('arrow') }}</span></a>
         {% else %}<a class="btn" href="{{ team_mail }}">Get team access <span class="arrow">{{ icon('arrow') }}</span></a>{% endif %}
         {% if live %}<a class="btn secondary" href="{{ free_seat }}">Try a free seat</a>{% endif %}
@@ -202,7 +202,7 @@
         <div class="cluster" style="justify-content:space-between"><h3>{{ label }}</h3>{% if not loop.first %}<span class="pill accent">Save {{ ((1 - p / rows[0][1]) * 100)|round|int }}%</span>{% endif %}</div>
         <div class="price">{{ usd(p) }} <small>/ seat</small></div>
         <p class="muted">{% if loop.first and label.startswith('1') %}List price, for one person or a small team.{% elif loop.last %}Best value for larger teams.{% else %}Volume price for a team.{% endif %}</p>
-        {% if buy %}<a class="btn{% if not (loop.index == 2 or rows|length == 1) %} secondary{% endif %}" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats</a>
+        {% if buy %}<a class="btn{% if not (loop.index == 2 or rows|length == 1) %} secondary{% endif %}" href="{{ LEARN }}/{{ P.slug }}/buy{% if src_q %}?src={{ src_q }}{% endif %}">Buy seats</a>
         {% else %}<a class="btn secondary" href="{{ team_mail }}">Get team access</a>{% endif %}
       </div>
       {% endfor %}
@@ -259,7 +259,7 @@
     {% if live %}
     <div><h2>See it for yourself first.</h2><p>Ask for a free seat and go through the course before you roll it out to your team. Or buy seats now and invite your people today.</p></div>
     <div class="cluster"><a class="btn on-dark" href="{{ free_seat }}">Try a free seat <span class="arrow">{{ icon('arrow') }}</span></a>
-      {% if buy %}<a class="btn secondary" href="{{ LEARN }}/{{ P.slug }}/buy">Buy seats</a>{% else %}<a class="btn secondary" href="{{ team_mail }}">Talk to us</a>{% endif %}</div>
+      {% if buy %}<a class="btn secondary" href="{{ LEARN }}/{{ P.slug }}/buy{% if src_q %}?src={{ src_q }}{% endif %}">Buy seats</a>{% else %}<a class="btn secondary" href="{{ team_mail }}">Talk to us</a>{% endif %}</div>
     {% else %}
     <div><h2>Want this for your team?</h2><p>Tell us how many people you’d train and we’ll let you know when enrolment opens.</p></div>
     <div class="cluster"><a class="btn on-dark" href="{{ team_mail }}">Talk to us <span class="arrow">{{ icon('arrow') }}</span></a></div>
