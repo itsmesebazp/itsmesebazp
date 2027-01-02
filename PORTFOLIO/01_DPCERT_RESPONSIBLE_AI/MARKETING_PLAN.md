@@ -37,7 +37,7 @@ Goal: first paying customer, then a repeatable weekly flow of team orders. Every
 | ~Jan 18 | Queue runs out unless the top-up session adds the ~500 rows; then owner decides next lists |
 
 ## 5. Owner to decide
-- Search Console sign-up (candidate 4), LinkedIn page (5), reseller terms (6).
+- Search Console sign-up (candidate 4), LinkedIn page (5), reseller terms (6): ready-to-approve details in `sales/GROWTH_PROPOSALS.md` (G1–G3).
 - A second follow-up (F2) 14 days after the first: currently "one follow-up only, ever" (owner rule); not proposed unless the numbers say so.
 
 ## Email test plan (owner approved 2027-01-02)

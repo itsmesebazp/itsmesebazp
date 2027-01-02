@@ -15,6 +15,7 @@ The platform is live (learn.equalityconsultation.com: AI Literacy for Teams, AI 
 | # | Decision | Notes |
 |---|---|---|
 | D1 / D4 | **Course and brand name checks** (15-minute USPTO search) | `TRADEMARK_CHECK.md` §3 |
+| G1–G3 | **Growth beyond cold email**: Google Search Console (10 min), LinkedIn company page (four posts drafted), staffing-firm referral terms (20% referral or 25% resale discount) | `01_…/sales/GROWTH_PROPOSALS.md`: say yes / no / change for each |
 | D3 | **DPCert thank-you email**: draft written Dec 4, never sent | Send, edit or delete. DPCert is unaccredited; applying needs our own-domain mailbox, which now exists |
 | D6 | **AI tutor on or off** (built and tested; needs an Anthropic API key) | `PLATFORM/DEPLOY.md` §8 |
 | D7b | **HRCI ($525/yr) or SHRM ($500/2 yr) credit** | `01_…/reports/CE_CREDIT_OPTIONS.md` |
