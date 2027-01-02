@@ -1,4 +1,4 @@
-# Growth proposals beyond cold email (CANDIDATE 2027-01-02, owner to decide each)
+# Growth proposals beyond cold email (ALL THREE APPROVED by the owner 2027-01-02)
 
 Why: cold email is our only channel today. These three cost little, and each can be answered with yes / no / change.
 
@@ -28,4 +28,4 @@ Staffing firms place people into client companies that use AI hiring tools, so t
 - Tax: paying US referrers may need a W-9 and a year-end 1099 (threshold UNVERIFIED; ask the accountant before the first payout).
 - How it's offered: only in reply to a staffing firm that answers our email (as an extra line in R3), not as a cold pitch. Candidate line: "If your clients ask about this, we also pay a referral fee on any seats they buy through your link."
 
-**Owner: for each of G1, G2, G3 say yes, no, or change.**
+Owner approved G1, G2 and G3 on 2027-01-02. Agreement draft: `REFERRAL_AGREEMENT.md`. R3 referral line: `README.md`.

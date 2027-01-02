@@ -31,6 +31,8 @@ Same signature, postal address and "no thanks" line as the outreach emails. Plai
 **R3: price or details question**
 > Hi {Name}, thanks for asking. {Course} is {price line}, with 12 months' access and a Certificate of Completion for each person who passes. You can see the full outline here: {course link}. Want a free seat to look it over first?
 
+**R3, staffing firms only (owner approved G3, 2027-01-02):** add one line before the last question: "If your clients ask about this, we also pay a referral fee on any seats they buy through your link." If they ask for details, reply with the terms in `REFERRAL_AGREEMENT.md` §1 and tell the owner (the agreement is signed before any link is issued).
+
 **R4: wrong person / "send to X"**
 > Thanks, {Name}, appreciated. I'll reach out to {X} directly and won't email you about this again.
 (Only email X if the reply names them and their address; log the new row with source "referred by {Name}".)

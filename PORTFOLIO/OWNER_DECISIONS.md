@@ -15,7 +15,9 @@ The platform is live (learn.equalityconsultation.com: AI Literacy for Teams, AI 
 | # | Decision | Notes |
 |---|---|---|
 | D1 / D4 | **Course and brand name checks** (15-minute USPTO search) | `TRADEMARK_CHECK.md` §3 |
-| G1–G3 | **Growth beyond cold email**: Google Search Console (10 min), LinkedIn company page (four posts drafted), staffing-firm referral terms (20% referral or 25% resale discount) | `01_…/sales/GROWTH_PROPOSALS.md`: say yes / no / change for each |
+| G1 | **Google Search Console** (approved 2027-01-02) | search.google.com/search-console, signed in as the Workspace account → Add property → **URL prefix** `https://learn.equalityconsultation.com/` → choose **DNS record** (or "Domain name provider") and paste the `google-site-verification=…` value to any Claude session: it adds the TXT in Cloudflare, you click Verify, then Sitemaps → `sitemap.xml` |
+| G2 | **LinkedIn company page** (approved 2027-01-02) | linkedin.com → For Business → Create a Company Page; name, tagline, About and website from `01_…/sales/GROWTH_PROPOSALS.md` G2; post one of the four drafts each week (say "next LinkedIn post" to any session for more) |
+| G3 | **Staffing referral terms** (approved 2027-01-02) | Nothing until a staffing firm says yes; then sign `01_…/sales/REFERRAL_AGREEMENT.md` with them (draft, not legal advice) and ask your accountant about tax forms for payouts |
 | D3 | **DPCert thank-you email**: draft written Dec 4, never sent | Send, edit or delete. DPCert is unaccredited; applying needs our own-domain mailbox, which now exists |
 | D6 | **AI tutor on or off** (built and tested; needs an Anthropic API key) | `PLATFORM/DEPLOY.md` §8 |
 | D7b | **HRCI ($525/yr) or SHRM ($500/2 yr) credit** | `01_…/reports/CE_CREDIT_OPTIONS.md` |
