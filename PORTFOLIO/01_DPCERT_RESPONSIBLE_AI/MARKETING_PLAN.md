@@ -25,7 +25,7 @@ Goal: first paying customer, then a repeatable weekly flow of team orders. Every
 ## 3. Message and offer (approved; don't change without the owner)
 - Problem first, in one line (AI is already in their hiring tools and inbox), one clickable link, one ask ("Reply 'yes' for a free seat").
 - Certificate of Completion only; never "certified" or "accredited".
-- Prices: AI Literacy for Teams and AI at Work $129 / $99 (5–24) / $79 (25+); Running AI Governance $595 (1–4) / $495 / $445 / $395, quote for 50+.
+- Prices: AI Literacy for Teams $129 / $99 (5–24) / $79 (25+); AI at Work $49 (1–9) / $39 (10–49) / $29 (50–499) from 2027-01-02; Running AI Governance $595 (1–4) / $495 / $445 / $395, quote for 50+.
 
 ## 4. Timeline
 | When | What |
